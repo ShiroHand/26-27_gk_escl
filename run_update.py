@@ -49,7 +49,21 @@ def main():
     M.drop(columns=["official"]).to_csv(C.PROCESSED / "matches.csv", index=False)
 
     # expected saves and the beta prior: every goalkeeper of the league, per competition
-    S["p_exp"] = analyze.expected_save(S)
+    S["p_zone"] = analyze.expected_save(S)
+    # adjust for who took the shot: shooter's position and own finishing against other teams
+    S["p_exp"], shooter_coef, S["shooter_fin"] = analyze.shooter_adjust(S)
+    print("shooter adjustment:", shooter_coef)
+    # for the Barça dashboard: each shooter's finishing with the shots against Barça left out, and the coefficients
+    _, sg, stot = analyze.shooter_finishing(S)
+    bar = sg.xs("BAR", level="team") if "BAR" in sg.index.get_level_values("team") else None
+    sv = stot.copy()
+    if bar is not None:
+        sv = sv.sub(bar.reindex(sv.index).fillna(0))
+    sv = sv.reset_index()
+    sv["opp_name"] = sv.opp.map(parse.TEAM_NAMES)
+    sv["fin"] = (sv["sum"] / (sv["count"] + analyze.SHOOTER_SHRINK)).round(5)
+    sv[["comp", "opp", "opp_name", "shooter", "count", "fin"]].to_csv(C.DASH_DATA / "shooter_vs_BAR.csv", index=False)
+    (C.DASH_DATA / "shooter_coef.json").write_text(json.dumps(shooter_coef, indent=2))
     # the shooting team's attacking strength (three tiers per competition, leaving out the defending team)
     S["opp_tier"], opp_rating = analyze.opponent_tier(S)
     # shot difficulty: thirds of the league's shots on target by expected save probability
@@ -100,6 +114,7 @@ def main():
     sh["on_target"] = sh.on_target.astype(int)
     sh["live"] = sh.live.astype(int)
     sh["p_exp"] = S.loc[sh.index, "p_exp"].round(4)
+    sh["p_zone"] = S.loc[sh.index, "p_zone"].round(4)
     sh["minute"] = sh.minute.round(2)
     sh.to_csv(C.DASH_DATA / "shots.csv", index=False)
 

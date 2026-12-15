@@ -383,8 +383,8 @@ def opponent_tier(S, shrink=100):
     (strong / middle / weak attack); a shot's leave-one-team-out rating is placed against those cut points.
     Returns (tier Series aligned with S, table of team ratings)."""
     OT = on_target(S)
-    OT = OT[~OT.live.astype(bool) & OT.p_exp.notna()]
-    g = OT.assign(d=(1 - OT.saved) - (1 - OT.p_exp)).groupby(["comp", "opp", "team"]).d.agg(["sum", "count"])
+    OT = OT[~OT.live.astype(bool) & OT.p_zone.notna()]   # zone expectation: the attack's shooters are part of its strength
+    g = OT.assign(d=(1 - OT.saved) - (1 - OT.p_zone)).groupby(["comp", "opp", "team"]).d.agg(["sum", "count"])
     tot = g.groupby(level=[0, 1]).sum()
     rate = (tot["sum"] / (tot["count"] + shrink)).rename("rating").reset_index()
     cuts = {c: np.quantile(r.rating, [1 / 3, 2 / 3]) for c, r in rate.groupby("comp")}
@@ -437,3 +437,52 @@ def difficulty_cuts(p_exp):
 def shot_difficulty(p_exp, cuts):
     """hard (expected save probability up to the lower cut), easy (above the upper cut), else medium."""
     return pd.Series(np.select([p_exp <= cuts[0], p_exp > cuts[1]], ["hard", "easy"], "medium"), index=p_exp.index).where(p_exp.notna())
+
+
+SHOOTER_SHRINK = 30   # shots: a shooter's finishing is pulled toward the average by this many shots
+
+
+def shooter_finishing(S, exclude_team=True):
+    """Each shot's shooter finishing: (goals − expected goals) per shot on target that the shooter took against
+    goalkeepers of every team except the one defending this shot, pulled toward 0 by SHOOTER_SHRINK shots.
+    Expected goals here are 1 − the zone-and-competition expectation (p_zone). Returns a Series aligned with S
+    (0 where the shooter is unknown or has no other shots), and the per-shooter table by defending team left out."""
+    OT = on_target(S)
+    OT = OT[~OT.live.astype(bool) & OT.p_zone.notna()].assign(shooter=lambda d: d.shooter.fillna("?"))
+    g = OT.assign(d=OT.p_zone - OT.saved).groupby(["comp", "opp", "shooter", "team"]).d.agg(["sum", "count"])
+    tot = g.groupby(level=[0, 1, 2]).sum()
+    out = pd.Series(0.0, index=S.index)
+    for i, c, o, s_, t in zip(S.index, S.comp, S.opp, S.shooter.fillna("?"), S.team):
+        if s_ == "?" or (c, o, s_) not in tot.index:
+            continue
+        a, n = tot.loc[(c, o, s_)]
+        if exclude_team and (c, o, s_, t) in g.index:
+            a, n = a - g.loc[(c, o, s_, t), "sum"], n - g.loc[(c, o, s_, t), "count"]
+        out[i] = a / (n + SHOOTER_SHRINK)
+    return out, g, tot
+
+
+def shooter_adjust(S):
+    """Expected save probability from shot zone and competition (S.p_zone) adjusted for who took the shot: the
+    shooter's position (LW, LB, CB, RB, RW, PV, GK) and the shooter's own finishing (shooter_finishing). A logistic
+    regression with the zone expectation as offset gives the size of each adjustment, fitted on finished shots
+    with a known position; position effects are centred on the shot-weighted average, so a shot whose position is
+    not recorded gets the average. Returns (adjusted probability Series aligned with S, coefficients dict)."""
+    import statsmodels.api as sm_
+    S = S.copy()
+    S["sq"] = shooter_finishing(S)[0]
+    OT = on_target(S)
+    F = OT[~OT.live.astype(bool) & OT.p_zone.notna() & OT.shooter_pos.notna()].copy()
+    F["lo"] = np.log(F.p_zone / (1 - F.p_zone))
+    fit = smf.glm("saved ~ C(shooter_pos) + sq", F, family=sm_.families.Binomial(), offset=F["lo"]).fit()
+    levels = sorted(F.shooter_pos.unique())
+    eff = {lv: fit.params["Intercept"] + fit.params.get(f"C(shooter_pos)[T.{lv}]", 0.0) for lv in levels}
+    share = F.shooter_pos.value_counts(normalize=True)
+    mean_eff = sum(eff[lv] * share[lv] for lv in levels)
+    b_sq = float(fit.params["sq"])
+    pos_adj = S.shooter_pos.map(eff).fillna(mean_eff)
+    lo = np.log(S.p_zone / (1 - S.p_zone))
+    p = 1 / (1 + np.exp(-(lo + pos_adj + b_sq * S.sq)))
+    coef = dict(pos={lv: round(float(eff[lv] - mean_eff), 4) for lv in levels}, pos_mean=round(float(mean_eff), 4),
+                sq=round(b_sq, 4), shrink=SHOOTER_SHRINK, n_shots=int(len(F)))
+    return p.where(S.p_zone.notna()), coef, S["sq"]

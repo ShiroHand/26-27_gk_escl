@@ -1,0 +1,633 @@
+comp,opp,opp_name,shooter,count,fin
+ASOBAL,ADE,ABANCA Ademar León,Adrián Casqueiro,54.0,-0.02982
+ASOBAL,ADE,ABANCA Ademar León,Alberto Martín,25.0,0.05472
+ASOBAL,ADE,ABANCA Ademar León,Eduardo Fernández,17.0,-0.06362
+ASOBAL,ADE,ABANCA Ademar León,Gonzalo Pérez Arce,121.0,0.01878
+ASOBAL,ADE,ABANCA Ademar León,Javier Miñambres,51.0,0.02215
+ASOBAL,ADE,ABANCA Ademar León,Juan Castro,75.0,0.02743
+ASOBAL,ADE,ABANCA Ademar León,Mario Blanco de Paz,2.0,0.0187
+ASOBAL,ADE,ABANCA Ademar León,Miguel Sánchez-Migallón Naranjo,2.0,-0.01588
+ASOBAL,ADE,ABANCA Ademar León,Oscar Lindqvist,52.0,-0.04785
+ASOBAL,ADE,ABANCA Ademar León,Patryk Wasiak,99.0,0.01492
+ASOBAL,ADE,ABANCA Ademar León,Raúl García Llamazares,2.0,-0.01322
+ASOBAL,ADE,ABANCA Ademar León,Rodrigo Benites,49.0,-0.00534
+ASOBAL,ADE,ABANCA Ademar León,Rubén Rozada,2.0,0.01788
+ASOBAL,ADE,ABANCA Ademar León,Álex Lodos,20.0,0.02888
+ASOBAL,ADE,ABANCA Ademar León,Álvaro Zapico,5.0,0.00619
+ASOBAL,ADE,ABANCA Ademar León,Óscar Díez Sánchez,1.0,-0.02516
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Adrian  Pons Gonzalez,0.0,0.0
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Alejandro  Colón Martín,11.0,0.0046
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Alejandro Díaz,10.0,-0.00452
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Alejandro Pisonero,53.0,0.01236
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Andrew Lawrence Donlin,4.0,-0.0595
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Asier Iribar,51.0,0.02641
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Guilherme  de Carvalho Cabral,3.0,0.02153
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Ignacio Suárez,43.0,0.0048
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Jorge Serrano Villalobos,32.0,0.02841
+ASOBAL,ATV,Recoletas Salud At. Valladolid,José Toledo,44.0,-0.05139
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Lucas Ribeiro,25.0,-0.11239
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Mahmoud Abdelazize,23.0,0.00551
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Pablo Herrero,1.0,0.00864
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Rares Fodorean,40.0,0.01936
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Renan Pinheiro,10.0,0.03522
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Sergio Sánchez,59.0,-0.0168
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Stjepan Jozinovic,15.0,0.03595
+ASOBAL,ATV,Recoletas Salud At. Valladolid,Tao Gey-Emparan,80.0,0.06226
+ASOBAL,BAR,Barça,Adrián Sola,70.0,0.03305
+ASOBAL,BAR,Barça,Aleix Gómez,17.0,-0.01584
+ASOBAL,BAR,Barça,Anselmo Collado,1.0,0.00871
+ASOBAL,BAR,Barça,Blaz Janc,36.0,0.05386
+ASOBAL,BAR,Barça,Dani Fernández,43.0,0.06216
+ASOBAL,BAR,Barça,Dika Mem,88.0,0.02417
+ASOBAL,BAR,Barça,Djordje Cikusa,28.0,0.00689
+ASOBAL,BAR,Barça,Guido Bayo Giraudo,10.0,-0.06174
+ASOBAL,BAR,Barça,Hannes  Hölting Nilsson,1.0,-0.02127
+ASOBAL,BAR,Barça,Ian Barrufet Torrebejano,56.0,0.04948
+ASOBAL,BAR,Barça,Janus Smárason,22.0,0.04224
+ASOBAL,BAR,Barça,Jonathan Carlsbogard,43.0,0.0586
+ASOBAL,BAR,Barça,Ludovic Fàbregas,27.0,0.06207
+ASOBAL,BAR,Barça,Luis Frade,40.0,0.06588
+ASOBAL,BAR,Barça,Manuel Ortega,12.0,-0.06785
+ASOBAL,BAR,Barça,Oriol San Felipe Vilarrasa,15.0,-0.07652
+ASOBAL,BAR,Barça,Petar Cikusa,28.0,0.066
+ASOBAL,BAR,Barça,Seif Mohamed  Yehia Elderaa,51.0,0.04688
+ASOBAL,BAR,Barça,Timothey N'Guessan,25.0,-0.01225
+ASOBAL,BAR,Barça,Óscar Grau,28.0,0.03282
+ASOBAL,BID,IRUDEK Bidasoa Irun,Aimar Iraeta Agirre,1.0,0.00713
+ASOBAL,BID,IRUDEK Bidasoa Irun,Eneko Furundarena,18.0,-0.0335
+ASOBAL,BID,IRUDEK Bidasoa Irun,Esteban Salinas,27.0,-0.01003
+ASOBAL,BID,IRUDEK Bidasoa Irun,Gorka Nieto,36.0,0.03269
+ASOBAL,BID,IRUDEK Bidasoa Irun,Ignacio Peciña Tome,2.0,-0.0139
+ASOBAL,BID,IRUDEK Bidasoa Irun,Iñaki Cavero,28.0,-0.02346
+ASOBAL,BID,IRUDEK Bidasoa Irun,Jakub Sladkowski,38.0,0.02394
+ASOBAL,BID,IRUDEK Bidasoa Irun,Jon Ander Iribar,16.0,0.06423
+ASOBAL,BID,IRUDEK Bidasoa Irun,Joäo Martim Rodrigues Magalhäes,12.0,-0.03875
+ASOBAL,BID,IRUDEK Bidasoa Irun,Julen Mujica,65.0,-0.01293
+ASOBAL,BID,IRUDEK Bidasoa Irun,Mario Nevado,97.0,0.01944
+ASOBAL,BID,IRUDEK Bidasoa Irun,Marko Jevtic,5.0,0.00292
+ASOBAL,BID,IRUDEK Bidasoa Irun,Miguel Angel Martín Duque,73.0,0.06739
+ASOBAL,BID,IRUDEK Bidasoa Irun,Niko Mindegia Elizaga,16.0,-0.02788
+ASOBAL,BID,IRUDEK Bidasoa Irun,Xavi Tua,43.0,0.00422
+ASOBAL,BID,IRUDEK Bidasoa Irun,Xavier González,68.0,0.04155
+ASOBAL,CAS,BM Caserío Ciudad Real,Adi Omeragic,10.0,0.02358
+ASOBAL,CAS,BM Caserío Ciudad Real,Aitor Albizu,72.0,0.01407
+ASOBAL,CAS,BM Caserío Ciudad Real,Alonso Moreno,35.0,-0.08756
+ASOBAL,CAS,BM Caserío Ciudad Real,David Cadarso,72.0,0.0408
+ASOBAL,CAS,BM Caserío Ciudad Real,Hugo  Poladura Arroyo,34.0,-0.027
+ASOBAL,CAS,BM Caserío Ciudad Real,Ignacio Plaza Jimenez,58.0,-0.01134
+ASOBAL,CAS,BM Caserío Ciudad Real,Javier Domingo,40.0,-0.00633
+ASOBAL,CAS,BM Caserío Ciudad Real,Jorge Maqueda Peño,69.0,0.04238
+ASOBAL,CAS,BM Caserío Ciudad Real,Juan Gull,8.0,-0.01611
+ASOBAL,CAS,BM Caserío Ciudad Real,Pedro Sosa Daitx,13.0,-0.06569
+ASOBAL,CAS,BM Caserío Ciudad Real,Sergi Mach,40.0,-0.0403
+ASOBAL,CAS,BM Caserío Ciudad Real,Sergio Casares,23.0,-0.01419
+ASOBAL,CAS,BM Caserío Ciudad Real,Sergio López,29.0,0.04848
+ASOBAL,CAS,BM Caserío Ciudad Real,Thorgils Jon Svoelu Baldursson,5.0,0.03428
+ASOBAL,CNG,Frigoríficos del Morrazo,Arnau Fernández,58.0,0.04357
+ASOBAL,CNG,Frigoríficos del Morrazo,Hugo Vila,45.0,-0.03589
+ASOBAL,CNG,Frigoríficos del Morrazo,Ivan Panjan,1.0,0.00943
+ASOBAL,CNG,Frigoríficos del Morrazo,Javier García,29.0,-0.00518
+ASOBAL,CNG,Frigoríficos del Morrazo,Juan Carlos Quintas,21.0,0.02302
+ASOBAL,CNG,Frigoríficos del Morrazo,Manuel Pérez,23.0,0.04194
+ASOBAL,CNG,Frigoríficos del Morrazo,Marcell Csaba Ludman,11.0,0.01149
+ASOBAL,CNG,Frigoríficos del Morrazo,Martín Fuentes,12.0,-0.04076
+ASOBAL,CNG,Frigoríficos del Morrazo,Martín Gayo,46.0,-0.02142
+ASOBAL,CNG,Frigoríficos del Morrazo,Nemanja Pestic,50.0,0.04196
+ASOBAL,CNG,Frigoríficos del Morrazo,Pablo Castro,8.0,0.0274
+ASOBAL,CNG,Frigoríficos del Morrazo,Pelle Motzkus Boesen,75.0,0.02101
+ASOBAL,CNG,Frigoríficos del Morrazo,Samuel Pereiro,26.0,0.02698
+ASOBAL,CNG,Frigoríficos del Morrazo,Santi López,19.0,0.01483
+ASOBAL,CNG,Frigoríficos del Morrazo,Tollef Oskar Lindqvist,22.0,-0.03987
+ASOBAL,CNG,Frigoríficos del Morrazo,Ángel Jesús Rivero,36.0,-0.01646
+ASOBAL,CQN,REBI Balonmano Cuenca,Enrico  Aldini,7.0,0.0434
+ASOBAL,CQN,REBI Balonmano Cuenca,Federico Pizarro,61.0,0.06472
+ASOBAL,CQN,REBI Balonmano Cuenca,Guilherme Tavares,14.0,-0.04513
+ASOBAL,CQN,REBI Balonmano Cuenca,Jan Blas Clos,29.0,-0.00341
+ASOBAL,CQN,REBI Balonmano Cuenca,Joao Perbelini,30.0,0.05179
+ASOBAL,CQN,REBI Balonmano Cuenca,Lucas Moscariello,56.0,0.05854
+ASOBAL,CQN,REBI Balonmano Cuenca,Manuel Vilhena Roque Coelho Lima,63.0,0.0193
+ASOBAL,CQN,REBI Balonmano Cuenca,Miguel Antonio Aires Moreira Pinto,27.0,0.03143
+ASOBAL,CQN,REBI Balonmano Cuenca,Nacho Pizarro,25.0,0.05117
+ASOBAL,CQN,REBI Balonmano Cuenca,Pedro Manuel  Matos de la Paz,8.0,0.008
+ASOBAL,CQN,REBI Balonmano Cuenca,Rajmond Toth,108.0,0.05077
+ASOBAL,CQN,REBI Balonmano Cuenca,Santiago Barceló,13.0,-0.07732
+ASOBAL,CQN,REBI Balonmano Cuenca,Sergio Antúnez Reyes,7.0,-0.05728
+ASOBAL,CQN,REBI Balonmano Cuenca,Vinicius De Castro Bertoldo,26.0,-0.08038
+ASOBAL,CQN,REBI Balonmano Cuenca,Álvaro Martín,1.0,0.00712
+ASOBAL,EON,HORNEO BM. Alicante,Aaron  Gutierrez Barquero,16.0,-0.06773
+ASOBAL,EON,HORNEO BM. Alicante,Adrián Sánchez,68.0,0.03516
+ASOBAL,EON,HORNEO BM. Alicante,Ander Torrico,39.0,0.0236
+ASOBAL,EON,HORNEO BM. Alicante,Augusto Moreno de la Santa,1.0,0.01134
+ASOBAL,EON,HORNEO BM. Alicante,Carles Asensio Cambra,6.0,0.03692
+ASOBAL,EON,HORNEO BM. Alicante,Daniel Reinante Santonja,45.0,-0.04091
+ASOBAL,EON,HORNEO BM. Alicante,Darko Dimitrievski,1.0,0.00994
+ASOBAL,EON,HORNEO BM. Alicante,Eduardo Escobedo Romero,24.0,0.03542
+ASOBAL,EON,HORNEO BM. Alicante,Fabio Patricio  Lopes Teixeira,8.0,-0.04673
+ASOBAL,EON,HORNEO BM. Alicante,Hamza Abdalla,23.0,0.00892
+ASOBAL,EON,HORNEO BM. Alicante,Iván Montoya,51.0,0.0118
+ASOBAL,EON,HORNEO BM. Alicante,James Lewis Parker,48.0,0.03062
+ASOBAL,EON,HORNEO BM. Alicante,Javier Borragán,36.0,-0.09047
+ASOBAL,EON,HORNEO BM. Alicante,José Oliver,2.0,-0.01741
+ASOBAL,EON,HORNEO BM. Alicante,Juan Carlos Sempere,35.0,0.00356
+ASOBAL,EON,HORNEO BM. Alicante,Lautaro Robledo,27.0,0.00295
+ASOBAL,EON,HORNEO BM. Alicante,Pau Guitart,4.0,-0.06158
+ASOBAL,EON,HORNEO BM. Alicante,Rafael Oliveira Vasconcelos,34.0,-0.00879
+ASOBAL,GRA,Fraikin BM. Granollers,Adrià Figueras,71.0,-0.01099
+ASOBAL,GRA,Fraikin BM. Granollers,Bernat Povill Nadal,13.0,-0.01097
+ASOBAL,GRA,Fraikin BM. Granollers,Bruno Reguart,18.0,-0.0719
+ASOBAL,GRA,Fraikin BM. Granollers,Ferran Castillo,45.0,0.00711
+ASOBAL,GRA,Fraikin BM. Granollers,Gerard Domingo,35.0,-0.01468
+ASOBAL,GRA,Fraikin BM. Granollers,Guillermo Fischer,8.0,-0.00438
+ASOBAL,GRA,Fraikin BM. Granollers,Jan Duran Esteban,1.0,0.00871
+ASOBAL,GRA,Fraikin BM. Granollers,Jordi Deumal,79.0,-0.00188
+ASOBAL,GRA,Fraikin BM. Granollers,Josep Armengol,16.0,-0.04214
+ASOBAL,GRA,Fraikin BM. Granollers,Juan Palomino,46.0,-0.06193
+ASOBAL,GRA,Fraikin BM. Granollers,Marcos Fis,83.0,0.07122
+ASOBAL,GRA,Fraikin BM. Granollers,Pablo Guijarro,20.0,-0.00661
+ASOBAL,GRA,Fraikin BM. Granollers,Pablo Urdangarín,73.0,-0.00364
+ASOBAL,GRA,Fraikin BM. Granollers,Pau Panitti,1.0,-0.02489
+ASOBAL,GRA,Fraikin BM. Granollers,Pol Chaves,25.0,0.03227
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Aitor García,33.0,0.09499
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Gustavo Oliveira,54.0,-0.05277
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Ishida,18.0,-0.03401
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Ivan Popovic,2.0,0.01813
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Luka  Jevtic,9.0,-0.0158
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Martín Gutierrez Hierro,2.0,-0.01535
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Miguel Martínez,78.0,0.08528
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Nicolò D'Antino,52.0,0.02334
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Oriol Zarzuela,37.0,0.09947
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Pancho Lombardi,25.0,0.06428
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Samuel Saiz,1.0,0.00714
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Tincho Jung,35.0,0.05978
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Unai Galán Arana,39.0,-0.04685
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,1.0,-0.0251
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Álvaro Martínez,73.0,-0.00829
+ASOBAL,LOG,Dicorpebal Logroño La Rioja,Álvaro Preciado,48.0,0.04785
+ASOBAL,NAV,Viveros Herol BM. Nava,Alex UGalde,15.0,-0.03146
+ASOBAL,NAV,Viveros Herol BM. Nava,Alex Ugalde,26.0,0.08233
+ASOBAL,NAV,Viveros Herol BM. Nava,Alfredo Otero,11.0,0.02402
+ASOBAL,NAV,Viveros Herol BM. Nava,Baptiste Audiffred,25.0,-0.0191
+ASOBAL,NAV,Viveros Herol BM. Nava,Brais González,42.0,0.02638
+ASOBAL,NAV,Viveros Herol BM. Nava,Clement Esparon,13.0,-0.03915
+ASOBAL,NAV,Viveros Herol BM. Nava,David Fernández,26.0,-0.05438
+ASOBAL,NAV,Viveros Herol BM. Nava,David Roca,38.0,-0.05847
+ASOBAL,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,1.0,0.00827
+ASOBAL,NAV,Viveros Herol BM. Nava,Edu Cadarso,19.0,0.00161
+ASOBAL,NAV,Viveros Herol BM. Nava,Hugo Alexandre Barradas Carvalhao Cruz de Lima,12.0,-0.05804
+ASOBAL,NAV,Viveros Herol BM. Nava,Javier Carrión Ortiz,27.0,-0.03586
+ASOBAL,NAV,Viveros Herol BM. Nava,Josu Arzoz,32.0,-0.00737
+ASOBAL,NAV,Viveros Herol BM. Nava,Maiko Antonio Vazquez Aballi,67.0,-0.01102
+ASOBAL,NAV,Viveros Herol BM. Nava,Marcos Antonio da Silva,40.0,0.0405
+ASOBAL,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,5.0,0.03725
+ASOBAL,NAV,Viveros Herol BM. Nava,Pablo Herranz,22.0,0.02175
+ASOBAL,NAV,Viveros Herol BM. Nava,Pancho Ahumada,34.0,-0.05715
+ASOBAL,NAV,Viveros Herol BM. Nava,Paulo Jorge Ramos Moreno,22.0,-0.03928
+ASOBAL,NAV,Viveros Herol BM. Nava,Óscar Marugán,28.0,-0.05975
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Antonio Cabello,9.0,0.04053
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Daniel Esteves Vieira,64.0,0.00353
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Daniel Ramos,36.0,0.0082
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Daniel Serrano,71.0,0.02218
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,David Estepa,31.0,-0.12849
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Gonzalo  Ojeda Hinojosa,0.0,0.0
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Guilherme Linhares de Souza,20.0,-0.01605
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Mario Dorado,89.0,0.01179
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Nicolás Bonanno,6.0,-0.04127
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Pablo Simonet,47.0,-0.03422
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Paco Bernabéu,36.0,-0.01637
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Quim Rocas Perez,37.0,0.01537
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Raul Caro de la Barrera Gallego,7.0,-0.00379
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Tiago Sousa,29.0,0.00582
+ASOBAL,PGE,Cajasol Ángel Ximénez P. Genil,Youssef Ahmaed Abdel Abdelkhader Laoloua,1.0,-0.02499
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Alberto Serradilla,24.0,-0.02438
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Antonio Capitán Barjola,108.0,-0.00763
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Arnau Fernández Plana,68.0,-0.0793
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Carlos  Martín de Bolaños Ruíz,36.0,0.0375
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Diego Olba Macho,14.0,0.00326
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Francisco Thomas  Joosten Montoya,0.0,0.0
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Gabriel Navarro Simón,47.0,-0.06386
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Gonzalo Pérez Martinez,15.0,-0.02347
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Guillermo Soler Méndez,26.0,0.00086
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Héctor Cantón González,1.0,-0.02514
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Jakob Pelko,38.0,-0.03783
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Javier  Olivares Sanz,21.0,0.02871
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Javier Manzano Fernández,2.0,0.0161
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Jorge Romanillos,28.0,0.02303
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Macrino Pérez Sanmartin,5.0,-0.10559
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Matheus Lennon de Novais Almeida,8.0,-0.02785
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Miguel Llorens,3.0,-0.03919
+ASOBAL,PSG,Fertiberia Puerto Sagunto,Nicolás Zungri,28.0,-0.07907
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Alberto Ruiz López,32.0,-0.00486
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Alexander Tioumentsev,18.0,-0.04533
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Alfonso Rodríguez,25.0,0.0374
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Carlos Conchillo Martínez,5.0,0.00791
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,David Martinez Sanjuan,24.0,0.02464
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Francisco Vizcaino Hernández,0.0,0.0
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Gerard Román De Mingo,51.0,0.03254
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Jose María Márquez Coloma,97.0,0.025
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,1.0,-0.02593
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,2.0,-0.04872
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Pau López Mateo,37.0,0.02158
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Raúl Morales Fernández,16.0,0.02556
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Rodrigo Salinas,44.0,-0.0331
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Rolando Uríos,38.0,0.04295
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Tarcisio Freitas,9.0,0.01448
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Tito Díaz,52.0,0.04384
+ASOBAL,SEV,Cajasol Sevilla Bm. Proin,Victor Manuel Deco García,21.0,0.01891
+ASOBAL,TLV,Bathco BM. Torrelavega,Andrés Moyano,33.0,-0.15573
+ASOBAL,TLV,Bathco BM. Torrelavega,Diego Gandara,10.0,0.00518
+ASOBAL,TLV,Bathco BM. Torrelavega,Facundo Nicolas Cangiani Besada,29.0,0.02728
+ASOBAL,TLV,Bathco BM. Torrelavega,Frank Cordiés,57.0,0.00308
+ASOBAL,TLV,Bathco BM. Torrelavega,Isidoro Martínez,57.0,0.00668
+ASOBAL,TLV,Bathco BM. Torrelavega,Jakub Prokop,97.0,0.0157
+ASOBAL,TLV,Bathco BM. Torrelavega,Javier Muñoz,65.0,0.00136
+ASOBAL,TLV,Bathco BM. Torrelavega,Jokin Aja,53.0,-0.01592
+ASOBAL,TLV,Bathco BM. Torrelavega,Juanjo Fernández,5.0,-0.06898
+ASOBAL,TLV,Bathco BM. Torrelavega,Lucas Osorio Holanda,5.0,0.03342
+ASOBAL,TLV,Bathco BM. Torrelavega,Marko Jurkovic,22.0,0.01989
+ASOBAL,TLV,Bathco BM. Torrelavega,Miguel de Cos,1.0,0.00934
+ASOBAL,TLV,Bathco BM. Torrelavega,Mikael Lópes Cándido,34.0,-0.08554
+ASOBAL,TLV,Bathco BM. Torrelavega,Márcio Silva,19.0,-0.03375
+ASOBAL,TLV,Bathco BM. Torrelavega,Nicolai Colunga,22.0,0.02862
+ASOBAL,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,1.0,0.00827
+ASOBAL,TLV,Bathco BM. Torrelavega,Álex Rubiño,13.0,0.03411
+ASOBAL,TLV,Bathco BM. Torrelavega,Ángel Fernández,27.0,0.00973
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Alberto Pinillos,40.0,-0.07726
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Andis Bors,5.0,0.0359
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Arthur Pereira,7.0,-0.0291
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Artur Parera,34.0,0.0011
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Carl Noah Martinsson,23.0,-0.01402
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,David López,79.0,-0.04342
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Juan Tamayo,22.0,0.01611
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Kiko Pereira,36.0,-0.0158
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Mateo Arias,28.0,-0.01413
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Mehran Rahnama Falavarjani,5.0,-0.01065
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Nemanja Jovic,22.0,-0.02429
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Pedro Martínez,8.0,0.0269
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Robert Rosell,15.0,0.01181
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Samuel Cordiés,75.0,0.01335
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Tamás Jánosi,69.0,-0.07183
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Víctor Megías,7.0,-0.01099
+ASOBAL,VDA,Tubos Aranda Villa de Aranda,Álex Berbel,17.0,0.05356
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,?,1.0,0.00572
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Bonefeld,4.0,-0.00318
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Bruun,10.0,-0.00661
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Cieslak,18.0,0.00174
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Dahlgaard,7.0,0.01383
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Hansen,26.0,-0.04565
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Jensen,9.0,0.01484
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Kildelund,2.0,-0.01585
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Kristjánsson,19.0,-0.06596
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Lærke,31.0,-0.04439
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Olsson,23.0,0.00413
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Rasmussen,16.0,0.07323
+CL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Søberg,2.0,0.01457
+CL,BAR,Barça,Barrufet,35.0,0.02657
+CL,BAR,Barça,Carlsbogård,16.0,0.01801
+CL,BAR,Barça,Cikuša,22.0,0.05831
+CL,BAR,Barça,Fabregas,30.0,0.01703
+CL,BAR,Barça,Fernández,23.0,-0.03196
+CL,BAR,Barça,Frade,40.0,-0.01881
+CL,BAR,Barça,Grau Ibañez,1.0,0.00572
+CL,BAR,Barça,Gómez,52.0,0.02329
+CL,BAR,Barça,Janc,26.0,-0.01135
+CL,BAR,Barça,Mem,79.0,0.00442
+CL,BAR,Barça,N'guessan,52.0,0.02616
+CL,BAR,Barça,San Felipe Vilarrasa,1.0,0.00564
+CL,BAR,Barça,Smárason,18.0,0.00813
+CL,BAR,Barça,Sola Basterra,2.0,-0.01576
+CL,BAR,Barça,Yehia Elderaa,19.0,-3e-05
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Andjelkovic,19.0,0.01284
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Crnoglavac,34.0,-0.00694
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Damjanović,13.0,-0.01846
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Ivanov,17.0,-0.11063
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Kos,16.0,-0.08673
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Kulesh,41.0,-0.002
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Lumbroso,45.0,-0.04773
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Mirkovic,2.0,0.01881
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Mićić,7.0,0.04111
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Papović,12.0,-0.00604
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Sijan,12.0,-0.07641
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Sánchez-Migallón,7.0,-0.00323
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Wagner,34.0,0.0302
+CL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Šotić,2.0,-0.01755
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Abdelhak,26.0,-0.0333
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Anastasovski,1.0,-0.02466
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Fadhuile,30.0,0.09763
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Francisco da Silva,12.0,-0.00212
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Georgievski,6.0,0.01379
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Jankowski,7.0,0.03683
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Keita,2.0,0.01627
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Lazarevski,4.0,-0.00867
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Ljevar,28.0,0.00499
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Malus,32.0,-0.01872
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Matiaba-Tuzolana,4.0,-0.02998
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Mitrović,13.0,-0.03684
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Stojanovski,3.0,-0.03753
+CL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Vorkapić,23.0,0.00774
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Balaguer Romeu,12.0,0.02089
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,1.0,-0.02502
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Caille,1.0,-0.01999
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Casado,15.0,-0.02407
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Deltombe,3.0,-0.0658
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,1.0,-0.02502
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Guigon,11.0,-0.02498
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Lenne,18.0,0.02751
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Monte Dos Santos,17.0,-0.04642
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Moraes Ferreira,2.0,-0.0159
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Paschal,12.0,0.01844
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Plantin,8.0,-0.02843
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Porte,5.0,0.01459
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Richert,7.0,-0.02908
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Srna,14.0,-0.12961
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Thurin,10.0,-0.15139
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Valera Rovira,8.0,0.00089
+CL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Villeminot,20.0,0.04526
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,?,20.0,0.00747
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Aellen,4.0,0.00157
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Bilyk,41.0,0.01464
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Epp,17.0,0.02784
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Fuchs,4.0,-0.02914
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Herburger,14.0,-0.02061
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Idrizi,3.0,0.0239
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Müller,47.0,0.06882
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Oertli,5.0,0.01238
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Schelker,27.0,0.00551
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Schlumpf,6.0,-0.01009
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Wolfisberg,18.0,0.04239
+CL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Šipić,40.0,-0.04645
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,?,10.0,-0.14928
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Bjerre,66.0,0.05289
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Daszek,23.0,-0.01462
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Dawydzik,15.0,0.0553
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Fazekas,19.0,0.04521
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Ilić,28.0,-0.00822
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Janc,24.0,0.037
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Kosorotov,66.0,0.03531
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Krajewski,6.0,0.0123
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Rey Morales,6.0,-0.02075
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Richardson,29.0,0.01141
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Serdio,18.0,0.05628
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Szita,11.0,-0.01284
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Zarabec,9.0,0.01265
+CL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Šušnja,4.0,-0.06738
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Abdi,18.0,-0.03639
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Antonsen,3.0,-0.01247
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Briet,23.0,-0.00507
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Gaber,2.0,0.01531
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Garciandia,27.0,0.00554
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Leopold,54.0,-0.02231
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Norlyk,2.0,0.01094
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Odriozola,3.0,-0.00733
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Ovnicek,10.0,0.02838
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Peric,14.0,-0.08049
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Peyrabout,4.0,-0.0277
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Tarrafeta,33.0,0.01247
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Tournat,36.0,-0.11083
+CL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Turchenko,21.0,0.00592
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Akimenko,14.0,0.05523
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Buzle,49.0,-0.01593
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Dedu,27.0,-0.05148
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Dodică,0.0,0.0
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Grbić,10.0,0.02842
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,1.0,0.0118
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Inoue Langaro,29.0,-0.01993
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iturizza,19.0,0.00446
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Lenbroch,23.0,-0.0433
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Lima De Carvalho,4.0,0.0051
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Makuc,18.0,0.01128
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Martins,29.0,-0.07013
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Militaru,3.0,0.0161
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Nistor,19.0,0.00656
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Pascual Garcia,9.0,-0.02092
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Pergel,4.0,-0.0024
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Stanciuc,1.0,-0.02044
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Veitia Valdés,9.0,-0.03067
+CL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Vujović,56.0,-0.01543
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,?,8.0,-0.16034
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Branquinho,20.0,0.09604
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Costa,169.0,0.06327
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Gassama Cissokho,14.0,0.02976
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Gurri,32.0,-0.00308
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Manojlovic,7.0,-0.03584
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Monteiro,7.0,0.04412
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Romero,10.0,-0.00234
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Salvador,25.0,0.02931
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Silva Oliveira,10.0,0.02304
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Suárez,17.0,0.05336
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Álvarez Dominguez,28.0,0.06841
+CL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Þorkelsson,40.0,0.03958
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,?,2.0,-0.04957
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ariño Bengoechea,18.0,-0.00286
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Darj,7.0,-0.01499
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Freihöfer,29.0,0.03493
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Gidsel,99.0,0.05595
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Grøndahl,63.0,-0.01891
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Kusche,3.0,-0.00861
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Langhoff,28.0,0.00508
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Lichtlein,1.0,0.00796
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Marsenić,20.0,0.01504
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Pichiri,1.0,0.01179
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Prantner,13.0,0.00419
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Simak,5.0,0.00966
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Wiede,12.0,-0.07136
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Zaepfel,21.0,0.02616
+CL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,av Teigum,24.0,0.03799
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Bak,2.0,-0.02067
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Balstad,3.0,0.02005
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Jacobsen,15.0,0.03496
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Jakobsen,8.0,0.04923
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Lykke,56.0,0.16147
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Magaard,18.0,0.0404
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Mittún,77.0,0.10864
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Nygård Jespersen,2.0,0.01913
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Pedersen,12.0,-0.01174
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Pellas,34.0,-0.0491
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Persson,20.0,0.0195
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Sørensen,6.0,-0.00112
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Tonnesen,25.0,0.02349
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Vilhelmsen,18.0,0.0353
+CL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Zehnder,77.0,0.0358
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Bialiauski,43.0,0.01934
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Gavric,15.0,-0.04155
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Glavaš,38.0,0.07954
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kalarash,7.0,0.03548
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Karacic,21.0,-0.15222
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Mamić,1.0,-0.0204
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Nikolić,13.0,0.02911
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Raužan,9.0,0.01887
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Sadouski,7.0,0.0211
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Sayed Abdou,4.0,-0.02933
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Topic,16.0,0.02242
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Tskhovrebadze,39.0,0.03978
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Ćeško,8.0,-0.03484
+CL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Štrlek,22.0,-0.04169
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Elisson,36.0,0.0494
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Fathy Omar,80.0,0.00239
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Gaudin,11.0,0.04013
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Karabatic,15.0,0.02207
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Karlsson,14.0,0.01015
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Ladefoged,10.0,0.02406
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Lyse,2.0,-0.03951
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Maraš,20.0,-0.02663
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Mellegård,5.0,-0.02246
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Peleka,16.0,-0.03386
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Prandi,82.0,0.05895
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Solé,58.0,0.04446
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Steins,29.0,-0.02055
+CL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Syprzak,57.0,0.00376
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Barna,1.0,-0.02047
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Cindrić,10.0,-0.0129
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Descat,63.0,-0.01584
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Dodić,12.0,0.01001
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Elderaa,25.0,0.02655
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Gonçalves dos Santos,4.0,-0.00653
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Gáncs-Pető,15.0,0.06541
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Hesham Elsayed Moham,69.0,0.0304
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Imre,13.0,-0.02374
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Jørgensen,1.0,-0.02035
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Lenne,29.0,-0.02505
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Ligetvári,1.0,0.00566
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Martinović,59.0,0.01002
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Mesilhy,12.0,0.00566
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Pechmalbec,43.0,0.06393
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Remili,60.0,0.01626
+CL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Zeinelabedin Ali,16.0,0.03898
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,?,1.0,0.01233
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Aalberg,20.0,0.0213
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Ask,20.0,0.0631
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Berge,31.0,-0.02803
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Blanche,4.0,-0.00844
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Gullerud,13.0,0.00725
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Jakobsen,6.0,0.04726
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Jeppsson,55.0,0.06832
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Johnsen,9.0,-0.07136
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Liaba,3.0,-0.02564
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Mellemstrand Bore,31.0,-0.03275
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Norheim Ask,9.0,-0.01316
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Solheim,22.0,-0.1152
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Stølefjell,5.0,0.03523
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Søgard Johannessen,8.0,0.00975
+CL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Vestli,6.0,0.03354
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,?,6.0,-0.13037
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Csörgo,4.0,-0.02126
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Fazekas,9.0,0.04155
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Frimmel,15.0,0.00226
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Horiha,25.0,-0.02034
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Jelinić,21.0,0.03546
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Kukić,10.0,0.01202
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Lukács,21.0,0.00681
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Matic,1.0,0.00757
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mačkovšek,8.0,-0.0061
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mikler,1.0,0.0117
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Rosta,28.0,0.06414
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Rød,37.0,0.05309
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Sandell,6.0,-0.03021
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Szilágyi,14.0,-0.01269
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Toto,9.0,0.00071
+CL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Šoštarić,47.0,0.05528
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Bakić,4.0,0.02025
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Bos,40.0,-0.05535
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Jarosiewicz,13.0,-0.00491
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Jędraszczyk,24.0,0.03686
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Karalek,53.0,0.0107
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Klarica,5.0,-0.10517
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Kounkoud,25.0,0.0221
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Latosinski,1.0,0.0079
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Monar,37.0,0.01041
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Nahi,29.0,-0.02238
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Olejniczak,16.0,-0.02297
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Rabchynski,36.0,0.03209
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Vlah,85.0,-0.01592
+CL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Yusuf,20.0,-0.00154
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Amnitzbøll Norlyk,3.0,-0.00544
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Anderson,40.0,-0.07212
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Arnoldsen,27.0,0.00337
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Blonz,10.0,0.01704
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Hald,24.0,-0.07951
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Hoxer,47.0,-0.01049
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Knorr,80.0,-0.08398
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,17.0,0.03235
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Larsen,29.0,0.09148
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Lindskog,3.0,0.01624
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Munk,36.0,0.02323
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Möller,32.0,0.05103
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Nielsen,39.0,-0.02716
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Nilsson,13.0,-0.02021
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,1.0,-0.02502
+CL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Sagosen,21.0,-0.03945
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Aðalsteinsson,42.0,-0.01666
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Biel Nielsen,45.0,0.00039
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Bjarnason,17.0,0.02805
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Erlingsson,14.0,-0.03121
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Frend-Öfors,17.0,-0.00924
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Gudmundsson,3.0,0.02202
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Hallbäck,16.0,-0.02753
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Henningsson,6.0,-0.02779
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Höghielm,39.0,0.02905
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Kjellman,14.0,-0.01187
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Leyman,3.0,-0.06187
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Petrovic,7.0,0.01327
+CL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Selin,25.0,-0.02616
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Balenciaga Azcue,36.0,-0.03644
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Drosten,36.0,0.01002
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Dujshebaev,3.0,-0.04102
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Enderleit,13.0,-0.01618
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Fernandez Alonso,4.0,0.00213
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Forsell Schefvert,8.0,0.00361
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,García Rivera,10.0,-0.00932
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Golla,43.0,0.02492
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Ignatow,15.0,-0.00689
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Kristopans,5.0,-0.00704
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Mandić,16.0,-0.00453
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Marchán,8.0,-0.00853
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Mensing,64.0,-0.03294
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Sigrist,43.0,-0.00387
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Sipos,7.0,-0.07322
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Stefánsson,67.0,-0.09799
+CL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Stehl,25.0,-0.037
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Anžic,61.0,0.02096
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Bradeško,1.0,-0.02045
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Grabar,15.0,-0.02374
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Heiss,14.0,-0.00842
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Hurtado Vergara,21.0,0.01753
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Kljucanin,22.0,-0.02407
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Korošec,13.0,-0.0288
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Kovac,5.0,-0.06713
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mazej,20.0,0.01673
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Milićević,39.0,-0.04143
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,11.0,-0.01643
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Planteu,2.0,0.01297
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Soršak,26.0,-0.0195
+CL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Uzunchev,5.0,-0.01487
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Amador Salina,19.0,-0.04686
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Borges Moraes Silva,11.0,0.00583
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Brandão,27.0,0.02132
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Brito Duarte,4.0,0.00255
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Costa,40.0,-0.01118
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Fernandes,17.0,-0.01124
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Ferreira,12.0,-0.00056
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Gomes,24.0,0.01393
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Gunnarsson,2.0,-0.04377
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Martinez,37.0,-0.00227
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Moreira de Oliveira,16.0,-0.11301
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Oliveira,17.0,-0.0111
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Persson,2.0,0.01278
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Reis Veiga de Magalhães,2.0,-0.01616
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Silva,17.0,0.00254
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Soares Djanló,3.0,-0.0125
+CL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,de Almeida Barbosa,2.0,-0.01847
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Bergendahl,9.0,-0.00532
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Claar,36.0,0.04703
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Elze,5.0,-0.02779
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Jonsson,21.0,0.03429
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kristjánsson,41.0,0.05658
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Lagergren,46.0,-0.0267
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Magnússon,50.0,-0.00833
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mertens,30.0,0.05988
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Musche,25.0,0.0129
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Pettersson,11.0,0.0643
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Rasmussen,34.0,0.08037
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Saugstrup,24.0,0.04694
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Serradilla,2.0,0.01331
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Thielicke,9.0,-0.01478
+CL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Weber,37.0,0.01619
