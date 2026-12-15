@@ -32,7 +32,7 @@ window.gkI18n = {
     loadfail: 'データを読み込めませんでした。', none: '該当するシュートがありません', before: 'シュート前', atTime: '時点', ci: '95%区間',
     oddsratio: 'オッズ比', legendSG: '● セーブ　○ 失点', zoneUnknown: '位置不明', fewShots: '10本未満', goalLabel: 'ゴール', courtView: '攻撃側から見た向き',
     min: '分',
-    factors: {zone: 'シュート位置', zone_group: '位置（6m/9m/ウイング/7m）', shooter_pos: 'シューターのポジション', time_band: '試合時間（分）',
+    factors: {zone: 'シュート位置', zone_group: '位置（6m/9m/ウイング/7m）', opp_tier: '相手の攻撃力', shooter_pos: 'シューターのポジション', time_band: '試合時間（分）',
       diff_band: '点差（シュート前・GKのチーム視点）', numbers: '数的状況', stint_band: '出場してからの経過時間（分）', shot_in_stint_band: '出場後の何本目か',
       prev_band: '直前の枠内シュートの結果', gap_band: '前の枠内シュートからの間隔', venue: 'ホーム／アウェイ', comp: '大会',
       stint10: '出場経過時間（10分あたり）', prev_s: '直前のシュートをセーブ', gap_long: '前のシュートから3分超', gk: 'GK'},
@@ -42,7 +42,7 @@ window.gkI18n = {
       trailing: 'リードされている', '0_to_2': '0〜+2（接戦）', '3_to_5': '+3〜+5', '6_plus': '+6以上',
       even: '同数', shorthanded: '数的不利（GKのチーム）', powerplay: '数的優位（GKのチーム）', '30+': '30分以上', '21+': '21本目以降',
       prev_save: '直前セーブ', prev_goal: '直前失点', under_1min: '1分以内', '1_to_3min': '1〜3分', over_3min: '3分超',
-      home: 'ホーム', away: 'アウェイ'}
+      home: 'ホーム', away: 'アウェイ', strong: '強い攻撃', middle: '中位の攻撃', weak: '弱い攻撃'}
   },
   en: {
     byGkZone: 'By goalkeeper and shot zone',
@@ -75,7 +75,7 @@ window.gkI18n = {
     loadfail: 'Could not load the data.', none: 'No shots in this group', before: 'Score before shot', atTime: '', ci: '95% CI',
     oddsratio: 'Odds ratio', legendSG: '● save　○ goal', zoneUnknown: 'zone unknown', fewShots: 'under 10 shots', goalLabel: 'goal', courtView: 'seen from the attack',
     min: ' min',
-    factors: {zone: 'Shot zone', zone_group: 'Zone (6m / 9m / wing / 7m)', shooter_pos: "Shooter's position", time_band: 'Match time (min)',
+    factors: {zone: 'Shot zone', zone_group: 'Zone (6m / 9m / wing / 7m)', opp_tier: 'Opponent attack', shooter_pos: "Shooter's position", time_band: 'Match time (min)',
       diff_band: "Score difference before the shot (goalkeeper's team)", numbers: 'Numbers on court', stint_band: 'Minutes since entering', shot_in_stint_band: 'Shots faced since entering',
       prev_band: 'Previous shot on target', gap_band: 'Time since previous shot on target', venue: 'Home / away', comp: 'Competition',
       stint10: 'Time since entering (per 10 min)', prev_s: 'Previous shot saved', gap_long: 'Over 3 min since previous shot', gk: 'Goalkeeper'},
@@ -85,7 +85,7 @@ window.gkI18n = {
       trailing: 'trailing', '0_to_2': '0 to +2 (close)', '3_to_5': '+3 to +5', '6_plus': '+6 or more',
       even: 'even', shorthanded: 'short-handed', powerplay: 'power play', '30+': '30+', '21+': '21st+',
       prev_save: 'previous saved', prev_goal: 'previous scored', under_1min: 'under 1 min', '1_to_3min': '1–3 min', over_3min: 'over 3 min',
-      home: 'home', away: 'away'}
+      home: 'home', away: 'away', strong: 'strong attack', middle: 'middle attack', weak: 'weak attack'}
   },
   es: {
     byGkZone: 'Por portero y zona',
@@ -118,7 +118,7 @@ window.gkI18n = {
     loadfail: 'No se pudieron cargar los datos.', none: 'No hay lanzamientos en este grupo', before: 'Marcador antes', atTime: '', ci: 'IC 95%',
     oddsratio: 'Odds ratio', legendSG: '● parada　○ gol', zoneUnknown: 'zona desconocida', fewShots: 'menos de 10', goalLabel: 'portería', courtView: 'vista desde el ataque',
     min: ' min',
-    factors: {zone: 'Zona de lanzamiento', zone_group: 'Zona (6m / 9m / extremo / 7m)', shooter_pos: 'Posición del lanzador', time_band: 'Minuto de partido',
+    factors: {zone: 'Zona de lanzamiento', zone_group: 'Zona (6m / 9m / extremo / 7m)', opp_tier: 'Ataque rival', shooter_pos: 'Posición del lanzador', time_band: 'Minuto de partido',
       diff_band: 'Diferencia en el marcador antes del lanzamiento (equipo del portero)', numbers: 'Situación numérica', stint_band: 'Minutos desde que entró', shot_in_stint_band: 'Lanzamientos recibidos desde que entró',
       prev_band: 'Lanzamiento a puerta anterior', gap_band: 'Tiempo desde el lanzamiento anterior', venue: 'Local / visitante', comp: 'Competición',
       stint10: 'Tiempo desde que entró (por 10 min)', prev_s: 'Anterior lanzamiento parado', gap_long: 'Más de 3 min desde el anterior', gk: 'Portero'},
@@ -128,7 +128,7 @@ window.gkI18n = {
       trailing: 'perdiendo', '0_to_2': '0 a +2 (ajustado)', '3_to_5': '+3 a +5', '6_plus': '+6 o más',
       even: 'igualdad', shorthanded: 'en inferioridad', powerplay: 'en superioridad', '30+': '30+', '21+': '21.º en adelante',
       prev_save: 'anterior parado', prev_goal: 'anterior gol', under_1min: 'menos de 1 min', '1_to_3min': '1–3 min', over_3min: 'más de 3 min',
-      home: 'local', away: 'visitante'}
+      home: 'local', away: 'visitante', strong: 'ataque fuerte', middle: 'ataque medio', weak: 'ataque débil'}
   }
 };
 window.gkL = () => gkI18n[gkUI.lang] || gkI18n.ja;
@@ -188,7 +188,7 @@ window.gkTip = function (el) {
   };
 };
 window.gkMMSS = function (m) { const s = Math.round(m * 60); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
-window.gkDraws = ['team-select', 'team-name', 'rank-chart', 'rank-note', 'season-name', 'takeaway', 'kpi-cards', 'v', 'legend-tl', 'legend-trend', 'match-select', 'match-detail', 'timeline', 'timeband', 'elapsed', 'trend', 'court', 'court-pick-label', 'court-matches', 'court-time-label', 'cond-gk-select', 'cond-f-select', 'cond', 'model', 'match-table'];
+window.gkDraws = ['diff-table', 'diff-chart', 'team-select', 'team-name', 'rank-chart', 'rank-note', 'season-name', 'takeaway', 'kpi-cards', 'v', 'legend-tl', 'legend-trend', 'match-select', 'match-detail', 'timeline', 'timeband', 'elapsed', 'trend', 'court', 'court-pick-label', 'court-matches', 'court-time-label', 'cond-gk-select', 'cond-f-select', 'cond', 'model', 'match-table'];
 window.gkApplyLang = function () {
   document.querySelectorAll('.gk-t[lang]').forEach((el) => { el.hidden = el.getAttribute('lang') !== gkUI.lang; });
   document.querySelectorAll('[data-setlang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setlang === gkUI.lang)));
@@ -198,12 +198,13 @@ window.gkApplyLang = function () {
 // court filters: competition, matches and minute range live in dash params (no query uses them)
 window.gkCourtP = function () {
   const p = dash.params() || {};
-  return {comp: p.court_comp || 'ALL', matches: Array.isArray(p.court_matches) ? p.court_matches.map(String) : [],
+  return {comp: p.court_comp || 'ALL', tier: p.court_tier || 'ALL', matches: Array.isArray(p.court_matches) ? p.court_matches.map(String) : [],
     from: Number.isFinite(+p.court_from) ? +p.court_from : 0, to: Number.isFinite(+p.court_to) && p.court_to !== '' && p.court_to != null ? +p.court_to : 60};
 };
 window.gkSyncCourt = function () {
   const p = gkCourtP();
   document.querySelectorAll('[data-ccomp]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ccomp === p.comp)));
+  document.querySelectorAll('[data-ctier]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ctier === p.tier)));
   document.querySelectorAll('#gk-t0').forEach((el) => { if (document.activeElement !== el) el.value = p.from; });
   document.querySelectorAll('#gk-t1').forEach((el) => { if (document.activeElement !== el) el.value = p.to; });
   document.querySelectorAll('.gk-range-fill').forEach((f) => { f.style.left = (p.from / 60 * 100) + '%'; f.style.width = ((p.to - p.from) / 60 * 100) + '%'; });

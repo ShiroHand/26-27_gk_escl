@@ -1,0 +1,959 @@
+key,comp,tier,team,team_name,gk,shots,saves,sv_pct,exp_pct,sax100,lo95,hi95,goals_pm,mix_6m,mix_9m,mix_wing,mix_7m
+ALL_ALL_-lPesCzWVfLvHL3s76fx8A_Brandbyge,ALL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,18,2,11.1,21.5,-10.36,-29.07,8.35,-5.18,61.1,11.1,0.0,27.8
+ALL_ALL_-lPesCzWVfLvHL3s76fx8A_Petersen,ALL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,235,75,31.9,25.5,6.43,0.95,11.91,3.22,57.0,26.8,6.8,8.1
+ALL_ALL_ADE_Iván Hernández Mayo,ALL,ALL,ADE,ABANCA Ademar León,Iván Hernández Mayo,15,3,20.0,30.0,-10.04,-33.03,12.96,-5.02,6.7,66.7,0.0,20.0
+ALL_ALL_ADE_Jorge Pérez,ALL,ALL,ADE,ABANCA Ademar León,Jorge Pérez,34,8,23.5,27.1,-3.54,-18.37,11.29,-1.77,41.2,32.4,8.8,14.7
+ALL_ALL_ADE_Marcos García Peñacoba,ALL,ALL,ADE,ABANCA Ademar León,Marcos García Peñacoba,99,23,23.2,28.8,-5.62,-14.48,3.25,-2.81,32.3,47.5,13.1,5.1
+ALL_ALL_ADE_Álvaro Pérez,ALL,ALL,ADE,ABANCA Ademar León,Álvaro Pérez,411,92,22.4,27.4,-5.0,-9.28,-0.72,-2.5,42.6,35.5,10.0,10.0
+ALL_ALL_ATV_Benedek Lazslo Nagy,ALL,ALL,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,453,144,31.8,26.7,5.04,0.99,9.09,2.52,45.7,29.1,14.8,8.4
+ALL_ALL_ATV_César Pérez,ALL,ALL,ATV,Recoletas Salud At. Valladolid,César Pérez,69,14,20.3,27.0,-6.73,-17.15,3.68,-3.37,47.8,31.9,13.0,7.2
+ALL_ALL_ATV_Nicolas Giraldez Freiria,ALL,ALL,ATV,Recoletas Salud At. Valladolid,Nicolas Giraldez Freiria,11,1,9.1,24.9,-15.77,-41.19,9.66,-7.88,54.5,18.2,0.0,18.2
+ALL_ALL_BAR_Hallgrímsson,ALL,ALL,BAR,Barça,Hallgrímsson,397,123,31.0,27.1,3.87,-0.46,8.21,1.94,51.4,30.2,12.6,5.5
+ALL_ALL_BAR_Hernández,ALL,ALL,BAR,Barça,Hernández,468,162,34.6,27.0,7.65,3.68,11.61,3.82,47.4,33.8,12.0,6.6
+ALL_ALL_BAR_Novaković,ALL,ALL,BAR,Barça,Novaković,89,35,39.3,28.1,11.27,1.99,20.55,5.64,43.8,38.2,13.5,4.5
+ALL_ALL_BID_David Faílde,ALL,ALL,BID,IRUDEK Bidasoa Irun,David Faílde,155,37,23.9,27.9,-3.98,-10.99,3.02,-1.99,39.4,39.4,8.4,8.4
+ALL_ALL_BID_Jakub Skrzyniarz,ALL,ALL,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,57,21,36.8,27.2,9.65,-1.82,21.12,4.83,43.9,35.1,12.3,8.8
+ALL_ALL_BID_Leo Maciel,ALL,ALL,BID,IRUDEK Bidasoa Irun,Leo Maciel,341,94,27.6,27.2,0.34,-4.36,5.03,0.17,43.1,36.1,8.5,10.6
+ALL_ALL_C5EvJSxoeurZXu04WtORYg_Cordalija,ALL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,60,10,16.7,24.9,-8.22,-19.01,2.58,-4.11,53.3,20.0,21.7,5.0
+ALL_ALL_C5EvJSxoeurZXu04WtORYg_Krivokapić,ALL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,107,18,16.8,25.3,-8.53,-16.65,-0.4,-4.26,56.1,24.3,14.0,5.6
+ALL_ALL_C5EvJSxoeurZXu04WtORYg_Trnavac,ALL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,90,16,17.8,23.4,-5.67,-14.33,3.0,-2.83,63.3,11.1,17.8,7.8
+ALL_ALL_CAS_Juan Manuel Bar,ALL,ALL,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,421,110,26.1,26.7,-0.57,-4.77,3.63,-0.28,47.5,26.4,13.5,9.5
+ALL_ALL_CAS_Santiago Giovagnola,ALL,ALL,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,123,33,26.8,26.6,0.24,-7.52,8.0,0.12,43.9,28.5,14.6,11.4
+ALL_ALL_CNG_Ivan Panjan,ALL,ALL,CNG,Frigoríficos del Morrazo,Ivan Panjan,375,84,22.4,26.8,-4.41,-8.87,0.04,-2.21,47.7,26.4,10.4,9.3
+ALL_ALL_CNG_Mateo Pallas,ALL,ALL,CNG,Frigoríficos del Morrazo,Mateo Pallas,146,30,20.5,26.6,-6.06,-13.19,1.08,-3.03,47.3,28.8,6.8,10.3
+ALL_ALL_CQN_Daniel Arguillas,ALL,ALL,CQN,REBI Balonmano Cuenca,Daniel Arguillas,85,17,20.0,26.9,-6.88,-16.23,2.47,-3.44,45.9,30.6,8.2,14.1
+ALL_ALL_CQN_Decsi Gabor,ALL,ALL,CQN,REBI Balonmano Cuenca,Decsi Gabor,245,51,20.8,26.9,-6.09,-11.61,-0.58,-3.05,44.1,31.0,10.6,11.0
+ALL_ALL_CQN_Guillem Jubany Garrote,ALL,ALL,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,10,1,10.0,28.4,-18.39,-46.18,9.4,-9.2,50.0,50.0,0.0,0.0
+ALL_ALL_CQN_Juan Silvestre Sáez,ALL,ALL,CQN,REBI Balonmano Cuenca,Juan Silvestre Sáez,9,2,22.2,25.4,-3.14,-31.36,25.09,-1.57,55.6,33.3,0.0,11.1
+ALL_ALL_CQN_Tomislav Olic,ALL,ALL,CQN,REBI Balonmano Cuenca,Tomislav Olic,179,59,33.0,27.0,5.97,-0.49,12.42,2.98,42.5,34.6,10.1,10.1
+ALL_ALL_EON_Pau Guitart,ALL,ALL,EON,HORNEO BM. Alicante,Pau Guitart,433,144,33.3,27.0,6.27,2.12,10.42,3.13,39.5,32.1,10.6,13.9
+ALL_ALL_EON_Roberto Domenech,ALL,ALL,EON,HORNEO BM. Alicante,Roberto Domenech,128,31,24.2,26.2,-2.01,-9.59,5.56,-1.01,50.8,27.3,11.7,9.4
+ALL_ALL_GRA_Lluc Borrell,ALL,ALL,GRA,Fraikin BM. Granollers,Lluc Borrell,114,31,27.2,26.9,0.28,-7.81,8.37,0.14,47.4,31.6,12.3,6.1
+ALL_ALL_GRA_Pau Panitti,ALL,ALL,GRA,Fraikin BM. Granollers,Pau Panitti,435,103,23.7,27.0,-3.32,-7.46,0.83,-1.66,46.2,29.7,12.0,6.9
+ALL_ALL_Ho3NNL6A9g9hqo66bLkuTg_Gogov,ALL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,55,13,23.6,24.9,-1.3,-12.55,9.94,-0.65,52.7,23.6,12.7,10.9
+ALL_ALL_Ho3NNL6A9g9hqo66bLkuTg_Wałach,ALL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,154,47,30.5,25.9,4.57,-2.24,11.38,2.29,49.4,29.2,11.7,9.1
+ALL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,ALL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,90,24,26.7,26.4,0.24,-8.71,9.19,0.12,44.4,32.2,13.3,10.0
+ALL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,ALL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,173,46,26.6,27.6,-0.98,-7.52,5.57,-0.49,47.4,39.3,7.5,5.8
+ALL_ALL_LOG_Marcos Cancio,ALL,ALL,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,193,47,24.4,26.6,-2.21,-8.41,3.98,-1.11,45.6,25.9,13.5,9.3
+ALL_ALL_LOG_Xoan Ledo,ALL,ALL,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,392,122,31.1,26.6,4.49,0.15,8.84,2.25,47.4,27.6,9.9,9.4
+ALL_ALL_LfHsb32bxgz_4MPSx52yKQ_Car,ALL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,16,3,18.8,26.5,-7.73,-29.01,13.55,-3.86,50.0,25.0,12.5,12.5
+ALL_ALL_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,ALL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,230,58,25.2,26.7,-1.46,-7.08,4.15,-0.73,49.6,34.3,9.6,6.1
+ALL_ALL_NAV_Dzmitry Patotski,ALL,ALL,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,217,50,23.0,26.0,-2.97,-8.77,2.83,-1.49,48.8,25.8,12.9,12.0
+ALL_ALL_NAV_Mateus Cristian Nascimiento Martins,ALL,ALL,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,390,96,24.6,27.0,-2.41,-6.78,1.97,-1.2,45.4,32.1,11.3,9.5
+ALL_ALL_PGE_Matej Asanin,ALL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,348,106,30.5,26.8,3.7,-0.93,8.32,1.85,44.8,26.1,18.7,9.8
+ALL_ALL_PGE_Álvaro De Hita,ALL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,201,45,22.4,27.3,-4.89,-11.01,1.23,-2.45,42.8,34.3,16.4,6.5
+ALL_ALL_PSG_Carlos Ramon Ordiñana,ALL,ALL,PSG,Fertiberia Puerto Sagunto,Carlos Ramon Ordiñana,21,4,19.0,26.9,-7.81,-26.64,11.03,-3.9,61.9,23.8,14.3,0.0
+ALL_ALL_PSG_Daniel Martínez,ALL,ALL,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,258,71,27.5,26.5,1.03,-4.33,6.38,0.51,54.3,24.4,12.8,5.0
+ALL_ALL_PSG_Juan Ignacio Villarreal,ALL,ALL,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,225,49,21.8,26.7,-4.9,-10.64,0.84,-2.45,44.9,30.2,12.0,9.8
+ALL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,ALL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,116,26,22.4,23.4,-1.02,-8.64,6.59,-0.51,56.0,12.9,12.1,19.0
+ALL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,ALL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,221,63,28.5,27.8,0.67,-5.14,6.47,0.33,37.1,39.8,14.9,7.7
+ALL_ALL_SEV_Kilian Ramírez,ALL,ALL,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,190,46,24.2,26.4,-2.21,-8.45,4.03,-1.11,46.3,21.1,16.8,7.9
+ALL_ALL_SEV_Leo Tercariol,ALL,ALL,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,377,97,25.7,26.3,-0.56,-4.98,3.86,-0.28,47.5,22.3,14.6,8.8
+ALL_ALL_TLV_Rangel Da Rosa,ALL,ALL,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,314,104,33.1,25.2,7.93,3.16,12.71,3.97,60.8,18.8,6.1,14.0
+ALL_ALL_TLV_Saeid Barkhordari,ALL,ALL,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,207,56,27.1,25.6,1.41,-4.5,7.33,0.71,54.6,20.3,11.1,14.0
+ALL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Bonde,ALL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,203,58,28.6,28.7,-0.13,-6.24,5.98,-0.06,36.9,48.8,7.9,6.4
+ALL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Pesic,ALL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,25,3,12.0,25.2,-13.15,-29.81,3.5,-6.58,52.0,32.0,8.0,8.0
+ALL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Rambaud,ALL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Rambaud,1,0,0.0,17.2,-17.19,-91.14,56.76,-8.6,0.0,0.0,0.0,100.0
+ALL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Salmon,ALL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Salmon,4,1,25.0,31.9,-6.88,-52.29,38.53,-3.44,0.0,50.0,50.0,0.0
+ALL_ALL_VDA_Filip Saric,ALL,ALL,VDA,Tubos Aranda Villa de Aranda,Filip Saric,233,49,21.0,26.0,-5.0,-10.6,0.6,-2.5,54.9,22.3,13.3,7.3
+ALL_ALL_VDA_Vasco Teixeira,ALL,ALL,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,301,83,27.6,26.0,1.55,-3.38,6.48,0.78,54.5,23.3,14.3,7.6
+ALL_ALL_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,ALL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,130,39,30.0,24.9,5.07,-2.24,12.37,2.53,53.1,26.9,7.7,12.3
+ALL_ALL_ZkfCu81QMPee22wu_nX_jQ_Iancu,ALL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,277,74,26.7,25.5,1.26,-3.79,6.31,0.63,58.8,26.0,9.7,5.1
+ALL_ALL__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,ALL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,164,43,26.2,25.2,0.99,-5.53,7.5,0.49,50.0,31.1,7.3,11.6
+ALL_ALL__q2ySU3AKuzidiJ8KmSvhw_Kristensen,ALL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,235,49,20.9,26.8,-5.93,-11.48,-0.38,-2.97,46.4,32.8,7.7,9.8
+ALL_ALL__q2ySU3AKuzidiJ8KmSvhw_Póvoas,ALL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,11,0,0.0,22.9,-22.95,-47.42,1.53,-11.47,36.4,18.2,9.1,36.4
+ALL_ALL_djTz_stKMDorjkgRSoN_-A_Ludwig,ALL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,187,46,24.6,24.4,0.16,-5.91,6.23,0.08,58.3,19.3,12.8,9.1
+ALL_ALL_djTz_stKMDorjkgRSoN_-A_Palicka,ALL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,246,65,26.4,24.3,2.12,-3.15,7.38,1.06,61.0,24.0,6.1,8.9
+ALL_ALL_dzpyHR4kw7L5oI3flWtPSQ_Møller,ALL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,294,68,23.1,28.4,-5.23,-10.28,-0.17,-2.61,40.1,44.2,6.8,8.8
+ALL_ALL_dzpyHR4kw7L5oI3flWtPSQ_Wolff,ALL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,124,26,21.0,28.4,-7.48,-15.26,0.31,-3.74,38.7,42.7,8.9,9.7
+ALL_ALL_fPt471s6HJshvKo2LhvMJQ_Kastelic,ALL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,150,41,27.3,24.0,3.29,-3.46,10.05,1.65,60.7,16.0,18.0,4.7
+ALL_ALL_fPt471s6HJshvKo2LhvMJQ_Meštric,ALL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,100,27,27.0,24.4,2.65,-5.66,10.95,1.32,62.0,17.0,14.0,7.0
+ALL_ALL_hputODilVqNbBbAttPlUww_Corrales,ALL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,223,48,21.5,26.1,-4.6,-10.26,1.07,-2.3,48.9,32.3,10.3,8.5
+ALL_ALL_hputODilVqNbBbAttPlUww_Løvkvist,ALL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,190,53,27.9,25.4,2.53,-3.55,8.61,1.27,52.1,28.9,10.0,8.4
+ALL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,ALL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,104,38,36.5,26.0,10.55,2.27,18.84,5.28,42.3,30.8,8.7,18.3
+ALL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,ALL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,328,116,35.4,26.6,8.79,4.09,13.48,4.39,45.1,33.8,13.1,7.9
+ALL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Engeset-Nordanger Knudsen,ALL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Engeset-Nordanger Knudsen,3,0,0.0,19.9,-19.87,-64.86,25.13,-9.93,66.7,0.0,0.0,33.3
+ALL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,ALL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,40,6,15.0,28.9,-13.89,-27.7,-0.08,-6.94,25.0,45.0,17.5,12.5
+ALL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,ALL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,214,36,16.8,25.2,-8.4,-14.12,-2.67,-4.2,59.3,24.3,9.3,6.5
+ALL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_Mikler,ALL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mikler,129,39,30.2,25.3,4.97,-2.39,12.34,2.49,59.7,29.5,3.9,7.0
+ALL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_Portner,ALL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Portner,126,28,22.2,27.4,-5.19,-12.84,2.45,-2.6,47.6,30.2,7.1,9.5
+ALL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Kaleta,ALL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Kaleta,5,0,0.0,19.3,-19.27,-53.69,15.14,-9.64,20.0,0.0,20.0,60.0
+ALL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,ALL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,294,79,26.9,25.0,1.85,-3.01,6.72,0.93,53.1,27.2,11.2,8.5
+ALL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Morawski,ALL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,112,26,23.2,27.5,-4.28,-12.39,3.82,-2.14,31.2,41.1,11.6,15.2
+ALL_ALL_r3kx-fSDDsxclIR8-Kt8bA_Landin,ALL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,255,70,27.5,24.2,3.21,-1.97,8.39,1.61,54.9,20.0,13.7,11.4
+ALL_ALL_r3kx-fSDDsxclIR8-Kt8bA_Norsten,ALL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,140,32,22.9,24.8,-1.98,-9.04,5.08,-0.99,49.3,19.3,22.9,8.6
+ALL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,ALL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,193,31,16.1,27.1,-11.0,-17.15,-4.85,-5.5,49.2,38.3,2.1,10.4
+ALL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Oredsson,ALL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Oredsson,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+ALL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Skoog,ALL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,74,15,20.3,28.0,-7.77,-17.8,2.25,-3.89,45.9,41.9,5.4,6.8
+ALL_ALL_uKoszRGjxt-bSoiTc0_G5A_Palasics,ALL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,27,5,18.5,26.8,-8.32,-24.71,8.07,-4.16,37.0,37.0,14.8,11.1
+ALL_ALL_uKoszRGjxt-bSoiTc0_G5A_Simić,ALL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,375,116,30.9,26.2,4.78,0.4,9.15,2.39,50.1,30.1,10.1,9.1
+ALL_ALL_uTYputEzhQwfzaP-rRzXPg_Cešek,ALL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Cešek,22,4,18.2,29.5,-11.35,-30.09,7.39,-5.68,22.7,54.5,9.1,9.1
+ALL_ALL_uTYputEzhQwfzaP-rRzXPg_Gaberšek,ALL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,197,47,23.9,26.9,-3.04,-9.14,3.05,-1.52,50.3,34.0,10.7,5.1
+ALL_ALL_uTYputEzhQwfzaP-rRzXPg_Mlakar,ALL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,65,11,16.9,25.5,-8.56,-19.01,1.89,-4.28,52.3,23.1,15.4,9.2
+ALL_ALL_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,ALL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,121,32,26.4,25.7,0.71,-6.95,8.37,0.36,45.5,27.3,13.2,12.4
+ALL_ALL_uYb9EPpc0qKlB7v804qRWQ_Marques,ALL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,52,11,21.2,23.5,-2.39,-13.76,8.97,-1.2,55.8,19.2,9.6,15.4
+ALL_ALL_uYb9EPpc0qKlB7v804qRWQ_da Silva Antunes,ALL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,da Silva Antunes,7,1,14.3,26.4,-12.14,-44.2,19.93,-6.07,42.9,28.6,14.3,14.3
+ALL_ALL_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,ALL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,226,64,28.3,27.0,1.31,-4.37,6.99,0.65,38.9,37.2,13.7,10.2
+ALL_ALL_zKttAiKCyYIIy_T_l4gBLQ_Mandić,ALL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,186,56,30.1,26.0,4.09,-2.11,10.28,2.04,50.0,30.1,9.7,10.2
+ALL_ALL_-lPesCzWVfLvHL3s76fx8A_ALL,ALL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,253,77,30.4,25.2,5.24,-0.02,10.5,2.62,57.3,25.7,6.3,9.5
+ALL_ALL_ADE_ALL,ALL,ALL,ADE,ABANCA Ademar León,ALL,559,126,22.5,27.7,-5.15,-8.84,-1.47,-2.58,39.7,38.3,10.2,9.7
+ALL_ALL_ATV_ALL,ALL,ALL,ATV,Recoletas Salud At. Valladolid,ALL,533,159,29.8,26.7,3.09,-0.65,6.82,1.54,46.2,29.3,14.3,8.4
+ALL_ALL_BAR_ALL,ALL,ALL,BAR,Barça,ALL,954,320,33.5,27.1,6.41,3.62,9.21,3.21,48.7,32.7,12.4,6.0
+ALL_ALL_BID_ALL,ALL,ALL,BID,IRUDEK Bidasoa Irun,ALL,553,152,27.5,27.4,0.09,-3.61,3.78,0.04,42.1,36.9,8.9,9.8
+ALL_ALL_C5EvJSxoeurZXu04WtORYg_ALL,ALL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,257,44,17.1,24.6,-7.45,-12.65,-2.26,-3.73,58.0,18.7,17.1,6.2
+ALL_ALL_CAS_ALL,ALL,ALL,CAS,BM Caserío Ciudad Real,ALL,544,143,26.3,26.7,-0.38,-4.08,3.31,-0.19,46.7,26.8,13.8,9.9
+ALL_ALL_CNG_ALL,ALL,ALL,CNG,Frigoríficos del Morrazo,ALL,521,114,21.9,26.8,-4.87,-8.65,-1.1,-2.44,47.6,27.1,9.4,9.6
+ALL_ALL_CQN_ALL,ALL,ALL,CQN,REBI Balonmano Cuenca,ALL,528,130,24.6,26.9,-2.31,-6.07,1.44,-1.16,44.1,32.6,9.7,11.0
+ALL_ALL_EON_ALL,ALL,ALL,EON,HORNEO BM. Alicante,ALL,561,175,31.2,26.8,4.38,0.74,8.02,2.19,42.1,31.0,10.9,12.8
+ALL_ALL_GRA_ALL,ALL,ALL,GRA,Fraikin BM. Granollers,ALL,549,134,24.4,27.0,-2.57,-6.26,1.12,-1.28,46.4,30.1,12.0,6.7
+ALL_ALL_Ho3NNL6A9g9hqo66bLkuTg_ALL,ALL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,209,60,28.7,25.7,3.03,-2.8,8.85,1.51,50.2,27.8,12.0,9.6
+ALL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_ALL,ALL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,263,70,26.6,27.2,-0.56,-5.84,4.72,-0.28,46.4,36.9,9.5,7.2
+ALL_ALL_LOG_ALL,ALL,ALL,LOG,Dicorpebal Logroño La Rioja,ALL,585,169,28.9,26.6,2.28,-1.28,5.84,1.14,46.8,27.0,11.1,9.4
+ALL_ALL_LfHsb32bxgz_4MPSx52yKQ_ALL,ALL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,246,61,24.8,26.7,-1.87,-7.3,3.56,-0.93,49.6,33.7,9.8,6.5
+ALL_ALL_NAV_ALL,ALL,ALL,NAV,Viveros Herol BM. Nava,ALL,607,146,24.1,26.7,-2.61,-6.1,0.89,-1.3,46.6,29.8,11.9,10.4
+ALL_ALL_PGE_ALL,ALL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,ALL,549,151,27.5,27.0,0.55,-3.14,4.24,0.28,44.1,29.1,17.9,8.6
+ALL_ALL_PSG_ALL,ALL,ALL,PSG,Fertiberia Puerto Sagunto,ALL,504,124,24.6,26.6,-1.99,-5.82,1.85,-0.99,50.4,27.0,12.5,6.9
+ALL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_ALL,ALL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,337,89,26.4,26.3,0.08,-4.54,4.71,0.04,43.6,30.6,13.9,11.6
+ALL_ALL_SEV_ALL,ALL,ALL,SEV,Cajasol Sevilla Bm. Proin,ALL,567,143,25.2,26.3,-1.11,-4.72,2.49,-0.56,47.1,21.9,15.3,8.5
+ALL_ALL_TLV_ALL,ALL,ALL,TLV,Bathco BM. Torrelavega,ALL,521,160,30.7,25.4,5.34,1.63,9.06,2.67,58.3,19.4,8.1,14.0
+ALL_ALL_UlvtLsTlg8pJWiC7dxqtTg_ALL,ALL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,233,62,26.6,28.3,-1.72,-7.39,3.96,-0.86,37.8,46.8,8.6,6.9
+ALL_ALL_VDA_ALL,ALL,ALL,VDA,Tubos Aranda Villa de Aranda,ALL,534,132,24.7,26.0,-1.31,-5.01,2.39,-0.65,54.7,22.8,13.9,7.5
+ALL_ALL_ZkfCu81QMPee22wu_nX_jQ_ALL,ALL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,407,113,27.8,25.3,2.48,-1.68,6.63,1.24,57.0,26.3,9.1,7.4
+ALL_ALL__q2ySU3AKuzidiJ8KmSvhw_ALL,ALL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,410,92,22.4,26.1,-3.62,-7.79,0.54,-1.81,47.6,31.7,7.6,11.2
+ALL_ALL_djTz_stKMDorjkgRSoN_-A_ALL,ALL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,433,111,25.6,24.4,1.27,-2.7,5.25,0.64,59.8,21.9,9.0,9.0
+ALL_ALL_dzpyHR4kw7L5oI3flWtPSQ_ALL,ALL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,418,94,22.5,28.4,-5.89,-10.13,-1.65,-2.95,39.7,43.8,7.4,9.1
+ALL_ALL_fPt471s6HJshvKo2LhvMJQ_ALL,ALL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,250,68,27.2,24.2,3.03,-2.21,8.27,1.52,61.2,16.4,16.4,5.6
+ALL_ALL_hputODilVqNbBbAttPlUww_ALL,ALL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,413,101,24.5,25.8,-1.32,-5.46,2.83,-0.66,50.4,30.8,10.2,8.5
+ALL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_ALL,ALL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,432,154,35.6,26.4,9.21,5.12,13.3,4.61,44.4,33.1,12.0,10.4
+ALL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_ALL,ALL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,257,42,16.3,25.7,-9.39,-14.64,-4.13,-4.69,54.1,27.2,10.5,7.8
+ALL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_ALL,ALL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,ALL,255,67,26.3,26.3,-0.05,-5.36,5.25,-0.03,53.7,29.8,5.5,8.2
+ALL_ALL_puFBDRyrok_Gc2X-z9Jq0w_ALL,ALL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,411,105,25.5,25.6,-0.08,-4.22,4.07,-0.04,46.7,30.7,11.4,10.9
+ALL_ALL_r3kx-fSDDsxclIR8-Kt8bA_ALL,ALL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,395,102,25.8,24.5,1.37,-2.81,5.55,0.69,52.9,19.7,17.0,10.4
+ALL_ALL_u9lazDtoBl4JBHql7Hn3IQ_ALL,ALL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,268,46,17.2,27.3,-10.13,-15.36,-4.9,-5.06,48.1,39.2,3.0,9.7
+ALL_ALL_uKoszRGjxt-bSoiTc0_G5A_ALL,ALL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,402,121,30.1,26.2,3.9,-0.33,8.12,1.95,49.3,30.6,10.4,9.2
+ALL_ALL_uTYputEzhQwfzaP-rRzXPg_ALL,ALL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,284,62,21.8,26.8,-4.95,-10.02,0.12,-2.47,48.6,33.1,11.6,6.3
+ALL_ALL_uYb9EPpc0qKlB7v804qRWQ_ALL,ALL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,180,44,24.4,25.1,-0.68,-6.92,5.55,-0.34,48.3,25.0,12.2,13.3
+ALL_ALL_zKttAiKCyYIIy_T_l4gBLQ_ALL,ALL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,412,120,29.1,26.6,2.56,-1.62,6.75,1.28,43.9,34.0,11.9,10.2
+ALL_strong_-lPesCzWVfLvHL3s76fx8A_Brandbyge,ALL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,10,2,20.0,18.5,1.49,-22.53,25.52,0.75,70.0,0.0,0.0,30.0
+ALL_strong_-lPesCzWVfLvHL3s76fx8A_Petersen,ALL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,75,20,26.7,24.0,2.68,-6.83,12.19,1.34,65.3,22.7,4.0,6.7
+ALL_strong_ADE_Marcos García Peñacoba,ALL,strong,ADE,ABANCA Ademar León,Marcos García Peñacoba,10,0,0.0,32.7,-32.75,-61.71,-3.79,-16.37,10.0,80.0,10.0,0.0
+ALL_strong_ADE_Álvaro Pérez,ALL,strong,ADE,ABANCA Ademar León,Álvaro Pérez,117,35,29.9,26.6,3.36,-4.59,11.31,1.68,47.0,29.1,13.7,9.4
+ALL_strong_ATV_Benedek Lazslo Nagy,ALL,strong,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,152,49,32.2,27.3,4.9,-2.14,11.94,2.45,44.1,34.9,15.8,5.3
+ALL_strong_ATV_César Pérez,ALL,strong,ATV,Recoletas Salud At. Valladolid,César Pérez,26,3,11.5,27.4,-15.89,-32.9,1.13,-7.94,34.6,46.2,7.7,11.5
+ALL_strong_BAR_Hallgrímsson,ALL,strong,BAR,Barça,Hallgrímsson,212,64,30.2,27.0,3.19,-2.75,9.12,1.59,50.0,28.3,15.1,6.1
+ALL_strong_BAR_Hernández,ALL,strong,BAR,Barça,Hernández,91,19,20.9,25.9,-5.01,-13.88,3.87,-2.5,61.5,27.5,6.6,4.4
+ALL_strong_BAR_Novaković,ALL,strong,BAR,Barça,Novaković,20,9,45.0,26.5,18.53,-0.73,37.79,9.26,60.0,20.0,10.0,10.0
+ALL_strong_BID_David Faílde,ALL,strong,BID,IRUDEK Bidasoa Irun,David Faílde,57,15,26.3,27.2,-0.92,-12.41,10.56,-0.46,42.1,36.8,10.5,5.3
+ALL_strong_BID_Leo Maciel,ALL,strong,BID,IRUDEK Bidasoa Irun,Leo Maciel,84,18,21.4,27.7,-6.23,-15.73,3.27,-3.11,45.2,38.1,6.0,4.8
+ALL_strong_CAS_Juan Manuel Bar,ALL,strong,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,129,32,24.8,26.2,-1.38,-8.92,6.16,-0.69,53.5,26.4,6.2,11.6
+ALL_strong_CAS_Santiago Giovagnola,ALL,strong,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,29,6,20.7,26.6,-5.91,-21.87,10.04,-2.96,37.9,24.1,20.7,17.2
+ALL_strong_CNG_Ivan Panjan,ALL,strong,CNG,Frigoríficos del Morrazo,Ivan Panjan,112,22,19.6,28.1,-8.47,-16.74,-0.21,-4.24,42.0,33.9,8.0,6.2
+ALL_strong_CNG_Mateo Pallas,ALL,strong,CNG,Frigoríficos del Morrazo,Mateo Pallas,70,11,15.7,26.7,-10.95,-21.25,-0.64,-5.47,44.3,34.3,4.3,10.0
+ALL_strong_CQN_Daniel Arguillas,ALL,strong,CQN,REBI Balonmano Cuenca,Daniel Arguillas,25,4,16.0,27.6,-11.55,-28.94,5.83,-5.78,52.0,32.0,12.0,4.0
+ALL_strong_CQN_Decsi Gabor,ALL,strong,CQN,REBI Balonmano Cuenca,Decsi Gabor,42,6,14.3,25.4,-11.13,-24.23,1.96,-5.57,57.1,19.0,11.9,9.5
+ALL_strong_CQN_Guillem Jubany Garrote,ALL,strong,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,9,1,11.1,28.1,-16.99,-46.18,12.2,-8.49,55.6,44.4,0.0,0.0
+ALL_strong_CQN_Juan Silvestre Sáez,ALL,strong,CQN,REBI Balonmano Cuenca,Juan Silvestre Sáez,9,2,22.2,25.4,-3.14,-31.36,25.09,-1.57,55.6,33.3,0.0,11.1
+ALL_strong_CQN_Tomislav Olic,ALL,strong,CQN,REBI Balonmano Cuenca,Tomislav Olic,35,11,31.4,25.3,6.14,-8.18,20.47,3.07,60.0,17.1,11.4,8.6
+ALL_strong_EON_Pau Guitart,ALL,strong,EON,HORNEO BM. Alicante,Pau Guitart,158,47,29.7,26.4,3.32,-3.51,10.14,1.66,41.1,29.1,10.8,17.1
+ALL_strong_EON_Roberto Domenech,ALL,strong,EON,HORNEO BM. Alicante,Roberto Domenech,69,15,21.7,25.1,-3.41,-13.6,6.78,-1.7,63.8,15.9,11.6,7.2
+ALL_strong_GRA_Lluc Borrell,ALL,strong,GRA,Fraikin BM. Granollers,Lluc Borrell,41,14,34.1,27.5,6.61,-6.99,20.2,3.3,43.9,41.5,7.3,4.9
+ALL_strong_GRA_Pau Panitti,ALL,strong,GRA,Fraikin BM. Granollers,Pau Panitti,143,32,22.4,26.6,-4.27,-11.47,2.93,-2.13,50.3,25.2,15.4,4.9
+ALL_strong_Ho3NNL6A9g9hqo66bLkuTg_Gogov,ALL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,21,5,23.8,25.3,-1.51,-19.8,16.78,-0.76,66.7,28.6,0.0,4.8
+ALL_strong_Ho3NNL6A9g9hqo66bLkuTg_Wałach,ALL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,18,4,22.2,24.6,-2.42,-21.96,17.13,-1.21,44.4,27.8,11.1,11.1
+ALL_strong_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,ALL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,51,14,27.5,26.7,0.71,-11.23,12.64,0.35,47.1,35.3,7.8,9.8
+ALL_strong_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,ALL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,37,10,27.0,27.0,0.01,-14.04,14.06,0.0,51.4,37.8,2.7,8.1
+ALL_strong_LOG_Marcos Cancio,ALL,strong,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,63,14,22.2,26.5,-4.31,-15.15,6.53,-2.16,57.1,17.5,17.5,6.3
+ALL_strong_LOG_Xoan Ledo,ALL,strong,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,198,53,26.8,26.8,0.02,-6.11,6.14,0.01,46.0,28.3,9.6,7.1
+ALL_strong_LfHsb32bxgz_4MPSx52yKQ_Car,ALL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,10,2,20.0,26.6,-6.64,-33.74,20.47,-3.32,70.0,20.0,10.0,0.0
+ALL_strong_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,ALL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,76,16,21.1,25.0,-3.93,-13.54,5.68,-1.96,61.8,19.7,13.2,5.3
+ALL_strong_NAV_Dzmitry Patotski,ALL,strong,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,87,18,20.7,26.1,-5.45,-14.62,3.73,-2.72,44.8,31.0,12.6,11.5
+ALL_strong_NAV_Mateus Cristian Nascimiento Martins,ALL,strong,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,153,35,22.9,27.6,-4.77,-11.81,2.27,-2.38,43.8,36.6,11.1,5.9
+ALL_strong_PGE_Matej Asanin,ALL,strong,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,108,31,28.7,26.4,2.34,-5.91,10.6,1.17,41.7,21.3,22.2,14.8
+ALL_strong_PGE_Álvaro De Hita,ALL,strong,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,105,23,21.9,26.9,-5.02,-13.46,3.41,-2.51,50.5,31.4,13.3,4.8
+ALL_strong_PSG_Carlos Ramon Ordiñana,ALL,strong,PSG,Fertiberia Puerto Sagunto,Carlos Ramon Ordiñana,21,4,19.0,26.9,-7.81,-26.64,11.03,-3.9,61.9,23.8,14.3,0.0
+ALL_strong_PSG_Daniel Martínez,ALL,strong,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,65,19,29.2,25.9,3.35,-7.25,13.96,1.68,56.9,13.8,16.9,1.5
+ALL_strong_PSG_Juan Ignacio Villarreal,ALL,strong,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,72,14,19.4,27.5,-8.03,-18.27,2.22,-4.01,45.8,33.3,12.5,2.8
+ALL_strong_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,ALL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,27,7,25.9,24.5,1.38,-14.57,17.33,0.69,40.7,22.2,14.8,22.2
+ALL_strong_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,ALL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,55,16,29.1,28.4,0.71,-10.99,12.41,0.36,27.3,47.3,16.4,7.3
+ALL_strong_SEV_Kilian Ramírez,ALL,strong,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,93,26,28.0,26.9,1.03,-7.93,9.99,0.52,44.1,24.7,14.0,7.5
+ALL_strong_SEV_Leo Tercariol,ALL,strong,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,136,32,23.5,26.6,-3.11,-10.49,4.28,-1.55,50.0,22.8,14.0,7.4
+ALL_strong_TLV_Rangel Da Rosa,ALL,strong,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,144,46,31.9,25.3,6.67,-0.39,13.73,3.34,63.9,16.0,6.9,12.5
+ALL_strong_TLV_Saeid Barkhordari,ALL,strong,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,79,22,27.8,25.3,2.58,-6.95,12.11,1.29,58.2,17.7,8.9,15.2
+ALL_strong_VDA_Filip Saric,ALL,strong,VDA,Tubos Aranda Villa de Aranda,Filip Saric,66,13,19.7,26.4,-6.71,-17.29,3.87,-3.35,53.0,22.7,15.2,7.6
+ALL_strong_VDA_Vasco Teixeira,ALL,strong,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,57,14,24.6,26.0,-1.44,-12.78,9.9,-0.72,50.9,19.3,22.8,5.3
+ALL_strong_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,ALL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,44,12,27.3,22.2,5.08,-7.05,17.22,2.54,70.5,11.4,9.1,9.1
+ALL_strong_ZkfCu81QMPee22wu_nX_jQ_Iancu,ALL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,81,13,16.0,24.3,-8.28,-17.49,0.94,-4.14,63.0,18.5,13.6,4.9
+ALL_strong__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,ALL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,79,16,20.3,22.7,-2.42,-11.52,6.69,-1.21,58.2,15.2,11.4,15.2
+ALL_strong__q2ySU3AKuzidiJ8KmSvhw_Kristensen,ALL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,130,30,23.1,27.6,-4.52,-12.05,3.02,-2.26,40.0,30.8,11.5,11.5
+ALL_strong_djTz_stKMDorjkgRSoN_-A_Ludwig,ALL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,42,8,19.0,24.4,-5.39,-18.19,7.4,-2.7,50.0,19.0,16.7,11.9
+ALL_strong_djTz_stKMDorjkgRSoN_-A_Palicka,ALL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,128,31,24.2,24.6,-0.41,-7.74,6.92,-0.21,59.4,23.4,7.8,9.4
+ALL_strong_dzpyHR4kw7L5oI3flWtPSQ_Møller,ALL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,92,16,17.4,29.6,-12.18,-21.32,-3.03,-6.09,30.4,52.2,5.4,12.0
+ALL_strong_dzpyHR4kw7L5oI3flWtPSQ_Wolff,ALL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,37,6,16.2,27.5,-11.26,-25.39,2.87,-5.63,40.5,35.1,10.8,13.5
+ALL_strong_fPt471s6HJshvKo2LhvMJQ_Kastelic,ALL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,33,5,15.2,21.7,-6.6,-20.56,7.37,-3.3,72.7,6.1,15.2,6.1
+ALL_strong_fPt471s6HJshvKo2LhvMJQ_Meštric,ALL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,43,13,30.2,24.3,5.95,-6.74,18.63,2.97,62.8,11.6,20.9,4.7
+ALL_strong_hputODilVqNbBbAttPlUww_Corrales,ALL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,11,3,27.3,19.6,7.72,-15.62,31.05,3.86,36.4,0.0,18.2,45.5
+ALL_strong_hputODilVqNbBbAttPlUww_Løvkvist,ALL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,32,6,18.8,21.4,-2.67,-16.78,11.44,-1.34,62.5,3.1,21.9,12.5
+ALL_strong_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,ALL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,10,2,20.0,22.2,-2.15,-27.43,23.12,-1.08,0.0,20.0,10.0,70.0
+ALL_strong_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,ALL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,157,47,29.9,26.5,3.42,-3.36,10.2,1.71,45.9,34.4,12.1,7.6
+ALL_strong_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,ALL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,6,0,0.0,24.4,-24.38,-58.31,9.56,-12.19,33.3,16.7,16.7,33.3
+ALL_strong_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,ALL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,79,13,16.5,24.1,-7.64,-16.97,1.7,-3.82,63.3,13.9,13.9,8.9
+ALL_strong_o6ldhiKKGS3pSYfUOHfy-Q_Mikler,ALL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mikler,129,39,30.2,25.3,4.97,-2.39,12.34,2.49,59.7,29.5,3.9,7.0
+ALL_strong_o6ldhiKKGS3pSYfUOHfy-Q_Portner,ALL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Portner,126,28,22.2,27.4,-5.19,-12.84,2.45,-2.6,47.6,30.2,7.1,9.5
+ALL_strong_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,ALL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,174,45,25.9,24.5,1.36,-4.92,7.63,0.68,51.7,25.3,12.1,10.9
+ALL_strong_puFBDRyrok_Gc2X-z9Jq0w_Morawski,ALL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,71,13,18.3,28.1,-9.75,-19.97,0.48,-4.87,25.4,45.1,9.9,19.7
+ALL_strong_r3kx-fSDDsxclIR8-Kt8bA_Landin,ALL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,129,34,26.4,22.9,3.41,-3.77,10.59,1.7,60.5,11.6,16.3,11.6
+ALL_strong_r3kx-fSDDsxclIR8-Kt8bA_Norsten,ALL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,30,5,16.7,24.3,-7.61,-22.7,7.48,-3.81,40.0,23.3,20.0,16.7
+ALL_strong_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,ALL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,129,15,11.6,27.5,-15.92,-23.49,-8.35,-7.96,48.1,39.5,2.3,10.1
+ALL_strong_u9lazDtoBl4JBHql7Hn3IQ_Skoog,ALL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,46,10,21.7,28.0,-6.24,-18.94,6.47,-3.12,43.5,41.3,6.5,8.7
+ALL_strong_uKoszRGjxt-bSoiTc0_G5A_Palasics,ALL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,11,1,9.1,22.8,-13.74,-38.07,10.59,-6.87,36.4,18.2,18.2,27.3
+ALL_strong_uKoszRGjxt-bSoiTc0_G5A_Simić,ALL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,223,66,29.6,25.5,4.08,-1.54,9.71,2.04,49.3,27.4,12.1,10.8
+ALL_strong_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,ALL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,41,11,26.8,24.1,2.74,-10.12,15.6,1.37,51.2,19.5,12.2,17.1
+ALL_strong_uYb9EPpc0qKlB7v804qRWQ_Marques,ALL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,40,10,25.0,23.8,1.15,-11.87,14.17,0.58,62.5,20.0,10.0,7.5
+ALL_strong_uYb9EPpc0qKlB7v804qRWQ_da Silva Antunes,ALL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,da Silva Antunes,7,1,14.3,26.4,-12.14,-44.2,19.93,-6.07,42.9,28.6,14.3,14.3
+ALL_strong_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,ALL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,143,41,28.7,27.9,0.8,-6.41,8.02,0.4,30.1,41.3,18.2,10.5
+ALL_strong_zKttAiKCyYIIy_T_l4gBLQ_Mandić,ALL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,106,34,32.1,27.1,5.01,-3.3,13.32,2.51,42.5,33.0,14.2,10.4
+ALL_strong_-lPesCzWVfLvHL3s76fx8A_ALL,ALL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,85,22,25.9,23.3,2.54,-6.31,11.4,1.27,65.9,20.0,3.5,9.4
+ALL_strong_ADE_ALL,ALL,strong,ADE,ABANCA Ademar León,ALL,127,35,27.6,27.0,0.52,-7.15,8.19,0.26,44.1,33.1,13.4,8.7
+ALL_strong_ATV_ALL,ALL,strong,ATV,Recoletas Salud At. Valladolid,ALL,178,52,29.2,27.4,1.86,-4.64,8.37,0.93,42.7,36.5,14.6,6.2
+ALL_strong_BAR_ALL,ALL,strong,BAR,Barça,ALL,323,92,28.5,26.7,1.83,-2.95,6.61,0.91,53.9,27.6,12.4,5.9
+ALL_strong_BID_ALL,ALL,strong,BID,IRUDEK Bidasoa Irun,ALL,141,33,23.4,27.5,-4.08,-11.41,3.24,-2.04,44.0,37.6,7.8,5.0
+ALL_strong_CAS_ALL,ALL,strong,CAS,BM Caserío Ciudad Real,ALL,158,38,24.1,26.3,-2.21,-9.03,4.61,-1.11,50.6,25.9,8.9,12.7
+ALL_strong_CNG_ALL,ALL,strong,CNG,Frigoríficos del Morrazo,ALL,182,33,18.1,27.6,-9.42,-15.88,-2.97,-4.71,42.9,34.1,6.6,7.7
+ALL_strong_CQN_ALL,ALL,strong,CQN,REBI Balonmano Cuenca,ALL,120,24,20.0,26.0,-6.02,-13.82,1.78,-3.01,56.7,24.2,10.0,7.5
+ALL_strong_EON_ALL,ALL,strong,EON,HORNEO BM. Alicante,ALL,227,62,27.3,26.0,1.27,-4.4,6.94,0.64,48.0,25.1,11.0,14.1
+ALL_strong_GRA_ALL,ALL,strong,GRA,Fraikin BM. Granollers,ALL,184,46,25.0,26.8,-1.84,-8.21,4.52,-0.92,48.9,28.8,13.6,4.9
+ALL_strong_Ho3NNL6A9g9hqo66bLkuTg_ALL,ALL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,39,9,23.1,25.0,-1.93,-15.29,11.43,-0.96,56.4,28.2,5.1,7.7
+ALL_strong_Iu6YXzV9GiRCnfLxHe7HuA_ALL,ALL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,88,24,27.3,26.9,0.41,-8.68,9.51,0.21,48.9,36.4,5.7,9.1
+ALL_strong_LOG_ALL,ALL,strong,LOG,Dicorpebal Logroño La Rioja,ALL,261,67,25.7,26.7,-1.03,-6.36,4.3,-0.51,48.7,25.7,11.5,6.9
+ALL_strong_LfHsb32bxgz_4MPSx52yKQ_ALL,ALL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,86,18,20.9,25.2,-4.24,-13.3,4.81,-2.12,62.8,19.8,12.8,4.7
+ALL_strong_NAV_ALL,ALL,strong,NAV,Viveros Herol BM. Nava,ALL,240,53,22.1,27.1,-5.01,-10.6,0.57,-2.51,44.2,34.6,11.7,7.9
+ALL_strong_PGE_ALL,ALL,strong,PGE,Cajasol Ángel Ximénez P. Genil,ALL,213,54,25.4,26.6,-1.29,-7.19,4.61,-0.64,46.0,26.3,17.8,9.9
+ALL_strong_PSG_ALL,ALL,strong,PSG,Fertiberia Puerto Sagunto,ALL,158,37,23.4,26.7,-3.32,-10.18,3.55,-1.66,52.5,24.1,14.6,1.9
+ALL_strong_Qg5-SUEq-U2qV3euQZ48RQ_ALL,ALL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,82,23,28.0,27.1,0.93,-8.51,10.37,0.47,31.7,39.0,15.9,12.2
+ALL_strong_SEV_ALL,ALL,strong,SEV,Cajasol Sevilla Bm. Proin,ALL,229,58,25.3,26.8,-1.43,-7.13,4.27,-0.71,47.6,23.6,14.0,7.4
+ALL_strong_TLV_ALL,ALL,strong,TLV,Bathco BM. Torrelavega,ALL,223,68,30.5,25.3,5.22,-0.45,10.89,2.61,61.9,16.6,7.6,13.5
+ALL_strong_VDA_ALL,ALL,strong,VDA,Tubos Aranda Villa de Aranda,ALL,123,27,22.0,26.2,-4.27,-12.0,3.47,-2.13,52.0,21.1,18.7,6.5
+ALL_strong_ZkfCu81QMPee22wu_nX_jQ_ALL,ALL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,125,25,20.0,23.6,-3.57,-10.92,3.77,-1.79,65.6,16.0,12.0,6.4
+ALL_strong__q2ySU3AKuzidiJ8KmSvhw_ALL,ALL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,209,46,22.0,25.7,-3.72,-9.54,2.09,-1.86,46.9,24.9,11.5,12.9
+ALL_strong_djTz_stKMDorjkgRSoN_-A_ALL,ALL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,170,39,22.9,24.6,-1.64,-8.0,4.72,-0.82,57.1,22.4,10.0,10.0
+ALL_strong_dzpyHR4kw7L5oI3flWtPSQ_ALL,ALL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,129,22,17.1,29.0,-11.91,-19.59,-4.24,-5.96,33.3,47.3,7.0,12.4
+ALL_strong_fPt471s6HJshvKo2LhvMJQ_ALL,ALL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,76,18,23.7,23.2,0.5,-8.9,9.9,0.25,67.1,9.2,18.4,5.3
+ALL_strong_hputODilVqNbBbAttPlUww_ALL,ALL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,43,9,20.9,20.9,-0.01,-12.09,12.07,-0.01,55.8,2.3,20.9,20.9
+ALL_strong_jV5CzKP5W_-TGMWEwA-jVQ_ALL,ALL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,167,49,29.3,26.3,3.09,-3.46,9.64,1.54,43.1,33.5,12.0,11.4
+ALL_strong_kZVHhs7nxEhEqyCf6iK_Sw_ALL,ALL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,85,13,15.3,24.1,-8.82,-17.81,0.18,-4.41,61.2,14.1,14.1,10.6
+ALL_strong_o6ldhiKKGS3pSYfUOHfy-Q_ALL,ALL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,ALL,255,67,26.3,26.3,-0.05,-5.36,5.25,-0.03,53.7,29.8,5.5,8.2
+ALL_strong_puFBDRyrok_Gc2X-z9Jq0w_ALL,ALL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,245,58,23.7,25.5,-1.86,-7.21,3.49,-0.93,44.1,31.0,11.4,13.5
+ALL_strong_r3kx-fSDDsxclIR8-Kt8bA_ALL,ALL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,159,39,24.5,23.2,1.33,-5.15,7.81,0.67,56.6,13.8,17.0,12.6
+ALL_strong_u9lazDtoBl4JBHql7Hn3IQ_ALL,ALL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,175,25,14.3,27.7,-13.37,-19.88,-6.87,-6.69,46.9,40.0,3.4,9.7
+ALL_strong_uKoszRGjxt-bSoiTc0_G5A_ALL,ALL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,234,67,28.6,25.4,3.25,-2.24,8.73,1.62,48.7,26.9,12.4,11.5
+ALL_strong_uYb9EPpc0qKlB7v804qRWQ_ALL,ALL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,88,22,25.0,24.2,0.84,-7.97,9.64,0.42,55.7,20.5,11.4,12.5
+ALL_strong_zKttAiKCyYIIy_T_l4gBLQ_ALL,ALL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,249,75,30.1,27.5,2.6,-2.85,8.04,1.3,35.3,37.8,16.5,10.4
+ALL_middle_ADE_Iván Hernández Mayo,ALL,middle,ADE,ABANCA Ademar León,Iván Hernández Mayo,1,0,0.0,29.5,-29.52,-118.92,59.88,-14.76,0.0,0.0,0.0,0.0
+ALL_middle_ADE_Marcos García Peñacoba,ALL,middle,ADE,ABANCA Ademar León,Marcos García Peñacoba,32,11,34.4,29.0,5.4,-10.21,21.02,2.7,34.4,53.1,3.1,6.2
+ALL_middle_ADE_Álvaro Pérez,ALL,middle,ADE,ABANCA Ademar León,Álvaro Pérez,99,24,24.2,27.5,-3.25,-11.97,5.47,-1.62,37.4,40.4,8.1,13.1
+ALL_middle_ATV_Benedek Lazslo Nagy,ALL,middle,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,166,59,35.5,26.3,9.24,2.58,15.9,4.62,44.0,24.7,15.1,10.8
+ALL_middle_ATV_César Pérez,ALL,middle,ATV,Recoletas Salud At. Valladolid,César Pérez,20,5,25.0,25.8,-0.85,-19.93,18.24,-0.42,50.0,20.0,20.0,10.0
+ALL_middle_ATV_Nicolas Giraldez Freiria,ALL,middle,ATV,Recoletas Salud At. Valladolid,Nicolas Giraldez Freiria,11,1,9.1,24.9,-15.77,-41.19,9.66,-7.88,54.5,18.2,0.0,18.2
+ALL_middle_BAR_Hallgrímsson,ALL,middle,BAR,Barça,Hallgrímsson,88,22,25.0,27.4,-2.38,-11.61,6.85,-1.19,50.0,36.4,9.1,4.5
+ALL_middle_BAR_Hernández,ALL,middle,BAR,Barça,Hernández,190,74,38.9,26.2,12.71,6.53,18.9,6.36,48.4,26.8,17.9,6.8
+ALL_middle_BAR_Novaković,ALL,middle,BAR,Barça,Novaković,37,15,40.5,28.9,11.61,-2.94,26.16,5.81,43.2,43.2,13.5,0.0
+ALL_middle_BID_David Faílde,ALL,middle,BID,IRUDEK Bidasoa Irun,David Faílde,81,15,18.5,28.3,-9.82,-19.56,-0.09,-4.91,40.7,38.3,8.6,7.4
+ALL_middle_BID_Jakub Skrzyniarz,ALL,middle,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,20,8,40.0,26.0,13.95,-5.16,33.07,6.98,55.0,25.0,15.0,5.0
+ALL_middle_BID_Leo Maciel,ALL,middle,BID,IRUDEK Bidasoa Irun,Leo Maciel,150,45,30.0,26.9,3.06,-3.99,10.1,1.53,38.7,34.7,10.7,15.3
+ALL_middle_C5EvJSxoeurZXu04WtORYg_Cordalija,ALL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,36,6,16.7,23.5,-6.84,-20.51,6.83,-3.42,61.1,16.7,13.9,8.3
+ALL_middle_C5EvJSxoeurZXu04WtORYg_Krivokapić,ALL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,86,15,17.4,25.2,-7.8,-16.85,1.26,-3.9,57.0,23.3,14.0,5.8
+ALL_middle_C5EvJSxoeurZXu04WtORYg_Trnavac,ALL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,59,10,16.9,23.1,-6.17,-16.82,4.49,-3.08,62.7,10.2,16.9,10.2
+ALL_middle_CAS_Juan Manuel Bar,ALL,middle,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,212,58,27.4,26.9,0.49,-5.44,6.43,0.25,45.3,23.6,18.4,9.0
+ALL_middle_CAS_Santiago Giovagnola,ALL,middle,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,89,25,28.1,26.5,1.63,-7.48,10.74,0.82,47.2,29.2,12.4,10.1
+ALL_middle_CNG_Ivan Panjan,ALL,middle,CNG,Frigoríficos del Morrazo,Ivan Panjan,207,54,26.1,26.3,-0.22,-6.19,5.74,-0.11,51.7,23.2,10.1,9.2
+ALL_middle_CNG_Mateo Pallas,ALL,middle,CNG,Frigoríficos del Morrazo,Mateo Pallas,58,15,25.9,26.5,-0.66,-11.96,10.64,-0.33,48.3,24.1,8.6,10.3
+ALL_middle_CQN_Daniel Arguillas,ALL,middle,CQN,REBI Balonmano Cuenca,Daniel Arguillas,59,13,22.0,26.5,-4.43,-15.6,6.73,-2.22,44.1,28.8,6.8,18.6
+ALL_middle_CQN_Decsi Gabor,ALL,middle,CQN,REBI Balonmano Cuenca,Decsi Gabor,129,31,24.0,27.3,-3.24,-10.87,4.39,-1.62,41.1,35.7,9.3,12.4
+ALL_middle_CQN_Guillem Jubany Garrote,ALL,middle,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,1,0,0.0,31.0,-31.0,-121.65,59.65,-15.5,0.0,100.0,0.0,0.0
+ALL_middle_CQN_Tomislav Olic,ALL,middle,CQN,REBI Balonmano Cuenca,Tomislav Olic,64,21,32.8,26.8,6.0,-4.78,16.77,3.0,40.6,34.4,9.4,10.9
+ALL_middle_EON_Pau Guitart,ALL,middle,EON,HORNEO BM. Alicante,Pau Guitart,150,52,34.7,27.1,7.54,0.48,14.6,3.77,37.3,34.0,12.0,14.0
+ALL_middle_EON_Roberto Domenech,ALL,middle,EON,HORNEO BM. Alicante,Roberto Domenech,16,4,25.0,27.6,-2.59,-24.36,19.18,-1.3,31.2,50.0,6.2,12.5
+ALL_middle_GRA_Lluc Borrell,ALL,middle,GRA,Fraikin BM. Granollers,Lluc Borrell,38,10,26.3,25.8,0.49,-13.36,14.34,0.25,57.9,15.8,18.4,2.6
+ALL_middle_GRA_Pau Panitti,ALL,middle,GRA,Fraikin BM. Granollers,Pau Panitti,171,40,23.4,27.5,-4.09,-10.74,2.56,-2.05,42.1,32.2,9.9,7.0
+ALL_middle_LOG_Marcos Cancio,ALL,middle,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,64,17,26.6,26.3,0.25,-10.47,10.96,0.12,37.5,25.0,10.9,14.1
+ALL_middle_LOG_Xoan Ledo,ALL,middle,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,119,38,31.9,25.7,6.19,-1.62,14.0,3.1,54.6,20.2,9.2,13.4
+ALL_middle_LfHsb32bxgz_4MPSx52yKQ_Car,ALL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,6,1,16.7,26.2,-9.55,-43.89,24.8,-4.77,16.7,33.3,16.7,33.3
+ALL_middle_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,ALL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,154,42,27.3,27.5,-0.24,-7.16,6.67,-0.12,43.5,41.6,7.8,6.5
+ALL_middle_NAV_Dzmitry Patotski,ALL,middle,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,61,12,19.7,26.0,-6.35,-17.3,4.6,-3.18,62.3,19.7,9.8,6.6
+ALL_middle_NAV_Mateus Cristian Nascimiento Martins,ALL,middle,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,122,38,31.1,27.1,4.02,-3.82,11.86,2.01,37.7,32.8,13.9,13.1
+ALL_middle_PGE_Matej Asanin,ALL,middle,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,128,47,36.7,26.4,10.31,2.73,17.9,5.16,50.0,27.3,12.5,9.4
+ALL_middle_PGE_Álvaro De Hita,ALL,middle,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,45,6,13.3,26.5,-13.2,-26.04,-0.36,-6.6,42.2,24.4,24.4,8.9
+ALL_middle_PSG_Daniel Martínez,ALL,middle,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,109,27,24.8,26.2,-1.42,-9.62,6.78,-0.71,56.9,23.9,11.9,7.3
+ALL_middle_PSG_Juan Ignacio Villarreal,ALL,middle,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,88,20,22.7,26.1,-3.35,-12.45,5.76,-1.67,44.3,31.8,6.8,15.9
+ALL_middle_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,ALL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,35,3,8.6,21.5,-12.88,-26.43,0.67,-6.44,74.3,0.0,5.7,20.0
+ALL_middle_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,ALL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,30,9,30.0,23.9,6.12,-8.8,21.05,3.06,53.3,30.0,0.0,16.7
+ALL_middle_SEV_Kilian Ramírez,ALL,middle,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,30,3,10.0,25.7,-15.73,-31.33,-0.13,-7.87,50.0,0.0,23.3,6.7
+ALL_middle_SEV_Leo Tercariol,ALL,middle,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,48,15,31.2,25.4,5.85,-6.42,18.12,2.93,39.6,14.6,20.8,14.6
+ALL_middle_TLV_Rangel Da Rosa,ALL,middle,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,56,13,23.2,25.7,-2.49,-13.86,8.88,-1.24,60.7,28.6,0.0,10.7
+ALL_middle_TLV_Saeid Barkhordari,ALL,middle,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,91,25,27.5,25.5,1.96,-6.95,10.87,0.98,52.7,16.5,16.5,14.3
+ALL_middle_UlvtLsTlg8pJWiC7dxqtTg_Bonde,ALL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,65,17,26.2,30.1,-3.94,-14.9,7.02,-1.97,27.7,56.9,9.2,6.2
+ALL_middle_UlvtLsTlg8pJWiC7dxqtTg_Pesic,ALL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,12,2,16.7,24.4,-7.76,-31.59,16.07,-3.88,50.0,25.0,8.3,16.7
+ALL_middle_VDA_Filip Saric,ALL,middle,VDA,Tubos Aranda Villa de Aranda,Filip Saric,109,20,18.3,26.1,-7.75,-15.94,0.45,-3.87,52.3,24.8,12.8,7.3
+ALL_middle_VDA_Vasco Teixeira,ALL,middle,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,149,42,28.2,26.2,1.97,-5.05,8.99,0.99,51.0,25.5,14.8,8.7
+ALL_middle_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,ALL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,47,16,34.0,26.7,7.34,-5.07,19.75,3.67,40.4,36.2,6.4,17.0
+ALL_middle_ZkfCu81QMPee22wu_nX_jQ_Iancu,ALL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,160,47,29.4,25.5,3.86,-2.79,10.52,1.93,60.6,26.2,8.8,4.4
+ALL_middle__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,ALL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,5,0,0.0,33.0,-32.99,-73.67,7.68,-16.5,20.0,80.0,0.0,0.0
+ALL_middle__q2ySU3AKuzidiJ8KmSvhw_Kristensen,ALL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,73,13,17.8,25.2,-7.36,-17.14,2.41,-3.68,58.9,31.5,2.7,6.8
+ALL_middle__q2ySU3AKuzidiJ8KmSvhw_Póvoas,ALL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+ALL_middle_djTz_stKMDorjkgRSoN_-A_Ludwig,ALL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,61,16,26.2,23.1,3.16,-7.27,13.59,1.58,72.1,14.8,9.8,3.3
+ALL_middle_djTz_stKMDorjkgRSoN_-A_Palicka,ALL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,26,7,26.9,19.3,7.62,-7.51,22.76,3.81,96.2,0.0,0.0,3.8
+ALL_middle_dzpyHR4kw7L5oI3flWtPSQ_Møller,ALL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,145,35,24.1,27.9,-3.78,-10.96,3.39,-1.89,41.4,39.3,10.3,9.0
+ALL_middle_dzpyHR4kw7L5oI3flWtPSQ_Wolff,ALL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,24,4,16.7,23.9,-7.23,-23.97,9.51,-3.62,54.2,25.0,4.2,16.7
+ALL_middle_fPt471s6HJshvKo2LhvMJQ_Kastelic,ALL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,117,36,30.8,24.7,6.08,-1.63,13.79,3.04,57.3,18.8,18.8,4.3
+ALL_middle_fPt471s6HJshvKo2LhvMJQ_Meštric,ALL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,57,14,24.6,24.4,0.16,-10.83,11.15,0.08,61.4,21.1,8.8,8.8
+ALL_middle_hputODilVqNbBbAttPlUww_Corrales,ALL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,114,22,19.3,25.7,-6.42,-14.31,1.47,-3.21,52.6,30.7,9.6,7.0
+ALL_middle_hputODilVqNbBbAttPlUww_Løvkvist,ALL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,43,11,25.6,26.1,-0.56,-13.43,12.32,-0.28,48.8,37.2,4.7,9.3
+ALL_middle_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,ALL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,69,26,37.7,25.9,11.78,1.59,21.97,5.89,52.2,26.1,11.6,10.1
+ALL_middle_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,ALL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,157,67,42.7,26.7,15.98,9.18,22.78,7.99,42.7,34.4,14.6,8.3
+ALL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Engeset-Nordanger Knudsen,ALL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Engeset-Nordanger Knudsen,3,0,0.0,19.9,-19.87,-64.86,25.13,-9.93,66.7,0.0,0.0,33.3
+ALL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,ALL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,34,6,17.6,29.7,-12.04,-27.14,3.06,-6.02,23.5,50.0,17.6,8.8
+ALL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,ALL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,135,23,17.0,25.9,-8.85,-16.09,-1.6,-4.42,57.0,30.4,6.7,5.2
+ALL_middle_puFBDRyrok_Gc2X-z9Jq0w_Kaleta,ALL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Kaleta,5,0,0.0,19.3,-19.27,-53.69,15.14,-9.64,20.0,0.0,20.0,60.0
+ALL_middle_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,ALL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,87,22,25.3,25.1,0.2,-8.76,9.16,0.1,57.5,27.6,9.2,5.7
+ALL_middle_puFBDRyrok_Gc2X-z9Jq0w_Morawski,ALL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,35,11,31.4,27.0,4.45,-10.0,18.91,2.23,42.9,37.1,14.3,5.7
+ALL_middle_r3kx-fSDDsxclIR8-Kt8bA_Landin,ALL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,105,31,29.5,25.5,3.98,-4.22,12.17,1.99,48.6,28.6,11.4,11.4
+ALL_middle_r3kx-fSDDsxclIR8-Kt8bA_Norsten,ALL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,91,21,23.1,24.8,-1.74,-10.5,7.02,-0.87,50.5,17.6,25.3,6.6
+ALL_middle_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,ALL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,64,16,25.0,26.1,-1.08,-11.62,9.47,-0.54,51.6,35.9,1.6,10.9
+ALL_middle_u9lazDtoBl4JBHql7Hn3IQ_Oredsson,ALL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Oredsson,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+ALL_middle_u9lazDtoBl4JBHql7Hn3IQ_Skoog,ALL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,28,5,17.9,28.2,-10.3,-26.62,6.01,-5.15,50.0,42.9,3.6,3.6
+ALL_middle_uKoszRGjxt-bSoiTc0_G5A_Palasics,ALL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,16,4,25.0,29.6,-4.59,-26.62,17.43,-2.3,37.5,50.0,12.5,0.0
+ALL_middle_uKoszRGjxt-bSoiTc0_G5A_Simić,ALL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,152,50,32.9,27.1,5.8,-1.15,12.75,2.9,51.3,34.2,7.2,6.6
+ALL_middle_uTYputEzhQwfzaP-rRzXPg_Cešek,ALL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Cešek,22,4,18.2,29.5,-11.35,-30.09,7.39,-5.68,22.7,54.5,9.1,9.1
+ALL_middle_uTYputEzhQwfzaP-rRzXPg_Gaberšek,ALL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,121,28,23.1,26.9,-3.76,-11.53,4.01,-1.88,51.2,35.5,8.3,5.0
+ALL_middle_uTYputEzhQwfzaP-rRzXPg_Mlakar,ALL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,51,7,13.7,24.4,-10.65,-22.28,0.99,-5.32,56.9,15.7,17.6,9.8
+ALL_middle_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,ALL,middle,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,15,1,6.7,21.7,-15.0,-35.75,5.75,-7.5,60.0,0.0,20.0,13.3
+ALL_middle_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,ALL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,40,11,27.5,24.8,2.73,-10.4,15.87,1.37,55.0,27.5,2.5,15.0
+ALL_middle_zKttAiKCyYIIy_T_l4gBLQ_Mandić,ALL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,80,22,27.5,24.6,2.86,-6.41,12.13,1.43,60.0,26.2,3.8,10.0
+ALL_middle_ADE_ALL,ALL,middle,ADE,ABANCA Ademar León,ALL,132,35,26.5,27.9,-1.35,-8.94,6.24,-0.67,36.4,43.2,6.8,11.4
+ALL_middle_ATV_ALL,ALL,middle,ATV,Recoletas Salud At. Valladolid,ALL,197,65,33.0,26.2,6.82,0.71,12.92,3.41,45.2,23.9,14.7,11.2
+ALL_middle_BAR_ALL,ALL,middle,BAR,Barça,ALL,315,111,35.2,26.9,8.37,3.52,13.21,4.18,48.3,31.4,14.9,5.4
+ALL_middle_BID_ALL,ALL,middle,BID,IRUDEK Bidasoa Irun,ALL,251,68,27.1,27.3,-0.23,-5.7,5.24,-0.12,40.6,35.1,10.4,12.0
+ALL_middle_C5EvJSxoeurZXu04WtORYg_ALL,ALL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,181,31,17.1,24.2,-7.08,-13.24,-0.92,-3.54,59.7,17.7,14.9,7.7
+ALL_middle_CAS_ALL,ALL,middle,CAS,BM Caserío Ciudad Real,ALL,301,83,27.6,26.7,0.83,-4.15,5.8,0.41,45.8,25.2,16.6,9.3
+ALL_middle_CNG_ALL,ALL,middle,CNG,Frigoríficos del Morrazo,ALL,265,69,26.0,26.4,-0.32,-5.59,4.96,-0.16,50.9,23.4,9.8,9.4
+ALL_middle_CQN_ALL,ALL,middle,CQN,REBI Balonmano Cuenca,ALL,253,65,25.7,27.0,-1.29,-6.72,4.14,-0.65,41.5,34.0,8.7,13.4
+ALL_middle_EON_ALL,ALL,middle,EON,HORNEO BM. Alicante,ALL,166,56,33.7,27.2,6.57,-0.15,13.28,3.28,36.7,35.5,11.4,13.9
+ALL_middle_GRA_ALL,ALL,middle,GRA,Fraikin BM. Granollers,ALL,209,50,23.9,27.2,-3.26,-9.25,2.74,-1.63,45.0,29.2,11.5,6.2
+ALL_middle_LOG_ALL,ALL,middle,LOG,Dicorpebal Logroño La Rioja,ALL,183,55,30.1,25.9,4.11,-2.2,10.42,2.06,48.6,21.9,9.8,13.7
+ALL_middle_LfHsb32bxgz_4MPSx52yKQ_ALL,ALL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,160,43,26.9,27.5,-0.59,-7.37,6.19,-0.3,42.5,41.2,8.1,7.5
+ALL_middle_NAV_ALL,ALL,middle,NAV,Viveros Herol BM. Nava,ALL,183,50,27.3,26.8,0.56,-5.81,6.93,0.28,45.9,28.4,12.6,10.9
+ALL_middle_PGE_ALL,ALL,middle,PGE,Cajasol Ángel Ximénez P. Genil,ALL,173,53,30.6,26.4,4.2,-2.33,10.73,2.1,48.0,26.6,15.6,9.2
+ALL_middle_PSG_ALL,ALL,middle,PSG,Fertiberia Puerto Sagunto,ALL,197,47,23.9,26.1,-2.28,-8.38,3.81,-1.14,51.3,27.4,9.6,11.2
+ALL_middle_Qg5-SUEq-U2qV3euQZ48RQ_ALL,ALL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,65,12,18.5,22.6,-4.11,-14.14,5.92,-2.05,64.6,13.8,3.1,18.5
+ALL_middle_SEV_ALL,ALL,middle,SEV,Cajasol Sevilla Bm. Proin,ALL,78,18,23.1,25.5,-2.45,-12.09,7.19,-1.22,43.6,9.0,21.8,11.5
+ALL_middle_TLV_ALL,ALL,middle,TLV,Bathco BM. Torrelavega,ALL,147,38,25.9,25.6,0.26,-6.75,7.28,0.13,55.8,21.1,10.2,12.9
+ALL_middle_UlvtLsTlg8pJWiC7dxqtTg_ALL,ALL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,77,19,24.7,29.2,-4.54,-14.51,5.44,-2.27,31.2,51.9,9.1,7.8
+ALL_middle_VDA_ALL,ALL,middle,VDA,Tubos Aranda Villa de Aranda,ALL,258,62,24.0,26.2,-2.13,-7.47,3.2,-1.07,51.6,25.2,14.0,8.1
+ALL_middle_ZkfCu81QMPee22wu_nX_jQ_ALL,ALL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,207,63,30.4,25.8,4.65,-1.21,10.52,2.33,56.0,28.5,8.2,7.2
+ALL_middle__q2ySU3AKuzidiJ8KmSvhw_ALL,ALL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,79,13,16.5,25.6,-9.11,-18.55,0.33,-4.55,55.7,34.2,2.5,7.6
+ALL_middle_djTz_stKMDorjkgRSoN_-A_ALL,ALL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,87,23,26.4,21.9,4.5,-4.1,13.09,2.25,79.3,10.3,6.9,3.4
+ALL_middle_dzpyHR4kw7L5oI3flWtPSQ_ALL,ALL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,169,39,23.1,27.4,-4.27,-10.87,2.32,-2.14,43.2,37.3,9.5,10.1
+ALL_middle_fPt471s6HJshvKo2LhvMJQ_ALL,ALL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,174,50,28.7,24.6,4.14,-2.17,10.45,2.07,58.6,19.5,15.5,5.7
+ALL_middle_hputODilVqNbBbAttPlUww_ALL,ALL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,157,33,21.0,25.8,-4.82,-11.54,1.91,-2.41,51.6,32.5,8.3,7.6
+ALL_middle_jV5CzKP5W_-TGMWEwA-jVQ_ALL,ALL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,226,93,41.2,26.5,14.7,9.04,20.35,7.35,45.6,31.9,13.7,8.8
+ALL_middle_kZVHhs7nxEhEqyCf6iK_Sw_ALL,ALL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,172,29,16.9,26.5,-9.67,-16.14,-3.2,-4.83,50.6,33.7,8.7,6.4
+ALL_middle_puFBDRyrok_Gc2X-z9Jq0w_ALL,ALL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,127,33,26.0,25.4,0.61,-6.83,8.05,0.3,52.0,29.1,11.0,7.9
+ALL_middle_r3kx-fSDDsxclIR8-Kt8bA_ALL,ALL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,196,52,26.5,25.2,1.32,-4.66,7.31,0.66,49.5,23.5,17.9,9.2
+ALL_middle_u9lazDtoBl4JBHql7Hn3IQ_ALL,ALL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,93,21,22.6,26.6,-4.03,-12.82,4.77,-2.01,50.5,37.6,2.2,9.7
+ALL_middle_uKoszRGjxt-bSoiTc0_G5A_ALL,ALL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,168,54,32.1,27.3,4.81,-1.82,11.44,2.4,50.0,35.7,7.7,6.0
+ALL_middle_uTYputEzhQwfzaP-rRzXPg_ALL,ALL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,194,39,20.1,26.5,-6.43,-12.55,-0.32,-3.22,49.5,32.5,10.8,6.7
+ALL_middle_uYb9EPpc0qKlB7v804qRWQ_ALL,ALL,middle,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,15,1,6.7,21.7,-15.0,-35.75,5.75,-7.5,60.0,0.0,20.0,13.3
+ALL_middle_zKttAiKCyYIIy_T_l4gBLQ_ALL,ALL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,120,33,27.5,24.7,2.82,-4.76,10.39,1.41,58.3,26.7,3.3,11.7
+ALL_weak_-lPesCzWVfLvHL3s76fx8A_Brandbyge,ALL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,8,0,0.0,25.2,-25.17,-54.68,4.34,-12.59,50.0,25.0,0.0,25.0
+ALL_weak_-lPesCzWVfLvHL3s76fx8A_Petersen,ALL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,160,55,34.4,26.2,8.19,1.49,14.89,4.1,53.1,28.7,8.1,8.8
+ALL_weak_ADE_Iván Hernández Mayo,ALL,weak,ADE,ABANCA Ademar León,Iván Hernández Mayo,14,3,21.4,30.1,-8.64,-32.44,15.15,-4.32,7.1,71.4,0.0,21.4
+ALL_weak_ADE_Jorge Pérez,ALL,weak,ADE,ABANCA Ademar León,Jorge Pérez,34,8,23.5,27.1,-3.54,-18.37,11.29,-1.77,41.2,32.4,8.8,14.7
+ALL_weak_ADE_Marcos García Peñacoba,ALL,weak,ADE,ABANCA Ademar León,Marcos García Peñacoba,57,12,21.1,28.1,-7.04,-18.64,4.55,-3.52,35.1,38.6,19.3,5.3
+ALL_weak_ADE_Álvaro Pérez,ALL,weak,ADE,ABANCA Ademar León,Álvaro Pérez,195,33,16.9,27.8,-10.9,-17.15,-4.66,-5.45,42.6,36.9,8.7,8.7
+ALL_weak_ATV_Benedek Lazslo Nagy,ALL,weak,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,135,36,26.7,26.6,0.04,-7.37,7.45,0.02,49.6,28.1,13.3,8.9
+ALL_weak_ATV_César Pérez,ALL,weak,ATV,Recoletas Salud At. Valladolid,César Pérez,23,6,26.1,27.6,-1.51,-19.68,16.67,-0.75,60.9,26.1,13.0,0.0
+ALL_weak_BAR_Hallgrímsson,ALL,weak,BAR,Barça,Hallgrímsson,97,37,38.1,27.1,11.05,2.28,19.82,5.53,55.7,28.9,10.3,5.2
+ALL_weak_BAR_Hernández,ALL,weak,BAR,Barça,Hernández,187,69,36.9,28.2,8.65,2.3,15.01,4.33,39.6,43.9,8.6,7.5
+ALL_weak_BAR_Novaković,ALL,weak,BAR,Barça,Novaković,32,11,34.4,28.0,6.34,-9.1,21.78,3.17,34.4,43.8,15.6,6.2
+ALL_weak_BID_David Faílde,ALL,weak,BID,IRUDEK Bidasoa Irun,David Faílde,17,7,41.2,27.6,13.61,-7.46,34.67,6.8,23.5,52.9,0.0,23.5
+ALL_weak_BID_Jakub Skrzyniarz,ALL,weak,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,37,13,35.1,27.8,7.32,-7.01,21.66,3.66,37.8,40.5,10.8,10.8
+ALL_weak_BID_Leo Maciel,ALL,weak,BID,IRUDEK Bidasoa Irun,Leo Maciel,107,31,29.0,27.3,1.67,-6.71,10.06,0.84,47.7,36.4,7.5,8.4
+ALL_weak_C5EvJSxoeurZXu04WtORYg_Cordalija,ALL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,24,4,16.7,26.9,-10.28,-27.83,7.28,-5.14,41.7,25.0,33.3,0.0
+ALL_weak_C5EvJSxoeurZXu04WtORYg_Krivokapić,ALL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,21,3,14.3,25.8,-11.51,-29.93,6.9,-5.76,52.4,28.6,14.3,4.8
+ALL_weak_C5EvJSxoeurZXu04WtORYg_Trnavac,ALL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,31,6,19.4,24.1,-4.72,-19.61,10.17,-2.36,64.5,12.9,19.4,3.2
+ALL_weak_CAS_Juan Manuel Bar,ALL,weak,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,80,20,25.0,27.1,-2.05,-11.72,7.61,-1.03,43.8,33.8,12.5,7.5
+ALL_weak_CAS_Santiago Giovagnola,ALL,weak,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,5,2,40.0,28.8,11.2,-28.2,50.61,5.6,20.0,40.0,20.0,0.0
+ALL_weak_CNG_Ivan Panjan,ALL,weak,CNG,Frigoríficos del Morrazo,Ivan Panjan,56,8,14.3,26.1,-11.78,-23.2,-0.36,-5.89,44.6,23.2,16.1,16.1
+ALL_weak_CNG_Mateo Pallas,ALL,weak,CNG,Frigoríficos del Morrazo,Mateo Pallas,18,4,22.2,26.6,-4.42,-24.75,15.92,-2.21,55.6,22.2,11.1,11.1
+ALL_weak_CQN_Daniel Arguillas,ALL,weak,CQN,REBI Balonmano Cuenca,Daniel Arguillas,1,0,0.0,34.7,-34.7,-128.0,58.6,-17.35,0.0,100.0,0.0,0.0
+ALL_weak_CQN_Decsi Gabor,ALL,weak,CQN,REBI Balonmano Cuenca,Decsi Gabor,74,14,18.9,27.1,-8.21,-18.27,1.86,-4.1,41.9,29.7,12.2,9.5
+ALL_weak_CQN_Tomislav Olic,ALL,weak,CQN,REBI Balonmano Cuenca,Tomislav Olic,80,27,33.8,27.9,5.87,-3.88,15.61,2.93,36.2,42.5,10.0,10.0
+ALL_weak_EON_Pau Guitart,ALL,weak,EON,HORNEO BM. Alicante,Pau Guitart,125,45,36.0,27.5,8.47,0.69,16.25,4.24,40.0,33.6,8.8,9.6
+ALL_weak_EON_Roberto Domenech,ALL,weak,EON,HORNEO BM. Alicante,Roberto Domenech,43,12,27.9,27.5,0.44,-12.82,13.7,0.22,37.2,37.2,14.0,11.6
+ALL_weak_GRA_Lluc Borrell,ALL,weak,GRA,Fraikin BM. Granollers,Lluc Borrell,35,7,20.0,27.4,-7.36,-21.99,7.28,-3.68,40.0,37.1,11.4,11.4
+ALL_weak_GRA_Pau Panitti,ALL,weak,GRA,Fraikin BM. Granollers,Pau Panitti,121,31,25.6,26.7,-1.1,-8.93,6.73,-0.55,47.1,31.4,10.7,9.1
+ALL_weak_Ho3NNL6A9g9hqo66bLkuTg_Gogov,ALL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,34,8,23.5,24.7,-1.18,-15.43,13.07,-0.59,44.1,20.6,20.6,14.7
+ALL_weak_Ho3NNL6A9g9hqo66bLkuTg_Wałach,ALL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,136,43,31.6,26.1,5.5,-1.77,12.76,2.75,50.0,29.4,11.8,8.8
+ALL_weak_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,ALL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,39,10,25.6,26.0,-0.36,-13.9,13.18,-0.18,41.0,28.2,20.5,10.3
+ALL_weak_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,ALL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,136,36,26.5,27.7,-1.24,-8.64,6.15,-0.62,46.3,39.7,8.8,5.1
+ALL_weak_LOG_Marcos Cancio,ALL,weak,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,66,16,24.2,26.8,-2.6,-13.22,8.03,-1.3,42.4,34.8,12.1,7.6
+ALL_weak_LOG_Xoan Ledo,ALL,weak,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,75,31,41.3,27.7,13.62,3.55,23.68,6.81,40.0,37.3,12.0,9.3
+ALL_weak_NAV_Dzmitry Patotski,ALL,weak,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,69,20,29.0,25.8,3.14,-7.12,13.41,1.57,42.0,24.6,15.9,17.4
+ALL_weak_NAV_Mateus Cristian Nascimiento Martins,ALL,weak,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,115,23,20.0,26.1,-6.08,-14.05,1.89,-3.04,55.7,25.2,8.7,10.4
+ALL_weak_PGE_Matej Asanin,ALL,weak,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,112,28,25.0,27.6,-2.57,-10.79,5.66,-1.28,42.0,29.5,22.3,5.4
+ALL_weak_PGE_Álvaro De Hita,ALL,weak,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,51,16,31.4,28.7,2.71,-9.62,15.04,1.36,27.5,49.0,15.7,7.8
+ALL_weak_PSG_Daniel Martínez,ALL,weak,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,84,25,29.8,27.4,2.41,-7.07,11.89,1.2,48.8,33.3,10.7,4.8
+ALL_weak_PSG_Juan Ignacio Villarreal,ALL,weak,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,65,15,23.1,26.6,-3.54,-14.23,7.14,-1.77,44.6,24.6,18.5,9.2
+ALL_weak_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,ALL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,54,16,29.6,24.2,5.46,-5.8,16.73,2.73,51.9,16.7,14.8,16.7
+ALL_weak_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,ALL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,136,38,27.9,28.5,-0.56,-8.02,6.91,-0.28,37.5,39.0,17.6,5.9
+ALL_weak_SEV_Kilian Ramírez,ALL,weak,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,67,17,25.4,26.0,-0.66,-11.12,9.8,-0.33,47.8,25.4,17.9,9.0
+ALL_weak_SEV_Leo Tercariol,ALL,weak,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,193,50,25.9,26.3,-0.36,-6.53,5.82,-0.18,47.7,23.8,13.5,8.3
+ALL_weak_TLV_Rangel Da Rosa,ALL,weak,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,114,45,39.5,24.8,14.65,6.76,22.54,7.32,57.0,17.5,7.9,17.5
+ALL_weak_TLV_Saeid Barkhordari,ALL,weak,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,37,9,24.3,26.7,-2.41,-16.58,11.76,-1.21,51.4,35.1,2.7,10.8
+ALL_weak_UlvtLsTlg8pJWiC7dxqtTg_Bonde,ALL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,138,41,29.7,28.0,1.67,-5.69,9.02,0.83,41.3,44.9,7.2,6.5
+ALL_weak_UlvtLsTlg8pJWiC7dxqtTg_Pesic,ALL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,13,1,7.7,25.8,-18.13,-41.41,5.15,-9.07,53.8,38.5,7.7,0.0
+ALL_weak_UlvtLsTlg8pJWiC7dxqtTg_Rambaud,ALL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Rambaud,1,0,0.0,17.2,-17.19,-91.14,56.76,-8.6,0.0,0.0,0.0,100.0
+ALL_weak_UlvtLsTlg8pJWiC7dxqtTg_Salmon,ALL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Salmon,4,1,25.0,31.9,-6.88,-52.29,38.53,-3.44,0.0,50.0,50.0,0.0
+ALL_weak_VDA_Filip Saric,ALL,weak,VDA,Tubos Aranda Villa de Aranda,Filip Saric,58,16,27.6,25.5,2.1,-9.07,13.27,1.05,62.1,17.2,12.1,6.9
+ALL_weak_VDA_Vasco Teixeira,ALL,weak,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,95,27,28.4,25.7,2.69,-6.05,11.42,1.34,62.1,22.1,8.4,7.4
+ALL_weak_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,ALL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,39,11,28.2,25.9,2.31,-11.17,15.79,1.15,48.7,33.3,7.7,10.3
+ALL_weak_ZkfCu81QMPee22wu_nX_jQ_Iancu,ALL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,36,14,38.9,27.7,11.16,-3.18,25.51,5.58,41.7,41.7,5.6,8.3
+ALL_weak__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,ALL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,80,27,33.8,27.3,6.47,-3.08,16.02,3.24,43.8,43.8,3.8,8.8
+ALL_weak__q2ySU3AKuzidiJ8KmSvhw_Kristensen,ALL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,32,6,18.8,27.2,-8.42,-23.52,6.68,-4.21,43.8,43.8,3.1,9.4
+ALL_weak__q2ySU3AKuzidiJ8KmSvhw_Póvoas,ALL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,10,0,0.0,23.5,-23.54,-49.43,2.36,-11.77,40.0,20.0,10.0,30.0
+ALL_weak_djTz_stKMDorjkgRSoN_-A_Ludwig,ALL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,84,22,26.2,25.4,0.75,-8.43,9.94,0.38,52.4,22.6,13.1,11.9
+ALL_weak_djTz_stKMDorjkgRSoN_-A_Palicka,ALL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,92,27,29.3,25.3,4.09,-4.62,12.79,2.04,53.3,31.5,5.4,9.8
+ALL_weak_dzpyHR4kw7L5oI3flWtPSQ_Møller,ALL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,57,17,29.8,27.5,2.32,-9.04,13.68,1.16,52.6,43.9,0.0,3.5
+ALL_weak_dzpyHR4kw7L5oI3flWtPSQ_Wolff,ALL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,63,16,25.4,30.7,-5.35,-16.55,5.86,-2.67,31.7,54.0,9.5,4.8
+ALL_weak_hputODilVqNbBbAttPlUww_Corrales,ALL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,98,23,23.5,27.3,-3.86,-12.53,4.81,-1.93,45.9,37.8,10.2,6.1
+ALL_weak_hputODilVqNbBbAttPlUww_Løvkvist,ALL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,115,36,31.3,26.2,5.14,-2.76,13.03,2.57,50.4,33.0,8.7,7.0
+ALL_weak_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,ALL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,25,10,40.0,27.7,12.26,-4.93,29.45,6.13,32.0,48.0,0.0,20.0
+ALL_weak_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,ALL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,14,2,14.3,26.1,-11.78,-34.54,10.98,-5.89,64.3,21.4,7.1,7.1
+ALL_weak_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,ALL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,33,12,36.4,27.5,8.82,-6.18,23.83,4.41,48.5,36.4,12.1,3.0
+ALL_weak_puFBDRyrok_Gc2X-z9Jq0w_Morawski,ALL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,6,2,33.3,23.9,9.46,-24.26,43.17,4.73,33.3,16.7,16.7,16.7
+ALL_weak_r3kx-fSDDsxclIR8-Kt8bA_Landin,ALL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,21,5,23.8,25.6,-1.84,-20.23,16.55,-0.92,52.4,28.6,9.5,9.5
+ALL_weak_r3kx-fSDDsxclIR8-Kt8bA_Norsten,ALL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,19,6,31.6,25.8,5.78,-13.69,25.24,2.89,57.9,21.1,15.8,5.3
+ALL_weak_uTYputEzhQwfzaP-rRzXPg_Gaberšek,ALL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,76,19,25.0,26.9,-1.89,-11.72,7.94,-0.95,48.7,31.6,14.5,5.3
+ALL_weak_uTYputEzhQwfzaP-rRzXPg_Mlakar,ALL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,14,4,28.6,29.5,-0.96,-24.53,22.62,-0.48,35.7,50.0,7.1,7.1
+ALL_weak_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,ALL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,65,20,30.8,27.7,3.06,-7.64,13.76,1.53,38.5,38.5,12.3,9.2
+ALL_weak_uYb9EPpc0qKlB7v804qRWQ_Marques,ALL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,12,1,8.3,22.5,-14.2,-37.47,9.06,-7.1,33.3,16.7,8.3,41.7
+ALL_weak_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,ALL,weak,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,43,12,27.9,26.2,1.67,-11.2,14.53,0.83,53.5,32.6,9.3,4.7
+ALL_weak_-lPesCzWVfLvHL3s76fx8A_ALL,ALL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,168,55,32.7,26.1,6.6,0.07,13.14,3.3,53.0,28.6,7.7,9.5
+ALL_weak_ADE_ALL,ALL,weak,ADE,ABANCA Ademar León,ALL,300,56,18.7,27.9,-9.23,-14.27,-4.19,-4.61,39.3,38.3,10.3,9.3
+ALL_weak_ATV_ALL,ALL,weak,ATV,Recoletas Salud At. Valladolid,ALL,158,42,26.6,26.8,-0.18,-7.04,6.68,-0.09,51.3,27.8,13.3,7.6
+ALL_weak_BAR_ALL,ALL,weak,BAR,Barça,ALL,316,117,37.0,27.9,9.16,4.27,14.04,4.58,44.0,39.2,9.8,6.6
+ALL_weak_BID_ALL,ALL,weak,BID,IRUDEK Bidasoa Irun,ALL,161,51,31.7,27.4,4.23,-2.61,11.08,2.12,42.9,39.1,7.5,10.6
+ALL_weak_C5EvJSxoeurZXu04WtORYg_ALL,ALL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,76,13,17.1,25.5,-8.35,-18.02,1.32,-4.18,53.9,21.1,22.4,2.6
+ALL_weak_CAS_ALL,ALL,weak,CAS,BM Caserío Ciudad Real,ALL,85,22,25.9,27.2,-1.27,-10.66,8.11,-0.64,42.4,34.1,12.9,7.1
+ALL_weak_CNG_ALL,ALL,weak,CNG,Frigoríficos del Morrazo,ALL,74,12,16.2,26.2,-9.99,-19.95,-0.03,-4.99,47.3,23.0,14.9,14.9
+ALL_weak_CQN_ALL,ALL,weak,CQN,REBI Balonmano Cuenca,ALL,155,41,26.5,27.6,-1.11,-8.09,5.87,-0.56,38.7,36.8,11.0,9.7
+ALL_weak_EON_ALL,ALL,weak,EON,HORNEO BM. Alicante,ALL,168,57,33.9,27.5,6.42,-0.29,13.13,3.21,39.3,34.5,10.1,10.1
+ALL_weak_GRA_ALL,ALL,weak,GRA,Fraikin BM. Granollers,ALL,156,38,24.4,26.9,-2.5,-9.41,4.4,-1.25,45.5,32.7,10.9,9.6
+ALL_weak_Ho3NNL6A9g9hqo66bLkuTg_ALL,ALL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,170,51,30.0,25.8,4.16,-2.31,10.63,2.08,48.8,27.6,13.5,10.0
+ALL_weak_Iu6YXzV9GiRCnfLxHe7HuA_ALL,ALL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,175,46,26.3,27.3,-1.05,-7.54,5.44,-0.52,45.1,37.1,11.4,6.3
+ALL_weak_LOG_ALL,ALL,weak,LOG,Dicorpebal Logroño La Rioja,ALL,141,47,33.3,27.3,6.03,-1.28,13.34,3.01,41.1,36.2,12.1,8.5
+ALL_weak_NAV_ALL,ALL,weak,NAV,Viveros Herol BM. Nava,ALL,184,43,23.4,26.0,-2.62,-8.92,3.67,-1.31,50.5,25.0,11.4,13.0
+ALL_weak_PGE_ALL,ALL,weak,PGE,Cajasol Ángel Ximénez P. Genil,ALL,163,44,27.0,27.9,-0.91,-7.76,5.93,-0.46,37.4,35.6,20.2,6.1
+ALL_weak_PSG_ALL,ALL,weak,PSG,Fertiberia Puerto Sagunto,ALL,149,40,26.8,27.0,-0.19,-7.28,6.9,-0.09,47.0,29.5,14.1,6.7
+ALL_weak_Qg5-SUEq-U2qV3euQZ48RQ_ALL,ALL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,190,54,28.4,27.3,1.15,-5.08,7.38,0.58,41.6,32.6,16.8,8.9
+ALL_weak_SEV_ALL,ALL,weak,SEV,Cajasol Sevilla Bm. Proin,ALL,260,67,25.8,26.2,-0.43,-5.75,4.88,-0.22,47.7,24.2,14.6,8.5
+ALL_weak_TLV_ALL,ALL,weak,TLV,Bathco BM. Torrelavega,ALL,151,54,35.8,25.3,10.47,3.57,17.36,5.23,55.6,21.9,6.6,15.9
+ALL_weak_UlvtLsTlg8pJWiC7dxqtTg_ALL,ALL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,156,43,27.6,27.9,-0.32,-7.23,6.58,-0.16,41.0,44.2,8.3,6.4
+ALL_weak_VDA_ALL,ALL,weak,VDA,Tubos Aranda Villa de Aranda,ALL,153,43,28.1,25.6,2.46,-4.42,9.35,1.23,62.1,20.3,9.8,7.2
+ALL_weak_ZkfCu81QMPee22wu_nX_jQ_ALL,ALL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,75,25,33.3,26.8,6.56,-3.27,16.38,3.28,45.3,37.3,6.7,9.3
+ALL_weak__q2ySU3AKuzidiJ8KmSvhw_ALL,ALL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,122,33,27.0,26.9,0.11,-7.6,7.81,0.05,43.4,41.8,4.1,10.7
+ALL_weak_djTz_stKMDorjkgRSoN_-A_ALL,ALL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,176,49,27.8,25.3,2.5,-3.82,8.82,1.25,52.8,27.3,9.1,10.8
+ALL_weak_dzpyHR4kw7L5oI3flWtPSQ_ALL,ALL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,120,33,27.5,29.2,-1.7,-9.69,6.28,-0.85,41.7,49.2,5.0,4.2
+ALL_weak_hputODilVqNbBbAttPlUww_ALL,ALL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,213,59,27.7,26.7,1.0,-4.84,6.83,0.5,48.4,35.2,9.4,6.6
+ALL_weak_jV5CzKP5W_-TGMWEwA-jVQ_ALL,ALL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,39,12,30.8,27.1,3.63,-10.09,17.35,1.82,43.6,38.5,2.6,15.4
+ALL_weak_puFBDRyrok_Gc2X-z9Jq0w_ALL,ALL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,39,14,35.9,27.0,8.92,-4.8,22.63,4.46,46.2,33.3,12.8,5.1
+ALL_weak_r3kx-fSDDsxclIR8-Kt8bA_ALL,ALL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,40,11,27.5,25.7,1.78,-11.59,15.15,0.89,55.0,25.0,12.5,7.5
+ALL_weak_uTYputEzhQwfzaP-rRzXPg_ALL,ALL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,90,23,25.6,27.3,-1.75,-10.82,7.33,-0.87,46.7,34.4,13.3,5.6
+ALL_weak_uYb9EPpc0qKlB7v804qRWQ_ALL,ALL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,77,21,27.3,26.9,0.37,-9.37,10.1,0.18,37.7,35.1,11.7,14.3
+ALL_weak_zKttAiKCyYIIy_T_l4gBLQ_ALL,ALL,weak,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,43,12,27.9,26.2,1.67,-11.2,14.53,0.83,53.5,32.6,9.3,4.7
+ASOBAL_ALL_ADE_Iván Hernández Mayo,ASOBAL,ALL,ADE,ABANCA Ademar León,Iván Hernández Mayo,15,3,20.0,30.0,-10.04,-33.03,12.96,-5.02,6.7,66.7,0.0,20.0
+ASOBAL_ALL_ADE_Jorge Pérez,ASOBAL,ALL,ADE,ABANCA Ademar León,Jorge Pérez,34,8,23.5,27.1,-3.54,-18.37,11.29,-1.77,41.2,32.4,8.8,14.7
+ASOBAL_ALL_ADE_Marcos García Peñacoba,ASOBAL,ALL,ADE,ABANCA Ademar León,Marcos García Peñacoba,99,23,23.2,28.8,-5.62,-14.48,3.25,-2.81,32.3,47.5,13.1,5.1
+ASOBAL_ALL_ADE_Álvaro Pérez,ASOBAL,ALL,ADE,ABANCA Ademar León,Álvaro Pérez,411,92,22.4,27.4,-5.0,-9.28,-0.72,-2.5,42.6,35.5,10.0,10.0
+ASOBAL_ALL_ATV_Benedek Lazslo Nagy,ASOBAL,ALL,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,453,144,31.8,26.7,5.04,0.99,9.09,2.52,45.7,29.1,14.8,8.4
+ASOBAL_ALL_ATV_César Pérez,ASOBAL,ALL,ATV,Recoletas Salud At. Valladolid,César Pérez,69,14,20.3,27.0,-6.73,-17.15,3.68,-3.37,47.8,31.9,13.0,7.2
+ASOBAL_ALL_ATV_Nicolas Giraldez Freiria,ASOBAL,ALL,ATV,Recoletas Salud At. Valladolid,Nicolas Giraldez Freiria,11,1,9.1,24.9,-15.77,-41.19,9.66,-7.88,54.5,18.2,0.0,18.2
+ASOBAL_ALL_BAR_Hallgrímsson,ASOBAL,ALL,BAR,Barça,Hallgrímsson,300,94,31.3,27.6,3.69,-1.34,8.71,1.84,49.7,33.3,12.0,4.7
+ASOBAL_ALL_BAR_Hernández,ASOBAL,ALL,BAR,Barça,Hernández,150,56,37.3,27.3,10.07,3.0,17.15,5.04,44.7,34.7,12.0,8.7
+ASOBAL_ALL_BAR_Novaković,ASOBAL,ALL,BAR,Barça,Novaković,88,35,39.8,28.2,11.59,2.24,20.94,5.8,44.3,38.6,13.6,3.4
+ASOBAL_ALL_BID_David Faílde,ASOBAL,ALL,BID,IRUDEK Bidasoa Irun,David Faílde,155,37,23.9,27.9,-3.98,-10.99,3.02,-1.99,39.4,39.4,8.4,8.4
+ASOBAL_ALL_BID_Jakub Skrzyniarz,ASOBAL,ALL,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,57,21,36.8,27.2,9.65,-1.82,21.12,4.83,43.9,35.1,12.3,8.8
+ASOBAL_ALL_BID_Leo Maciel,ASOBAL,ALL,BID,IRUDEK Bidasoa Irun,Leo Maciel,341,94,27.6,27.2,0.34,-4.36,5.03,0.17,43.1,36.1,8.5,10.6
+ASOBAL_ALL_CAS_Juan Manuel Bar,ASOBAL,ALL,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,421,110,26.1,26.7,-0.57,-4.77,3.63,-0.28,47.5,26.4,13.5,9.5
+ASOBAL_ALL_CAS_Santiago Giovagnola,ASOBAL,ALL,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,123,33,26.8,26.6,0.24,-7.52,8.0,0.12,43.9,28.5,14.6,11.4
+ASOBAL_ALL_CNG_Ivan Panjan,ASOBAL,ALL,CNG,Frigoríficos del Morrazo,Ivan Panjan,375,84,22.4,26.8,-4.41,-8.87,0.04,-2.21,47.7,26.4,10.4,9.3
+ASOBAL_ALL_CNG_Mateo Pallas,ASOBAL,ALL,CNG,Frigoríficos del Morrazo,Mateo Pallas,146,30,20.5,26.6,-6.06,-13.19,1.08,-3.03,47.3,28.8,6.8,10.3
+ASOBAL_ALL_CQN_Daniel Arguillas,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,Daniel Arguillas,85,17,20.0,26.9,-6.88,-16.23,2.47,-3.44,45.9,30.6,8.2,14.1
+ASOBAL_ALL_CQN_Decsi Gabor,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,Decsi Gabor,245,51,20.8,26.9,-6.09,-11.61,-0.58,-3.05,44.1,31.0,10.6,11.0
+ASOBAL_ALL_CQN_Guillem Jubany Garrote,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,10,1,10.0,28.4,-18.39,-46.18,9.4,-9.2,50.0,50.0,0.0,0.0
+ASOBAL_ALL_CQN_Juan Silvestre Sáez,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,Juan Silvestre Sáez,9,2,22.2,25.4,-3.14,-31.36,25.09,-1.57,55.6,33.3,0.0,11.1
+ASOBAL_ALL_CQN_Tomislav Olic,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,Tomislav Olic,179,59,33.0,27.0,5.97,-0.49,12.42,2.98,42.5,34.6,10.1,10.1
+ASOBAL_ALL_EON_Pau Guitart,ASOBAL,ALL,EON,HORNEO BM. Alicante,Pau Guitart,433,144,33.3,27.0,6.27,2.12,10.42,3.13,39.5,32.1,10.6,13.9
+ASOBAL_ALL_EON_Roberto Domenech,ASOBAL,ALL,EON,HORNEO BM. Alicante,Roberto Domenech,128,31,24.2,26.2,-2.01,-9.59,5.56,-1.01,50.8,27.3,11.7,9.4
+ASOBAL_ALL_GRA_Lluc Borrell,ASOBAL,ALL,GRA,Fraikin BM. Granollers,Lluc Borrell,114,31,27.2,26.9,0.28,-7.81,8.37,0.14,47.4,31.6,12.3,6.1
+ASOBAL_ALL_GRA_Pau Panitti,ASOBAL,ALL,GRA,Fraikin BM. Granollers,Pau Panitti,435,103,23.7,27.0,-3.32,-7.46,0.83,-1.66,46.2,29.7,12.0,6.9
+ASOBAL_ALL_LOG_Marcos Cancio,ASOBAL,ALL,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,193,47,24.4,26.6,-2.21,-8.41,3.98,-1.11,45.6,25.9,13.5,9.3
+ASOBAL_ALL_LOG_Xoan Ledo,ASOBAL,ALL,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,392,122,31.1,26.6,4.49,0.15,8.84,2.25,47.4,27.6,9.9,9.4
+ASOBAL_ALL_NAV_Dzmitry Patotski,ASOBAL,ALL,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,217,50,23.0,26.0,-2.97,-8.77,2.83,-1.49,48.8,25.8,12.9,12.0
+ASOBAL_ALL_NAV_Mateus Cristian Nascimiento Martins,ASOBAL,ALL,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,390,96,24.6,27.0,-2.41,-6.78,1.97,-1.2,45.4,32.1,11.3,9.5
+ASOBAL_ALL_PGE_Matej Asanin,ASOBAL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,348,106,30.5,26.8,3.7,-0.93,8.32,1.85,44.8,26.1,18.7,9.8
+ASOBAL_ALL_PGE_Álvaro De Hita,ASOBAL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,201,45,22.4,27.3,-4.89,-11.01,1.23,-2.45,42.8,34.3,16.4,6.5
+ASOBAL_ALL_PSG_Carlos Ramon Ordiñana,ASOBAL,ALL,PSG,Fertiberia Puerto Sagunto,Carlos Ramon Ordiñana,21,4,19.0,26.9,-7.81,-26.64,11.03,-3.9,61.9,23.8,14.3,0.0
+ASOBAL_ALL_PSG_Daniel Martínez,ASOBAL,ALL,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,258,71,27.5,26.5,1.03,-4.33,6.38,0.51,54.3,24.4,12.8,5.0
+ASOBAL_ALL_PSG_Juan Ignacio Villarreal,ASOBAL,ALL,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,225,49,21.8,26.7,-4.9,-10.64,0.84,-2.45,44.9,30.2,12.0,9.8
+ASOBAL_ALL_SEV_Kilian Ramírez,ASOBAL,ALL,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,190,46,24.2,26.4,-2.21,-8.45,4.03,-1.11,46.3,21.1,16.8,7.9
+ASOBAL_ALL_SEV_Leo Tercariol,ASOBAL,ALL,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,377,97,25.7,26.3,-0.56,-4.98,3.86,-0.28,47.5,22.3,14.6,8.8
+ASOBAL_ALL_TLV_Rangel Da Rosa,ASOBAL,ALL,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,314,104,33.1,25.2,7.93,3.16,12.71,3.97,60.8,18.8,6.1,14.0
+ASOBAL_ALL_TLV_Saeid Barkhordari,ASOBAL,ALL,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,207,56,27.1,25.6,1.41,-4.5,7.33,0.71,54.6,20.3,11.1,14.0
+ASOBAL_ALL_VDA_Filip Saric,ASOBAL,ALL,VDA,Tubos Aranda Villa de Aranda,Filip Saric,233,49,21.0,26.0,-5.0,-10.6,0.6,-2.5,54.9,22.3,13.3,7.3
+ASOBAL_ALL_VDA_Vasco Teixeira,ASOBAL,ALL,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,301,83,27.6,26.0,1.55,-3.38,6.48,0.78,54.5,23.3,14.3,7.6
+ASOBAL_ALL_ADE_ALL,ASOBAL,ALL,ADE,ABANCA Ademar León,ALL,559,126,22.5,27.7,-5.15,-8.84,-1.47,-2.58,39.7,38.3,10.2,9.7
+ASOBAL_ALL_ATV_ALL,ASOBAL,ALL,ATV,Recoletas Salud At. Valladolid,ALL,533,159,29.8,26.7,3.09,-0.65,6.82,1.54,46.2,29.3,14.3,8.4
+ASOBAL_ALL_BAR_ALL,ASOBAL,ALL,BAR,Barça,ALL,538,185,34.4,27.6,6.76,3.01,10.51,3.38,47.4,34.6,12.3,5.6
+ASOBAL_ALL_BID_ALL,ASOBAL,ALL,BID,IRUDEK Bidasoa Irun,ALL,553,152,27.5,27.4,0.09,-3.61,3.78,0.04,42.1,36.9,8.9,9.8
+ASOBAL_ALL_CAS_ALL,ASOBAL,ALL,CAS,BM Caserío Ciudad Real,ALL,544,143,26.3,26.7,-0.38,-4.08,3.31,-0.19,46.7,26.8,13.8,9.9
+ASOBAL_ALL_CNG_ALL,ASOBAL,ALL,CNG,Frigoríficos del Morrazo,ALL,521,114,21.9,26.8,-4.87,-8.65,-1.1,-2.44,47.6,27.1,9.4,9.6
+ASOBAL_ALL_CQN_ALL,ASOBAL,ALL,CQN,REBI Balonmano Cuenca,ALL,528,130,24.6,26.9,-2.31,-6.07,1.44,-1.16,44.1,32.6,9.7,11.0
+ASOBAL_ALL_EON_ALL,ASOBAL,ALL,EON,HORNEO BM. Alicante,ALL,561,175,31.2,26.8,4.38,0.74,8.02,2.19,42.1,31.0,10.9,12.8
+ASOBAL_ALL_GRA_ALL,ASOBAL,ALL,GRA,Fraikin BM. Granollers,ALL,549,134,24.4,27.0,-2.57,-6.26,1.12,-1.28,46.4,30.1,12.0,6.7
+ASOBAL_ALL_LOG_ALL,ASOBAL,ALL,LOG,Dicorpebal Logroño La Rioja,ALL,585,169,28.9,26.6,2.28,-1.28,5.84,1.14,46.8,27.0,11.1,9.4
+ASOBAL_ALL_NAV_ALL,ASOBAL,ALL,NAV,Viveros Herol BM. Nava,ALL,607,146,24.1,26.7,-2.61,-6.1,0.89,-1.3,46.6,29.8,11.9,10.4
+ASOBAL_ALL_PGE_ALL,ASOBAL,ALL,PGE,Cajasol Ángel Ximénez P. Genil,ALL,549,151,27.5,27.0,0.55,-3.14,4.24,0.28,44.1,29.1,17.9,8.6
+ASOBAL_ALL_PSG_ALL,ASOBAL,ALL,PSG,Fertiberia Puerto Sagunto,ALL,504,124,24.6,26.6,-1.99,-5.82,1.85,-0.99,50.4,27.0,12.5,6.9
+ASOBAL_ALL_SEV_ALL,ASOBAL,ALL,SEV,Cajasol Sevilla Bm. Proin,ALL,567,143,25.2,26.3,-1.11,-4.72,2.49,-0.56,47.1,21.9,15.3,8.5
+ASOBAL_ALL_TLV_ALL,ASOBAL,ALL,TLV,Bathco BM. Torrelavega,ALL,521,160,30.7,25.4,5.34,1.63,9.06,2.67,58.3,19.4,8.1,14.0
+ASOBAL_ALL_VDA_ALL,ASOBAL,ALL,VDA,Tubos Aranda Villa de Aranda,ALL,534,132,24.7,26.0,-1.31,-5.01,2.39,-0.65,54.7,22.8,13.9,7.5
+ASOBAL_strong_ADE_Marcos García Peñacoba,ASOBAL,strong,ADE,ABANCA Ademar León,Marcos García Peñacoba,10,0,0.0,32.7,-32.75,-61.71,-3.79,-16.37,10.0,80.0,10.0,0.0
+ASOBAL_strong_ADE_Álvaro Pérez,ASOBAL,strong,ADE,ABANCA Ademar León,Álvaro Pérez,117,35,29.9,26.6,3.36,-4.59,11.31,1.68,47.0,29.1,13.7,9.4
+ASOBAL_strong_ATV_Benedek Lazslo Nagy,ASOBAL,strong,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,152,49,32.2,27.3,4.9,-2.14,11.94,2.45,44.1,34.9,15.8,5.3
+ASOBAL_strong_ATV_César Pérez,ASOBAL,strong,ATV,Recoletas Salud At. Valladolid,César Pérez,26,3,11.5,27.4,-15.89,-32.9,1.13,-7.94,34.6,46.2,7.7,11.5
+ASOBAL_strong_BAR_Hallgrímsson,ASOBAL,strong,BAR,Barça,Hallgrímsson,161,50,31.1,27.7,3.37,-3.5,10.24,1.69,47.8,31.7,14.9,5.0
+ASOBAL_strong_BAR_Hernández,ASOBAL,strong,BAR,Barça,Hernández,23,7,30.4,25.7,4.69,-13.05,22.44,2.35,65.2,26.1,4.3,4.3
+ASOBAL_strong_BAR_Novaković,ASOBAL,strong,BAR,Barça,Novaković,20,9,45.0,26.5,18.53,-0.73,37.79,9.26,60.0,20.0,10.0,10.0
+ASOBAL_strong_BID_David Faílde,ASOBAL,strong,BID,IRUDEK Bidasoa Irun,David Faílde,57,15,26.3,27.2,-0.92,-12.41,10.56,-0.46,42.1,36.8,10.5,5.3
+ASOBAL_strong_BID_Leo Maciel,ASOBAL,strong,BID,IRUDEK Bidasoa Irun,Leo Maciel,84,18,21.4,27.7,-6.23,-15.73,3.27,-3.11,45.2,38.1,6.0,4.8
+ASOBAL_strong_CAS_Juan Manuel Bar,ASOBAL,strong,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,129,32,24.8,26.2,-1.38,-8.92,6.16,-0.69,53.5,26.4,6.2,11.6
+ASOBAL_strong_CAS_Santiago Giovagnola,ASOBAL,strong,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,29,6,20.7,26.6,-5.91,-21.87,10.04,-2.96,37.9,24.1,20.7,17.2
+ASOBAL_strong_CNG_Ivan Panjan,ASOBAL,strong,CNG,Frigoríficos del Morrazo,Ivan Panjan,112,22,19.6,28.1,-8.47,-16.74,-0.21,-4.24,42.0,33.9,8.0,6.2
+ASOBAL_strong_CNG_Mateo Pallas,ASOBAL,strong,CNG,Frigoríficos del Morrazo,Mateo Pallas,70,11,15.7,26.7,-10.95,-21.25,-0.64,-5.47,44.3,34.3,4.3,10.0
+ASOBAL_strong_CQN_Daniel Arguillas,ASOBAL,strong,CQN,REBI Balonmano Cuenca,Daniel Arguillas,25,4,16.0,27.6,-11.55,-28.94,5.83,-5.78,52.0,32.0,12.0,4.0
+ASOBAL_strong_CQN_Decsi Gabor,ASOBAL,strong,CQN,REBI Balonmano Cuenca,Decsi Gabor,42,6,14.3,25.4,-11.13,-24.23,1.96,-5.57,57.1,19.0,11.9,9.5
+ASOBAL_strong_CQN_Guillem Jubany Garrote,ASOBAL,strong,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,9,1,11.1,28.1,-16.99,-46.18,12.2,-8.49,55.6,44.4,0.0,0.0
+ASOBAL_strong_CQN_Juan Silvestre Sáez,ASOBAL,strong,CQN,REBI Balonmano Cuenca,Juan Silvestre Sáez,9,2,22.2,25.4,-3.14,-31.36,25.09,-1.57,55.6,33.3,0.0,11.1
+ASOBAL_strong_CQN_Tomislav Olic,ASOBAL,strong,CQN,REBI Balonmano Cuenca,Tomislav Olic,35,11,31.4,25.3,6.14,-8.18,20.47,3.07,60.0,17.1,11.4,8.6
+ASOBAL_strong_EON_Pau Guitart,ASOBAL,strong,EON,HORNEO BM. Alicante,Pau Guitart,158,47,29.7,26.4,3.32,-3.51,10.14,1.66,41.1,29.1,10.8,17.1
+ASOBAL_strong_EON_Roberto Domenech,ASOBAL,strong,EON,HORNEO BM. Alicante,Roberto Domenech,69,15,21.7,25.1,-3.41,-13.6,6.78,-1.7,63.8,15.9,11.6,7.2
+ASOBAL_strong_GRA_Lluc Borrell,ASOBAL,strong,GRA,Fraikin BM. Granollers,Lluc Borrell,41,14,34.1,27.5,6.61,-6.99,20.2,3.3,43.9,41.5,7.3,4.9
+ASOBAL_strong_GRA_Pau Panitti,ASOBAL,strong,GRA,Fraikin BM. Granollers,Pau Panitti,143,32,22.4,26.6,-4.27,-11.47,2.93,-2.13,50.3,25.2,15.4,4.9
+ASOBAL_strong_LOG_Marcos Cancio,ASOBAL,strong,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,63,14,22.2,26.5,-4.31,-15.15,6.53,-2.16,57.1,17.5,17.5,6.3
+ASOBAL_strong_LOG_Xoan Ledo,ASOBAL,strong,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,198,53,26.8,26.8,0.02,-6.11,6.14,0.01,46.0,28.3,9.6,7.1
+ASOBAL_strong_NAV_Dzmitry Patotski,ASOBAL,strong,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,87,18,20.7,26.1,-5.45,-14.62,3.73,-2.72,44.8,31.0,12.6,11.5
+ASOBAL_strong_NAV_Mateus Cristian Nascimiento Martins,ASOBAL,strong,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,153,35,22.9,27.6,-4.77,-11.81,2.27,-2.38,43.8,36.6,11.1,5.9
+ASOBAL_strong_PGE_Matej Asanin,ASOBAL,strong,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,108,31,28.7,26.4,2.34,-5.91,10.6,1.17,41.7,21.3,22.2,14.8
+ASOBAL_strong_PGE_Álvaro De Hita,ASOBAL,strong,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,105,23,21.9,26.9,-5.02,-13.46,3.41,-2.51,50.5,31.4,13.3,4.8
+ASOBAL_strong_PSG_Carlos Ramon Ordiñana,ASOBAL,strong,PSG,Fertiberia Puerto Sagunto,Carlos Ramon Ordiñana,21,4,19.0,26.9,-7.81,-26.64,11.03,-3.9,61.9,23.8,14.3,0.0
+ASOBAL_strong_PSG_Daniel Martínez,ASOBAL,strong,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,65,19,29.2,25.9,3.35,-7.25,13.96,1.68,56.9,13.8,16.9,1.5
+ASOBAL_strong_PSG_Juan Ignacio Villarreal,ASOBAL,strong,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,72,14,19.4,27.5,-8.03,-18.27,2.22,-4.01,45.8,33.3,12.5,2.8
+ASOBAL_strong_SEV_Kilian Ramírez,ASOBAL,strong,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,93,26,28.0,26.9,1.03,-7.93,9.99,0.52,44.1,24.7,14.0,7.5
+ASOBAL_strong_SEV_Leo Tercariol,ASOBAL,strong,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,136,32,23.5,26.6,-3.11,-10.49,4.28,-1.55,50.0,22.8,14.0,7.4
+ASOBAL_strong_TLV_Rangel Da Rosa,ASOBAL,strong,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,144,46,31.9,25.3,6.67,-0.39,13.73,3.34,63.9,16.0,6.9,12.5
+ASOBAL_strong_TLV_Saeid Barkhordari,ASOBAL,strong,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,79,22,27.8,25.3,2.58,-6.95,12.11,1.29,58.2,17.7,8.9,15.2
+ASOBAL_strong_VDA_Filip Saric,ASOBAL,strong,VDA,Tubos Aranda Villa de Aranda,Filip Saric,66,13,19.7,26.4,-6.71,-17.29,3.87,-3.35,53.0,22.7,15.2,7.6
+ASOBAL_strong_VDA_Vasco Teixeira,ASOBAL,strong,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,57,14,24.6,26.0,-1.44,-12.78,9.9,-0.72,50.9,19.3,22.8,5.3
+ASOBAL_strong_ADE_ALL,ASOBAL,strong,ADE,ABANCA Ademar León,ALL,127,35,27.6,27.0,0.52,-7.15,8.19,0.26,44.1,33.1,13.4,8.7
+ASOBAL_strong_ATV_ALL,ASOBAL,strong,ATV,Recoletas Salud At. Valladolid,ALL,178,52,29.2,27.4,1.86,-4.64,8.37,0.93,42.7,36.5,14.6,6.2
+ASOBAL_strong_BAR_ALL,ASOBAL,strong,BAR,Barça,ALL,204,66,32.4,27.3,5.01,-1.07,11.09,2.5,51.0,29.9,13.2,5.4
+ASOBAL_strong_BID_ALL,ASOBAL,strong,BID,IRUDEK Bidasoa Irun,ALL,141,33,23.4,27.5,-4.08,-11.41,3.24,-2.04,44.0,37.6,7.8,5.0
+ASOBAL_strong_CAS_ALL,ASOBAL,strong,CAS,BM Caserío Ciudad Real,ALL,158,38,24.1,26.3,-2.21,-9.03,4.61,-1.11,50.6,25.9,8.9,12.7
+ASOBAL_strong_CNG_ALL,ASOBAL,strong,CNG,Frigoríficos del Morrazo,ALL,182,33,18.1,27.6,-9.42,-15.88,-2.97,-4.71,42.9,34.1,6.6,7.7
+ASOBAL_strong_CQN_ALL,ASOBAL,strong,CQN,REBI Balonmano Cuenca,ALL,120,24,20.0,26.0,-6.02,-13.82,1.78,-3.01,56.7,24.2,10.0,7.5
+ASOBAL_strong_EON_ALL,ASOBAL,strong,EON,HORNEO BM. Alicante,ALL,227,62,27.3,26.0,1.27,-4.4,6.94,0.64,48.0,25.1,11.0,14.1
+ASOBAL_strong_GRA_ALL,ASOBAL,strong,GRA,Fraikin BM. Granollers,ALL,184,46,25.0,26.8,-1.84,-8.21,4.52,-0.92,48.9,28.8,13.6,4.9
+ASOBAL_strong_LOG_ALL,ASOBAL,strong,LOG,Dicorpebal Logroño La Rioja,ALL,261,67,25.7,26.7,-1.03,-6.36,4.3,-0.51,48.7,25.7,11.5,6.9
+ASOBAL_strong_NAV_ALL,ASOBAL,strong,NAV,Viveros Herol BM. Nava,ALL,240,53,22.1,27.1,-5.01,-10.6,0.57,-2.51,44.2,34.6,11.7,7.9
+ASOBAL_strong_PGE_ALL,ASOBAL,strong,PGE,Cajasol Ángel Ximénez P. Genil,ALL,213,54,25.4,26.6,-1.29,-7.19,4.61,-0.64,46.0,26.3,17.8,9.9
+ASOBAL_strong_PSG_ALL,ASOBAL,strong,PSG,Fertiberia Puerto Sagunto,ALL,158,37,23.4,26.7,-3.32,-10.18,3.55,-1.66,52.5,24.1,14.6,1.9
+ASOBAL_strong_SEV_ALL,ASOBAL,strong,SEV,Cajasol Sevilla Bm. Proin,ALL,229,58,25.3,26.8,-1.43,-7.13,4.27,-0.71,47.6,23.6,14.0,7.4
+ASOBAL_strong_TLV_ALL,ASOBAL,strong,TLV,Bathco BM. Torrelavega,ALL,223,68,30.5,25.3,5.22,-0.45,10.89,2.61,61.9,16.6,7.6,13.5
+ASOBAL_strong_VDA_ALL,ASOBAL,strong,VDA,Tubos Aranda Villa de Aranda,ALL,123,27,22.0,26.2,-4.27,-12.0,3.47,-2.13,52.0,21.1,18.7,6.5
+ASOBAL_middle_ADE_Iván Hernández Mayo,ASOBAL,middle,ADE,ABANCA Ademar León,Iván Hernández Mayo,1,0,0.0,29.5,-29.52,-118.92,59.88,-14.76,0.0,0.0,0.0,0.0
+ASOBAL_middle_ADE_Marcos García Peñacoba,ASOBAL,middle,ADE,ABANCA Ademar León,Marcos García Peñacoba,32,11,34.4,29.0,5.4,-10.21,21.02,2.7,34.4,53.1,3.1,6.2
+ASOBAL_middle_ADE_Álvaro Pérez,ASOBAL,middle,ADE,ABANCA Ademar León,Álvaro Pérez,99,24,24.2,27.5,-3.25,-11.97,5.47,-1.62,37.4,40.4,8.1,13.1
+ASOBAL_middle_ATV_Benedek Lazslo Nagy,ASOBAL,middle,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,166,59,35.5,26.3,9.24,2.58,15.9,4.62,44.0,24.7,15.1,10.8
+ASOBAL_middle_ATV_César Pérez,ASOBAL,middle,ATV,Recoletas Salud At. Valladolid,César Pérez,20,5,25.0,25.8,-0.85,-19.93,18.24,-0.42,50.0,20.0,20.0,10.0
+ASOBAL_middle_ATV_Nicolas Giraldez Freiria,ASOBAL,middle,ATV,Recoletas Salud At. Valladolid,Nicolas Giraldez Freiria,11,1,9.1,24.9,-15.77,-41.19,9.66,-7.88,54.5,18.2,0.0,18.2
+ASOBAL_middle_BAR_Hallgrímsson,ASOBAL,middle,BAR,Barça,Hallgrímsson,72,20,27.8,27.9,-0.16,-10.44,10.12,-0.08,50.0,40.3,6.9,2.8
+ASOBAL_middle_BAR_Hernández,ASOBAL,middle,BAR,Barça,Hernández,87,36,41.4,27.2,14.23,4.96,23.5,7.11,42.5,32.2,12.6,12.6
+ASOBAL_middle_BAR_Novaković,ASOBAL,middle,BAR,Barça,Novaković,37,15,40.5,28.9,11.61,-2.94,26.16,5.81,43.2,43.2,13.5,0.0
+ASOBAL_middle_BID_David Faílde,ASOBAL,middle,BID,IRUDEK Bidasoa Irun,David Faílde,81,15,18.5,28.3,-9.82,-19.56,-0.09,-4.91,40.7,38.3,8.6,7.4
+ASOBAL_middle_BID_Jakub Skrzyniarz,ASOBAL,middle,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,20,8,40.0,26.0,13.95,-5.16,33.07,6.98,55.0,25.0,15.0,5.0
+ASOBAL_middle_BID_Leo Maciel,ASOBAL,middle,BID,IRUDEK Bidasoa Irun,Leo Maciel,150,45,30.0,26.9,3.06,-3.99,10.1,1.53,38.7,34.7,10.7,15.3
+ASOBAL_middle_CAS_Juan Manuel Bar,ASOBAL,middle,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,212,58,27.4,26.9,0.49,-5.44,6.43,0.25,45.3,23.6,18.4,9.0
+ASOBAL_middle_CAS_Santiago Giovagnola,ASOBAL,middle,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,89,25,28.1,26.5,1.63,-7.48,10.74,0.82,47.2,29.2,12.4,10.1
+ASOBAL_middle_CNG_Ivan Panjan,ASOBAL,middle,CNG,Frigoríficos del Morrazo,Ivan Panjan,207,54,26.1,26.3,-0.22,-6.19,5.74,-0.11,51.7,23.2,10.1,9.2
+ASOBAL_middle_CNG_Mateo Pallas,ASOBAL,middle,CNG,Frigoríficos del Morrazo,Mateo Pallas,58,15,25.9,26.5,-0.66,-11.96,10.64,-0.33,48.3,24.1,8.6,10.3
+ASOBAL_middle_CQN_Daniel Arguillas,ASOBAL,middle,CQN,REBI Balonmano Cuenca,Daniel Arguillas,59,13,22.0,26.5,-4.43,-15.6,6.73,-2.22,44.1,28.8,6.8,18.6
+ASOBAL_middle_CQN_Decsi Gabor,ASOBAL,middle,CQN,REBI Balonmano Cuenca,Decsi Gabor,129,31,24.0,27.3,-3.24,-10.87,4.39,-1.62,41.1,35.7,9.3,12.4
+ASOBAL_middle_CQN_Guillem Jubany Garrote,ASOBAL,middle,CQN,REBI Balonmano Cuenca,Guillem Jubany Garrote,1,0,0.0,31.0,-31.0,-121.65,59.65,-15.5,0.0,100.0,0.0,0.0
+ASOBAL_middle_CQN_Tomislav Olic,ASOBAL,middle,CQN,REBI Balonmano Cuenca,Tomislav Olic,64,21,32.8,26.8,6.0,-4.78,16.77,3.0,40.6,34.4,9.4,10.9
+ASOBAL_middle_EON_Pau Guitart,ASOBAL,middle,EON,HORNEO BM. Alicante,Pau Guitart,150,52,34.7,27.1,7.54,0.48,14.6,3.77,37.3,34.0,12.0,14.0
+ASOBAL_middle_EON_Roberto Domenech,ASOBAL,middle,EON,HORNEO BM. Alicante,Roberto Domenech,16,4,25.0,27.6,-2.59,-24.36,19.18,-1.3,31.2,50.0,6.2,12.5
+ASOBAL_middle_GRA_Lluc Borrell,ASOBAL,middle,GRA,Fraikin BM. Granollers,Lluc Borrell,38,10,26.3,25.8,0.49,-13.36,14.34,0.25,57.9,15.8,18.4,2.6
+ASOBAL_middle_GRA_Pau Panitti,ASOBAL,middle,GRA,Fraikin BM. Granollers,Pau Panitti,171,40,23.4,27.5,-4.09,-10.74,2.56,-2.05,42.1,32.2,9.9,7.0
+ASOBAL_middle_LOG_Marcos Cancio,ASOBAL,middle,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,64,17,26.6,26.3,0.25,-10.47,10.96,0.12,37.5,25.0,10.9,14.1
+ASOBAL_middle_LOG_Xoan Ledo,ASOBAL,middle,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,119,38,31.9,25.7,6.19,-1.62,14.0,3.1,54.6,20.2,9.2,13.4
+ASOBAL_middle_NAV_Dzmitry Patotski,ASOBAL,middle,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,61,12,19.7,26.0,-6.35,-17.3,4.6,-3.18,62.3,19.7,9.8,6.6
+ASOBAL_middle_NAV_Mateus Cristian Nascimiento Martins,ASOBAL,middle,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,122,38,31.1,27.1,4.02,-3.82,11.86,2.01,37.7,32.8,13.9,13.1
+ASOBAL_middle_PGE_Matej Asanin,ASOBAL,middle,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,128,47,36.7,26.4,10.31,2.73,17.9,5.16,50.0,27.3,12.5,9.4
+ASOBAL_middle_PGE_Álvaro De Hita,ASOBAL,middle,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,45,6,13.3,26.5,-13.2,-26.04,-0.36,-6.6,42.2,24.4,24.4,8.9
+ASOBAL_middle_PSG_Daniel Martínez,ASOBAL,middle,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,109,27,24.8,26.2,-1.42,-9.62,6.78,-0.71,56.9,23.9,11.9,7.3
+ASOBAL_middle_PSG_Juan Ignacio Villarreal,ASOBAL,middle,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,88,20,22.7,26.1,-3.35,-12.45,5.76,-1.67,44.3,31.8,6.8,15.9
+ASOBAL_middle_SEV_Kilian Ramírez,ASOBAL,middle,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,30,3,10.0,25.7,-15.73,-31.33,-0.13,-7.87,50.0,0.0,23.3,6.7
+ASOBAL_middle_SEV_Leo Tercariol,ASOBAL,middle,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,48,15,31.2,25.4,5.85,-6.42,18.12,2.93,39.6,14.6,20.8,14.6
+ASOBAL_middle_TLV_Rangel Da Rosa,ASOBAL,middle,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,56,13,23.2,25.7,-2.49,-13.86,8.88,-1.24,60.7,28.6,0.0,10.7
+ASOBAL_middle_TLV_Saeid Barkhordari,ASOBAL,middle,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,91,25,27.5,25.5,1.96,-6.95,10.87,0.98,52.7,16.5,16.5,14.3
+ASOBAL_middle_VDA_Filip Saric,ASOBAL,middle,VDA,Tubos Aranda Villa de Aranda,Filip Saric,109,20,18.3,26.1,-7.75,-15.94,0.45,-3.87,52.3,24.8,12.8,7.3
+ASOBAL_middle_VDA_Vasco Teixeira,ASOBAL,middle,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,149,42,28.2,26.2,1.97,-5.05,8.99,0.99,51.0,25.5,14.8,8.7
+ASOBAL_middle_ADE_ALL,ASOBAL,middle,ADE,ABANCA Ademar León,ALL,132,35,26.5,27.9,-1.35,-8.94,6.24,-0.67,36.4,43.2,6.8,11.4
+ASOBAL_middle_ATV_ALL,ASOBAL,middle,ATV,Recoletas Salud At. Valladolid,ALL,197,65,33.0,26.2,6.82,0.71,12.92,3.41,45.2,23.9,14.7,11.2
+ASOBAL_middle_BAR_ALL,ASOBAL,middle,BAR,Barça,ALL,196,71,36.2,27.8,8.45,2.22,14.67,4.22,45.4,37.2,10.7,6.6
+ASOBAL_middle_BID_ALL,ASOBAL,middle,BID,IRUDEK Bidasoa Irun,ALL,251,68,27.1,27.3,-0.23,-5.7,5.24,-0.12,40.6,35.1,10.4,12.0
+ASOBAL_middle_CAS_ALL,ASOBAL,middle,CAS,BM Caserío Ciudad Real,ALL,301,83,27.6,26.7,0.83,-4.15,5.8,0.41,45.8,25.2,16.6,9.3
+ASOBAL_middle_CNG_ALL,ASOBAL,middle,CNG,Frigoríficos del Morrazo,ALL,265,69,26.0,26.4,-0.32,-5.59,4.96,-0.16,50.9,23.4,9.8,9.4
+ASOBAL_middle_CQN_ALL,ASOBAL,middle,CQN,REBI Balonmano Cuenca,ALL,253,65,25.7,27.0,-1.29,-6.72,4.14,-0.65,41.5,34.0,8.7,13.4
+ASOBAL_middle_EON_ALL,ASOBAL,middle,EON,HORNEO BM. Alicante,ALL,166,56,33.7,27.2,6.57,-0.15,13.28,3.28,36.7,35.5,11.4,13.9
+ASOBAL_middle_GRA_ALL,ASOBAL,middle,GRA,Fraikin BM. Granollers,ALL,209,50,23.9,27.2,-3.26,-9.25,2.74,-1.63,45.0,29.2,11.5,6.2
+ASOBAL_middle_LOG_ALL,ASOBAL,middle,LOG,Dicorpebal Logroño La Rioja,ALL,183,55,30.1,25.9,4.11,-2.2,10.42,2.06,48.6,21.9,9.8,13.7
+ASOBAL_middle_NAV_ALL,ASOBAL,middle,NAV,Viveros Herol BM. Nava,ALL,183,50,27.3,26.8,0.56,-5.81,6.93,0.28,45.9,28.4,12.6,10.9
+ASOBAL_middle_PGE_ALL,ASOBAL,middle,PGE,Cajasol Ángel Ximénez P. Genil,ALL,173,53,30.6,26.4,4.2,-2.33,10.73,2.1,48.0,26.6,15.6,9.2
+ASOBAL_middle_PSG_ALL,ASOBAL,middle,PSG,Fertiberia Puerto Sagunto,ALL,197,47,23.9,26.1,-2.28,-8.38,3.81,-1.14,51.3,27.4,9.6,11.2
+ASOBAL_middle_SEV_ALL,ASOBAL,middle,SEV,Cajasol Sevilla Bm. Proin,ALL,78,18,23.1,25.5,-2.45,-12.09,7.19,-1.22,43.6,9.0,21.8,11.5
+ASOBAL_middle_TLV_ALL,ASOBAL,middle,TLV,Bathco BM. Torrelavega,ALL,147,38,25.9,25.6,0.26,-6.75,7.28,0.13,55.8,21.1,10.2,12.9
+ASOBAL_middle_VDA_ALL,ASOBAL,middle,VDA,Tubos Aranda Villa de Aranda,ALL,258,62,24.0,26.2,-2.13,-7.47,3.2,-1.07,51.6,25.2,14.0,8.1
+ASOBAL_weak_ADE_Iván Hernández Mayo,ASOBAL,weak,ADE,ABANCA Ademar León,Iván Hernández Mayo,14,3,21.4,30.1,-8.64,-32.44,15.15,-4.32,7.1,71.4,0.0,21.4
+ASOBAL_weak_ADE_Jorge Pérez,ASOBAL,weak,ADE,ABANCA Ademar León,Jorge Pérez,34,8,23.5,27.1,-3.54,-18.37,11.29,-1.77,41.2,32.4,8.8,14.7
+ASOBAL_weak_ADE_Marcos García Peñacoba,ASOBAL,weak,ADE,ABANCA Ademar León,Marcos García Peñacoba,57,12,21.1,28.1,-7.04,-18.64,4.55,-3.52,35.1,38.6,19.3,5.3
+ASOBAL_weak_ADE_Álvaro Pérez,ASOBAL,weak,ADE,ABANCA Ademar León,Álvaro Pérez,195,33,16.9,27.8,-10.9,-17.15,-4.66,-5.45,42.6,36.9,8.7,8.7
+ASOBAL_weak_ATV_Benedek Lazslo Nagy,ASOBAL,weak,ATV,Recoletas Salud At. Valladolid,Benedek Lazslo Nagy,135,36,26.7,26.6,0.04,-7.37,7.45,0.02,49.6,28.1,13.3,8.9
+ASOBAL_weak_ATV_César Pérez,ASOBAL,weak,ATV,Recoletas Salud At. Valladolid,César Pérez,23,6,26.1,27.6,-1.51,-19.68,16.67,-0.75,60.9,26.1,13.0,0.0
+ASOBAL_weak_BAR_Hallgrímsson,ASOBAL,weak,BAR,Barça,Hallgrímsson,67,24,35.8,27.3,8.57,-2.02,19.15,4.28,53.7,29.9,10.4,6.0
+ASOBAL_weak_BAR_Hernández,ASOBAL,weak,BAR,Barça,Hernández,40,13,32.5,28.4,4.13,-9.77,18.02,2.06,37.5,45.0,15.0,2.5
+ASOBAL_weak_BAR_Novaković,ASOBAL,weak,BAR,Barça,Novaković,31,11,35.5,28.4,7.1,-8.67,22.86,3.55,35.5,45.2,16.1,3.2
+ASOBAL_weak_BID_David Faílde,ASOBAL,weak,BID,IRUDEK Bidasoa Irun,David Faílde,17,7,41.2,27.6,13.61,-7.46,34.67,6.8,23.5,52.9,0.0,23.5
+ASOBAL_weak_BID_Jakub Skrzyniarz,ASOBAL,weak,BID,IRUDEK Bidasoa Irun,Jakub Skrzyniarz,37,13,35.1,27.8,7.32,-7.01,21.66,3.66,37.8,40.5,10.8,10.8
+ASOBAL_weak_BID_Leo Maciel,ASOBAL,weak,BID,IRUDEK Bidasoa Irun,Leo Maciel,107,31,29.0,27.3,1.67,-6.71,10.06,0.84,47.7,36.4,7.5,8.4
+ASOBAL_weak_CAS_Juan Manuel Bar,ASOBAL,weak,CAS,BM Caserío Ciudad Real,Juan Manuel Bar,80,20,25.0,27.1,-2.05,-11.72,7.61,-1.03,43.8,33.8,12.5,7.5
+ASOBAL_weak_CAS_Santiago Giovagnola,ASOBAL,weak,CAS,BM Caserío Ciudad Real,Santiago Giovagnola,5,2,40.0,28.8,11.2,-28.2,50.61,5.6,20.0,40.0,20.0,0.0
+ASOBAL_weak_CNG_Ivan Panjan,ASOBAL,weak,CNG,Frigoríficos del Morrazo,Ivan Panjan,56,8,14.3,26.1,-11.78,-23.2,-0.36,-5.89,44.6,23.2,16.1,16.1
+ASOBAL_weak_CNG_Mateo Pallas,ASOBAL,weak,CNG,Frigoríficos del Morrazo,Mateo Pallas,18,4,22.2,26.6,-4.42,-24.75,15.92,-2.21,55.6,22.2,11.1,11.1
+ASOBAL_weak_CQN_Daniel Arguillas,ASOBAL,weak,CQN,REBI Balonmano Cuenca,Daniel Arguillas,1,0,0.0,34.7,-34.7,-128.0,58.6,-17.35,0.0,100.0,0.0,0.0
+ASOBAL_weak_CQN_Decsi Gabor,ASOBAL,weak,CQN,REBI Balonmano Cuenca,Decsi Gabor,74,14,18.9,27.1,-8.21,-18.27,1.86,-4.1,41.9,29.7,12.2,9.5
+ASOBAL_weak_CQN_Tomislav Olic,ASOBAL,weak,CQN,REBI Balonmano Cuenca,Tomislav Olic,80,27,33.8,27.9,5.87,-3.88,15.61,2.93,36.2,42.5,10.0,10.0
+ASOBAL_weak_EON_Pau Guitart,ASOBAL,weak,EON,HORNEO BM. Alicante,Pau Guitart,125,45,36.0,27.5,8.47,0.69,16.25,4.24,40.0,33.6,8.8,9.6
+ASOBAL_weak_EON_Roberto Domenech,ASOBAL,weak,EON,HORNEO BM. Alicante,Roberto Domenech,43,12,27.9,27.5,0.44,-12.82,13.7,0.22,37.2,37.2,14.0,11.6
+ASOBAL_weak_GRA_Lluc Borrell,ASOBAL,weak,GRA,Fraikin BM. Granollers,Lluc Borrell,35,7,20.0,27.4,-7.36,-21.99,7.28,-3.68,40.0,37.1,11.4,11.4
+ASOBAL_weak_GRA_Pau Panitti,ASOBAL,weak,GRA,Fraikin BM. Granollers,Pau Panitti,121,31,25.6,26.7,-1.1,-8.93,6.73,-0.55,47.1,31.4,10.7,9.1
+ASOBAL_weak_LOG_Marcos Cancio,ASOBAL,weak,LOG,Dicorpebal Logroño La Rioja,Marcos Cancio,66,16,24.2,26.8,-2.6,-13.22,8.03,-1.3,42.4,34.8,12.1,7.6
+ASOBAL_weak_LOG_Xoan Ledo,ASOBAL,weak,LOG,Dicorpebal Logroño La Rioja,Xoan Ledo,75,31,41.3,27.7,13.62,3.55,23.68,6.81,40.0,37.3,12.0,9.3
+ASOBAL_weak_NAV_Dzmitry Patotski,ASOBAL,weak,NAV,Viveros Herol BM. Nava,Dzmitry Patotski,69,20,29.0,25.8,3.14,-7.12,13.41,1.57,42.0,24.6,15.9,17.4
+ASOBAL_weak_NAV_Mateus Cristian Nascimiento Martins,ASOBAL,weak,NAV,Viveros Herol BM. Nava,Mateus Cristian Nascimiento Martins,115,23,20.0,26.1,-6.08,-14.05,1.89,-3.04,55.7,25.2,8.7,10.4
+ASOBAL_weak_PGE_Matej Asanin,ASOBAL,weak,PGE,Cajasol Ángel Ximénez P. Genil,Matej Asanin,112,28,25.0,27.6,-2.57,-10.79,5.66,-1.28,42.0,29.5,22.3,5.4
+ASOBAL_weak_PGE_Álvaro De Hita,ASOBAL,weak,PGE,Cajasol Ángel Ximénez P. Genil,Álvaro De Hita,51,16,31.4,28.7,2.71,-9.62,15.04,1.36,27.5,49.0,15.7,7.8
+ASOBAL_weak_PSG_Daniel Martínez,ASOBAL,weak,PSG,Fertiberia Puerto Sagunto,Daniel Martínez,84,25,29.8,27.4,2.41,-7.07,11.89,1.2,48.8,33.3,10.7,4.8
+ASOBAL_weak_PSG_Juan Ignacio Villarreal,ASOBAL,weak,PSG,Fertiberia Puerto Sagunto,Juan Ignacio Villarreal,65,15,23.1,26.6,-3.54,-14.23,7.14,-1.77,44.6,24.6,18.5,9.2
+ASOBAL_weak_SEV_Kilian Ramírez,ASOBAL,weak,SEV,Cajasol Sevilla Bm. Proin,Kilian Ramírez,67,17,25.4,26.0,-0.66,-11.12,9.8,-0.33,47.8,25.4,17.9,9.0
+ASOBAL_weak_SEV_Leo Tercariol,ASOBAL,weak,SEV,Cajasol Sevilla Bm. Proin,Leo Tercariol,193,50,25.9,26.3,-0.36,-6.53,5.82,-0.18,47.7,23.8,13.5,8.3
+ASOBAL_weak_TLV_Rangel Da Rosa,ASOBAL,weak,TLV,Bathco BM. Torrelavega,Rangel Da Rosa,114,45,39.5,24.8,14.65,6.76,22.54,7.32,57.0,17.5,7.9,17.5
+ASOBAL_weak_TLV_Saeid Barkhordari,ASOBAL,weak,TLV,Bathco BM. Torrelavega,Saeid Barkhordari,37,9,24.3,26.7,-2.41,-16.58,11.76,-1.21,51.4,35.1,2.7,10.8
+ASOBAL_weak_VDA_Filip Saric,ASOBAL,weak,VDA,Tubos Aranda Villa de Aranda,Filip Saric,58,16,27.6,25.5,2.1,-9.07,13.27,1.05,62.1,17.2,12.1,6.9
+ASOBAL_weak_VDA_Vasco Teixeira,ASOBAL,weak,VDA,Tubos Aranda Villa de Aranda,Vasco Teixeira,95,27,28.4,25.7,2.69,-6.05,11.42,1.34,62.1,22.1,8.4,7.4
+ASOBAL_weak_ADE_ALL,ASOBAL,weak,ADE,ABANCA Ademar León,ALL,300,56,18.7,27.9,-9.23,-14.27,-4.19,-4.61,39.3,38.3,10.3,9.3
+ASOBAL_weak_ATV_ALL,ASOBAL,weak,ATV,Recoletas Salud At. Valladolid,ALL,158,42,26.6,26.8,-0.18,-7.04,6.68,-0.09,51.3,27.8,13.3,7.6
+ASOBAL_weak_BAR_ALL,ASOBAL,weak,BAR,Barça,ALL,138,48,34.8,27.8,6.95,-0.48,14.38,3.47,44.9,37.7,13.0,4.3
+ASOBAL_weak_BID_ALL,ASOBAL,weak,BID,IRUDEK Bidasoa Irun,ALL,161,51,31.7,27.4,4.23,-2.61,11.08,2.12,42.9,39.1,7.5,10.6
+ASOBAL_weak_CAS_ALL,ASOBAL,weak,CAS,BM Caserío Ciudad Real,ALL,85,22,25.9,27.2,-1.27,-10.66,8.11,-0.64,42.4,34.1,12.9,7.1
+ASOBAL_weak_CNG_ALL,ASOBAL,weak,CNG,Frigoríficos del Morrazo,ALL,74,12,16.2,26.2,-9.99,-19.95,-0.03,-4.99,47.3,23.0,14.9,14.9
+ASOBAL_weak_CQN_ALL,ASOBAL,weak,CQN,REBI Balonmano Cuenca,ALL,155,41,26.5,27.6,-1.11,-8.09,5.87,-0.56,38.7,36.8,11.0,9.7
+ASOBAL_weak_EON_ALL,ASOBAL,weak,EON,HORNEO BM. Alicante,ALL,168,57,33.9,27.5,6.42,-0.29,13.13,3.21,39.3,34.5,10.1,10.1
+ASOBAL_weak_GRA_ALL,ASOBAL,weak,GRA,Fraikin BM. Granollers,ALL,156,38,24.4,26.9,-2.5,-9.41,4.4,-1.25,45.5,32.7,10.9,9.6
+ASOBAL_weak_LOG_ALL,ASOBAL,weak,LOG,Dicorpebal Logroño La Rioja,ALL,141,47,33.3,27.3,6.03,-1.28,13.34,3.01,41.1,36.2,12.1,8.5
+ASOBAL_weak_NAV_ALL,ASOBAL,weak,NAV,Viveros Herol BM. Nava,ALL,184,43,23.4,26.0,-2.62,-8.92,3.67,-1.31,50.5,25.0,11.4,13.0
+ASOBAL_weak_PGE_ALL,ASOBAL,weak,PGE,Cajasol Ángel Ximénez P. Genil,ALL,163,44,27.0,27.9,-0.91,-7.76,5.93,-0.46,37.4,35.6,20.2,6.1
+ASOBAL_weak_PSG_ALL,ASOBAL,weak,PSG,Fertiberia Puerto Sagunto,ALL,149,40,26.8,27.0,-0.19,-7.28,6.9,-0.09,47.0,29.5,14.1,6.7
+ASOBAL_weak_SEV_ALL,ASOBAL,weak,SEV,Cajasol Sevilla Bm. Proin,ALL,260,67,25.8,26.2,-0.43,-5.75,4.88,-0.22,47.7,24.2,14.6,8.5
+ASOBAL_weak_TLV_ALL,ASOBAL,weak,TLV,Bathco BM. Torrelavega,ALL,151,54,35.8,25.3,10.47,3.57,17.36,5.23,55.6,21.9,6.6,15.9
+ASOBAL_weak_VDA_ALL,ASOBAL,weak,VDA,Tubos Aranda Villa de Aranda,ALL,153,43,28.1,25.6,2.46,-4.42,9.35,1.23,62.1,20.3,9.8,7.2
+CL_ALL_-lPesCzWVfLvHL3s76fx8A_Brandbyge,CL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,18,2,11.1,21.5,-10.36,-29.07,8.35,-5.18,61.1,11.1,0.0,27.8
+CL_ALL_-lPesCzWVfLvHL3s76fx8A_Petersen,CL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,235,75,31.9,25.5,6.43,0.95,11.91,3.22,57.0,26.8,6.8,8.1
+CL_ALL_BAR_Hallgrímsson,CL,ALL,BAR,Barça,Hallgrímsson,97,29,29.9,25.4,4.46,-4.1,13.02,2.23,56.7,20.6,14.4,8.2
+CL_ALL_BAR_Hernández,CL,ALL,BAR,Barça,Hernández,318,106,33.3,26.8,6.5,1.71,11.29,3.25,48.7,33.3,11.9,5.7
+CL_ALL_BAR_Novaković,CL,ALL,BAR,Barça,Novaković,1,0,0.0,17.1,-17.07,-90.82,56.67,-8.54,0.0,0.0,0.0,100.0
+CL_ALL_C5EvJSxoeurZXu04WtORYg_Cordalija,CL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,60,10,16.7,24.9,-8.22,-19.01,2.58,-4.11,53.3,20.0,21.7,5.0
+CL_ALL_C5EvJSxoeurZXu04WtORYg_Krivokapić,CL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,107,18,16.8,25.3,-8.53,-16.65,-0.4,-4.26,56.1,24.3,14.0,5.6
+CL_ALL_C5EvJSxoeurZXu04WtORYg_Trnavac,CL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,90,16,17.8,23.4,-5.67,-14.33,3.0,-2.83,63.3,11.1,17.8,7.8
+CL_ALL_Ho3NNL6A9g9hqo66bLkuTg_Gogov,CL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,55,13,23.6,24.9,-1.3,-12.55,9.94,-0.65,52.7,23.6,12.7,10.9
+CL_ALL_Ho3NNL6A9g9hqo66bLkuTg_Wałach,CL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,154,47,30.5,25.9,4.57,-2.24,11.38,2.29,49.4,29.2,11.7,9.1
+CL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,CL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,90,24,26.7,26.4,0.24,-8.71,9.19,0.12,44.4,32.2,13.3,10.0
+CL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,CL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,173,46,26.6,27.6,-0.98,-7.52,5.57,-0.49,47.4,39.3,7.5,5.8
+CL_ALL_LfHsb32bxgz_4MPSx52yKQ_Car,CL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,16,3,18.8,26.5,-7.73,-29.01,13.55,-3.86,50.0,25.0,12.5,12.5
+CL_ALL_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,CL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,230,58,25.2,26.7,-1.46,-7.08,4.15,-0.73,49.6,34.3,9.6,6.1
+CL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,CL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,116,26,22.4,23.4,-1.02,-8.64,6.59,-0.51,56.0,12.9,12.1,19.0
+CL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,CL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,221,63,28.5,27.8,0.67,-5.14,6.47,0.33,37.1,39.8,14.9,7.7
+CL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Bonde,CL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,203,58,28.6,28.7,-0.13,-6.24,5.98,-0.06,36.9,48.8,7.9,6.4
+CL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Pesic,CL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,25,3,12.0,25.2,-13.15,-29.81,3.5,-6.58,52.0,32.0,8.0,8.0
+CL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Rambaud,CL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Rambaud,1,0,0.0,17.2,-17.19,-91.14,56.76,-8.6,0.0,0.0,0.0,100.0
+CL_ALL_UlvtLsTlg8pJWiC7dxqtTg_Salmon,CL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Salmon,4,1,25.0,31.9,-6.88,-52.29,38.53,-3.44,0.0,50.0,50.0,0.0
+CL_ALL_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,CL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,130,39,30.0,24.9,5.07,-2.24,12.37,2.53,53.1,26.9,7.7,12.3
+CL_ALL_ZkfCu81QMPee22wu_nX_jQ_Iancu,CL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,277,74,26.7,25.5,1.26,-3.79,6.31,0.63,58.8,26.0,9.7,5.1
+CL_ALL__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,CL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,164,43,26.2,25.2,0.99,-5.53,7.5,0.49,50.0,31.1,7.3,11.6
+CL_ALL__q2ySU3AKuzidiJ8KmSvhw_Kristensen,CL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,235,49,20.9,26.8,-5.93,-11.48,-0.38,-2.97,46.4,32.8,7.7,9.8
+CL_ALL__q2ySU3AKuzidiJ8KmSvhw_Póvoas,CL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,11,0,0.0,22.9,-22.95,-47.42,1.53,-11.47,36.4,18.2,9.1,36.4
+CL_ALL_djTz_stKMDorjkgRSoN_-A_Ludwig,CL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,187,46,24.6,24.4,0.16,-5.91,6.23,0.08,58.3,19.3,12.8,9.1
+CL_ALL_djTz_stKMDorjkgRSoN_-A_Palicka,CL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,246,65,26.4,24.3,2.12,-3.15,7.38,1.06,61.0,24.0,6.1,8.9
+CL_ALL_dzpyHR4kw7L5oI3flWtPSQ_Møller,CL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,294,68,23.1,28.4,-5.23,-10.28,-0.17,-2.61,40.1,44.2,6.8,8.8
+CL_ALL_dzpyHR4kw7L5oI3flWtPSQ_Wolff,CL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,124,26,21.0,28.4,-7.48,-15.26,0.31,-3.74,38.7,42.7,8.9,9.7
+CL_ALL_fPt471s6HJshvKo2LhvMJQ_Kastelic,CL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,150,41,27.3,24.0,3.29,-3.46,10.05,1.65,60.7,16.0,18.0,4.7
+CL_ALL_fPt471s6HJshvKo2LhvMJQ_Meštric,CL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,100,27,27.0,24.4,2.65,-5.66,10.95,1.32,62.0,17.0,14.0,7.0
+CL_ALL_hputODilVqNbBbAttPlUww_Corrales,CL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,223,48,21.5,26.1,-4.6,-10.26,1.07,-2.3,48.9,32.3,10.3,8.5
+CL_ALL_hputODilVqNbBbAttPlUww_Løvkvist,CL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,190,53,27.9,25.4,2.53,-3.55,8.61,1.27,52.1,28.9,10.0,8.4
+CL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,CL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,104,38,36.5,26.0,10.55,2.27,18.84,5.28,42.3,30.8,8.7,18.3
+CL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,CL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,328,116,35.4,26.6,8.79,4.09,13.48,4.39,45.1,33.8,13.1,7.9
+CL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Engeset-Nordanger Knudsen,CL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Engeset-Nordanger Knudsen,3,0,0.0,19.9,-19.87,-64.86,25.13,-9.93,66.7,0.0,0.0,33.3
+CL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,CL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,40,6,15.0,28.9,-13.89,-27.7,-0.08,-6.94,25.0,45.0,17.5,12.5
+CL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,CL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,214,36,16.8,25.2,-8.4,-14.12,-2.67,-4.2,59.3,24.3,9.3,6.5
+CL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_Mikler,CL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mikler,129,39,30.2,25.3,4.97,-2.39,12.34,2.49,59.7,29.5,3.9,7.0
+CL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_Portner,CL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Portner,126,28,22.2,27.4,-5.19,-12.84,2.45,-2.6,47.6,30.2,7.1,9.5
+CL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Kaleta,CL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Kaleta,5,0,0.0,19.3,-19.27,-53.69,15.14,-9.64,20.0,0.0,20.0,60.0
+CL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,CL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,294,79,26.9,25.0,1.85,-3.01,6.72,0.93,53.1,27.2,11.2,8.5
+CL_ALL_puFBDRyrok_Gc2X-z9Jq0w_Morawski,CL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,112,26,23.2,27.5,-4.28,-12.39,3.82,-2.14,31.2,41.1,11.6,15.2
+CL_ALL_r3kx-fSDDsxclIR8-Kt8bA_Landin,CL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,255,70,27.5,24.2,3.21,-1.97,8.39,1.61,54.9,20.0,13.7,11.4
+CL_ALL_r3kx-fSDDsxclIR8-Kt8bA_Norsten,CL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,140,32,22.9,24.8,-1.98,-9.04,5.08,-0.99,49.3,19.3,22.9,8.6
+CL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,CL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,193,31,16.1,27.1,-11.0,-17.15,-4.85,-5.5,49.2,38.3,2.1,10.4
+CL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Oredsson,CL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Oredsson,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+CL_ALL_u9lazDtoBl4JBHql7Hn3IQ_Skoog,CL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,74,15,20.3,28.0,-7.77,-17.8,2.25,-3.89,45.9,41.9,5.4,6.8
+CL_ALL_uKoszRGjxt-bSoiTc0_G5A_Palasics,CL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,27,5,18.5,26.8,-8.32,-24.71,8.07,-4.16,37.0,37.0,14.8,11.1
+CL_ALL_uKoszRGjxt-bSoiTc0_G5A_Simić,CL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,375,116,30.9,26.2,4.78,0.4,9.15,2.39,50.1,30.1,10.1,9.1
+CL_ALL_uTYputEzhQwfzaP-rRzXPg_Cešek,CL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Cešek,22,4,18.2,29.5,-11.35,-30.09,7.39,-5.68,22.7,54.5,9.1,9.1
+CL_ALL_uTYputEzhQwfzaP-rRzXPg_Gaberšek,CL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,197,47,23.9,26.9,-3.04,-9.14,3.05,-1.52,50.3,34.0,10.7,5.1
+CL_ALL_uTYputEzhQwfzaP-rRzXPg_Mlakar,CL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,65,11,16.9,25.5,-8.56,-19.01,1.89,-4.28,52.3,23.1,15.4,9.2
+CL_ALL_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,CL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,121,32,26.4,25.7,0.71,-6.95,8.37,0.36,45.5,27.3,13.2,12.4
+CL_ALL_uYb9EPpc0qKlB7v804qRWQ_Marques,CL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,52,11,21.2,23.5,-2.39,-13.76,8.97,-1.2,55.8,19.2,9.6,15.4
+CL_ALL_uYb9EPpc0qKlB7v804qRWQ_da Silva Antunes,CL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,da Silva Antunes,7,1,14.3,26.4,-12.14,-44.2,19.93,-6.07,42.9,28.6,14.3,14.3
+CL_ALL_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,CL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,226,64,28.3,27.0,1.31,-4.37,6.99,0.65,38.9,37.2,13.7,10.2
+CL_ALL_zKttAiKCyYIIy_T_l4gBLQ_Mandić,CL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,186,56,30.1,26.0,4.09,-2.11,10.28,2.04,50.0,30.1,9.7,10.2
+CL_ALL_-lPesCzWVfLvHL3s76fx8A_ALL,CL,ALL,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,253,77,30.4,25.2,5.24,-0.02,10.5,2.62,57.3,25.7,6.3,9.5
+CL_ALL_BAR_ALL,CL,ALL,BAR,Barça,ALL,416,135,32.5,26.5,5.97,1.79,10.14,2.98,50.5,30.3,12.5,6.5
+CL_ALL_C5EvJSxoeurZXu04WtORYg_ALL,CL,ALL,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,257,44,17.1,24.6,-7.45,-12.65,-2.26,-3.73,58.0,18.7,17.1,6.2
+CL_ALL_Ho3NNL6A9g9hqo66bLkuTg_ALL,CL,ALL,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,209,60,28.7,25.7,3.03,-2.8,8.85,1.51,50.2,27.8,12.0,9.6
+CL_ALL_Iu6YXzV9GiRCnfLxHe7HuA_ALL,CL,ALL,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,263,70,26.6,27.2,-0.56,-5.84,4.72,-0.28,46.4,36.9,9.5,7.2
+CL_ALL_LfHsb32bxgz_4MPSx52yKQ_ALL,CL,ALL,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,246,61,24.8,26.7,-1.87,-7.3,3.56,-0.93,49.6,33.7,9.8,6.5
+CL_ALL_Qg5-SUEq-U2qV3euQZ48RQ_ALL,CL,ALL,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,337,89,26.4,26.3,0.08,-4.54,4.71,0.04,43.6,30.6,13.9,11.6
+CL_ALL_UlvtLsTlg8pJWiC7dxqtTg_ALL,CL,ALL,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,233,62,26.6,28.3,-1.72,-7.39,3.96,-0.86,37.8,46.8,8.6,6.9
+CL_ALL_ZkfCu81QMPee22wu_nX_jQ_ALL,CL,ALL,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,407,113,27.8,25.3,2.48,-1.68,6.63,1.24,57.0,26.3,9.1,7.4
+CL_ALL__q2ySU3AKuzidiJ8KmSvhw_ALL,CL,ALL,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,410,92,22.4,26.1,-3.62,-7.79,0.54,-1.81,47.6,31.7,7.6,11.2
+CL_ALL_djTz_stKMDorjkgRSoN_-A_ALL,CL,ALL,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,433,111,25.6,24.4,1.27,-2.7,5.25,0.64,59.8,21.9,9.0,9.0
+CL_ALL_dzpyHR4kw7L5oI3flWtPSQ_ALL,CL,ALL,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,418,94,22.5,28.4,-5.89,-10.13,-1.65,-2.95,39.7,43.8,7.4,9.1
+CL_ALL_fPt471s6HJshvKo2LhvMJQ_ALL,CL,ALL,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,250,68,27.2,24.2,3.03,-2.21,8.27,1.52,61.2,16.4,16.4,5.6
+CL_ALL_hputODilVqNbBbAttPlUww_ALL,CL,ALL,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,413,101,24.5,25.8,-1.32,-5.46,2.83,-0.66,50.4,30.8,10.2,8.5
+CL_ALL_jV5CzKP5W_-TGMWEwA-jVQ_ALL,CL,ALL,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,432,154,35.6,26.4,9.21,5.12,13.3,4.61,44.4,33.1,12.0,10.4
+CL_ALL_kZVHhs7nxEhEqyCf6iK_Sw_ALL,CL,ALL,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,257,42,16.3,25.7,-9.39,-14.64,-4.13,-4.69,54.1,27.2,10.5,7.8
+CL_ALL_o6ldhiKKGS3pSYfUOHfy-Q_ALL,CL,ALL,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,ALL,255,67,26.3,26.3,-0.05,-5.36,5.25,-0.03,53.7,29.8,5.5,8.2
+CL_ALL_puFBDRyrok_Gc2X-z9Jq0w_ALL,CL,ALL,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,411,105,25.5,25.6,-0.08,-4.22,4.07,-0.04,46.7,30.7,11.4,10.9
+CL_ALL_r3kx-fSDDsxclIR8-Kt8bA_ALL,CL,ALL,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,395,102,25.8,24.5,1.37,-2.81,5.55,0.69,52.9,19.7,17.0,10.4
+CL_ALL_u9lazDtoBl4JBHql7Hn3IQ_ALL,CL,ALL,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,268,46,17.2,27.3,-10.13,-15.36,-4.9,-5.06,48.1,39.2,3.0,9.7
+CL_ALL_uKoszRGjxt-bSoiTc0_G5A_ALL,CL,ALL,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,402,121,30.1,26.2,3.9,-0.33,8.12,1.95,49.3,30.6,10.4,9.2
+CL_ALL_uTYputEzhQwfzaP-rRzXPg_ALL,CL,ALL,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,284,62,21.8,26.8,-4.95,-10.02,0.12,-2.47,48.6,33.1,11.6,6.3
+CL_ALL_uYb9EPpc0qKlB7v804qRWQ_ALL,CL,ALL,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,180,44,24.4,25.1,-0.68,-6.92,5.55,-0.34,48.3,25.0,12.2,13.3
+CL_ALL_zKttAiKCyYIIy_T_l4gBLQ_ALL,CL,ALL,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,412,120,29.1,26.6,2.56,-1.62,6.75,1.28,43.9,34.0,11.9,10.2
+CL_strong_-lPesCzWVfLvHL3s76fx8A_Brandbyge,CL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,10,2,20.0,18.5,1.49,-22.53,25.52,0.75,70.0,0.0,0.0,30.0
+CL_strong_-lPesCzWVfLvHL3s76fx8A_Petersen,CL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,75,20,26.7,24.0,2.68,-6.83,12.19,1.34,65.3,22.7,4.0,6.7
+CL_strong_BAR_Hallgrímsson,CL,strong,BAR,Barça,Hallgrímsson,51,14,27.5,24.9,2.59,-9.13,14.32,1.3,56.9,17.6,15.7,9.8
+CL_strong_BAR_Hernández,CL,strong,BAR,Barça,Hernández,68,12,17.6,25.9,-8.29,-18.54,1.96,-4.14,60.3,27.9,7.4,4.4
+CL_strong_Ho3NNL6A9g9hqo66bLkuTg_Gogov,CL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,21,5,23.8,25.3,-1.51,-19.8,16.78,-0.76,66.7,28.6,0.0,4.8
+CL_strong_Ho3NNL6A9g9hqo66bLkuTg_Wałach,CL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,18,4,22.2,24.6,-2.42,-21.96,17.13,-1.21,44.4,27.8,11.1,11.1
+CL_strong_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,CL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,51,14,27.5,26.7,0.71,-11.23,12.64,0.35,47.1,35.3,7.8,9.8
+CL_strong_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,CL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,37,10,27.0,27.0,0.01,-14.04,14.06,0.0,51.4,37.8,2.7,8.1
+CL_strong_LfHsb32bxgz_4MPSx52yKQ_Car,CL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,10,2,20.0,26.6,-6.64,-33.74,20.47,-3.32,70.0,20.0,10.0,0.0
+CL_strong_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,CL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,76,16,21.1,25.0,-3.93,-13.54,5.68,-1.96,61.8,19.7,13.2,5.3
+CL_strong_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,CL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,27,7,25.9,24.5,1.38,-14.57,17.33,0.69,40.7,22.2,14.8,22.2
+CL_strong_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,CL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,55,16,29.1,28.4,0.71,-10.99,12.41,0.36,27.3,47.3,16.4,7.3
+CL_strong_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,CL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,44,12,27.3,22.2,5.08,-7.05,17.22,2.54,70.5,11.4,9.1,9.1
+CL_strong_ZkfCu81QMPee22wu_nX_jQ_Iancu,CL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,81,13,16.0,24.3,-8.28,-17.49,0.94,-4.14,63.0,18.5,13.6,4.9
+CL_strong__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,CL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,79,16,20.3,22.7,-2.42,-11.52,6.69,-1.21,58.2,15.2,11.4,15.2
+CL_strong__q2ySU3AKuzidiJ8KmSvhw_Kristensen,CL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,130,30,23.1,27.6,-4.52,-12.05,3.02,-2.26,40.0,30.8,11.5,11.5
+CL_strong_djTz_stKMDorjkgRSoN_-A_Ludwig,CL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,42,8,19.0,24.4,-5.39,-18.19,7.4,-2.7,50.0,19.0,16.7,11.9
+CL_strong_djTz_stKMDorjkgRSoN_-A_Palicka,CL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,128,31,24.2,24.6,-0.41,-7.74,6.92,-0.21,59.4,23.4,7.8,9.4
+CL_strong_dzpyHR4kw7L5oI3flWtPSQ_Møller,CL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,92,16,17.4,29.6,-12.18,-21.32,-3.03,-6.09,30.4,52.2,5.4,12.0
+CL_strong_dzpyHR4kw7L5oI3flWtPSQ_Wolff,CL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,37,6,16.2,27.5,-11.26,-25.39,2.87,-5.63,40.5,35.1,10.8,13.5
+CL_strong_fPt471s6HJshvKo2LhvMJQ_Kastelic,CL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,33,5,15.2,21.7,-6.6,-20.56,7.37,-3.3,72.7,6.1,15.2,6.1
+CL_strong_fPt471s6HJshvKo2LhvMJQ_Meštric,CL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,43,13,30.2,24.3,5.95,-6.74,18.63,2.97,62.8,11.6,20.9,4.7
+CL_strong_hputODilVqNbBbAttPlUww_Corrales,CL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,11,3,27.3,19.6,7.72,-15.62,31.05,3.86,36.4,0.0,18.2,45.5
+CL_strong_hputODilVqNbBbAttPlUww_Løvkvist,CL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,32,6,18.8,21.4,-2.67,-16.78,11.44,-1.34,62.5,3.1,21.9,12.5
+CL_strong_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,CL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,10,2,20.0,22.2,-2.15,-27.43,23.12,-1.08,0.0,20.0,10.0,70.0
+CL_strong_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,CL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,157,47,29.9,26.5,3.42,-3.36,10.2,1.71,45.9,34.4,12.1,7.6
+CL_strong_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,CL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,6,0,0.0,24.4,-24.38,-58.31,9.56,-12.19,33.3,16.7,16.7,33.3
+CL_strong_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,CL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,79,13,16.5,24.1,-7.64,-16.97,1.7,-3.82,63.3,13.9,13.9,8.9
+CL_strong_o6ldhiKKGS3pSYfUOHfy-Q_Mikler,CL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Mikler,129,39,30.2,25.3,4.97,-2.39,12.34,2.49,59.7,29.5,3.9,7.0
+CL_strong_o6ldhiKKGS3pSYfUOHfy-Q_Portner,CL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,Portner,126,28,22.2,27.4,-5.19,-12.84,2.45,-2.6,47.6,30.2,7.1,9.5
+CL_strong_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,CL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,174,45,25.9,24.5,1.36,-4.92,7.63,0.68,51.7,25.3,12.1,10.9
+CL_strong_puFBDRyrok_Gc2X-z9Jq0w_Morawski,CL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,71,13,18.3,28.1,-9.75,-19.97,0.48,-4.87,25.4,45.1,9.9,19.7
+CL_strong_r3kx-fSDDsxclIR8-Kt8bA_Landin,CL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,129,34,26.4,22.9,3.41,-3.77,10.59,1.7,60.5,11.6,16.3,11.6
+CL_strong_r3kx-fSDDsxclIR8-Kt8bA_Norsten,CL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,30,5,16.7,24.3,-7.61,-22.7,7.48,-3.81,40.0,23.3,20.0,16.7
+CL_strong_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,CL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,129,15,11.6,27.5,-15.92,-23.49,-8.35,-7.96,48.1,39.5,2.3,10.1
+CL_strong_u9lazDtoBl4JBHql7Hn3IQ_Skoog,CL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,46,10,21.7,28.0,-6.24,-18.94,6.47,-3.12,43.5,41.3,6.5,8.7
+CL_strong_uKoszRGjxt-bSoiTc0_G5A_Palasics,CL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,11,1,9.1,22.8,-13.74,-38.07,10.59,-6.87,36.4,18.2,18.2,27.3
+CL_strong_uKoszRGjxt-bSoiTc0_G5A_Simić,CL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,223,66,29.6,25.5,4.08,-1.54,9.71,2.04,49.3,27.4,12.1,10.8
+CL_strong_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,CL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,41,11,26.8,24.1,2.74,-10.12,15.6,1.37,51.2,19.5,12.2,17.1
+CL_strong_uYb9EPpc0qKlB7v804qRWQ_Marques,CL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,40,10,25.0,23.8,1.15,-11.87,14.17,0.58,62.5,20.0,10.0,7.5
+CL_strong_uYb9EPpc0qKlB7v804qRWQ_da Silva Antunes,CL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,da Silva Antunes,7,1,14.3,26.4,-12.14,-44.2,19.93,-6.07,42.9,28.6,14.3,14.3
+CL_strong_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,CL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,143,41,28.7,27.9,0.8,-6.41,8.02,0.4,30.1,41.3,18.2,10.5
+CL_strong_zKttAiKCyYIIy_T_l4gBLQ_Mandić,CL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,106,34,32.1,27.1,5.01,-3.3,13.32,2.51,42.5,33.0,14.2,10.4
+CL_strong_-lPesCzWVfLvHL3s76fx8A_ALL,CL,strong,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,85,22,25.9,23.3,2.54,-6.31,11.4,1.27,65.9,20.0,3.5,9.4
+CL_strong_BAR_ALL,CL,strong,BAR,Barça,ALL,119,26,21.8,25.5,-3.62,-11.34,4.09,-1.81,58.8,23.5,10.9,6.7
+CL_strong_Ho3NNL6A9g9hqo66bLkuTg_ALL,CL,strong,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,39,9,23.1,25.0,-1.93,-15.29,11.43,-0.96,56.4,28.2,5.1,7.7
+CL_strong_Iu6YXzV9GiRCnfLxHe7HuA_ALL,CL,strong,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,88,24,27.3,26.9,0.41,-8.68,9.51,0.21,48.9,36.4,5.7,9.1
+CL_strong_LfHsb32bxgz_4MPSx52yKQ_ALL,CL,strong,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,86,18,20.9,25.2,-4.24,-13.3,4.81,-2.12,62.8,19.8,12.8,4.7
+CL_strong_Qg5-SUEq-U2qV3euQZ48RQ_ALL,CL,strong,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,82,23,28.0,27.1,0.93,-8.51,10.37,0.47,31.7,39.0,15.9,12.2
+CL_strong_ZkfCu81QMPee22wu_nX_jQ_ALL,CL,strong,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,125,25,20.0,23.6,-3.57,-10.92,3.77,-1.79,65.6,16.0,12.0,6.4
+CL_strong__q2ySU3AKuzidiJ8KmSvhw_ALL,CL,strong,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,209,46,22.0,25.7,-3.72,-9.54,2.09,-1.86,46.9,24.9,11.5,12.9
+CL_strong_djTz_stKMDorjkgRSoN_-A_ALL,CL,strong,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,170,39,22.9,24.6,-1.64,-8.0,4.72,-0.82,57.1,22.4,10.0,10.0
+CL_strong_dzpyHR4kw7L5oI3flWtPSQ_ALL,CL,strong,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,129,22,17.1,29.0,-11.91,-19.59,-4.24,-5.96,33.3,47.3,7.0,12.4
+CL_strong_fPt471s6HJshvKo2LhvMJQ_ALL,CL,strong,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,76,18,23.7,23.2,0.5,-8.9,9.9,0.25,67.1,9.2,18.4,5.3
+CL_strong_hputODilVqNbBbAttPlUww_ALL,CL,strong,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,43,9,20.9,20.9,-0.01,-12.09,12.07,-0.01,55.8,2.3,20.9,20.9
+CL_strong_jV5CzKP5W_-TGMWEwA-jVQ_ALL,CL,strong,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,167,49,29.3,26.3,3.09,-3.46,9.64,1.54,43.1,33.5,12.0,11.4
+CL_strong_kZVHhs7nxEhEqyCf6iK_Sw_ALL,CL,strong,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,85,13,15.3,24.1,-8.82,-17.81,0.18,-4.41,61.2,14.1,14.1,10.6
+CL_strong_o6ldhiKKGS3pSYfUOHfy-Q_ALL,CL,strong,o6ldhiKKGS3pSYfUOHfy-Q,OTP Bank - PICK Szeged,ALL,255,67,26.3,26.3,-0.05,-5.36,5.25,-0.03,53.7,29.8,5.5,8.2
+CL_strong_puFBDRyrok_Gc2X-z9Jq0w_ALL,CL,strong,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,245,58,23.7,25.5,-1.86,-7.21,3.49,-0.93,44.1,31.0,11.4,13.5
+CL_strong_r3kx-fSDDsxclIR8-Kt8bA_ALL,CL,strong,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,159,39,24.5,23.2,1.33,-5.15,7.81,0.67,56.6,13.8,17.0,12.6
+CL_strong_u9lazDtoBl4JBHql7Hn3IQ_ALL,CL,strong,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,175,25,14.3,27.7,-13.37,-19.88,-6.87,-6.69,46.9,40.0,3.4,9.7
+CL_strong_uKoszRGjxt-bSoiTc0_G5A_ALL,CL,strong,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,234,67,28.6,25.4,3.25,-2.24,8.73,1.62,48.7,26.9,12.4,11.5
+CL_strong_uYb9EPpc0qKlB7v804qRWQ_ALL,CL,strong,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,88,22,25.0,24.2,0.84,-7.97,9.64,0.42,55.7,20.5,11.4,12.5
+CL_strong_zKttAiKCyYIIy_T_l4gBLQ_ALL,CL,strong,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,249,75,30.1,27.5,2.6,-2.85,8.04,1.3,35.3,37.8,16.5,10.4
+CL_middle_BAR_Hallgrímsson,CL,middle,BAR,Barça,Hallgrímsson,16,2,12.5,24.9,-12.38,-33.24,8.48,-6.19,50.0,18.8,18.8,12.5
+CL_middle_BAR_Hernández,CL,middle,BAR,Barça,Hernández,103,38,36.9,25.5,11.43,3.14,19.73,5.72,53.4,22.3,22.3,1.9
+CL_middle_C5EvJSxoeurZXu04WtORYg_Cordalija,CL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,36,6,16.7,23.5,-6.84,-20.51,6.83,-3.42,61.1,16.7,13.9,8.3
+CL_middle_C5EvJSxoeurZXu04WtORYg_Krivokapić,CL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,86,15,17.4,25.2,-7.8,-16.85,1.26,-3.9,57.0,23.3,14.0,5.8
+CL_middle_C5EvJSxoeurZXu04WtORYg_Trnavac,CL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,59,10,16.9,23.1,-6.17,-16.82,4.49,-3.08,62.7,10.2,16.9,10.2
+CL_middle_LfHsb32bxgz_4MPSx52yKQ_Car,CL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Car,6,1,16.7,26.2,-9.55,-43.89,24.8,-4.77,16.7,33.3,16.7,33.3
+CL_middle_LfHsb32bxgz_4MPSx52yKQ_Pilipovic,CL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,Pilipovic,154,42,27.3,27.5,-0.24,-7.16,6.67,-0.12,43.5,41.6,7.8,6.5
+CL_middle_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,CL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,35,3,8.6,21.5,-12.88,-26.43,0.67,-6.44,74.3,0.0,5.7,20.0
+CL_middle_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,CL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,30,9,30.0,23.9,6.12,-8.8,21.05,3.06,53.3,30.0,0.0,16.7
+CL_middle_UlvtLsTlg8pJWiC7dxqtTg_Bonde,CL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,65,17,26.2,30.1,-3.94,-14.9,7.02,-1.97,27.7,56.9,9.2,6.2
+CL_middle_UlvtLsTlg8pJWiC7dxqtTg_Pesic,CL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,12,2,16.7,24.4,-7.76,-31.59,16.07,-3.88,50.0,25.0,8.3,16.7
+CL_middle_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,CL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,47,16,34.0,26.7,7.34,-5.07,19.75,3.67,40.4,36.2,6.4,17.0
+CL_middle_ZkfCu81QMPee22wu_nX_jQ_Iancu,CL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,160,47,29.4,25.5,3.86,-2.79,10.52,1.93,60.6,26.2,8.8,4.4
+CL_middle__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,CL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,5,0,0.0,33.0,-32.99,-73.67,7.68,-16.5,20.0,80.0,0.0,0.0
+CL_middle__q2ySU3AKuzidiJ8KmSvhw_Kristensen,CL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,73,13,17.8,25.2,-7.36,-17.14,2.41,-3.68,58.9,31.5,2.7,6.8
+CL_middle__q2ySU3AKuzidiJ8KmSvhw_Póvoas,CL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+CL_middle_djTz_stKMDorjkgRSoN_-A_Ludwig,CL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,61,16,26.2,23.1,3.16,-7.27,13.59,1.58,72.1,14.8,9.8,3.3
+CL_middle_djTz_stKMDorjkgRSoN_-A_Palicka,CL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,26,7,26.9,19.3,7.62,-7.51,22.76,3.81,96.2,0.0,0.0,3.8
+CL_middle_dzpyHR4kw7L5oI3flWtPSQ_Møller,CL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,145,35,24.1,27.9,-3.78,-10.96,3.39,-1.89,41.4,39.3,10.3,9.0
+CL_middle_dzpyHR4kw7L5oI3flWtPSQ_Wolff,CL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,24,4,16.7,23.9,-7.23,-23.97,9.51,-3.62,54.2,25.0,4.2,16.7
+CL_middle_fPt471s6HJshvKo2LhvMJQ_Kastelic,CL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Kastelic,117,36,30.8,24.7,6.08,-1.63,13.79,3.04,57.3,18.8,18.8,4.3
+CL_middle_fPt471s6HJshvKo2LhvMJQ_Meštric,CL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,Meštric,57,14,24.6,24.4,0.16,-10.83,11.15,0.08,61.4,21.1,8.8,8.8
+CL_middle_hputODilVqNbBbAttPlUww_Corrales,CL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,114,22,19.3,25.7,-6.42,-14.31,1.47,-3.21,52.6,30.7,9.6,7.0
+CL_middle_hputODilVqNbBbAttPlUww_Løvkvist,CL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,43,11,25.6,26.1,-0.56,-13.43,12.32,-0.28,48.8,37.2,4.7,9.3
+CL_middle_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,CL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,69,26,37.7,25.9,11.78,1.59,21.97,5.89,52.2,26.1,11.6,10.1
+CL_middle_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,CL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,157,67,42.7,26.7,15.98,9.18,22.78,7.99,42.7,34.4,14.6,8.3
+CL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Engeset-Nordanger Knudsen,CL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Engeset-Nordanger Knudsen,3,0,0.0,19.9,-19.87,-64.86,25.13,-9.93,66.7,0.0,0.0,33.3
+CL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Knudsen,CL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Knudsen,34,6,17.6,29.7,-12.04,-27.14,3.06,-6.02,23.5,50.0,17.6,8.8
+CL_middle_kZVHhs7nxEhEqyCf6iK_Sw_Neupart,CL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,Neupart,135,23,17.0,25.9,-8.85,-16.09,-1.6,-4.42,57.0,30.4,6.7,5.2
+CL_middle_puFBDRyrok_Gc2X-z9Jq0w_Kaleta,CL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Kaleta,5,0,0.0,19.3,-19.27,-53.69,15.14,-9.64,20.0,0.0,20.0,60.0
+CL_middle_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,CL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,87,22,25.3,25.1,0.2,-8.76,9.16,0.1,57.5,27.6,9.2,5.7
+CL_middle_puFBDRyrok_Gc2X-z9Jq0w_Morawski,CL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,35,11,31.4,27.0,4.45,-10.0,18.91,2.23,42.9,37.1,14.3,5.7
+CL_middle_r3kx-fSDDsxclIR8-Kt8bA_Landin,CL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,105,31,29.5,25.5,3.98,-4.22,12.17,1.99,48.6,28.6,11.4,11.4
+CL_middle_r3kx-fSDDsxclIR8-Kt8bA_Norsten,CL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,91,21,23.1,24.8,-1.74,-10.5,7.02,-0.87,50.5,17.6,25.3,6.6
+CL_middle_u9lazDtoBl4JBHql7Hn3IQ_Al-Khafadji,CL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Al-Khafadji,64,16,25.0,26.1,-1.08,-11.62,9.47,-0.54,51.6,35.9,1.6,10.9
+CL_middle_u9lazDtoBl4JBHql7Hn3IQ_Oredsson,CL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Oredsson,1,0,0.0,17.0,-17.05,-90.75,56.66,-8.52,0.0,0.0,0.0,100.0
+CL_middle_u9lazDtoBl4JBHql7Hn3IQ_Skoog,CL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,Skoog,28,5,17.9,28.2,-10.3,-26.62,6.01,-5.15,50.0,42.9,3.6,3.6
+CL_middle_uKoszRGjxt-bSoiTc0_G5A_Palasics,CL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Palasics,16,4,25.0,29.6,-4.59,-26.62,17.43,-2.3,37.5,50.0,12.5,0.0
+CL_middle_uKoszRGjxt-bSoiTc0_G5A_Simić,CL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,Simić,152,50,32.9,27.1,5.8,-1.15,12.75,2.9,51.3,34.2,7.2,6.6
+CL_middle_uTYputEzhQwfzaP-rRzXPg_Cešek,CL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Cešek,22,4,18.2,29.5,-11.35,-30.09,7.39,-5.68,22.7,54.5,9.1,9.1
+CL_middle_uTYputEzhQwfzaP-rRzXPg_Gaberšek,CL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,121,28,23.1,26.9,-3.76,-11.53,4.01,-1.88,51.2,35.5,8.3,5.0
+CL_middle_uTYputEzhQwfzaP-rRzXPg_Mlakar,CL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,51,7,13.7,24.4,-10.65,-22.28,0.99,-5.32,56.9,15.7,17.6,9.8
+CL_middle_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,CL,middle,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,15,1,6.7,21.7,-15.0,-35.75,5.75,-7.5,60.0,0.0,20.0,13.3
+CL_middle_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,CL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,40,11,27.5,24.8,2.73,-10.4,15.87,1.37,55.0,27.5,2.5,15.0
+CL_middle_zKttAiKCyYIIy_T_l4gBLQ_Mandić,CL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Mandić,80,22,27.5,24.6,2.86,-6.41,12.13,1.43,60.0,26.2,3.8,10.0
+CL_middle_BAR_ALL,CL,middle,BAR,Barça,ALL,119,40,33.6,25.4,8.23,0.53,15.94,4.12,52.9,21.8,21.8,3.4
+CL_middle_C5EvJSxoeurZXu04WtORYg_ALL,CL,middle,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,181,31,17.1,24.2,-7.08,-13.24,-0.92,-3.54,59.7,17.7,14.9,7.7
+CL_middle_LfHsb32bxgz_4MPSx52yKQ_ALL,CL,middle,LfHsb32bxgz_4MPSx52yKQ,HC Kriens-Luzern,ALL,160,43,26.9,27.5,-0.59,-7.37,6.19,-0.3,42.5,41.2,8.1,7.5
+CL_middle_Qg5-SUEq-U2qV3euQZ48RQ_ALL,CL,middle,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,65,12,18.5,22.6,-4.11,-14.14,5.92,-2.05,64.6,13.8,3.1,18.5
+CL_middle_UlvtLsTlg8pJWiC7dxqtTg_ALL,CL,middle,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,77,19,24.7,29.2,-4.54,-14.51,5.44,-2.27,31.2,51.9,9.1,7.8
+CL_middle_ZkfCu81QMPee22wu_nX_jQ_ALL,CL,middle,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,207,63,30.4,25.8,4.65,-1.21,10.52,2.33,56.0,28.5,8.2,7.2
+CL_middle__q2ySU3AKuzidiJ8KmSvhw_ALL,CL,middle,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,79,13,16.5,25.6,-9.11,-18.55,0.33,-4.55,55.7,34.2,2.5,7.6
+CL_middle_djTz_stKMDorjkgRSoN_-A_ALL,CL,middle,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,87,23,26.4,21.9,4.5,-4.1,13.09,2.25,79.3,10.3,6.9,3.4
+CL_middle_dzpyHR4kw7L5oI3flWtPSQ_ALL,CL,middle,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,169,39,23.1,27.4,-4.27,-10.87,2.32,-2.14,43.2,37.3,9.5,10.1
+CL_middle_fPt471s6HJshvKo2LhvMJQ_ALL,CL,middle,fPt471s6HJshvKo2LhvMJQ,HC Zagreb,ALL,174,50,28.7,24.6,4.14,-2.17,10.45,2.07,58.6,19.5,15.5,5.7
+CL_middle_hputODilVqNbBbAttPlUww_ALL,CL,middle,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,157,33,21.0,25.8,-4.82,-11.54,1.91,-2.41,51.6,32.5,8.3,7.6
+CL_middle_jV5CzKP5W_-TGMWEwA-jVQ_ALL,CL,middle,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,226,93,41.2,26.5,14.7,9.04,20.35,7.35,45.6,31.9,13.7,8.8
+CL_middle_kZVHhs7nxEhEqyCf6iK_Sw_ALL,CL,middle,kZVHhs7nxEhEqyCf6iK_Sw,Kolstad Håndball,ALL,172,29,16.9,26.5,-9.67,-16.14,-3.2,-4.83,50.6,33.7,8.7,6.4
+CL_middle_puFBDRyrok_Gc2X-z9Jq0w_ALL,CL,middle,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,127,33,26.0,25.4,0.61,-6.83,8.05,0.3,52.0,29.1,11.0,7.9
+CL_middle_r3kx-fSDDsxclIR8-Kt8bA_ALL,CL,middle,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,196,52,26.5,25.2,1.32,-4.66,7.31,0.66,49.5,23.5,17.9,9.2
+CL_middle_u9lazDtoBl4JBHql7Hn3IQ_ALL,CL,middle,u9lazDtoBl4JBHql7Hn3IQ,IFK Kristianstad,ALL,93,21,22.6,26.6,-4.03,-12.82,4.77,-2.01,50.5,37.6,2.2,9.7
+CL_middle_uKoszRGjxt-bSoiTc0_G5A_ALL,CL,middle,uKoszRGjxt-bSoiTc0_G5A,MT Melsungen,ALL,168,54,32.1,27.3,4.81,-1.82,11.44,2.4,50.0,35.7,7.7,6.0
+CL_middle_uTYputEzhQwfzaP-rRzXPg_ALL,CL,middle,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,194,39,20.1,26.5,-6.43,-12.55,-0.32,-3.22,49.5,32.5,10.8,6.7
+CL_middle_uYb9EPpc0qKlB7v804qRWQ_ALL,CL,middle,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,15,1,6.7,21.7,-15.0,-35.75,5.75,-7.5,60.0,0.0,20.0,13.3
+CL_middle_zKttAiKCyYIIy_T_l4gBLQ_ALL,CL,middle,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,120,33,27.5,24.7,2.82,-4.76,10.39,1.41,58.3,26.7,3.3,11.7
+CL_weak_-lPesCzWVfLvHL3s76fx8A_Brandbyge,CL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Brandbyge,8,0,0.0,25.2,-25.17,-54.68,4.34,-12.59,50.0,25.0,0.0,25.0
+CL_weak_-lPesCzWVfLvHL3s76fx8A_Petersen,CL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,Petersen,160,55,34.4,26.2,8.19,1.49,14.89,4.1,53.1,28.7,8.1,8.8
+CL_weak_BAR_Hallgrímsson,CL,weak,BAR,Barça,Hallgrímsson,30,13,43.3,26.7,16.61,0.96,32.25,8.3,60.0,26.7,10.0,3.3
+CL_weak_BAR_Hernández,CL,weak,BAR,Barça,Hernández,147,56,38.1,28.2,9.89,2.74,17.03,4.94,40.1,43.5,6.8,8.8
+CL_weak_BAR_Novaković,CL,weak,BAR,Barça,Novaković,1,0,0.0,17.1,-17.07,-90.82,56.67,-8.54,0.0,0.0,0.0,100.0
+CL_weak_C5EvJSxoeurZXu04WtORYg_Cordalija,CL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Cordalija,24,4,16.7,26.9,-10.28,-27.83,7.28,-5.14,41.7,25.0,33.3,0.0
+CL_weak_C5EvJSxoeurZXu04WtORYg_Krivokapić,CL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Krivokapić,21,3,14.3,25.8,-11.51,-29.93,6.9,-5.76,52.4,28.6,14.3,4.8
+CL_weak_C5EvJSxoeurZXu04WtORYg_Trnavac,CL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,Trnavac,31,6,19.4,24.1,-4.72,-19.61,10.17,-2.36,64.5,12.9,19.4,3.2
+CL_weak_Ho3NNL6A9g9hqo66bLkuTg_Gogov,CL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Gogov,34,8,23.5,24.7,-1.18,-15.43,13.07,-0.59,44.1,20.6,20.6,14.7
+CL_weak_Ho3NNL6A9g9hqo66bLkuTg_Wałach,CL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,Wałach,136,43,31.6,26.1,5.5,-1.77,12.76,2.75,50.0,29.4,11.8,8.8
+CL_weak_Iu6YXzV9GiRCnfLxHe7HuA_Bolzinger,CL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Bolzinger,39,10,25.6,26.0,-0.36,-13.9,13.18,-0.18,41.0,28.2,20.5,10.3
+CL_weak_Iu6YXzV9GiRCnfLxHe7HuA_Desbonnet,CL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,Desbonnet,136,36,26.5,27.7,-1.24,-8.64,6.15,-0.62,46.3,39.7,8.8,5.1
+CL_weak_Qg5-SUEq-U2qV3euQZ48RQ_Alilovic,CL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Alilovic,54,16,29.6,24.2,5.46,-5.8,16.73,2.73,51.9,16.7,14.8,16.7
+CL_weak_Qg5-SUEq-U2qV3euQZ48RQ_Vujović,CL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,Vujović,136,38,27.9,28.5,-0.56,-8.02,6.91,-0.28,37.5,39.0,17.6,5.9
+CL_weak_UlvtLsTlg8pJWiC7dxqtTg_Bonde,CL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Bonde,138,41,29.7,28.0,1.67,-5.69,9.02,0.83,41.3,44.9,7.2,6.5
+CL_weak_UlvtLsTlg8pJWiC7dxqtTg_Pesic,CL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Pesic,13,1,7.7,25.8,-18.13,-41.41,5.15,-9.07,53.8,38.5,7.7,0.0
+CL_weak_UlvtLsTlg8pJWiC7dxqtTg_Rambaud,CL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Rambaud,1,0,0.0,17.2,-17.19,-91.14,56.76,-8.6,0.0,0.0,0.0,100.0
+CL_weak_UlvtLsTlg8pJWiC7dxqtTg_Salmon,CL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,Salmon,4,1,25.0,31.9,-6.88,-52.29,38.53,-3.44,0.0,50.0,50.0,0.0
+CL_weak_ZkfCu81QMPee22wu_nX_jQ_Bellahcene,CL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Bellahcene,39,11,28.2,25.9,2.31,-11.17,15.79,1.15,48.7,33.3,7.7,10.3
+CL_weak_ZkfCu81QMPee22wu_nX_jQ_Iancu,CL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,Iancu,36,14,38.9,27.7,11.16,-3.18,25.51,5.58,41.7,41.7,5.6,8.3
+CL_weak__q2ySU3AKuzidiJ8KmSvhw_Aly Abdelmotaleb Aly,CL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Aly Abdelmotaleb Aly,80,27,33.8,27.3,6.47,-3.08,16.02,3.24,43.8,43.8,3.8,8.8
+CL_weak__q2ySU3AKuzidiJ8KmSvhw_Kristensen,CL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Kristensen,32,6,18.8,27.2,-8.42,-23.52,6.68,-4.21,43.8,43.8,3.1,9.4
+CL_weak__q2ySU3AKuzidiJ8KmSvhw_Póvoas,CL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,Póvoas,10,0,0.0,23.5,-23.54,-49.43,2.36,-11.77,40.0,20.0,10.0,30.0
+CL_weak_djTz_stKMDorjkgRSoN_-A_Ludwig,CL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Ludwig,84,22,26.2,25.4,0.75,-8.43,9.94,0.38,52.4,22.6,13.1,11.9
+CL_weak_djTz_stKMDorjkgRSoN_-A_Palicka,CL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,Palicka,92,27,29.3,25.3,4.09,-4.62,12.79,2.04,53.3,31.5,5.4,9.8
+CL_weak_dzpyHR4kw7L5oI3flWtPSQ_Møller,CL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,Møller,57,17,29.8,27.5,2.32,-9.04,13.68,1.16,52.6,43.9,0.0,3.5
+CL_weak_dzpyHR4kw7L5oI3flWtPSQ_Wolff,CL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,Wolff,63,16,25.4,30.7,-5.35,-16.55,5.86,-2.67,31.7,54.0,9.5,4.8
+CL_weak_hputODilVqNbBbAttPlUww_Corrales,CL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Corrales,98,23,23.5,27.3,-3.86,-12.53,4.81,-1.93,45.9,37.8,10.2,6.1
+CL_weak_hputODilVqNbBbAttPlUww_Løvkvist,CL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,Løvkvist,115,36,31.3,26.2,5.14,-2.76,13.03,2.57,50.4,33.0,8.7,7.0
+CL_weak_jV5CzKP5W_-TGMWEwA-jVQ_Appelgren,CL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Appelgren,25,10,40.0,27.7,12.26,-4.93,29.45,6.13,32.0,48.0,0.0,20.0
+CL_weak_jV5CzKP5W_-TGMWEwA-jVQ_Nielsen,CL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,Nielsen,14,2,14.3,26.1,-11.78,-34.54,10.98,-5.89,64.3,21.4,7.1,7.1
+CL_weak_puFBDRyrok_Gc2X-z9Jq0w_Milosavljev,CL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Milosavljev,33,12,36.4,27.5,8.82,-6.18,23.83,4.41,48.5,36.4,12.1,3.0
+CL_weak_puFBDRyrok_Gc2X-z9Jq0w_Morawski,CL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,Morawski,6,2,33.3,23.9,9.46,-24.26,43.17,4.73,33.3,16.7,16.7,16.7
+CL_weak_r3kx-fSDDsxclIR8-Kt8bA_Landin,CL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Landin,21,5,23.8,25.6,-1.84,-20.23,16.55,-0.92,52.4,28.6,9.5,9.5
+CL_weak_r3kx-fSDDsxclIR8-Kt8bA_Norsten,CL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,Norsten,19,6,31.6,25.8,5.78,-13.69,25.24,2.89,57.9,21.1,15.8,5.3
+CL_weak_uTYputEzhQwfzaP-rRzXPg_Gaberšek,CL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Gaberšek,76,19,25.0,26.9,-1.89,-11.72,7.94,-0.95,48.7,31.6,14.5,5.3
+CL_weak_uTYputEzhQwfzaP-rRzXPg_Mlakar,CL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,Mlakar,14,4,28.6,29.5,-0.96,-24.53,22.62,-0.48,35.7,50.0,7.1,7.1
+CL_weak_uYb9EPpc0qKlB7v804qRWQ_Abrahamsson,CL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Abrahamsson,65,20,30.8,27.7,3.06,-7.64,13.76,1.53,38.5,38.5,12.3,9.2
+CL_weak_uYb9EPpc0qKlB7v804qRWQ_Marques,CL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,Marques,12,1,8.3,22.5,-14.2,-37.47,9.06,-7.1,33.3,16.7,8.3,41.7
+CL_weak_zKttAiKCyYIIy_T_l4gBLQ_Kuzmanović,CL,weak,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,Kuzmanović,43,12,27.9,26.2,1.67,-11.2,14.53,0.83,53.5,32.6,9.3,4.7
+CL_weak_-lPesCzWVfLvHL3s76fx8A_ALL,CL,weak,-lPesCzWVfLvHL3s76fx8A,SAH - Aarhus,ALL,168,55,32.7,26.1,6.6,0.07,13.14,3.3,53.0,28.6,7.7,9.5
+CL_weak_BAR_ALL,CL,weak,BAR,Barça,ALL,178,69,38.8,27.9,10.87,4.39,17.34,5.43,43.3,40.4,7.3,8.4
+CL_weak_C5EvJSxoeurZXu04WtORYg_ALL,CL,weak,C5EvJSxoeurZXu04WtORYg,RK Partizan AdmiralBet,ALL,76,13,17.1,25.5,-8.35,-18.02,1.32,-4.18,53.9,21.1,22.4,2.6
+CL_weak_Ho3NNL6A9g9hqo66bLkuTg_ALL,CL,weak,Ho3NNL6A9g9hqo66bLkuTg,HC Vardar 1961,ALL,170,51,30.0,25.8,4.16,-2.31,10.63,2.08,48.8,27.6,13.5,10.0
+CL_weak_Iu6YXzV9GiRCnfLxHe7HuA_ALL,CL,weak,Iu6YXzV9GiRCnfLxHe7HuA,Montpellier Handball,ALL,175,46,26.3,27.3,-1.05,-7.54,5.44,-0.52,45.1,37.1,11.4,6.3
+CL_weak_Qg5-SUEq-U2qV3euQZ48RQ_ALL,CL,weak,Qg5-SUEq-U2qV3euQZ48RQ,Orlen Wisla Plock,ALL,190,54,28.4,27.3,1.15,-5.08,7.38,0.58,41.6,32.6,16.8,8.9
+CL_weak_UlvtLsTlg8pJWiC7dxqtTg_ALL,CL,weak,UlvtLsTlg8pJWiC7dxqtTg,HBC Nantes,ALL,156,43,27.6,27.9,-0.32,-7.23,6.58,-0.16,41.0,44.2,8.3,6.4
+CL_weak_ZkfCu81QMPee22wu_nX_jQ_ALL,CL,weak,ZkfCu81QMPee22wu_nX_jQ,Dinamo Bucuresti,ALL,75,25,33.3,26.8,6.56,-3.27,16.38,3.28,45.3,37.3,6.7,9.3
+CL_weak__q2ySU3AKuzidiJ8KmSvhw_ALL,CL,weak,_q2ySU3AKuzidiJ8KmSvhw,Sporting Clube de Portugal,ALL,122,33,27.0,26.9,0.11,-7.6,7.81,0.05,43.4,41.8,4.1,10.7
+CL_weak_djTz_stKMDorjkgRSoN_-A_ALL,CL,weak,djTz_stKMDorjkgRSoN_-A,Füchse Berlin,ALL,176,49,27.8,25.3,2.5,-3.82,8.82,1.25,52.8,27.3,9.1,10.8
+CL_weak_dzpyHR4kw7L5oI3flWtPSQ_ALL,CL,weak,dzpyHR4kw7L5oI3flWtPSQ,GOG,ALL,120,33,27.5,29.2,-1.7,-9.69,6.28,-0.85,41.7,49.2,5.0,4.2
+CL_weak_hputODilVqNbBbAttPlUww_ALL,CL,weak,hputODilVqNbBbAttPlUww,Paris Saint-Germain,ALL,213,59,27.7,26.7,1.0,-4.84,6.83,0.5,48.4,35.2,9.4,6.6
+CL_weak_jV5CzKP5W_-TGMWEwA-jVQ_ALL,CL,weak,jV5CzKP5W_-TGMWEwA-jVQ,One Veszprém HC,ALL,39,12,30.8,27.1,3.63,-10.09,17.35,1.82,43.6,38.5,2.6,15.4
+CL_weak_puFBDRyrok_Gc2X-z9Jq0w_ALL,CL,weak,puFBDRyrok_Gc2X-z9Jq0w,Industria Kielce,ALL,39,14,35.9,27.0,8.92,-4.8,22.63,4.46,46.2,33.3,12.8,5.1
+CL_weak_r3kx-fSDDsxclIR8-Kt8bA_ALL,CL,weak,r3kx-fSDDsxclIR8-Kt8bA,Aalborg Håndbold,ALL,40,11,27.5,25.7,1.78,-11.59,15.15,0.89,55.0,25.0,12.5,7.5
+CL_weak_uTYputEzhQwfzaP-rRzXPg_ALL,CL,weak,uTYputEzhQwfzaP-rRzXPg,RK Celje Pivovarna Laško,ALL,90,23,25.6,27.3,-1.75,-10.82,7.33,-0.87,46.7,34.4,13.3,5.6
+CL_weak_uYb9EPpc0qKlB7v804qRWQ_ALL,CL,weak,uYb9EPpc0qKlB7v804qRWQ,FC Porto,ALL,77,21,27.3,26.9,0.37,-9.37,10.1,0.18,37.7,35.1,11.7,14.3
+CL_weak_zKttAiKCyYIIy_T_l4gBLQ_ALL,CL,weak,zKttAiKCyYIIy_T_l4gBLQ,SC Magdeburg,ALL,43,12,27.9,26.2,1.67,-11.2,14.53,0.83,53.5,32.6,9.3,4.7

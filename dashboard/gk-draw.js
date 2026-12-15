@@ -7,6 +7,10 @@ document.querySelectorAll('[data-setlang]').forEach((b) => b.addEventListener('c
   gkDraws.forEach((n) => dash.draw(n));
 }));
 // court filters
+document.querySelectorAll('[data-ctier]').forEach((b) => b.addEventListener('click', () => {
+  dash.setParams({court_tier: b.dataset.ctier});
+  gkSyncCourt();
+}));
 document.querySelectorAll('[data-ccomp]').forEach((b) => b.addEventListener('click', () => {
   dash.setParams({court_comp: b.dataset.ccomp, court_matches: []});
   gkSyncCourt();
@@ -28,7 +32,7 @@ document.querySelectorAll('[data-cpreset]').forEach((b) => b.addEventListener('c
   gkSyncCourt();
 }));
 document.querySelectorAll('[data-creset]').forEach((b) => b.addEventListener('click', () => {
-  dash.setParams({court_comp: 'ALL', court_matches: [], court_from: 0, court_to: 60});
+  dash.setParams({court_comp: 'ALL', court_tier: 'ALL', court_matches: [], court_from: 0, court_to: 60});
   gkSyncCourt();
 }));
 gkSyncCourt();
@@ -39,7 +43,7 @@ dash.calc('court_stats', {
   description: 'Shots on target with a known goalkeeper, kept if they match the court filters (competition, chosen matches, minute range), then counted by goalkeeper and zone, with Wilson 95% intervals.',
   fn: (shots) => {
     const p = gkCourtP();
-    const keep = shots.filter((r) => r.on_target === '1' && r.gk && (p.comp === 'ALL' || r.comp === p.comp) &&
+    const keep = shots.filter((r) => r.on_target === '1' && r.gk && (p.comp === 'ALL' || r.comp === p.comp) && (p.tier === 'ALL' || r.opp_tier === p.tier) &&
       (p.matches.length ? p.matches.includes(String(r.match_id)) : r.live !== '1') && +r.minute >= p.from && (p.to >= 60 || +r.minute < p.to));
     const wilson = (k, n) => {
       const z = 1.96, ph = k / n, d = 1 + z * z / n, c = (ph + z * z / (2 * n)) / d, h = z * Math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / d;
@@ -638,7 +642,7 @@ dash.draw('cond-gk-select', (sel) => {
 
 dash.draw('cond-f-select', (sel) => {
   const L = gkL();
-  const keys = ['zone', 'zone_group', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
+  const keys = ['zone', 'zone_group', 'opp_tier', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
   sel.replaceChildren(...keys.map((k) => new Option(L.factors[k], k)));
   sel.value = gkUI.factor;
   sel.onchange = () => { gkUI.factor = sel.value; dash.draw('cond'); };
@@ -857,4 +861,70 @@ dash.draw('rank-chart', (el) => {
   g.on('pointerenter pointermove', (ev, r) => tip.show(ev, [...T.tip(r), L.pmLine(+r.goals_pm), L.swcLine(+r.p_up, +r.p_down)]))
     .on('pointerleave', () => tip.hide())
     .on('click', (ev, r) => { if (r.team !== dash.team()) gkSetTeam(r.team); });
+});
+
+
+// ---------------------------------------------------------------- shot difficulty and the difficulty-adjusted rating
+gkUI.dcomp = 'ALL'; gkUI.dtier = 'ALL';
+['dcomp', 'dtier'].forEach((k) => document.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener('click', () => {
+  gkUI[k] = b.dataset[k];
+  document.querySelectorAll(`[data-${k}]`).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset[k] === gkUI[k])));
+  dash.draw('diff-table'); dash.draw('diff-chart');
+})));
+const gkDiffT = {
+  ja: {all: 'チーム合計', x: '難易度：見込みセーブ率（%、左ほど難しい）', y: '期待との差（100本あたり）', none: 'この条件のシュートはありません', n: (n) => `${n}本`,
+    tip: (r) => [`${r.gk === 'ALL' ? r.team_name : r.gk + '（' + r.team_name + '）'}`, `難易度（見込み）${r.exp_pct}%・実際 ${r.sv_pct}%（${r.saves}/${r.shots}）`, `期待との差 ${+r.sax100 >= 0 ? '+' : ''}${(+r.sax100).toFixed(1)}／100本（95%: ${(+r.lo95).toFixed(1)}〜${(+r.hi95).toFixed(1)}）`, `位置：6m ${r.mix_6m}%・9m ${r.mix_9m}%・ウイング ${r.mix_wing}%・7m ${r.mix_7m}%`]},
+  en: {all: 'Team total', x: 'Difficulty: expected save % (harder to the left)', y: 'Saves above expected per 100 shots', none: 'No shots under these settings', n: (n) => `${n} shots`,
+    tip: (r) => [`${r.gk === 'ALL' ? r.team_name : r.gk + ' (' + r.team_name + ')'}`, `difficulty (expected) ${r.exp_pct}% · actual ${r.sv_pct}% (${r.saves}/${r.shots})`, `above expected ${+r.sax100 >= 0 ? '+' : ''}${(+r.sax100).toFixed(1)} per 100 (95%: ${(+r.lo95).toFixed(1)} to ${(+r.hi95).toFixed(1)})`, `zones: 6m ${r.mix_6m}% · 9m ${r.mix_9m}% · wing ${r.mix_wing}% · 7m ${r.mix_7m}%`]},
+  es: {all: 'Total del equipo', x: 'Dificultad: % esperado de paradas (más difícil a la izquierda)', y: 'Paradas sobre lo esperado por 100', none: 'No hay lanzamientos con estos filtros', n: (n) => `${n} lanz.`,
+    tip: (r) => [`${r.gk === 'ALL' ? r.team_name : r.gk + ' (' + r.team_name + ')'}`, `dificultad (esperado) ${r.exp_pct}% · real ${r.sv_pct}% (${r.saves}/${r.shots})`, `sobre lo esperado ${+r.sax100 >= 0 ? '+' : ''}${(+r.sax100).toFixed(1)} por 100 (95%: ${(+r.lo95).toFixed(1)} a ${(+r.hi95).toFixed(1)})`, `zonas: 6m ${r.mix_6m}% · 9m ${r.mix_9m}% · extremo ${r.mix_wing}% · 7m ${r.mix_7m}%`]}
+};
+const gkDT = () => gkDiffT[gkUI.lang] || gkDiffT.ja;
+const gkDiffRows = () => {
+  const d = dash.data('difficulty');
+  return d.status === 'ok' ? d.data.filter((r) => r.comp === gkUI.dcomp && r.tier === gkUI.dtier) : null;
+};
+dash.draw('diff-table', (tb) => {
+  const rows = gkDiffRows();
+  if (!rows) { tb.replaceChildren(); return; }
+  const team = dash.team(), T = gkDT(), L = gkL();
+  const mine = rows.filter((r) => r.team === team).sort((a, b) => (a.gk === 'ALL') - (b.gk === 'ALL') || +b.shots - +a.shots);
+  if (!mine.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 10; td.textContent = T.none; tr.append(td); tb.replaceChildren(tr); return; }
+  const sg = (v) => `${+v >= 0 ? '+' : ''}${(+v).toFixed(1)}`;
+  tb.replaceChildren(...mine.map((r) => {
+    const tr = document.createElement('tr');
+    const cells = [r.gk === 'ALL' ? T.all : r.gk, r.shots, r.exp_pct + '%', r.mix_6m + '%', r.mix_9m + '%', r.mix_wing + '%', r.mix_7m + '%', r.sv_pct + '%',
+      `${sg(r.sax100)} (${(+r.lo95).toFixed(1)}〜${(+r.hi95).toFixed(1)})`, sg(r.goals_pm)];
+    cells.forEach((c, i) => { const td = document.createElement('td'); td.textContent = c; if (i) td.className = 'n'; if (i === 0 && r.gk !== 'ALL') { const sw = document.createElement('i'); sw.className = 'gk-swatch'; sw.style.background = gkColor(r.gk); td.prepend(sw); } tr.append(td); });
+    if (r.gk === 'ALL') tr.style.fontWeight = 600;
+    return tr;
+  }));
+});
+dash.draw('diff-chart', (el) => {
+  const rows0 = gkDiffRows(), T = gkDT(), L = gkL();
+  el.replaceChildren();
+  if (!rows0) { el.textContent = '—'; return; }
+  const team = dash.team();
+  const rows = rows0.filter((r) => r.gk !== 'ALL' && +r.shots >= 30);
+  if (!rows.length) { el.textContent = T.none; return; }
+  const W = el.clientWidth || 700, H = 380, m = {l: 52, r: 16, t: 12, b: 44};
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', T.y);
+  const x = d3.scaleLinear().domain(d3.extent(rows, (r) => +r.exp_pct)).nice().range([m.l, W - m.r]);
+  const ylim = Math.min(30, d3.max(rows, (r) => Math.abs(+r.sax100)) || 10);
+  const y = d3.scaleLinear().domain([-ylim, ylim]).nice().range([H - m.b, m.t]).clamp(true);
+  svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(6)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat((v) => v + '%'));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickFormat((v) => (v > 0 ? '+' : '') + v));
+  svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', H - 6).attr('text-anchor', 'middle').style('fill', 'var(--color-fg-muted)').style('font-size', '11px').text(T.x);
+  svg.append('text').attr('transform', `translate(12,${(m.t + H - m.b) / 2}) rotate(-90)`).attr('text-anchor', 'middle').style('fill', 'var(--color-fg-muted)').style('font-size', '11px').text(T.y);
+  const tip = gkTip(el);
+  const r0 = d3.scaleSqrt().domain([0, d3.max(rows, (r) => +r.shots)]).range([2, 9]);
+  const others = rows.filter((r) => r.team !== team), mine = rows.filter((r) => r.team === team);
+  const pts = (data, isMine) => svg.append('g').selectAll('circle').data(data).join('circle').attr('cx', (r) => x(+r.exp_pct)).attr('cy', (r) => y(+r.sax100)).attr('r', (r) => r0(+r.shots))
+    .style('fill', (r) => isMine ? gkColor(r.gk) : 'var(--cds-chart-axis)').style('opacity', isMine ? 0.95 : 0.45).style('stroke', isMine ? 'var(--color-bg)' : 'none')
+    .on('pointerenter pointermove', (ev, r) => tip.show(ev, [...T.tip(r), L.pmLine(+r.goals_pm)])).on('pointerleave', () => tip.hide());
+  pts(others, false); pts(mine, true);
+  svg.append('g').selectAll('text').data(mine).join('text').attr('x', (r) => x(+r.exp_pct) + r0(+r.shots) + 3).attr('y', (r) => y(+r.sax100)).attr('dy', '0.35em')
+    .style('font-size', '12px').style('font-weight', 600).style('fill', (r) => gkColor(r.gk)).text((r) => r.gk);
 });

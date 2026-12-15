@@ -2,7 +2,7 @@
 // Datasets are the CSVs in data/, read as strings (as the viewer does); calcs are recomputed when read;
 // filter values live in memory and in localStorage; every drawing is redrawn after a change.
 (function () {
-  const datasets = ['shots', 'gk_match', 'gk_season', 'conditions', 'model', 'prior', 'time_sax', 'elapsed_sax', 'ranking', 'teams'];
+  const datasets = ['shots', 'gk_match', 'gk_season', 'conditions', 'model', 'prior', 'time_sax', 'elapsed_sax', 'ranking', 'teams', 'difficulty'];
   // Tables with one block of rows per team: the page sees only the chosen team's rows (params.team).
   const perTeam = new Set(['shots', 'gk_match', 'gk_season', 'conditions', 'model', 'time_sax', 'elapsed_sax']);
   const store = {};            // name -> {status, data}

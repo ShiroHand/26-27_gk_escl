@@ -14,11 +14,12 @@ GKS = ["Hernández", "Hallgrímsson", "Novaković"]
 SHOTS_PER_MATCH = 50
 SWC_PTS = 100 / SHOTS_PER_MATCH
 
-FACTORS = ["zone", "zone_group", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
+FACTORS = ["zone", "zone_group", "opp_tier", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
            "shot_in_stint_band", "prev_band", "gap_band", "venue", "comp"]
 LEVEL_ORDER = {
     "zone": ["6m_L", "6m_C", "6m_R", "9m_L", "9m_C", "9m_R", "wing_L", "wing_R", "7m", "own_half"],
     "zone_group": ["6m", "9m", "wing", "7m", "own", "unknown"],
+    "opp_tier": ["strong", "middle", "weak"],
     "shooter_pos": ["LW", "LB", "CB", "RB", "RW", "PV", "GK"],
     "time_band": ["0-10", "10-20", "20-30", "30-40", "40-50", "50-60"],
     "diff_band": ["trailing", "0_to_2", "3_to_5", "6_plus"],
@@ -369,3 +370,57 @@ def ranking_table(S, min_shots=1):
     R = pd.DataFrame(rows)
     R["rank"] = R.groupby(["comp", "level"]).sax_shrunk.rank(ascending=False, method="min").astype(int)
     return R.sort_values(["comp", "level", "rank"])
+
+
+def opponent_tier(S, shrink=100):
+    """Attacking strength of the shooting team, for each shot, in three tiers per competition.
+
+    A team's attack is rated by how much better than expected it scores on target: (goals − expected goals) per
+    shot on target against every goalkeeper of the competition, pulled toward 0 by `shrink` shots. For a shot,
+    the rating leaves out the shots against the defending team itself, so a team's own goalkeepers do not set
+    the strength of their opponents. Tiers: the competition's teams split in thirds by their full rating
+    (strong / middle / weak attack); a shot's leave-one-team-out rating is placed against those cut points.
+    Returns (tier Series aligned with S, table of team ratings)."""
+    OT = on_target(S)
+    OT = OT[~OT.live.astype(bool) & OT.p_exp.notna()]
+    g = OT.assign(d=(1 - OT.saved) - (1 - OT.p_exp)).groupby(["comp", "opp", "team"]).d.agg(["sum", "count"])
+    tot = g.groupby(level=[0, 1]).sum()
+    rate = (tot["sum"] / (tot["count"] + shrink)).rename("rating").reset_index()
+    cuts = {c: np.quantile(r.rating, [1 / 3, 2 / 3]) for c, r in rate.groupby("comp")}
+    out = pd.Series(None, index=S.index, dtype=object)
+    for i, c, a, t in zip(S.index, S.comp, S.opp, S.team):
+        if (c, a) not in tot.index or c not in cuts:
+            continue
+        s_, n_ = tot.loc[(c, a)]
+        if (c, a, t) in g.index:
+            s_, n_ = s_ - g.loc[(c, a, t), "sum"], n_ - g.loc[(c, a, t), "count"]
+        r = s_ / (n_ + shrink)
+        out[i] = "strong" if r > cuts[c][1] else ("weak" if r < cuts[c][0] else "middle")
+    rate["tier"] = [("strong" if r > cuts[c][1] else ("weak" if r < cuts[c][0] else "middle")) for c, r in zip(rate.comp, rate.rating)]
+    return out, rate
+
+
+def difficulty_table(S):
+    """Each goalkeeper's (and each team's) shots on target: how hard they were (the expected save % from shot zone
+    and competition, and the mix of zones) and saves above expected per 100 shots, which already allows for that
+    difficulty, with a 95% interval from the binomial spread of the expected probabilities. Per competition
+    (ALL / ASOBAL / CL) and per opponent attack tier (ALL / strong / middle / weak)."""
+    OT = on_target(S)
+    OT = OT[~OT.live.astype(bool) & OT.p_exp.notna()].copy()
+    OT["v"] = OT.p_exp * (1 - OT.p_exp)
+    rows = []
+    for comp in ["ALL", "ASOBAL", "CL"]:
+        C_ = OT if comp == "ALL" else OT[OT.comp == comp]
+        for tier in ["ALL", "strong", "middle", "weak"]:
+            T_ = C_ if tier == "ALL" else C_[C_.opp_tier == tier]
+            for keys, gkcol in [(["team", "gk"], True), (["team"], False)]:
+                for k, g in T_.groupby(keys):
+                    team, gk = (k if gkcol else (k if isinstance(k, str) else k[0], "ALL"))
+                    n = len(g); sv = g.saved.sum(); e = g.p_exp.sum(); se = np.sqrt(g.v.sum())
+                    mix = g.zone_group.value_counts(normalize=True)
+                    rows.append(dict(key=f"{comp}_{tier}_{team}_{gk}", comp=comp, tier=tier, team=team, team_name=g.team_name.iloc[0],
+                                     gk=gk, shots=n, saves=int(sv), sv_pct=round(100 * sv / n, 1), exp_pct=round(100 * e / n, 1),
+                                     sax100=round(100 * (sv - e) / n, 2), lo95=round(100 * (sv - e - 1.96 * se) / n, 2),
+                                     hi95=round(100 * (sv - e + 1.96 * se) / n, 2), goals_pm=round((sv - e) / n * SHOTS_PER_MATCH, 2),
+                                     **{f"mix_{z}": round(100 * mix.get(z, 0), 1) for z in ["6m", "9m", "wing", "7m"]}))
+    return pd.DataFrame(rows)
