@@ -642,7 +642,7 @@ dash.draw('cond-gk-select', (sel) => {
 
 dash.draw('cond-f-select', (sel) => {
   const L = gkL();
-  const keys = ['zone', 'zone_group', 'opp_tier', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
+  const keys = ['zone', 'zone_group', 'shot_diff', 'opp_tier', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
   sel.replaceChildren(...keys.map((k) => new Option(L.factors[k], k)));
   sel.value = gkUI.factor;
   sel.onchange = () => { gkUI.factor = sel.value; dash.draw('cond'); };
@@ -865,8 +865,8 @@ dash.draw('rank-chart', (el) => {
 
 
 // ---------------------------------------------------------------- shot difficulty and the difficulty-adjusted rating
-gkUI.dcomp = 'ALL'; gkUI.dtier = 'ALL';
-['dcomp', 'dtier'].forEach((k) => document.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener('click', () => {
+gkUI.dcomp = 'ALL'; gkUI.dtier = 'ALL'; gkUI.dband = 'ALL';
+['dcomp', 'dtier', 'dband'].forEach((k) => document.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener('click', () => {
   gkUI[k] = b.dataset[k];
   document.querySelectorAll(`[data-${k}]`).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset[k] === gkUI[k])));
   dash.draw('diff-table'); dash.draw('diff-chart');
@@ -882,7 +882,7 @@ const gkDiffT = {
 const gkDT = () => gkDiffT[gkUI.lang] || gkDiffT.ja;
 const gkDiffRows = () => {
   const d = dash.data('difficulty');
-  return d.status === 'ok' ? d.data.filter((r) => r.comp === gkUI.dcomp && r.tier === gkUI.dtier) : null;
+  return d.status === 'ok' ? d.data.filter((r) => r.comp === gkUI.dcomp && r.tier === gkUI.dtier && r.dband === gkUI.dband) : null;
 };
 dash.draw('diff-table', (tb) => {
   const rows = gkDiffRows();

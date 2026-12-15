@@ -52,6 +52,11 @@ def main():
     S["p_exp"] = analyze.expected_save(S)
     # the shooting team's attacking strength (three tiers per competition, leaving out the defending team)
     S["opp_tier"], opp_rating = analyze.opponent_tier(S)
+    # shot difficulty: thirds of the league's shots on target by expected save probability
+    fin = analyze.on_target(S)
+    cuts = analyze.difficulty_cuts(fin.loc[~fin.live, "p_exp"])
+    S["shot_diff"] = analyze.shot_difficulty(S.p_exp, cuts)
+    print("shot difficulty cut points (expected save %):", [round(100 * c, 1) for c in cuts])
     SF = S[~S.live].copy()
     pr = analyze.prior_table(SF, MF)
     rk = analyze.ranking_table(S)
@@ -90,7 +95,7 @@ def main():
 
     # compact shot file for the dashboard's timeline
     cols = ["team", "match_id", "comp", "date", "opponent", "venue", "minute", "own_score", "opp_before", "numbers",
-            "shooter", "shooter_pos", "zone", "zone_group", "opp_tier", "result", "on_target", "saved", "gk", "gk_src", "live"]
+            "shooter", "shooter_pos", "zone", "zone_group", "opp_tier", "shot_diff", "result", "on_target", "saved", "gk", "gk_src", "live"]
     sh = S[cols].copy()
     sh["on_target"] = sh.on_target.astype(int)
     sh["live"] = sh.live.astype(int)

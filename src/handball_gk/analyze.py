@@ -14,11 +14,12 @@ GKS = ["Hernández", "Hallgrímsson", "Novaković"]
 SHOTS_PER_MATCH = 50
 SWC_PTS = 100 / SHOTS_PER_MATCH
 
-FACTORS = ["zone", "zone_group", "opp_tier", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
+FACTORS = ["zone", "zone_group", "shot_diff", "opp_tier", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
            "shot_in_stint_band", "prev_band", "gap_band", "venue", "comp"]
 LEVEL_ORDER = {
     "zone": ["6m_L", "6m_C", "6m_R", "9m_L", "9m_C", "9m_R", "wing_L", "wing_R", "7m", "own_half"],
     "zone_group": ["6m", "9m", "wing", "7m", "own", "unknown"],
+    "shot_diff": ["hard", "medium", "easy"],
     "opp_tier": ["strong", "middle", "weak"],
     "shooter_pos": ["LW", "LB", "CB", "RB", "RW", "PV", "GK"],
     "time_band": ["0-10", "10-20", "20-30", "30-40", "40-50", "50-60"],
@@ -412,15 +413,27 @@ def difficulty_table(S):
     for comp in ["ALL", "ASOBAL", "CL"]:
         C_ = OT if comp == "ALL" else OT[OT.comp == comp]
         for tier in ["ALL", "strong", "middle", "weak"]:
+          for dband in ["ALL", "hard", "medium", "easy"]:
             T_ = C_ if tier == "ALL" else C_[C_.opp_tier == tier]
+            T_ = T_ if dband == "ALL" else T_[T_.shot_diff == dband]
             for keys, gkcol in [(["team", "gk"], True), (["team"], False)]:
                 for k, g in T_.groupby(keys):
                     team, gk = (k if gkcol else (k if isinstance(k, str) else k[0], "ALL"))
                     n = len(g); sv = g.saved.sum(); e = g.p_exp.sum(); se = np.sqrt(g.v.sum())
                     mix = g.zone_group.value_counts(normalize=True)
-                    rows.append(dict(key=f"{comp}_{tier}_{team}_{gk}", comp=comp, tier=tier, team=team, team_name=g.team_name.iloc[0],
+                    rows.append(dict(key=f"{comp}_{tier}_{dband}_{team}_{gk}", comp=comp, tier=tier, dband=dband, team=team, team_name=g.team_name.iloc[0],
                                      gk=gk, shots=n, saves=int(sv), sv_pct=round(100 * sv / n, 1), exp_pct=round(100 * e / n, 1),
                                      sax100=round(100 * (sv - e) / n, 2), lo95=round(100 * (sv - e - 1.96 * se) / n, 2),
                                      hi95=round(100 * (sv - e + 1.96 * se) / n, 2), goals_pm=round((sv - e) / n * SHOTS_PER_MATCH, 2),
                                      **{f"mix_{z}": round(100 * mix.get(z, 0), 1) for z in ["6m", "9m", "wing", "7m"]}))
     return pd.DataFrame(rows)
+
+
+def difficulty_cuts(p_exp):
+    """Cut points that split shots on target in thirds by expected save probability (hard / medium / easy)."""
+    return tuple(float(x) for x in np.quantile(pd.Series(p_exp).dropna(), [1 / 3, 2 / 3]))
+
+
+def shot_difficulty(p_exp, cuts):
+    """hard (expected save probability up to the lower cut), easy (above the upper cut), else medium."""
+    return pd.Series(np.select([p_exp <= cuts[0], p_exp > cuts[1]], ["hard", "easy"], "medium"), index=p_exp.index).where(p_exp.notna())
