@@ -1,0 +1,39 @@
+name: Update data
+
+# Every Monday and Thursday morning (UTC), and on demand from the Actions tab (also during a match:
+# the match so far is saved as live and replaced once it has finished).
+on:
+  schedule:
+    - cron: "17 6 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Runs started close together (e.g. during a live match) wait for each other instead of clashing.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python run_update.py
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data dashboard/data
+          if git diff --cached --quiet; then
+            echo "No new data"
+          else
+            git commit -m "Update data $(date -u "+%Y-%m-%d %H:%M") UTC"
+            git pull --rebase origin main
+            git push
+          fi

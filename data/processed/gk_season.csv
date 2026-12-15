@@ -1,0 +1,586 @@
+team,key,comp,gk,subset,matches,shots,saves,sv_pct,ci_lo,ci_hi
+-lPesCzWVfLvHL3s76fx8A,CL_Brandbyge_all,CL,Brandbyge,all,4,18,2,11.1,3.1,32.8
+-lPesCzWVfLvHL3s76fx8A,CL_Brandbyge_no7m,CL,Brandbyge,no7m,4,13,0,0.0,0.0,22.8
+-lPesCzWVfLvHL3s76fx8A,CL_Brandbyge_7m,CL,Brandbyge,7m,4,5,2,40.0,11.8,76.9
+-lPesCzWVfLvHL3s76fx8A,CL_Petersen_all,CL,Petersen,all,6,235,75,31.9,26.3,38.1
+-lPesCzWVfLvHL3s76fx8A,CL_Petersen_no7m,CL,Petersen,no7m,6,216,71,32.9,27.0,39.4
+-lPesCzWVfLvHL3s76fx8A,CL_Petersen_7m,CL,Petersen,7m,6,19,4,21.1,8.5,43.3
+-lPesCzWVfLvHL3s76fx8A,ALL_Brandbyge_all,ALL,Brandbyge,all,4,18,2,11.1,3.1,32.8
+-lPesCzWVfLvHL3s76fx8A,ALL_Brandbyge_no7m,ALL,Brandbyge,no7m,4,13,0,0.0,0.0,22.8
+-lPesCzWVfLvHL3s76fx8A,ALL_Brandbyge_7m,ALL,Brandbyge,7m,4,5,2,40.0,11.8,76.9
+-lPesCzWVfLvHL3s76fx8A,ALL_Petersen_all,ALL,Petersen,all,6,235,75,31.9,26.3,38.1
+-lPesCzWVfLvHL3s76fx8A,ALL_Petersen_no7m,ALL,Petersen,no7m,6,216,71,32.9,27.0,39.4
+-lPesCzWVfLvHL3s76fx8A,ALL_Petersen_7m,ALL,Petersen,7m,6,19,4,21.1,8.5,43.3
+ADE,ASOBAL_Iván Hernández Mayo_all,ASOBAL,Iván Hernández Mayo,all,2,15,3,20.0,7.0,45.2
+ADE,ASOBAL_Iván Hernández Mayo_no7m,ASOBAL,Iván Hernández Mayo,no7m,2,12,2,16.7,4.7,44.8
+ADE,ASOBAL_Iván Hernández Mayo_7m,ASOBAL,Iván Hernández Mayo,7m,2,3,1,33.3,6.1,79.2
+ADE,ASOBAL_Jorge Pérez_all,ASOBAL,Jorge Pérez,all,2,34,8,23.5,12.4,40.0
+ADE,ASOBAL_Jorge Pérez_no7m,ASOBAL,Jorge Pérez,no7m,2,29,8,27.6,14.7,45.7
+ADE,ASOBAL_Jorge Pérez_7m,ASOBAL,Jorge Pérez,7m,2,5,0,0.0,-0.0,43.4
+ADE,ASOBAL_Marcos García Peñacoba_all,ASOBAL,Marcos García Peñacoba,all,8,99,23,23.2,16.0,32.5
+ADE,ASOBAL_Marcos García Peñacoba_no7m,ASOBAL,Marcos García Peñacoba,no7m,8,94,22,23.4,16.0,32.9
+ADE,ASOBAL_Marcos García Peñacoba_7m,ASOBAL,Marcos García Peñacoba,7m,8,5,1,20.0,3.6,62.4
+ADE,ASOBAL_Álvaro Pérez_all,ASOBAL,Álvaro Pérez,all,13,411,92,22.4,18.6,26.7
+ADE,ASOBAL_Álvaro Pérez_no7m,ASOBAL,Álvaro Pérez,no7m,13,370,82,22.2,18.2,26.7
+ADE,ASOBAL_Álvaro Pérez_7m,ASOBAL,Álvaro Pérez,7m,13,41,10,24.4,13.8,39.3
+ADE,ALL_Iván Hernández Mayo_all,ALL,Iván Hernández Mayo,all,2,15,3,20.0,7.0,45.2
+ADE,ALL_Iván Hernández Mayo_no7m,ALL,Iván Hernández Mayo,no7m,2,12,2,16.7,4.7,44.8
+ADE,ALL_Iván Hernández Mayo_7m,ALL,Iván Hernández Mayo,7m,2,3,1,33.3,6.1,79.2
+ADE,ALL_Jorge Pérez_all,ALL,Jorge Pérez,all,2,34,8,23.5,12.4,40.0
+ADE,ALL_Jorge Pérez_no7m,ALL,Jorge Pérez,no7m,2,29,8,27.6,14.7,45.7
+ADE,ALL_Jorge Pérez_7m,ALL,Jorge Pérez,7m,2,5,0,0.0,-0.0,43.4
+ADE,ALL_Marcos García Peñacoba_all,ALL,Marcos García Peñacoba,all,8,99,23,23.2,16.0,32.5
+ADE,ALL_Marcos García Peñacoba_no7m,ALL,Marcos García Peñacoba,no7m,8,94,22,23.4,16.0,32.9
+ADE,ALL_Marcos García Peñacoba_7m,ALL,Marcos García Peñacoba,7m,8,5,1,20.0,3.6,62.4
+ADE,ALL_Álvaro Pérez_all,ALL,Álvaro Pérez,all,13,411,92,22.4,18.6,26.7
+ADE,ALL_Álvaro Pérez_no7m,ALL,Álvaro Pérez,no7m,13,370,82,22.2,18.2,26.7
+ADE,ALL_Álvaro Pérez_7m,ALL,Álvaro Pérez,7m,13,41,10,24.4,13.8,39.3
+ATV,ASOBAL_Benedek Lazslo Nagy_all,ASOBAL,Benedek Lazslo Nagy,all,13,453,144,31.8,27.7,36.2
+ATV,ASOBAL_Benedek Lazslo Nagy_no7m,ASOBAL,Benedek Lazslo Nagy,no7m,13,415,133,32.0,27.7,36.7
+ATV,ASOBAL_Benedek Lazslo Nagy_7m,ASOBAL,Benedek Lazslo Nagy,7m,13,38,11,28.9,17.0,44.8
+ATV,ASOBAL_César Pérez_all,ASOBAL,César Pérez,all,5,69,14,20.3,12.5,31.2
+ATV,ASOBAL_César Pérez_no7m,ASOBAL,César Pérez,no7m,5,64,13,20.3,12.3,31.7
+ATV,ASOBAL_César Pérez_7m,ASOBAL,César Pérez,7m,5,5,1,20.0,3.6,62.4
+ATV,ASOBAL_Nicolas Giraldez Freiria_all,ASOBAL,Nicolas Giraldez Freiria,all,2,11,1,9.1,1.6,37.7
+ATV,ASOBAL_Nicolas Giraldez Freiria_no7m,ASOBAL,Nicolas Giraldez Freiria,no7m,2,9,1,11.1,2.0,43.5
+ATV,ASOBAL_Nicolas Giraldez Freiria_7m,ASOBAL,Nicolas Giraldez Freiria,7m,2,2,0,0.0,0.0,65.8
+ATV,ALL_Benedek Lazslo Nagy_all,ALL,Benedek Lazslo Nagy,all,13,453,144,31.8,27.7,36.2
+ATV,ALL_Benedek Lazslo Nagy_no7m,ALL,Benedek Lazslo Nagy,no7m,13,415,133,32.0,27.7,36.7
+ATV,ALL_Benedek Lazslo Nagy_7m,ALL,Benedek Lazslo Nagy,7m,13,38,11,28.9,17.0,44.8
+ATV,ALL_César Pérez_all,ALL,César Pérez,all,5,69,14,20.3,12.5,31.2
+ATV,ALL_César Pérez_no7m,ALL,César Pérez,no7m,5,64,13,20.3,12.3,31.7
+ATV,ALL_César Pérez_7m,ALL,César Pérez,7m,5,5,1,20.0,3.6,62.4
+ATV,ALL_Nicolas Giraldez Freiria_all,ALL,Nicolas Giraldez Freiria,all,2,11,1,9.1,1.6,37.7
+ATV,ALL_Nicolas Giraldez Freiria_no7m,ALL,Nicolas Giraldez Freiria,no7m,2,9,1,11.1,2.0,43.5
+ATV,ALL_Nicolas Giraldez Freiria_7m,ALL,Nicolas Giraldez Freiria,7m,2,2,0,0.0,0.0,65.8
+BAR,ASOBAL_Hallgrímsson_all,ASOBAL,Hallgrímsson,all,10,300,94,31.3,26.3,36.8
+BAR,ASOBAL_Hallgrímsson_no7m,ASOBAL,Hallgrímsson,no7m,10,286,94,32.9,27.7,38.5
+BAR,ASOBAL_Hallgrímsson_7m,ASOBAL,Hallgrímsson,7m,10,14,0,0.0,0.0,21.5
+BAR,ASOBAL_Hernández_all,ASOBAL,Hernández,all,6,150,56,37.3,30.0,45.3
+BAR,ASOBAL_Hernández_no7m,ASOBAL,Hernández,no7m,6,137,52,38.0,30.3,46.3
+BAR,ASOBAL_Hernández_7m,ASOBAL,Hernández,7m,6,13,4,30.8,12.7,57.6
+BAR,ASOBAL_Novaković_all,ASOBAL,Novaković,all,6,88,35,39.8,30.2,50.2
+BAR,ASOBAL_Novaković_no7m,ASOBAL,Novaković,no7m,6,85,35,41.2,31.3,51.8
+BAR,ASOBAL_Novaković_7m,ASOBAL,Novaković,7m,6,3,0,0.0,0.0,56.2
+BAR,CL_Hallgrímsson_all,CL,Hallgrímsson,all,7,97,29,29.9,21.7,39.6
+BAR,CL_Hallgrímsson_no7m,CL,Hallgrímsson,no7m,7,89,28,31.5,22.8,41.7
+BAR,CL_Hallgrímsson_7m,CL,Hallgrímsson,7m,7,8,1,12.5,2.2,47.1
+BAR,CL_Hernández_all,CL,Hernández,all,10,318,106,33.3,28.4,38.7
+BAR,CL_Hernández_no7m,CL,Hernández,no7m,10,300,102,34.0,28.9,39.5
+BAR,CL_Hernández_7m,CL,Hernández,7m,10,18,4,22.2,9.0,45.2
+BAR,CL_Novaković_all,CL,Novaković,all,1,1,0,0.0,0.0,79.3
+BAR,CL_Novaković_no7m,CL,Novaković,no7m,1,0,0,,,
+BAR,CL_Novaković_7m,CL,Novaković,7m,1,1,0,0.0,0.0,79.3
+BAR,ALL_Hallgrímsson_all,ALL,Hallgrímsson,all,17,397,123,31.0,26.6,35.7
+BAR,ALL_Hallgrímsson_no7m,ALL,Hallgrímsson,no7m,17,375,122,32.5,28.0,37.4
+BAR,ALL_Hallgrímsson_7m,ALL,Hallgrímsson,7m,17,22,1,4.5,0.8,21.8
+BAR,ALL_Hernández_all,ALL,Hernández,all,16,468,162,34.6,30.4,39.0
+BAR,ALL_Hernández_no7m,ALL,Hernández,no7m,16,437,154,35.2,30.9,39.8
+BAR,ALL_Hernández_7m,ALL,Hernández,7m,16,31,8,25.8,13.7,43.2
+BAR,ALL_Novaković_all,ALL,Novaković,all,7,89,35,39.3,29.8,49.7
+BAR,ALL_Novaković_no7m,ALL,Novaković,no7m,7,85,35,41.2,31.3,51.8
+BAR,ALL_Novaković_7m,ALL,Novaković,7m,7,4,0,0.0,0.0,49.0
+BID,ASOBAL_David Faílde_all,ASOBAL,David Faílde,all,10,155,37,23.9,17.8,31.2
+BID,ASOBAL_David Faílde_no7m,ASOBAL,David Faílde,no7m,10,142,34,23.9,17.7,31.6
+BID,ASOBAL_David Faílde_7m,ASOBAL,David Faílde,7m,10,13,3,23.1,8.2,50.3
+BID,ASOBAL_Jakub Skrzyniarz_all,ASOBAL,Jakub Skrzyniarz,all,3,57,21,36.8,25.5,49.8
+BID,ASOBAL_Jakub Skrzyniarz_no7m,ASOBAL,Jakub Skrzyniarz,no7m,3,52,20,38.5,26.5,52.0
+BID,ASOBAL_Jakub Skrzyniarz_7m,ASOBAL,Jakub Skrzyniarz,7m,3,5,1,20.0,3.6,62.4
+BID,ASOBAL_Leo Maciel_all,ASOBAL,Leo Maciel,all,13,341,94,27.6,23.1,32.5
+BID,ASOBAL_Leo Maciel_no7m,ASOBAL,Leo Maciel,no7m,13,305,93,30.5,25.6,35.9
+BID,ASOBAL_Leo Maciel_7m,ASOBAL,Leo Maciel,7m,13,36,1,2.8,0.5,14.2
+BID,ALL_David Faílde_all,ALL,David Faílde,all,10,155,37,23.9,17.8,31.2
+BID,ALL_David Faílde_no7m,ALL,David Faílde,no7m,10,142,34,23.9,17.7,31.6
+BID,ALL_David Faílde_7m,ALL,David Faílde,7m,10,13,3,23.1,8.2,50.3
+BID,ALL_Jakub Skrzyniarz_all,ALL,Jakub Skrzyniarz,all,3,57,21,36.8,25.5,49.8
+BID,ALL_Jakub Skrzyniarz_no7m,ALL,Jakub Skrzyniarz,no7m,3,52,20,38.5,26.5,52.0
+BID,ALL_Jakub Skrzyniarz_7m,ALL,Jakub Skrzyniarz,7m,3,5,1,20.0,3.6,62.4
+BID,ALL_Leo Maciel_all,ALL,Leo Maciel,all,13,341,94,27.6,23.1,32.5
+BID,ALL_Leo Maciel_no7m,ALL,Leo Maciel,no7m,13,305,93,30.5,25.6,35.9
+BID,ALL_Leo Maciel_7m,ALL,Leo Maciel,7m,13,36,1,2.8,0.5,14.2
+C5EvJSxoeurZXu04WtORYg,CL_Cordalija_all,CL,Cordalija,all,3,60,10,16.7,9.3,28.0
+C5EvJSxoeurZXu04WtORYg,CL_Cordalija_no7m,CL,Cordalija,no7m,3,57,10,17.5,9.8,29.4
+C5EvJSxoeurZXu04WtORYg,CL_Cordalija_7m,CL,Cordalija,7m,3,3,0,0.0,0.0,56.2
+C5EvJSxoeurZXu04WtORYg,CL_Krivokapić_all,CL,Krivokapić,all,4,107,18,16.8,10.9,25.0
+C5EvJSxoeurZXu04WtORYg,CL_Krivokapić_no7m,CL,Krivokapić,no7m,4,101,17,16.8,10.8,25.3
+C5EvJSxoeurZXu04WtORYg,CL_Krivokapić_7m,CL,Krivokapić,7m,4,6,1,16.7,3.0,56.4
+C5EvJSxoeurZXu04WtORYg,CL_Trnavac_all,CL,Trnavac,all,5,90,16,17.8,11.2,26.9
+C5EvJSxoeurZXu04WtORYg,CL_Trnavac_no7m,CL,Trnavac,no7m,5,83,16,19.3,12.2,29.0
+C5EvJSxoeurZXu04WtORYg,CL_Trnavac_7m,CL,Trnavac,7m,5,7,0,0.0,0.0,35.4
+C5EvJSxoeurZXu04WtORYg,ALL_Cordalija_all,ALL,Cordalija,all,3,60,10,16.7,9.3,28.0
+C5EvJSxoeurZXu04WtORYg,ALL_Cordalija_no7m,ALL,Cordalija,no7m,3,57,10,17.5,9.8,29.4
+C5EvJSxoeurZXu04WtORYg,ALL_Cordalija_7m,ALL,Cordalija,7m,3,3,0,0.0,0.0,56.2
+C5EvJSxoeurZXu04WtORYg,ALL_Krivokapić_all,ALL,Krivokapić,all,4,107,18,16.8,10.9,25.0
+C5EvJSxoeurZXu04WtORYg,ALL_Krivokapić_no7m,ALL,Krivokapić,no7m,4,101,17,16.8,10.8,25.3
+C5EvJSxoeurZXu04WtORYg,ALL_Krivokapić_7m,ALL,Krivokapić,7m,4,6,1,16.7,3.0,56.4
+C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_all,ALL,Trnavac,all,5,90,16,17.8,11.2,26.9
+C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_no7m,ALL,Trnavac,no7m,5,83,16,19.3,12.2,29.0
+C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_7m,ALL,Trnavac,7m,5,7,0,0.0,0.0,35.4
+CAS,ASOBAL_Juan Manuel Bar_all,ASOBAL,Juan Manuel Bar,all,13,421,110,26.1,22.2,30.5
+CAS,ASOBAL_Juan Manuel Bar_no7m,ASOBAL,Juan Manuel Bar,no7m,13,381,105,27.6,23.3,32.3
+CAS,ASOBAL_Juan Manuel Bar_7m,ASOBAL,Juan Manuel Bar,7m,13,40,5,12.5,5.5,26.1
+CAS,ASOBAL_Santiago Giovagnola_all,ASOBAL,Santiago Giovagnola,all,9,123,33,26.8,19.8,35.3
+CAS,ASOBAL_Santiago Giovagnola_no7m,ASOBAL,Santiago Giovagnola,no7m,9,109,31,28.4,20.8,37.5
+CAS,ASOBAL_Santiago Giovagnola_7m,ASOBAL,Santiago Giovagnola,7m,9,14,2,14.3,4.0,39.9
+CAS,ALL_Juan Manuel Bar_all,ALL,Juan Manuel Bar,all,13,421,110,26.1,22.2,30.5
+CAS,ALL_Juan Manuel Bar_no7m,ALL,Juan Manuel Bar,no7m,13,381,105,27.6,23.3,32.3
+CAS,ALL_Juan Manuel Bar_7m,ALL,Juan Manuel Bar,7m,13,40,5,12.5,5.5,26.1
+CAS,ALL_Santiago Giovagnola_all,ALL,Santiago Giovagnola,all,9,123,33,26.8,19.8,35.3
+CAS,ALL_Santiago Giovagnola_no7m,ALL,Santiago Giovagnola,no7m,9,109,31,28.4,20.8,37.5
+CAS,ALL_Santiago Giovagnola_7m,ALL,Santiago Giovagnola,7m,9,14,2,14.3,4.0,39.9
+CNG,ASOBAL_Ivan Panjan_all,ASOBAL,Ivan Panjan,all,13,375,84,22.4,18.5,26.9
+CNG,ASOBAL_Ivan Panjan_no7m,ASOBAL,Ivan Panjan,no7m,13,340,80,23.5,19.3,28.3
+CNG,ASOBAL_Ivan Panjan_7m,ASOBAL,Ivan Panjan,7m,13,35,4,11.4,4.5,26.0
+CNG,ASOBAL_Mateo Pallas_all,ASOBAL,Mateo Pallas,all,10,146,30,20.5,14.8,27.8
+CNG,ASOBAL_Mateo Pallas_no7m,ASOBAL,Mateo Pallas,no7m,10,131,28,21.4,15.2,29.2
+CNG,ASOBAL_Mateo Pallas_7m,ASOBAL,Mateo Pallas,7m,10,15,2,13.3,3.7,37.9
+CNG,ALL_Ivan Panjan_all,ALL,Ivan Panjan,all,13,375,84,22.4,18.5,26.9
+CNG,ALL_Ivan Panjan_no7m,ALL,Ivan Panjan,no7m,13,340,80,23.5,19.3,28.3
+CNG,ALL_Ivan Panjan_7m,ALL,Ivan Panjan,7m,13,35,4,11.4,4.5,26.0
+CNG,ALL_Mateo Pallas_all,ALL,Mateo Pallas,all,10,146,30,20.5,14.8,27.8
+CNG,ALL_Mateo Pallas_no7m,ALL,Mateo Pallas,no7m,10,131,28,21.4,15.2,29.2
+CNG,ALL_Mateo Pallas_7m,ALL,Mateo Pallas,7m,10,15,2,13.3,3.7,37.9
+CQN,ASOBAL_Daniel Arguillas_all,ASOBAL,Daniel Arguillas,all,5,85,17,20.0,12.9,29.7
+CQN,ASOBAL_Daniel Arguillas_no7m,ASOBAL,Daniel Arguillas,no7m,5,73,15,20.5,12.9,31.2
+CQN,ASOBAL_Daniel Arguillas_7m,ASOBAL,Daniel Arguillas,7m,5,12,2,16.7,4.7,44.8
+CQN,ASOBAL_Decsi Gabor_all,ASOBAL,Decsi Gabor,all,11,245,51,20.8,16.2,26.3
+CQN,ASOBAL_Decsi Gabor_no7m,ASOBAL,Decsi Gabor,no7m,11,218,48,22.0,17.0,28.0
+CQN,ASOBAL_Decsi Gabor_7m,ASOBAL,Decsi Gabor,7m,11,27,3,11.1,3.9,28.1
+CQN,ASOBAL_Guillem Jubany Garrote_all,ASOBAL,Guillem Jubany Garrote,all,2,10,1,10.0,1.8,40.4
+CQN,ASOBAL_Guillem Jubany Garrote_no7m,ASOBAL,Guillem Jubany Garrote,no7m,2,10,1,10.0,1.8,40.4
+CQN,ASOBAL_Guillem Jubany Garrote_7m,ASOBAL,Guillem Jubany Garrote,7m,2,0,0,,,
+CQN,ASOBAL_Juan Silvestre Sáez_all,ASOBAL,Juan Silvestre Sáez,all,1,9,2,22.2,6.3,54.7
+CQN,ASOBAL_Juan Silvestre Sáez_no7m,ASOBAL,Juan Silvestre Sáez,no7m,1,8,1,12.5,2.2,47.1
+CQN,ASOBAL_Juan Silvestre Sáez_7m,ASOBAL,Juan Silvestre Sáez,7m,1,1,1,100.0,20.7,100.0
+CQN,ASOBAL_Tomislav Olic_all,ASOBAL,Tomislav Olic,all,6,179,59,33.0,26.5,40.1
+CQN,ASOBAL_Tomislav Olic_no7m,ASOBAL,Tomislav Olic,no7m,6,161,54,33.5,26.7,41.1
+CQN,ASOBAL_Tomislav Olic_7m,ASOBAL,Tomislav Olic,7m,6,18,5,27.8,12.5,50.9
+CQN,ALL_Daniel Arguillas_all,ALL,Daniel Arguillas,all,5,85,17,20.0,12.9,29.7
+CQN,ALL_Daniel Arguillas_no7m,ALL,Daniel Arguillas,no7m,5,73,15,20.5,12.9,31.2
+CQN,ALL_Daniel Arguillas_7m,ALL,Daniel Arguillas,7m,5,12,2,16.7,4.7,44.8
+CQN,ALL_Decsi Gabor_all,ALL,Decsi Gabor,all,11,245,51,20.8,16.2,26.3
+CQN,ALL_Decsi Gabor_no7m,ALL,Decsi Gabor,no7m,11,218,48,22.0,17.0,28.0
+CQN,ALL_Decsi Gabor_7m,ALL,Decsi Gabor,7m,11,27,3,11.1,3.9,28.1
+CQN,ALL_Guillem Jubany Garrote_all,ALL,Guillem Jubany Garrote,all,2,10,1,10.0,1.8,40.4
+CQN,ALL_Guillem Jubany Garrote_no7m,ALL,Guillem Jubany Garrote,no7m,2,10,1,10.0,1.8,40.4
+CQN,ALL_Guillem Jubany Garrote_7m,ALL,Guillem Jubany Garrote,7m,2,0,0,,,
+CQN,ALL_Juan Silvestre Sáez_all,ALL,Juan Silvestre Sáez,all,1,9,2,22.2,6.3,54.7
+CQN,ALL_Juan Silvestre Sáez_no7m,ALL,Juan Silvestre Sáez,no7m,1,8,1,12.5,2.2,47.1
+CQN,ALL_Juan Silvestre Sáez_7m,ALL,Juan Silvestre Sáez,7m,1,1,1,100.0,20.7,100.0
+CQN,ALL_Tomislav Olic_all,ALL,Tomislav Olic,all,6,179,59,33.0,26.5,40.1
+CQN,ALL_Tomislav Olic_no7m,ALL,Tomislav Olic,no7m,6,161,54,33.5,26.7,41.1
+CQN,ALL_Tomislav Olic_7m,ALL,Tomislav Olic,7m,6,18,5,27.8,12.5,50.9
+EON,ASOBAL_Pau Guitart_all,ASOBAL,Pau Guitart,all,13,433,144,33.3,29.0,37.8
+EON,ASOBAL_Pau Guitart_no7m,ASOBAL,Pau Guitart,no7m,13,373,136,36.5,31.7,41.5
+EON,ASOBAL_Pau Guitart_7m,ASOBAL,Pau Guitart,7m,13,60,8,13.3,6.9,24.2
+EON,ASOBAL_Roberto Domenech_all,ASOBAL,Roberto Domenech,all,13,128,31,24.2,17.6,32.3
+EON,ASOBAL_Roberto Domenech_no7m,ASOBAL,Roberto Domenech,no7m,13,116,24,20.7,14.3,28.9
+EON,ASOBAL_Roberto Domenech_7m,ASOBAL,Roberto Domenech,7m,13,12,7,58.3,32.0,80.7
+EON,ALL_Pau Guitart_all,ALL,Pau Guitart,all,13,433,144,33.3,29.0,37.8
+EON,ALL_Pau Guitart_no7m,ALL,Pau Guitart,no7m,13,373,136,36.5,31.7,41.5
+EON,ALL_Pau Guitart_7m,ALL,Pau Guitart,7m,13,60,8,13.3,6.9,24.2
+EON,ALL_Roberto Domenech_all,ALL,Roberto Domenech,all,13,128,31,24.2,17.6,32.3
+EON,ALL_Roberto Domenech_no7m,ALL,Roberto Domenech,no7m,13,116,24,20.7,14.3,28.9
+EON,ALL_Roberto Domenech_7m,ALL,Roberto Domenech,7m,13,12,7,58.3,32.0,80.7
+GRA,ASOBAL_Lluc Borrell_all,ASOBAL,Lluc Borrell,all,8,114,31,27.2,19.9,36.0
+GRA,ASOBAL_Lluc Borrell_no7m,ASOBAL,Lluc Borrell,no7m,8,107,31,29.0,21.2,38.2
+GRA,ASOBAL_Lluc Borrell_7m,ASOBAL,Lluc Borrell,7m,8,7,0,0.0,0.0,35.4
+GRA,ASOBAL_Pau Panitti_all,ASOBAL,Pau Panitti,all,13,435,103,23.7,19.9,27.9
+GRA,ASOBAL_Pau Panitti_no7m,ASOBAL,Pau Panitti,no7m,13,405,97,24.0,20.1,28.3
+GRA,ASOBAL_Pau Panitti_7m,ASOBAL,Pau Panitti,7m,13,30,6,20.0,9.5,37.3
+GRA,ALL_Lluc Borrell_all,ALL,Lluc Borrell,all,8,114,31,27.2,19.9,36.0
+GRA,ALL_Lluc Borrell_no7m,ALL,Lluc Borrell,no7m,8,107,31,29.0,21.2,38.2
+GRA,ALL_Lluc Borrell_7m,ALL,Lluc Borrell,7m,8,7,0,0.0,0.0,35.4
+GRA,ALL_Pau Panitti_all,ALL,Pau Panitti,all,13,435,103,23.7,19.9,27.9
+GRA,ALL_Pau Panitti_no7m,ALL,Pau Panitti,no7m,13,405,97,24.0,20.1,28.3
+GRA,ALL_Pau Panitti_7m,ALL,Pau Panitti,7m,13,30,6,20.0,9.5,37.3
+Ho3NNL6A9g9hqo66bLkuTg,CL_Gogov_all,CL,Gogov,all,3,55,13,23.6,14.4,36.3
+Ho3NNL6A9g9hqo66bLkuTg,CL_Gogov_no7m,CL,Gogov,no7m,3,49,13,26.5,16.2,40.3
+Ho3NNL6A9g9hqo66bLkuTg,CL_Gogov_7m,CL,Gogov,7m,3,6,0,0.0,0.0,39.0
+Ho3NNL6A9g9hqo66bLkuTg,CL_Wałach_all,CL,Wałach,all,5,154,47,30.5,23.8,38.2
+Ho3NNL6A9g9hqo66bLkuTg,CL_Wałach_no7m,CL,Wałach,no7m,5,140,45,32.1,25.0,40.3
+Ho3NNL6A9g9hqo66bLkuTg,CL_Wałach_7m,CL,Wałach,7m,5,14,2,14.3,4.0,39.9
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Gogov_all,ALL,Gogov,all,3,55,13,23.6,14.4,36.3
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Gogov_no7m,ALL,Gogov,no7m,3,49,13,26.5,16.2,40.3
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Gogov_7m,ALL,Gogov,7m,3,6,0,0.0,0.0,39.0
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Wałach_all,ALL,Wałach,all,5,154,47,30.5,23.8,38.2
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Wałach_no7m,ALL,Wałach,no7m,5,140,45,32.1,25.0,40.3
+Ho3NNL6A9g9hqo66bLkuTg,ALL_Wałach_7m,ALL,Wałach,7m,5,14,2,14.3,4.0,39.9
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Bolzinger_all,CL,Bolzinger,all,5,90,24,26.7,18.6,36.6
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Bolzinger_no7m,CL,Bolzinger,no7m,5,81,23,28.4,19.7,39.0
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Bolzinger_7m,CL,Bolzinger,7m,5,9,1,11.1,2.0,43.5
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Desbonnet_all,CL,Desbonnet,all,6,173,46,26.6,20.6,33.6
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Desbonnet_no7m,CL,Desbonnet,no7m,6,163,43,26.4,20.2,33.6
+Iu6YXzV9GiRCnfLxHe7HuA,CL_Desbonnet_7m,CL,Desbonnet,7m,6,10,3,30.0,10.8,60.3
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Bolzinger_all,ALL,Bolzinger,all,5,90,24,26.7,18.6,36.6
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Bolzinger_no7m,ALL,Bolzinger,no7m,5,81,23,28.4,19.7,39.0
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Bolzinger_7m,ALL,Bolzinger,7m,5,9,1,11.1,2.0,43.5
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Desbonnet_all,ALL,Desbonnet,all,6,173,46,26.6,20.6,33.6
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Desbonnet_no7m,ALL,Desbonnet,no7m,6,163,43,26.4,20.2,33.6
+Iu6YXzV9GiRCnfLxHe7HuA,ALL_Desbonnet_7m,ALL,Desbonnet,7m,6,10,3,30.0,10.8,60.3
+LOG,ASOBAL_Marcos Cancio_all,ASOBAL,Marcos Cancio,all,8,193,47,24.4,18.8,30.9
+LOG,ASOBAL_Marcos Cancio_no7m,ASOBAL,Marcos Cancio,no7m,8,175,45,25.7,19.8,32.7
+LOG,ASOBAL_Marcos Cancio_7m,ASOBAL,Marcos Cancio,7m,8,18,2,11.1,3.1,32.8
+LOG,ASOBAL_Xoan Ledo_all,ASOBAL,Xoan Ledo,all,12,392,122,31.1,26.7,35.9
+LOG,ASOBAL_Xoan Ledo_no7m,ASOBAL,Xoan Ledo,no7m,12,355,111,31.3,26.7,36.3
+LOG,ASOBAL_Xoan Ledo_7m,ASOBAL,Xoan Ledo,7m,12,37,11,29.7,17.5,45.8
+LOG,ALL_Marcos Cancio_all,ALL,Marcos Cancio,all,8,193,47,24.4,18.8,30.9
+LOG,ALL_Marcos Cancio_no7m,ALL,Marcos Cancio,no7m,8,175,45,25.7,19.8,32.7
+LOG,ALL_Marcos Cancio_7m,ALL,Marcos Cancio,7m,8,18,2,11.1,3.1,32.8
+LOG,ALL_Xoan Ledo_all,ALL,Xoan Ledo,all,12,392,122,31.1,26.7,35.9
+LOG,ALL_Xoan Ledo_no7m,ALL,Xoan Ledo,no7m,12,355,111,31.3,26.7,36.3
+LOG,ALL_Xoan Ledo_7m,ALL,Xoan Ledo,7m,12,37,11,29.7,17.5,45.8
+LfHsb32bxgz_4MPSx52yKQ,CL_Car_all,CL,Car,all,4,16,3,18.8,6.6,43.0
+LfHsb32bxgz_4MPSx52yKQ,CL_Car_no7m,CL,Car,no7m,4,14,3,21.4,7.6,47.6
+LfHsb32bxgz_4MPSx52yKQ,CL_Car_7m,CL,Car,7m,4,2,0,0.0,0.0,65.8
+LfHsb32bxgz_4MPSx52yKQ,CL_Pilipovic_all,CL,Pilipovic,all,6,230,58,25.2,20.0,31.2
+LfHsb32bxgz_4MPSx52yKQ,CL_Pilipovic_no7m,CL,Pilipovic,no7m,6,216,58,26.9,21.4,33.1
+LfHsb32bxgz_4MPSx52yKQ,CL_Pilipovic_7m,CL,Pilipovic,7m,6,14,0,0.0,0.0,21.5
+LfHsb32bxgz_4MPSx52yKQ,ALL_Car_all,ALL,Car,all,4,16,3,18.8,6.6,43.0
+LfHsb32bxgz_4MPSx52yKQ,ALL_Car_no7m,ALL,Car,no7m,4,14,3,21.4,7.6,47.6
+LfHsb32bxgz_4MPSx52yKQ,ALL_Car_7m,ALL,Car,7m,4,2,0,0.0,0.0,65.8
+LfHsb32bxgz_4MPSx52yKQ,ALL_Pilipovic_all,ALL,Pilipovic,all,6,230,58,25.2,20.0,31.2
+LfHsb32bxgz_4MPSx52yKQ,ALL_Pilipovic_no7m,ALL,Pilipovic,no7m,6,216,58,26.9,21.4,33.1
+LfHsb32bxgz_4MPSx52yKQ,ALL_Pilipovic_7m,ALL,Pilipovic,7m,6,14,0,0.0,0.0,21.5
+NAV,ASOBAL_Dzmitry Patotski_all,ASOBAL,Dzmitry Patotski,all,13,217,50,23.0,17.9,29.1
+NAV,ASOBAL_Dzmitry Patotski_no7m,ASOBAL,Dzmitry Patotski,no7m,13,191,48,25.1,19.5,31.7
+NAV,ASOBAL_Dzmitry Patotski_7m,ASOBAL,Dzmitry Patotski,7m,13,26,2,7.7,2.1,24.1
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_all,ASOBAL,Mateus Cristian Nascimiento Martins,all,13,390,96,24.6,20.6,29.1
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_no7m,ASOBAL,Mateus Cristian Nascimiento Martins,no7m,13,353,90,25.5,21.2,30.3
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_7m,ASOBAL,Mateus Cristian Nascimiento Martins,7m,13,37,6,16.2,7.7,31.1
+NAV,ALL_Dzmitry Patotski_all,ALL,Dzmitry Patotski,all,13,217,50,23.0,17.9,29.1
+NAV,ALL_Dzmitry Patotski_no7m,ALL,Dzmitry Patotski,no7m,13,191,48,25.1,19.5,31.7
+NAV,ALL_Dzmitry Patotski_7m,ALL,Dzmitry Patotski,7m,13,26,2,7.7,2.1,24.1
+NAV,ALL_Mateus Cristian Nascimiento Martins_all,ALL,Mateus Cristian Nascimiento Martins,all,13,390,96,24.6,20.6,29.1
+NAV,ALL_Mateus Cristian Nascimiento Martins_no7m,ALL,Mateus Cristian Nascimiento Martins,no7m,13,353,90,25.5,21.2,30.3
+NAV,ALL_Mateus Cristian Nascimiento Martins_7m,ALL,Mateus Cristian Nascimiento Martins,7m,13,37,6,16.2,7.7,31.1
+PGE,ASOBAL_Matej Asanin_all,ASOBAL,Matej Asanin,all,11,348,106,30.5,25.9,35.5
+PGE,ASOBAL_Matej Asanin_no7m,ASOBAL,Matej Asanin,no7m,11,314,91,29.0,24.2,34.2
+PGE,ASOBAL_Matej Asanin_7m,ASOBAL,Matej Asanin,7m,11,34,15,44.1,28.9,60.5
+PGE,ASOBAL_Álvaro De Hita_all,ASOBAL,Álvaro De Hita,all,12,201,45,22.4,17.2,28.6
+PGE,ASOBAL_Álvaro De Hita_no7m,ASOBAL,Álvaro De Hita,no7m,12,188,42,22.3,17.0,28.8
+PGE,ASOBAL_Álvaro De Hita_7m,ASOBAL,Álvaro De Hita,7m,12,13,3,23.1,8.2,50.3
+PGE,ALL_Matej Asanin_all,ALL,Matej Asanin,all,11,348,106,30.5,25.9,35.5
+PGE,ALL_Matej Asanin_no7m,ALL,Matej Asanin,no7m,11,314,91,29.0,24.2,34.2
+PGE,ALL_Matej Asanin_7m,ALL,Matej Asanin,7m,11,34,15,44.1,28.9,60.5
+PGE,ALL_Álvaro De Hita_all,ALL,Álvaro De Hita,all,12,201,45,22.4,17.2,28.6
+PGE,ALL_Álvaro De Hita_no7m,ALL,Álvaro De Hita,no7m,12,188,42,22.3,17.0,28.8
+PGE,ALL_Álvaro De Hita_7m,ALL,Álvaro De Hita,7m,12,13,3,23.1,8.2,50.3
+PSG,ASOBAL_Carlos Ramon Ordiñana_all,ASOBAL,Carlos Ramon Ordiñana,all,1,21,4,19.0,7.7,40.0
+PSG,ASOBAL_Carlos Ramon Ordiñana_no7m,ASOBAL,Carlos Ramon Ordiñana,no7m,1,21,4,19.0,7.7,40.0
+PSG,ASOBAL_Carlos Ramon Ordiñana_7m,ASOBAL,Carlos Ramon Ordiñana,7m,1,0,0,,,
+PSG,ASOBAL_Daniel Martínez_all,ASOBAL,Daniel Martínez,all,10,258,71,27.5,22.4,33.3
+PSG,ASOBAL_Daniel Martínez_no7m,ASOBAL,Daniel Martínez,no7m,10,245,70,28.6,23.3,34.5
+PSG,ASOBAL_Daniel Martínez_7m,ASOBAL,Daniel Martínez,7m,10,13,1,7.7,1.4,33.3
+PSG,ASOBAL_Juan Ignacio Villarreal_all,ASOBAL,Juan Ignacio Villarreal,all,12,225,49,21.8,16.9,27.6
+PSG,ASOBAL_Juan Ignacio Villarreal_no7m,ASOBAL,Juan Ignacio Villarreal,no7m,12,203,41,20.2,15.3,26.2
+PSG,ASOBAL_Juan Ignacio Villarreal_7m,ASOBAL,Juan Ignacio Villarreal,7m,12,22,8,36.4,19.7,57.0
+PSG,ALL_Carlos Ramon Ordiñana_all,ALL,Carlos Ramon Ordiñana,all,1,21,4,19.0,7.7,40.0
+PSG,ALL_Carlos Ramon Ordiñana_no7m,ALL,Carlos Ramon Ordiñana,no7m,1,21,4,19.0,7.7,40.0
+PSG,ALL_Carlos Ramon Ordiñana_7m,ALL,Carlos Ramon Ordiñana,7m,1,0,0,,,
+PSG,ALL_Daniel Martínez_all,ALL,Daniel Martínez,all,10,258,71,27.5,22.4,33.3
+PSG,ALL_Daniel Martínez_no7m,ALL,Daniel Martínez,no7m,10,245,70,28.6,23.3,34.5
+PSG,ALL_Daniel Martínez_7m,ALL,Daniel Martínez,7m,10,13,1,7.7,1.4,33.3
+PSG,ALL_Juan Ignacio Villarreal_all,ALL,Juan Ignacio Villarreal,all,12,225,49,21.8,16.9,27.6
+PSG,ALL_Juan Ignacio Villarreal_no7m,ALL,Juan Ignacio Villarreal,no7m,12,203,41,20.2,15.3,26.2
+PSG,ALL_Juan Ignacio Villarreal_7m,ALL,Juan Ignacio Villarreal,7m,12,22,8,36.4,19.7,57.0
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_all,CL,Alilovic,all,9,116,26,22.4,15.8,30.8
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_no7m,CL,Alilovic,no7m,9,94,23,24.5,16.9,34.0
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_7m,CL,Alilovic,7m,9,22,3,13.6,4.7,33.3
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Vujović_all,CL,Vujović,all,8,221,63,28.5,23.0,34.8
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Vujović_no7m,CL,Vujović,no7m,8,204,62,30.4,24.5,37.0
+Qg5-SUEq-U2qV3euQZ48RQ,CL_Vujović_7m,CL,Vujović,7m,8,17,1,5.9,1.0,27.0
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Alilovic_all,ALL,Alilovic,all,9,116,26,22.4,15.8,30.8
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Alilovic_no7m,ALL,Alilovic,no7m,9,94,23,24.5,16.9,34.0
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Alilovic_7m,ALL,Alilovic,7m,9,22,3,13.6,4.7,33.3
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_all,ALL,Vujović,all,8,221,63,28.5,23.0,34.8
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_no7m,ALL,Vujović,no7m,8,204,62,30.4,24.5,37.0
+Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_7m,ALL,Vujović,7m,8,17,1,5.9,1.0,27.0
+SEV,ASOBAL_Kilian Ramírez_all,ASOBAL,Kilian Ramírez,all,10,190,46,24.2,18.7,30.8
+SEV,ASOBAL_Kilian Ramírez_no7m,ASOBAL,Kilian Ramírez,no7m,10,175,46,26.3,20.3,33.3
+SEV,ASOBAL_Kilian Ramírez_7m,ASOBAL,Kilian Ramírez,7m,10,15,0,0.0,-0.0,20.4
+SEV,ASOBAL_Leo Tercariol_all,ASOBAL,Leo Tercariol,all,13,377,97,25.7,21.6,30.4
+SEV,ASOBAL_Leo Tercariol_no7m,ASOBAL,Leo Tercariol,no7m,13,344,90,26.2,21.8,31.1
+SEV,ASOBAL_Leo Tercariol_7m,ASOBAL,Leo Tercariol,7m,13,33,7,21.2,10.7,37.8
+SEV,ALL_Kilian Ramírez_all,ALL,Kilian Ramírez,all,10,190,46,24.2,18.7,30.8
+SEV,ALL_Kilian Ramírez_no7m,ALL,Kilian Ramírez,no7m,10,175,46,26.3,20.3,33.3
+SEV,ALL_Kilian Ramírez_7m,ALL,Kilian Ramírez,7m,10,15,0,0.0,-0.0,20.4
+SEV,ALL_Leo Tercariol_all,ALL,Leo Tercariol,all,13,377,97,25.7,21.6,30.4
+SEV,ALL_Leo Tercariol_no7m,ALL,Leo Tercariol,no7m,13,344,90,26.2,21.8,31.1
+SEV,ALL_Leo Tercariol_7m,ALL,Leo Tercariol,7m,13,33,7,21.2,10.7,37.8
+TLV,ASOBAL_Rangel Da Rosa_all,ASOBAL,Rangel Da Rosa,all,13,314,104,33.1,28.1,38.5
+TLV,ASOBAL_Rangel Da Rosa_no7m,ASOBAL,Rangel Da Rosa,no7m,13,270,96,35.6,30.1,41.4
+TLV,ASOBAL_Rangel Da Rosa_7m,ASOBAL,Rangel Da Rosa,7m,13,44,8,18.2,9.5,32.0
+TLV,ASOBAL_Saeid Barkhordari_all,ASOBAL,Saeid Barkhordari,all,13,207,56,27.1,21.5,33.5
+TLV,ASOBAL_Saeid Barkhordari_no7m,ASOBAL,Saeid Barkhordari,no7m,13,178,46,25.8,20.0,32.7
+TLV,ASOBAL_Saeid Barkhordari_7m,ASOBAL,Saeid Barkhordari,7m,13,29,10,34.5,19.9,52.7
+TLV,ALL_Rangel Da Rosa_all,ALL,Rangel Da Rosa,all,13,314,104,33.1,28.1,38.5
+TLV,ALL_Rangel Da Rosa_no7m,ALL,Rangel Da Rosa,no7m,13,270,96,35.6,30.1,41.4
+TLV,ALL_Rangel Da Rosa_7m,ALL,Rangel Da Rosa,7m,13,44,8,18.2,9.5,32.0
+TLV,ALL_Saeid Barkhordari_all,ALL,Saeid Barkhordari,all,13,207,56,27.1,21.5,33.5
+TLV,ALL_Saeid Barkhordari_no7m,ALL,Saeid Barkhordari,no7m,13,178,46,25.8,20.0,32.7
+TLV,ALL_Saeid Barkhordari_7m,ALL,Saeid Barkhordari,7m,13,29,10,34.5,19.9,52.7
+UlvtLsTlg8pJWiC7dxqtTg,CL_Bonde_all,CL,Bonde,all,6,203,58,28.6,22.8,35.1
+UlvtLsTlg8pJWiC7dxqtTg,CL_Bonde_no7m,CL,Bonde,no7m,6,190,57,30.0,23.9,36.9
+UlvtLsTlg8pJWiC7dxqtTg,CL_Bonde_7m,CL,Bonde,7m,6,13,1,7.7,1.4,33.3
+UlvtLsTlg8pJWiC7dxqtTg,CL_Pesic_all,CL,Pesic,all,2,25,3,12.0,4.2,30.0
+UlvtLsTlg8pJWiC7dxqtTg,CL_Pesic_no7m,CL,Pesic,no7m,2,23,3,13.0,4.5,32.1
+UlvtLsTlg8pJWiC7dxqtTg,CL_Pesic_7m,CL,Pesic,7m,2,2,0,0.0,0.0,65.8
+UlvtLsTlg8pJWiC7dxqtTg,CL_Rambaud_all,CL,Rambaud,all,1,1,0,0.0,0.0,79.3
+UlvtLsTlg8pJWiC7dxqtTg,CL_Rambaud_no7m,CL,Rambaud,no7m,1,0,0,,,
+UlvtLsTlg8pJWiC7dxqtTg,CL_Rambaud_7m,CL,Rambaud,7m,1,1,0,0.0,0.0,79.3
+UlvtLsTlg8pJWiC7dxqtTg,CL_Salmon_all,CL,Salmon,all,1,4,1,25.0,4.6,69.9
+UlvtLsTlg8pJWiC7dxqtTg,CL_Salmon_no7m,CL,Salmon,no7m,1,4,1,25.0,4.6,69.9
+UlvtLsTlg8pJWiC7dxqtTg,CL_Salmon_7m,CL,Salmon,7m,1,0,0,,,
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Bonde_all,ALL,Bonde,all,6,203,58,28.6,22.8,35.1
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Bonde_no7m,ALL,Bonde,no7m,6,190,57,30.0,23.9,36.9
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Bonde_7m,ALL,Bonde,7m,6,13,1,7.7,1.4,33.3
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Pesic_all,ALL,Pesic,all,2,25,3,12.0,4.2,30.0
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Pesic_no7m,ALL,Pesic,no7m,2,23,3,13.0,4.5,32.1
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Pesic_7m,ALL,Pesic,7m,2,2,0,0.0,0.0,65.8
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Rambaud_all,ALL,Rambaud,all,1,1,0,0.0,0.0,79.3
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Rambaud_no7m,ALL,Rambaud,no7m,1,0,0,,,
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Rambaud_7m,ALL,Rambaud,7m,1,1,0,0.0,0.0,79.3
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_all,ALL,Salmon,all,1,4,1,25.0,4.6,69.9
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_no7m,ALL,Salmon,no7m,1,4,1,25.0,4.6,69.9
+UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_7m,ALL,Salmon,7m,1,0,0,,,
+VDA,ASOBAL_Filip Saric_all,ASOBAL,Filip Saric,all,13,233,49,21.0,16.3,26.7
+VDA,ASOBAL_Filip Saric_no7m,ASOBAL,Filip Saric,no7m,13,216,46,21.3,16.4,27.2
+VDA,ASOBAL_Filip Saric_7m,ASOBAL,Filip Saric,7m,13,17,3,17.6,6.2,41.0
+VDA,ASOBAL_Vasco Teixeira_all,ASOBAL,Vasco Teixeira,all,12,301,83,27.6,22.8,32.9
+VDA,ASOBAL_Vasco Teixeira_no7m,ASOBAL,Vasco Teixeira,no7m,12,278,77,27.7,22.8,33.2
+VDA,ASOBAL_Vasco Teixeira_7m,ASOBAL,Vasco Teixeira,7m,12,23,6,26.1,12.5,46.5
+VDA,ALL_Filip Saric_all,ALL,Filip Saric,all,13,233,49,21.0,16.3,26.7
+VDA,ALL_Filip Saric_no7m,ALL,Filip Saric,no7m,13,216,46,21.3,16.4,27.2
+VDA,ALL_Filip Saric_7m,ALL,Filip Saric,7m,13,17,3,17.6,6.2,41.0
+VDA,ALL_Vasco Teixeira_all,ALL,Vasco Teixeira,all,12,301,83,27.6,22.8,32.9
+VDA,ALL_Vasco Teixeira_no7m,ALL,Vasco Teixeira,no7m,12,278,77,27.7,22.8,33.2
+VDA,ALL_Vasco Teixeira_7m,ALL,Vasco Teixeira,7m,12,23,6,26.1,12.5,46.5
+ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_all,CL,Bellahcene,all,9,130,39,30.0,22.8,38.4
+ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_no7m,CL,Bellahcene,no7m,9,114,36,31.6,23.8,40.6
+ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_7m,CL,Bellahcene,7m,9,16,3,18.8,6.6,43.0
+ZkfCu81QMPee22wu_nX_jQ,CL_Iancu_all,CL,Iancu,all,10,277,74,26.7,21.8,32.2
+ZkfCu81QMPee22wu_nX_jQ,CL_Iancu_no7m,CL,Iancu,no7m,10,263,72,27.4,22.3,33.1
+ZkfCu81QMPee22wu_nX_jQ,CL_Iancu_7m,CL,Iancu,7m,10,14,2,14.3,4.0,39.9
+ZkfCu81QMPee22wu_nX_jQ,ALL_Bellahcene_all,ALL,Bellahcene,all,9,130,39,30.0,22.8,38.4
+ZkfCu81QMPee22wu_nX_jQ,ALL_Bellahcene_no7m,ALL,Bellahcene,no7m,9,114,36,31.6,23.8,40.6
+ZkfCu81QMPee22wu_nX_jQ,ALL_Bellahcene_7m,ALL,Bellahcene,7m,9,16,3,18.8,6.6,43.0
+ZkfCu81QMPee22wu_nX_jQ,ALL_Iancu_all,ALL,Iancu,all,10,277,74,26.7,21.8,32.2
+ZkfCu81QMPee22wu_nX_jQ,ALL_Iancu_no7m,ALL,Iancu,no7m,10,263,72,27.4,22.3,33.1
+ZkfCu81QMPee22wu_nX_jQ,ALL_Iancu_7m,ALL,Iancu,7m,10,14,2,14.3,4.0,39.9
+_q2ySU3AKuzidiJ8KmSvhw,CL_Aly Abdelmotaleb Aly_all,CL,Aly Abdelmotaleb Aly,all,8,164,43,26.2,20.1,33.4
+_q2ySU3AKuzidiJ8KmSvhw,CL_Aly Abdelmotaleb Aly_no7m,CL,Aly Abdelmotaleb Aly,no7m,8,145,37,25.5,19.1,33.2
+_q2ySU3AKuzidiJ8KmSvhw,CL_Aly Abdelmotaleb Aly_7m,CL,Aly Abdelmotaleb Aly,7m,8,19,6,31.6,15.4,54.0
+_q2ySU3AKuzidiJ8KmSvhw,CL_Kristensen_all,CL,Kristensen,all,9,235,49,20.9,16.1,26.5
+_q2ySU3AKuzidiJ8KmSvhw,CL_Kristensen_no7m,CL,Kristensen,no7m,9,212,46,21.7,16.7,27.7
+_q2ySU3AKuzidiJ8KmSvhw,CL_Kristensen_7m,CL,Kristensen,7m,9,23,3,13.0,4.5,32.1
+_q2ySU3AKuzidiJ8KmSvhw,CL_Póvoas_all,CL,Póvoas,all,2,11,0,0.0,0.0,25.9
+_q2ySU3AKuzidiJ8KmSvhw,CL_Póvoas_no7m,CL,Póvoas,no7m,2,7,0,0.0,0.0,35.4
+_q2ySU3AKuzidiJ8KmSvhw,CL_Póvoas_7m,CL,Póvoas,7m,2,4,0,0.0,0.0,49.0
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Aly Abdelmotaleb Aly_all,ALL,Aly Abdelmotaleb Aly,all,8,164,43,26.2,20.1,33.4
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Aly Abdelmotaleb Aly_no7m,ALL,Aly Abdelmotaleb Aly,no7m,8,145,37,25.5,19.1,33.2
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Aly Abdelmotaleb Aly_7m,ALL,Aly Abdelmotaleb Aly,7m,8,19,6,31.6,15.4,54.0
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Kristensen_all,ALL,Kristensen,all,9,235,49,20.9,16.1,26.5
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Kristensen_no7m,ALL,Kristensen,no7m,9,212,46,21.7,16.7,27.7
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Kristensen_7m,ALL,Kristensen,7m,9,23,3,13.0,4.5,32.1
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Póvoas_all,ALL,Póvoas,all,2,11,0,0.0,0.0,25.9
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Póvoas_no7m,ALL,Póvoas,no7m,2,7,0,0.0,0.0,35.4
+_q2ySU3AKuzidiJ8KmSvhw,ALL_Póvoas_7m,ALL,Póvoas,7m,2,4,0,0.0,0.0,49.0
+djTz_stKMDorjkgRSoN_-A,CL_Ludwig_all,CL,Ludwig,all,10,187,46,24.6,19.0,31.2
+djTz_stKMDorjkgRSoN_-A,CL_Ludwig_no7m,CL,Ludwig,no7m,10,170,45,26.5,20.4,33.6
+djTz_stKMDorjkgRSoN_-A,CL_Ludwig_7m,CL,Ludwig,7m,10,17,1,5.9,1.0,27.0
+djTz_stKMDorjkgRSoN_-A,CL_Palicka_all,CL,Palicka,all,8,246,65,26.4,21.3,32.3
+djTz_stKMDorjkgRSoN_-A,CL_Palicka_no7m,CL,Palicka,no7m,8,224,61,27.2,21.8,33.4
+djTz_stKMDorjkgRSoN_-A,CL_Palicka_7m,CL,Palicka,7m,8,22,4,18.2,7.3,38.5
+djTz_stKMDorjkgRSoN_-A,ALL_Ludwig_all,ALL,Ludwig,all,10,187,46,24.6,19.0,31.2
+djTz_stKMDorjkgRSoN_-A,ALL_Ludwig_no7m,ALL,Ludwig,no7m,10,170,45,26.5,20.4,33.6
+djTz_stKMDorjkgRSoN_-A,ALL_Ludwig_7m,ALL,Ludwig,7m,10,17,1,5.9,1.0,27.0
+djTz_stKMDorjkgRSoN_-A,ALL_Palicka_all,ALL,Palicka,all,8,246,65,26.4,21.3,32.3
+djTz_stKMDorjkgRSoN_-A,ALL_Palicka_no7m,ALL,Palicka,no7m,8,224,61,27.2,21.8,33.4
+djTz_stKMDorjkgRSoN_-A,ALL_Palicka_7m,ALL,Palicka,7m,8,22,4,18.2,7.3,38.5
+dzpyHR4kw7L5oI3flWtPSQ,CL_Møller_all,CL,Møller,all,10,294,68,23.1,18.7,28.3
+dzpyHR4kw7L5oI3flWtPSQ,CL_Møller_no7m,CL,Møller,no7m,10,268,62,23.1,18.5,28.5
+dzpyHR4kw7L5oI3flWtPSQ,CL_Møller_7m,CL,Møller,7m,10,26,6,23.1,11.0,42.1
+dzpyHR4kw7L5oI3flWtPSQ,CL_Wolff_all,CL,Wolff,all,9,124,26,21.0,14.7,29.0
+dzpyHR4kw7L5oI3flWtPSQ,CL_Wolff_no7m,CL,Wolff,no7m,9,112,24,21.4,14.8,29.9
+dzpyHR4kw7L5oI3flWtPSQ,CL_Wolff_7m,CL,Wolff,7m,9,12,2,16.7,4.7,44.8
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Møller_all,ALL,Møller,all,10,294,68,23.1,18.7,28.3
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Møller_no7m,ALL,Møller,no7m,10,268,62,23.1,18.5,28.5
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Møller_7m,ALL,Møller,7m,10,26,6,23.1,11.0,42.1
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Wolff_all,ALL,Wolff,all,9,124,26,21.0,14.7,29.0
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Wolff_no7m,ALL,Wolff,no7m,9,112,24,21.4,14.8,29.9
+dzpyHR4kw7L5oI3flWtPSQ,ALL_Wolff_7m,ALL,Wolff,7m,9,12,2,16.7,4.7,44.8
+fPt471s6HJshvKo2LhvMJQ,CL_Kastelic_all,CL,Kastelic,all,6,150,41,27.3,20.8,35.0
+fPt471s6HJshvKo2LhvMJQ,CL_Kastelic_no7m,CL,Kastelic,no7m,6,143,40,28.0,21.3,35.8
+fPt471s6HJshvKo2LhvMJQ,CL_Kastelic_7m,CL,Kastelic,7m,6,7,1,14.3,2.6,51.3
+fPt471s6HJshvKo2LhvMJQ,CL_Meštric_all,CL,Meštric,all,6,100,27,27.0,19.3,36.4
+fPt471s6HJshvKo2LhvMJQ,CL_Meštric_no7m,CL,Meštric,no7m,6,93,27,29.0,20.8,38.9
+fPt471s6HJshvKo2LhvMJQ,CL_Meštric_7m,CL,Meštric,7m,6,7,0,0.0,0.0,35.4
+fPt471s6HJshvKo2LhvMJQ,ALL_Kastelic_all,ALL,Kastelic,all,6,150,41,27.3,20.8,35.0
+fPt471s6HJshvKo2LhvMJQ,ALL_Kastelic_no7m,ALL,Kastelic,no7m,6,143,40,28.0,21.3,35.8
+fPt471s6HJshvKo2LhvMJQ,ALL_Kastelic_7m,ALL,Kastelic,7m,6,7,1,14.3,2.6,51.3
+fPt471s6HJshvKo2LhvMJQ,ALL_Meštric_all,ALL,Meštric,all,6,100,27,27.0,19.3,36.4
+fPt471s6HJshvKo2LhvMJQ,ALL_Meštric_no7m,ALL,Meštric,no7m,6,93,27,29.0,20.8,38.9
+fPt471s6HJshvKo2LhvMJQ,ALL_Meštric_7m,ALL,Meštric,7m,6,7,0,0.0,0.0,35.4
+hputODilVqNbBbAttPlUww,CL_Corrales_all,CL,Corrales,all,9,223,48,21.5,16.6,27.4
+hputODilVqNbBbAttPlUww,CL_Corrales_no7m,CL,Corrales,no7m,9,204,48,23.5,18.2,29.8
+hputODilVqNbBbAttPlUww,CL_Corrales_7m,CL,Corrales,7m,9,19,0,0.0,0.0,16.8
+hputODilVqNbBbAttPlUww,CL_Løvkvist_all,CL,Løvkvist,all,7,190,53,27.9,22.0,34.7
+hputODilVqNbBbAttPlUww,CL_Løvkvist_no7m,CL,Løvkvist,no7m,7,174,49,28.2,22.0,35.3
+hputODilVqNbBbAttPlUww,CL_Løvkvist_7m,CL,Løvkvist,7m,7,16,4,25.0,10.2,49.5
+hputODilVqNbBbAttPlUww,ALL_Corrales_all,ALL,Corrales,all,9,223,48,21.5,16.6,27.4
+hputODilVqNbBbAttPlUww,ALL_Corrales_no7m,ALL,Corrales,no7m,9,204,48,23.5,18.2,29.8
+hputODilVqNbBbAttPlUww,ALL_Corrales_7m,ALL,Corrales,7m,9,19,0,0.0,0.0,16.8
+hputODilVqNbBbAttPlUww,ALL_Løvkvist_all,ALL,Løvkvist,all,7,190,53,27.9,22.0,34.7
+hputODilVqNbBbAttPlUww,ALL_Løvkvist_no7m,ALL,Løvkvist,no7m,7,174,49,28.2,22.0,35.3
+hputODilVqNbBbAttPlUww,ALL_Løvkvist_7m,ALL,Løvkvist,7m,7,16,4,25.0,10.2,49.5
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Appelgren_all,CL,Appelgren,all,9,104,38,36.5,27.9,46.1
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Appelgren_no7m,CL,Appelgren,no7m,9,85,32,37.6,28.1,48.3
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Appelgren_7m,CL,Appelgren,7m,9,19,6,31.6,15.4,54.0
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Nielsen_all,CL,Nielsen,all,10,328,116,35.4,30.4,40.7
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Nielsen_no7m,CL,Nielsen,no7m,10,302,114,37.7,32.5,43.3
+jV5CzKP5W_-TGMWEwA-jVQ,CL_Nielsen_7m,CL,Nielsen,7m,10,26,2,7.7,2.1,24.1
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Appelgren_all,ALL,Appelgren,all,9,104,38,36.5,27.9,46.1
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Appelgren_no7m,ALL,Appelgren,no7m,9,85,32,37.6,28.1,48.3
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Appelgren_7m,ALL,Appelgren,7m,9,19,6,31.6,15.4,54.0
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Nielsen_all,ALL,Nielsen,all,10,328,116,35.4,30.4,40.7
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Nielsen_no7m,ALL,Nielsen,no7m,10,302,114,37.7,32.5,43.3
+jV5CzKP5W_-TGMWEwA-jVQ,ALL_Nielsen_7m,ALL,Nielsen,7m,10,26,2,7.7,2.1,24.1
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Engeset-Nordanger Knudsen_all,CL,Engeset-Nordanger Knudsen,all,1,3,0,0.0,0.0,56.2
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Engeset-Nordanger Knudsen_no7m,CL,Engeset-Nordanger Knudsen,no7m,1,2,0,0.0,0.0,65.8
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Engeset-Nordanger Knudsen_7m,CL,Engeset-Nordanger Knudsen,7m,1,1,0,0.0,0.0,79.3
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Knudsen_all,CL,Knudsen,all,5,40,6,15.0,7.1,29.1
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Knudsen_no7m,CL,Knudsen,no7m,5,35,6,17.1,8.1,32.7
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Knudsen_7m,CL,Knudsen,7m,5,5,0,0.0,-0.0,43.4
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Neupart_all,CL,Neupart,all,6,214,36,16.8,12.4,22.4
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Neupart_no7m,CL,Neupart,no7m,6,200,33,16.5,12.0,22.3
+kZVHhs7nxEhEqyCf6iK_Sw,CL_Neupart_7m,CL,Neupart,7m,6,14,3,21.4,7.6,47.6
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Engeset-Nordanger Knudsen_all,ALL,Engeset-Nordanger Knudsen,all,1,3,0,0.0,0.0,56.2
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Engeset-Nordanger Knudsen_no7m,ALL,Engeset-Nordanger Knudsen,no7m,1,2,0,0.0,0.0,65.8
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Engeset-Nordanger Knudsen_7m,ALL,Engeset-Nordanger Knudsen,7m,1,1,0,0.0,0.0,79.3
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Knudsen_all,ALL,Knudsen,all,5,40,6,15.0,7.1,29.1
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Knudsen_no7m,ALL,Knudsen,no7m,5,35,6,17.1,8.1,32.7
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Knudsen_7m,ALL,Knudsen,7m,5,5,0,0.0,-0.0,43.4
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Neupart_all,ALL,Neupart,all,6,214,36,16.8,12.4,22.4
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Neupart_no7m,ALL,Neupart,no7m,6,200,33,16.5,12.0,22.3
+kZVHhs7nxEhEqyCf6iK_Sw,ALL_Neupart_7m,ALL,Neupart,7m,6,14,3,21.4,7.6,47.6
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Mikler_all,CL,Mikler,all,5,129,39,30.2,23.0,38.6
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Mikler_no7m,CL,Mikler,no7m,5,120,36,30.0,22.5,38.7
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Mikler_7m,CL,Mikler,7m,5,9,3,33.3,12.1,64.6
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Portner_all,CL,Portner,all,5,126,28,22.2,15.8,30.2
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Portner_no7m,CL,Portner,no7m,5,114,27,23.7,16.8,32.3
+o6ldhiKKGS3pSYfUOHfy-Q,CL_Portner_7m,CL,Portner,7m,5,12,1,8.3,1.5,35.4
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Mikler_all,ALL,Mikler,all,5,129,39,30.2,23.0,38.6
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Mikler_no7m,ALL,Mikler,no7m,5,120,36,30.0,22.5,38.7
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Mikler_7m,ALL,Mikler,7m,5,9,3,33.3,12.1,64.6
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Portner_all,ALL,Portner,all,5,126,28,22.2,15.8,30.2
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Portner_no7m,ALL,Portner,no7m,5,114,27,23.7,16.8,32.3
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_Portner_7m,ALL,Portner,7m,5,12,1,8.3,1.5,35.4
+puFBDRyrok_Gc2X-z9Jq0w,CL_Kaleta_all,CL,Kaleta,all,1,5,0,0.0,-0.0,43.4
+puFBDRyrok_Gc2X-z9Jq0w,CL_Kaleta_no7m,CL,Kaleta,no7m,1,2,0,0.0,0.0,65.8
+puFBDRyrok_Gc2X-z9Jq0w,CL_Kaleta_7m,CL,Kaleta,7m,1,3,0,0.0,0.0,56.2
+puFBDRyrok_Gc2X-z9Jq0w,CL_Milosavljev_all,CL,Milosavljev,all,10,294,79,26.9,22.1,32.2
+puFBDRyrok_Gc2X-z9Jq0w,CL_Milosavljev_no7m,CL,Milosavljev,no7m,10,269,74,27.5,22.5,33.1
+puFBDRyrok_Gc2X-z9Jq0w,CL_Milosavljev_7m,CL,Milosavljev,7m,10,25,5,20.0,8.9,39.1
+puFBDRyrok_Gc2X-z9Jq0w,CL_Morawski_all,CL,Morawski,all,8,112,26,23.2,16.4,31.8
+puFBDRyrok_Gc2X-z9Jq0w,CL_Morawski_no7m,CL,Morawski,no7m,8,95,22,23.2,15.8,32.6
+puFBDRyrok_Gc2X-z9Jq0w,CL_Morawski_7m,CL,Morawski,7m,8,17,4,23.5,9.6,47.3
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Kaleta_all,ALL,Kaleta,all,1,5,0,0.0,-0.0,43.4
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Kaleta_no7m,ALL,Kaleta,no7m,1,2,0,0.0,0.0,65.8
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Kaleta_7m,ALL,Kaleta,7m,1,3,0,0.0,0.0,56.2
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Milosavljev_all,ALL,Milosavljev,all,10,294,79,26.9,22.1,32.2
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Milosavljev_no7m,ALL,Milosavljev,no7m,10,269,74,27.5,22.5,33.1
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Milosavljev_7m,ALL,Milosavljev,7m,10,25,5,20.0,8.9,39.1
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Morawski_all,ALL,Morawski,all,8,112,26,23.2,16.4,31.8
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Morawski_no7m,ALL,Morawski,no7m,8,95,22,23.2,15.8,32.6
+puFBDRyrok_Gc2X-z9Jq0w,ALL_Morawski_7m,ALL,Morawski,7m,8,17,4,23.5,9.6,47.3
+r3kx-fSDDsxclIR8-Kt8bA,CL_Landin_all,CL,Landin,all,8,255,70,27.5,22.3,33.2
+r3kx-fSDDsxclIR8-Kt8bA,CL_Landin_no7m,CL,Landin,no7m,8,226,61,27.0,21.6,33.1
+r3kx-fSDDsxclIR8-Kt8bA,CL_Landin_7m,CL,Landin,7m,8,29,9,31.0,17.3,49.2
+r3kx-fSDDsxclIR8-Kt8bA,CL_Norsten_all,CL,Norsten,all,8,140,32,22.9,16.7,30.5
+r3kx-fSDDsxclIR8-Kt8bA,CL_Norsten_no7m,CL,Norsten,no7m,8,128,30,23.4,16.9,31.5
+r3kx-fSDDsxclIR8-Kt8bA,CL_Norsten_7m,CL,Norsten,7m,8,12,2,16.7,4.7,44.8
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Landin_all,ALL,Landin,all,8,255,70,27.5,22.3,33.2
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Landin_no7m,ALL,Landin,no7m,8,226,61,27.0,21.6,33.1
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Landin_7m,ALL,Landin,7m,8,29,9,31.0,17.3,49.2
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Norsten_all,ALL,Norsten,all,8,140,32,22.9,16.7,30.5
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Norsten_no7m,ALL,Norsten,no7m,8,128,30,23.4,16.9,31.5
+r3kx-fSDDsxclIR8-Kt8bA,ALL_Norsten_7m,ALL,Norsten,7m,8,12,2,16.7,4.7,44.8
+u9lazDtoBl4JBHql7Hn3IQ,CL_Al-Khafadji_all,CL,Al-Khafadji,all,6,193,31,16.1,11.6,21.9
+u9lazDtoBl4JBHql7Hn3IQ,CL_Al-Khafadji_no7m,CL,Al-Khafadji,no7m,6,173,28,16.2,11.4,22.4
+u9lazDtoBl4JBHql7Hn3IQ,CL_Al-Khafadji_7m,CL,Al-Khafadji,7m,6,20,3,15.0,5.2,36.0
+u9lazDtoBl4JBHql7Hn3IQ,CL_Oredsson_all,CL,Oredsson,all,1,1,0,0.0,0.0,79.3
+u9lazDtoBl4JBHql7Hn3IQ,CL_Oredsson_no7m,CL,Oredsson,no7m,1,0,0,,,
+u9lazDtoBl4JBHql7Hn3IQ,CL_Oredsson_7m,CL,Oredsson,7m,1,1,0,0.0,0.0,79.3
+u9lazDtoBl4JBHql7Hn3IQ,CL_Skoog_all,CL,Skoog,all,5,74,15,20.3,12.7,30.8
+u9lazDtoBl4JBHql7Hn3IQ,CL_Skoog_no7m,CL,Skoog,no7m,5,69,12,17.4,10.2,28.0
+u9lazDtoBl4JBHql7Hn3IQ,CL_Skoog_7m,CL,Skoog,7m,5,5,3,60.0,23.1,88.2
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Al-Khafadji_all,ALL,Al-Khafadji,all,6,193,31,16.1,11.6,21.9
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Al-Khafadji_no7m,ALL,Al-Khafadji,no7m,6,173,28,16.2,11.4,22.4
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Al-Khafadji_7m,ALL,Al-Khafadji,7m,6,20,3,15.0,5.2,36.0
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Oredsson_all,ALL,Oredsson,all,1,1,0,0.0,0.0,79.3
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Oredsson_no7m,ALL,Oredsson,no7m,1,0,0,,,
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Oredsson_7m,ALL,Oredsson,7m,1,1,0,0.0,0.0,79.3
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Skoog_all,ALL,Skoog,all,5,74,15,20.3,12.7,30.8
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Skoog_no7m,ALL,Skoog,no7m,5,69,12,17.4,10.2,28.0
+u9lazDtoBl4JBHql7Hn3IQ,ALL_Skoog_7m,ALL,Skoog,7m,5,5,3,60.0,23.1,88.2
+uKoszRGjxt-bSoiTc0_G5A,CL_Palasics_all,CL,Palasics,all,5,27,5,18.5,8.2,36.7
+uKoszRGjxt-bSoiTc0_G5A,CL_Palasics_no7m,CL,Palasics,no7m,5,24,5,20.8,9.2,40.5
+uKoszRGjxt-bSoiTc0_G5A,CL_Palasics_7m,CL,Palasics,7m,5,3,0,0.0,0.0,56.2
+uKoszRGjxt-bSoiTc0_G5A,CL_Simić_all,CL,Simić,all,10,375,116,30.9,26.5,35.8
+uKoszRGjxt-bSoiTc0_G5A,CL_Simić_no7m,CL,Simić,no7m,10,341,108,31.7,27.0,36.8
+uKoszRGjxt-bSoiTc0_G5A,CL_Simić_7m,CL,Simić,7m,10,34,8,23.5,12.4,40.0
+uKoszRGjxt-bSoiTc0_G5A,ALL_Palasics_all,ALL,Palasics,all,5,27,5,18.5,8.2,36.7
+uKoszRGjxt-bSoiTc0_G5A,ALL_Palasics_no7m,ALL,Palasics,no7m,5,24,5,20.8,9.2,40.5
+uKoszRGjxt-bSoiTc0_G5A,ALL_Palasics_7m,ALL,Palasics,7m,5,3,0,0.0,0.0,56.2
+uKoszRGjxt-bSoiTc0_G5A,ALL_Simić_all,ALL,Simić,all,10,375,116,30.9,26.5,35.8
+uKoszRGjxt-bSoiTc0_G5A,ALL_Simić_no7m,ALL,Simić,no7m,10,341,108,31.7,27.0,36.8
+uKoszRGjxt-bSoiTc0_G5A,ALL_Simić_7m,ALL,Simić,7m,10,34,8,23.5,12.4,40.0
+uTYputEzhQwfzaP-rRzXPg,CL_Cešek_all,CL,Cešek,all,3,22,4,18.2,7.3,38.5
+uTYputEzhQwfzaP-rRzXPg,CL_Cešek_no7m,CL,Cešek,no7m,3,20,4,20.0,8.1,41.6
+uTYputEzhQwfzaP-rRzXPg,CL_Cešek_7m,CL,Cešek,7m,3,2,0,0.0,0.0,65.8
+uTYputEzhQwfzaP-rRzXPg,CL_Gaberšek_all,CL,Gaberšek,all,6,197,47,23.9,18.4,30.3
+uTYputEzhQwfzaP-rRzXPg,CL_Gaberšek_no7m,CL,Gaberšek,no7m,6,187,47,25.1,19.5,31.8
+uTYputEzhQwfzaP-rRzXPg,CL_Gaberšek_7m,CL,Gaberšek,7m,6,10,0,0.0,-0.0,27.8
+uTYputEzhQwfzaP-rRzXPg,CL_Mlakar_all,CL,Mlakar,all,4,65,11,16.9,9.7,27.8
+uTYputEzhQwfzaP-rRzXPg,CL_Mlakar_no7m,CL,Mlakar,no7m,4,59,9,15.3,8.2,26.5
+uTYputEzhQwfzaP-rRzXPg,CL_Mlakar_7m,CL,Mlakar,7m,4,6,2,33.3,9.7,70.0
+uTYputEzhQwfzaP-rRzXPg,ALL_Cešek_all,ALL,Cešek,all,3,22,4,18.2,7.3,38.5
+uTYputEzhQwfzaP-rRzXPg,ALL_Cešek_no7m,ALL,Cešek,no7m,3,20,4,20.0,8.1,41.6
+uTYputEzhQwfzaP-rRzXPg,ALL_Cešek_7m,ALL,Cešek,7m,3,2,0,0.0,0.0,65.8
+uTYputEzhQwfzaP-rRzXPg,ALL_Gaberšek_all,ALL,Gaberšek,all,6,197,47,23.9,18.4,30.3
+uTYputEzhQwfzaP-rRzXPg,ALL_Gaberšek_no7m,ALL,Gaberšek,no7m,6,187,47,25.1,19.5,31.8
+uTYputEzhQwfzaP-rRzXPg,ALL_Gaberšek_7m,ALL,Gaberšek,7m,6,10,0,0.0,-0.0,27.8
+uTYputEzhQwfzaP-rRzXPg,ALL_Mlakar_all,ALL,Mlakar,all,4,65,11,16.9,9.7,27.8
+uTYputEzhQwfzaP-rRzXPg,ALL_Mlakar_no7m,ALL,Mlakar,no7m,4,59,9,15.3,8.2,26.5
+uTYputEzhQwfzaP-rRzXPg,ALL_Mlakar_7m,ALL,Mlakar,7m,4,6,2,33.3,9.7,70.0
+uYb9EPpc0qKlB7v804qRWQ,CL_Abrahamsson_all,CL,Abrahamsson,all,6,121,32,26.4,19.4,34.9
+uYb9EPpc0qKlB7v804qRWQ,CL_Abrahamsson_no7m,CL,Abrahamsson,no7m,6,106,30,28.3,20.6,37.5
+uYb9EPpc0qKlB7v804qRWQ,CL_Abrahamsson_7m,CL,Abrahamsson,7m,6,15,2,13.3,3.7,37.9
+uYb9EPpc0qKlB7v804qRWQ,CL_Marques_all,CL,Marques,all,2,52,11,21.2,12.2,34.0
+uYb9EPpc0qKlB7v804qRWQ,CL_Marques_no7m,CL,Marques,no7m,2,44,10,22.7,12.8,37.0
+uYb9EPpc0qKlB7v804qRWQ,CL_Marques_7m,CL,Marques,7m,2,8,1,12.5,2.2,47.1
+uYb9EPpc0qKlB7v804qRWQ,CL_da Silva Antunes_all,CL,da Silva Antunes,all,1,7,1,14.3,2.6,51.3
+uYb9EPpc0qKlB7v804qRWQ,CL_da Silva Antunes_no7m,CL,da Silva Antunes,no7m,1,6,1,16.7,3.0,56.4
+uYb9EPpc0qKlB7v804qRWQ,CL_da Silva Antunes_7m,CL,da Silva Antunes,7m,1,1,0,0.0,0.0,79.3
+uYb9EPpc0qKlB7v804qRWQ,ALL_Abrahamsson_all,ALL,Abrahamsson,all,6,121,32,26.4,19.4,34.9
+uYb9EPpc0qKlB7v804qRWQ,ALL_Abrahamsson_no7m,ALL,Abrahamsson,no7m,6,106,30,28.3,20.6,37.5
+uYb9EPpc0qKlB7v804qRWQ,ALL_Abrahamsson_7m,ALL,Abrahamsson,7m,6,15,2,13.3,3.7,37.9
+uYb9EPpc0qKlB7v804qRWQ,ALL_Marques_all,ALL,Marques,all,2,52,11,21.2,12.2,34.0
+uYb9EPpc0qKlB7v804qRWQ,ALL_Marques_no7m,ALL,Marques,no7m,2,44,10,22.7,12.8,37.0
+uYb9EPpc0qKlB7v804qRWQ,ALL_Marques_7m,ALL,Marques,7m,2,8,1,12.5,2.2,47.1
+uYb9EPpc0qKlB7v804qRWQ,ALL_da Silva Antunes_all,ALL,da Silva Antunes,all,1,7,1,14.3,2.6,51.3
+uYb9EPpc0qKlB7v804qRWQ,ALL_da Silva Antunes_no7m,ALL,da Silva Antunes,no7m,1,6,1,16.7,3.0,56.4
+uYb9EPpc0qKlB7v804qRWQ,ALL_da Silva Antunes_7m,ALL,da Silva Antunes,7m,1,1,0,0.0,0.0,79.3
+zKttAiKCyYIIy_T_l4gBLQ,CL_Kuzmanović_all,CL,Kuzmanović,all,10,226,64,28.3,22.8,34.5
+zKttAiKCyYIIy_T_l4gBLQ,CL_Kuzmanović_no7m,CL,Kuzmanović,no7m,10,203,59,29.1,23.3,35.7
+zKttAiKCyYIIy_T_l4gBLQ,CL_Kuzmanović_7m,CL,Kuzmanović,7m,10,23,5,21.7,9.7,41.9
+zKttAiKCyYIIy_T_l4gBLQ,CL_Mandić_all,CL,Mandić,all,7,186,56,30.1,24.0,37.0
+zKttAiKCyYIIy_T_l4gBLQ,CL_Mandić_no7m,CL,Mandić,no7m,7,167,51,30.5,24.1,37.9
+zKttAiKCyYIIy_T_l4gBLQ,CL_Mandić_7m,CL,Mandić,7m,7,19,5,26.3,11.8,48.8
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Kuzmanović_all,ALL,Kuzmanović,all,10,226,64,28.3,22.8,34.5
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Kuzmanović_no7m,ALL,Kuzmanović,no7m,10,203,59,29.1,23.3,35.7
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Kuzmanović_7m,ALL,Kuzmanović,7m,10,23,5,21.7,9.7,41.9
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Mandić_all,ALL,Mandić,all,7,186,56,30.1,24.0,37.0
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Mandić_no7m,ALL,Mandić,no7m,7,167,51,30.5,24.1,37.9
+zKttAiKCyYIIy_T_l4gBLQ,ALL_Mandić_7m,ALL,Mandić,7m,7,19,5,26.3,11.8,48.8

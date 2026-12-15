@@ -1,0 +1,49 @@
+{
+  "matches": {
+    "ASOBAL": 104,
+    "CL": 95
+  },
+  "teams": 39,
+  "last_match": "2026-12-13",
+  "left_out": [
+    {
+      "match_id": "202711020101023",
+      "comp": "CL",
+      "date": "2026-10-14",
+      "team_name": "Orlen Wisla Plock"
+    },
+    {
+      "match_id": "202711020101023",
+      "comp": "CL",
+      "date": "2026-10-14",
+      "team_name": "HC Vardar 1961"
+    }
+  ],
+  "live_matches": [],
+  "on_target_shots": 16594,
+  "attribution_failed": [],
+  "validation_mismatches": [
+    {
+      "comp": "ASOBAL",
+      "match_id": "35405618",
+      "team": "LOG",
+      "gk": "Xoan Ledo",
+      "official_saves": 7,
+      "official_faced": 33,
+      "pbp_saves": 12,
+      "pbp_faced": 38,
+      "ok": false
+    },
+    {
+      "comp": "ASOBAL",
+      "match_id": "35405665",
+      "team": "PGE",
+      "gk": "Matej Asanin",
+      "official_saves": 7,
+      "official_faced": 34,
+      "pbp_saves": 8,
+      "pbp_faced": 35,
+      "ok": false
+    }
+  ]
+}

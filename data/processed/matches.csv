@@ -1,0 +1,399 @@
+comp,match_id,round,date,team,opponent,home,final_own,final_opp,attribution,live,team_name,opponent_name
+CL,202711020101001,GP,2026-10-21,jV5CzKP5W_-TGMWEwA-jVQ,djTz_stKMDorjkgRSoN_-A,True,39,35,,False,One Veszprém HC,Füchse Berlin
+CL,202711020101001,GP,2026-10-21,djTz_stKMDorjkgRSoN_-A,jV5CzKP5W_-TGMWEwA-jVQ,False,35,39,,False,Füchse Berlin,One Veszprém HC
+CL,202711020101002,GP,2026-09-16,djTz_stKMDorjkgRSoN_-A,jV5CzKP5W_-TGMWEwA-jVQ,True,29,35,,False,Füchse Berlin,One Veszprém HC
+CL,202711020101002,GP,2026-09-16,jV5CzKP5W_-TGMWEwA-jVQ,djTz_stKMDorjkgRSoN_-A,False,35,29,,False,One Veszprém HC,Füchse Berlin
+CL,202711020101003,GP,2026-09-09,jV5CzKP5W_-TGMWEwA-jVQ,uYb9EPpc0qKlB7v804qRWQ,True,36,28,,False,One Veszprém HC,FC Porto
+CL,202711020101003,GP,2026-09-09,uYb9EPpc0qKlB7v804qRWQ,jV5CzKP5W_-TGMWEwA-jVQ,False,28,36,,False,FC Porto,One Veszprém HC
+CL,202711020101004,GP,2026-10-28,uYb9EPpc0qKlB7v804qRWQ,jV5CzKP5W_-TGMWEwA-jVQ,True,29,34,,False,FC Porto,One Veszprém HC
+CL,202711020101004,GP,2026-10-28,jV5CzKP5W_-TGMWEwA-jVQ,uYb9EPpc0qKlB7v804qRWQ,False,34,29,,False,One Veszprém HC,FC Porto
+CL,202711020101005,GP,2026-10-14,jV5CzKP5W_-TGMWEwA-jVQ,C5EvJSxoeurZXu04WtORYg,True,38,28,,False,One Veszprém HC,RK Partizan AdmiralBet
+CL,202711020101005,GP,2026-10-14,C5EvJSxoeurZXu04WtORYg,jV5CzKP5W_-TGMWEwA-jVQ,False,28,38,,False,RK Partizan AdmiralBet,One Veszprém HC
+CL,202711020101006,GP,2026-10-07,C5EvJSxoeurZXu04WtORYg,jV5CzKP5W_-TGMWEwA-jVQ,True,26,37,,False,RK Partizan AdmiralBet,One Veszprém HC
+CL,202711020101006,GP,2026-10-07,jV5CzKP5W_-TGMWEwA-jVQ,C5EvJSxoeurZXu04WtORYg,False,37,26,,False,One Veszprém HC,RK Partizan AdmiralBet
+CL,202711020101007,GP,2026-10-08,djTz_stKMDorjkgRSoN_-A,uYb9EPpc0qKlB7v804qRWQ,True,40,32,,False,Füchse Berlin,FC Porto
+CL,202711020101007,GP,2026-10-08,uYb9EPpc0qKlB7v804qRWQ,djTz_stKMDorjkgRSoN_-A,False,32,40,,False,FC Porto,Füchse Berlin
+CL,202711020101008,GP,2026-10-15,uYb9EPpc0qKlB7v804qRWQ,djTz_stKMDorjkgRSoN_-A,True,33,36,,False,FC Porto,Füchse Berlin
+CL,202711020101008,GP,2026-10-15,djTz_stKMDorjkgRSoN_-A,uYb9EPpc0qKlB7v804qRWQ,False,36,33,,False,Füchse Berlin,FC Porto
+CL,202711020101009,GP,2026-10-29,djTz_stKMDorjkgRSoN_-A,C5EvJSxoeurZXu04WtORYg,True,40,33,,False,Füchse Berlin,RK Partizan AdmiralBet
+CL,202711020101009,GP,2026-10-29,C5EvJSxoeurZXu04WtORYg,djTz_stKMDorjkgRSoN_-A,False,33,40,,False,RK Partizan AdmiralBet,Füchse Berlin
+CL,202711020101010,GP,2026-09-10,C5EvJSxoeurZXu04WtORYg,djTz_stKMDorjkgRSoN_-A,True,33,44,,False,RK Partizan AdmiralBet,Füchse Berlin
+CL,202711020101010,GP,2026-09-10,djTz_stKMDorjkgRSoN_-A,C5EvJSxoeurZXu04WtORYg,False,44,33,,False,Füchse Berlin,RK Partizan AdmiralBet
+CL,202711020101011,GP,2026-09-17,uYb9EPpc0qKlB7v804qRWQ,C5EvJSxoeurZXu04WtORYg,True,32,28,,False,FC Porto,RK Partizan AdmiralBet
+CL,202711020101011,GP,2026-09-17,C5EvJSxoeurZXu04WtORYg,uYb9EPpc0qKlB7v804qRWQ,False,28,32,,False,RK Partizan AdmiralBet,FC Porto
+CL,202711020101012,GP,2026-10-21,C5EvJSxoeurZXu04WtORYg,uYb9EPpc0qKlB7v804qRWQ,True,33,33,,False,RK Partizan AdmiralBet,FC Porto
+CL,202711020101012,GP,2026-10-21,uYb9EPpc0qKlB7v804qRWQ,C5EvJSxoeurZXu04WtORYg,False,33,33,,False,FC Porto,RK Partizan AdmiralBet
+CL,202711020101013,GP,2026-10-14,UlvtLsTlg8pJWiC7dxqtTg,uKoszRGjxt-bSoiTc0_G5A,True,33,25,,False,HBC Nantes,MT Melsungen
+CL,202711020101013,GP,2026-10-14,uKoszRGjxt-bSoiTc0_G5A,UlvtLsTlg8pJWiC7dxqtTg,False,25,33,,False,MT Melsungen,HBC Nantes
+CL,202711020101014,GP,2026-10-08,uKoszRGjxt-bSoiTc0_G5A,UlvtLsTlg8pJWiC7dxqtTg,True,28,23,,False,MT Melsungen,HBC Nantes
+CL,202711020101014,GP,2026-10-08,UlvtLsTlg8pJWiC7dxqtTg,uKoszRGjxt-bSoiTc0_G5A,False,23,28,,False,HBC Nantes,MT Melsungen
+CL,202711020101015,GP,2026-09-09,UlvtLsTlg8pJWiC7dxqtTg,Qg5-SUEq-U2qV3euQZ48RQ,True,26,25,,False,HBC Nantes,Orlen Wisla Plock
+CL,202711020101015,GP,2026-09-09,Qg5-SUEq-U2qV3euQZ48RQ,UlvtLsTlg8pJWiC7dxqtTg,False,25,26,,False,Orlen Wisla Plock,HBC Nantes
+CL,202711020101016,GP,2026-10-28,Qg5-SUEq-U2qV3euQZ48RQ,UlvtLsTlg8pJWiC7dxqtTg,True,33,27,,False,Orlen Wisla Plock,HBC Nantes
+CL,202711020101016,GP,2026-10-28,UlvtLsTlg8pJWiC7dxqtTg,Qg5-SUEq-U2qV3euQZ48RQ,False,27,33,,False,HBC Nantes,Orlen Wisla Plock
+CL,202711020101017,GP,2026-10-21,UlvtLsTlg8pJWiC7dxqtTg,Ho3NNL6A9g9hqo66bLkuTg,True,27,33,,False,HBC Nantes,HC Vardar 1961
+CL,202711020101017,GP,2026-10-21,Ho3NNL6A9g9hqo66bLkuTg,UlvtLsTlg8pJWiC7dxqtTg,False,33,27,,False,HC Vardar 1961,HBC Nantes
+CL,202711020101018,GP,2026-09-16,Ho3NNL6A9g9hqo66bLkuTg,UlvtLsTlg8pJWiC7dxqtTg,True,32,33,,False,HC Vardar 1961,HBC Nantes
+CL,202711020101018,GP,2026-09-16,UlvtLsTlg8pJWiC7dxqtTg,Ho3NNL6A9g9hqo66bLkuTg,False,33,32,,False,HBC Nantes,HC Vardar 1961
+CL,202711020101019,GP,2026-10-22,uKoszRGjxt-bSoiTc0_G5A,Qg5-SUEq-U2qV3euQZ48RQ,True,28,26,,False,MT Melsungen,Orlen Wisla Plock
+CL,202711020101019,GP,2026-10-22,Qg5-SUEq-U2qV3euQZ48RQ,uKoszRGjxt-bSoiTc0_G5A,False,26,28,,False,Orlen Wisla Plock,MT Melsungen
+CL,202711020101020,GP,2026-09-17,Qg5-SUEq-U2qV3euQZ48RQ,uKoszRGjxt-bSoiTc0_G5A,True,25,24,,False,Orlen Wisla Plock,MT Melsungen
+CL,202711020101020,GP,2026-09-17,uKoszRGjxt-bSoiTc0_G5A,Qg5-SUEq-U2qV3euQZ48RQ,False,24,25,,False,MT Melsungen,Orlen Wisla Plock
+CL,202711020101021,GP,2026-09-10,uKoszRGjxt-bSoiTc0_G5A,Ho3NNL6A9g9hqo66bLkuTg,True,33,31,,False,MT Melsungen,HC Vardar 1961
+CL,202711020101021,GP,2026-09-10,Ho3NNL6A9g9hqo66bLkuTg,uKoszRGjxt-bSoiTc0_G5A,False,31,33,,False,HC Vardar 1961,MT Melsungen
+CL,202711020101022,GP,2026-10-28,Ho3NNL6A9g9hqo66bLkuTg,uKoszRGjxt-bSoiTc0_G5A,True,26,26,,False,HC Vardar 1961,MT Melsungen
+CL,202711020101022,GP,2026-10-28,uKoszRGjxt-bSoiTc0_G5A,Ho3NNL6A9g9hqo66bLkuTg,False,26,26,,False,MT Melsungen,HC Vardar 1961
+CL,202711020101024,GP,2026-10-08,Ho3NNL6A9g9hqo66bLkuTg,Qg5-SUEq-U2qV3euQZ48RQ,True,26,32,,False,HC Vardar 1961,Orlen Wisla Plock
+CL,202711020101024,GP,2026-10-08,Qg5-SUEq-U2qV3euQZ48RQ,Ho3NNL6A9g9hqo66bLkuTg,False,32,26,,False,Orlen Wisla Plock,HC Vardar 1961
+CL,202711020101025,GP,2026-09-09,r3kx-fSDDsxclIR8-Kt8bA,hputODilVqNbBbAttPlUww,True,33,33,,False,Aalborg Håndbold,Paris Saint-Germain
+CL,202711020101025,GP,2026-09-09,hputODilVqNbBbAttPlUww,r3kx-fSDDsxclIR8-Kt8bA,False,33,33,,False,Paris Saint-Germain,Aalborg Håndbold
+CL,202711020101026,GP,2026-10-28,hputODilVqNbBbAttPlUww,r3kx-fSDDsxclIR8-Kt8bA,True,32,25,,False,Paris Saint-Germain,Aalborg Håndbold
+CL,202711020101026,GP,2026-10-28,r3kx-fSDDsxclIR8-Kt8bA,hputODilVqNbBbAttPlUww,False,25,32,,False,Aalborg Håndbold,Paris Saint-Germain
+CL,202711020101027,GP,2026-10-14,r3kx-fSDDsxclIR8-Kt8bA,fPt471s6HJshvKo2LhvMJQ,True,34,33,,False,Aalborg Håndbold,HC Zagreb
+CL,202711020101027,GP,2026-10-14,fPt471s6HJshvKo2LhvMJQ,r3kx-fSDDsxclIR8-Kt8bA,False,33,34,,False,HC Zagreb,Aalborg Håndbold
+CL,202711020101028,GP,2026-10-08,fPt471s6HJshvKo2LhvMJQ,r3kx-fSDDsxclIR8-Kt8bA,True,23,33,,False,HC Zagreb,Aalborg Håndbold
+CL,202711020101028,GP,2026-10-08,r3kx-fSDDsxclIR8-Kt8bA,fPt471s6HJshvKo2LhvMJQ,False,33,23,,False,Aalborg Håndbold,HC Zagreb
+CL,202711020101029,GP,2026-10-21,r3kx-fSDDsxclIR8-Kt8bA,uTYputEzhQwfzaP-rRzXPg,True,34,30,,False,Aalborg Håndbold,RK Celje Pivovarna Laško
+CL,202711020101029,GP,2026-10-21,uTYputEzhQwfzaP-rRzXPg,r3kx-fSDDsxclIR8-Kt8bA,False,30,34,,False,RK Celje Pivovarna Laško,Aalborg Håndbold
+CL,202711020101030,GP,2026-09-17,uTYputEzhQwfzaP-rRzXPg,r3kx-fSDDsxclIR8-Kt8bA,True,26,36,,False,RK Celje Pivovarna Laško,Aalborg Håndbold
+CL,202711020101030,GP,2026-09-17,r3kx-fSDDsxclIR8-Kt8bA,uTYputEzhQwfzaP-rRzXPg,False,36,26,,False,Aalborg Håndbold,RK Celje Pivovarna Laško
+CL,202711020101031,GP,2026-09-16,hputODilVqNbBbAttPlUww,fPt471s6HJshvKo2LhvMJQ,True,34,30,,False,Paris Saint-Germain,HC Zagreb
+CL,202711020101031,GP,2026-09-16,fPt471s6HJshvKo2LhvMJQ,hputODilVqNbBbAttPlUww,False,30,34,,False,HC Zagreb,Paris Saint-Germain
+CL,202711020101032,GP,2026-10-21,fPt471s6HJshvKo2LhvMJQ,hputODilVqNbBbAttPlUww,True,29,28,,False,HC Zagreb,Paris Saint-Germain
+CL,202711020101032,GP,2026-10-21,hputODilVqNbBbAttPlUww,fPt471s6HJshvKo2LhvMJQ,False,28,29,,False,Paris Saint-Germain,HC Zagreb
+CL,202711020101033,GP,2026-10-07,hputODilVqNbBbAttPlUww,uTYputEzhQwfzaP-rRzXPg,True,46,35,,False,Paris Saint-Germain,RK Celje Pivovarna Laško
+CL,202711020101033,GP,2026-10-07,uTYputEzhQwfzaP-rRzXPg,hputODilVqNbBbAttPlUww,False,35,46,,False,RK Celje Pivovarna Laško,Paris Saint-Germain
+CL,202711020101034,GP,2026-10-14,uTYputEzhQwfzaP-rRzXPg,hputODilVqNbBbAttPlUww,True,30,41,,False,RK Celje Pivovarna Laško,Paris Saint-Germain
+CL,202711020101034,GP,2026-10-14,hputODilVqNbBbAttPlUww,uTYputEzhQwfzaP-rRzXPg,False,41,30,,False,Paris Saint-Germain,RK Celje Pivovarna Laško
+CL,202711020101035,GP,2026-09-09,fPt471s6HJshvKo2LhvMJQ,uTYputEzhQwfzaP-rRzXPg,True,31,29,,False,HC Zagreb,RK Celje Pivovarna Laško
+CL,202711020101035,GP,2026-09-09,uTYputEzhQwfzaP-rRzXPg,fPt471s6HJshvKo2LhvMJQ,False,29,31,,False,RK Celje Pivovarna Laško,HC Zagreb
+CL,202711020101036,GP,2026-10-28,uTYputEzhQwfzaP-rRzXPg,fPt471s6HJshvKo2LhvMJQ,True,32,38,,False,RK Celje Pivovarna Laško,HC Zagreb
+CL,202711020101036,GP,2026-10-28,fPt471s6HJshvKo2LhvMJQ,uTYputEzhQwfzaP-rRzXPg,False,38,32,,False,HC Zagreb,RK Celje Pivovarna Laško
+CL,202711020101037,GP,2026-10-15,_q2ySU3AKuzidiJ8KmSvhw,o6ldhiKKGS3pSYfUOHfy-Q,True,34,28,,False,Sporting Clube de Portugal,OTP Bank - PICK Szeged
+CL,202711020101037,GP,2026-10-15,o6ldhiKKGS3pSYfUOHfy-Q,_q2ySU3AKuzidiJ8KmSvhw,False,28,34,,False,OTP Bank - PICK Szeged,Sporting Clube de Portugal
+CL,202711020101038,GP,2026-10-10,o6ldhiKKGS3pSYfUOHfy-Q,_q2ySU3AKuzidiJ8KmSvhw,True,35,35,,False,OTP Bank - PICK Szeged,Sporting Clube de Portugal
+CL,202711020101038,GP,2026-10-10,_q2ySU3AKuzidiJ8KmSvhw,o6ldhiKKGS3pSYfUOHfy-Q,False,35,35,,False,Sporting Clube de Portugal,OTP Bank - PICK Szeged
+CL,202711020101039,GP,2026-09-10,_q2ySU3AKuzidiJ8KmSvhw,dzpyHR4kw7L5oI3flWtPSQ,True,43,33,,False,Sporting Clube de Portugal,GOG
+CL,202711020101039,GP,2026-09-10,dzpyHR4kw7L5oI3flWtPSQ,_q2ySU3AKuzidiJ8KmSvhw,False,33,43,,False,GOG,Sporting Clube de Portugal
+CL,202711020101040,GP,2026-10-29,dzpyHR4kw7L5oI3flWtPSQ,_q2ySU3AKuzidiJ8KmSvhw,True,35,37,,False,GOG,Sporting Clube de Portugal
+CL,202711020101040,GP,2026-10-29,_q2ySU3AKuzidiJ8KmSvhw,dzpyHR4kw7L5oI3flWtPSQ,False,37,35,,False,Sporting Clube de Portugal,GOG
+CL,202711020101041,GP,2026-10-22,_q2ySU3AKuzidiJ8KmSvhw,u9lazDtoBl4JBHql7Hn3IQ,True,42,40,,False,Sporting Clube de Portugal,IFK Kristianstad
+CL,202711020101041,GP,2026-10-22,u9lazDtoBl4JBHql7Hn3IQ,_q2ySU3AKuzidiJ8KmSvhw,False,40,42,,False,IFK Kristianstad,Sporting Clube de Portugal
+CL,202711020101042,GP,2026-09-16,u9lazDtoBl4JBHql7Hn3IQ,_q2ySU3AKuzidiJ8KmSvhw,True,29,37,,False,IFK Kristianstad,Sporting Clube de Portugal
+CL,202711020101042,GP,2026-09-16,_q2ySU3AKuzidiJ8KmSvhw,u9lazDtoBl4JBHql7Hn3IQ,False,37,29,,False,Sporting Clube de Portugal,IFK Kristianstad
+CL,202711020101043,GP,2026-10-22,o6ldhiKKGS3pSYfUOHfy-Q,dzpyHR4kw7L5oI3flWtPSQ,True,33,33,,False,OTP Bank - PICK Szeged,GOG
+CL,202711020101043,GP,2026-10-22,dzpyHR4kw7L5oI3flWtPSQ,o6ldhiKKGS3pSYfUOHfy-Q,False,33,33,,False,GOG,OTP Bank - PICK Szeged
+CL,202711020101044,GP,2026-09-16,dzpyHR4kw7L5oI3flWtPSQ,o6ldhiKKGS3pSYfUOHfy-Q,True,36,34,,False,GOG,OTP Bank - PICK Szeged
+CL,202711020101044,GP,2026-09-16,o6ldhiKKGS3pSYfUOHfy-Q,dzpyHR4kw7L5oI3flWtPSQ,False,34,36,,False,OTP Bank - PICK Szeged,GOG
+CL,202711020101045,GP,2026-09-10,o6ldhiKKGS3pSYfUOHfy-Q,u9lazDtoBl4JBHql7Hn3IQ,True,42,31,,False,OTP Bank - PICK Szeged,IFK Kristianstad
+CL,202711020101045,GP,2026-09-10,u9lazDtoBl4JBHql7Hn3IQ,o6ldhiKKGS3pSYfUOHfy-Q,False,31,42,,False,IFK Kristianstad,OTP Bank - PICK Szeged
+CL,202711020101046,GP,2026-10-29,u9lazDtoBl4JBHql7Hn3IQ,o6ldhiKKGS3pSYfUOHfy-Q,True,26,31,,False,IFK Kristianstad,OTP Bank - PICK Szeged
+CL,202711020101046,GP,2026-10-29,o6ldhiKKGS3pSYfUOHfy-Q,u9lazDtoBl4JBHql7Hn3IQ,False,31,26,,False,OTP Bank - PICK Szeged,IFK Kristianstad
+CL,202711020101047,GP,2026-10-15,dzpyHR4kw7L5oI3flWtPSQ,u9lazDtoBl4JBHql7Hn3IQ,True,39,30,,False,GOG,IFK Kristianstad
+CL,202711020101047,GP,2026-10-15,u9lazDtoBl4JBHql7Hn3IQ,dzpyHR4kw7L5oI3flWtPSQ,False,30,39,,False,IFK Kristianstad,GOG
+CL,202711020101048,GP,2026-10-07,u9lazDtoBl4JBHql7Hn3IQ,dzpyHR4kw7L5oI3flWtPSQ,True,32,37,,False,IFK Kristianstad,GOG
+CL,202711020101048,GP,2026-10-07,dzpyHR4kw7L5oI3flWtPSQ,u9lazDtoBl4JBHql7Hn3IQ,False,37,32,,False,GOG,IFK Kristianstad
+CL,202711020101049,GP,2026-10-22,BAR,Iu6YXzV9GiRCnfLxHe7HuA,True,40,34,,False,Barça,Montpellier Handball
+CL,202711020101049,GP,2026-10-22,Iu6YXzV9GiRCnfLxHe7HuA,BAR,False,34,40,,False,Montpellier Handball,Barça
+CL,202711020101050,GP,2026-09-17,Iu6YXzV9GiRCnfLxHe7HuA,BAR,True,27,28,,False,Montpellier Handball,Barça
+CL,202711020101050,GP,2026-09-17,BAR,Iu6YXzV9GiRCnfLxHe7HuA,False,28,27,,False,Barça,Montpellier Handball
+CL,202711020101051,GP,2026-10-08,BAR,ZkfCu81QMPee22wu_nX_jQ,True,34,27,,False,Barça,Dinamo Bucuresti
+CL,202711020101051,GP,2026-10-08,ZkfCu81QMPee22wu_nX_jQ,BAR,False,27,34,,False,Dinamo Bucuresti,Barça
+CL,202711020101052,GP,2026-10-15,ZkfCu81QMPee22wu_nX_jQ,BAR,True,22,36,,False,Dinamo Bucuresti,Barça
+CL,202711020101052,GP,2026-10-15,BAR,ZkfCu81QMPee22wu_nX_jQ,False,36,22,,False,Barça,Dinamo Bucuresti
+CL,202711020101053,GP,2026-09-09,BAR,-lPesCzWVfLvHL3s76fx8A,True,39,28,,False,Barça,SAH - Aarhus
+CL,202711020101053,GP,2026-09-09,-lPesCzWVfLvHL3s76fx8A,BAR,False,28,39,,False,SAH - Aarhus,Barça
+CL,202711020101054,GP,2026-10-29,-lPesCzWVfLvHL3s76fx8A,BAR,True,27,30,,False,SAH - Aarhus,Barça
+CL,202711020101054,GP,2026-10-29,BAR,-lPesCzWVfLvHL3s76fx8A,False,30,27,,False,Barça,SAH - Aarhus
+CL,202711020101055,GP,2026-10-29,Iu6YXzV9GiRCnfLxHe7HuA,ZkfCu81QMPee22wu_nX_jQ,True,26,36,,False,Montpellier Handball,Dinamo Bucuresti
+CL,202711020101055,GP,2026-10-29,ZkfCu81QMPee22wu_nX_jQ,Iu6YXzV9GiRCnfLxHe7HuA,False,36,26,,False,Dinamo Bucuresti,Montpellier Handball
+CL,202711020101056,GP,2026-09-10,ZkfCu81QMPee22wu_nX_jQ,Iu6YXzV9GiRCnfLxHe7HuA,True,23,27,,False,Dinamo Bucuresti,Montpellier Handball
+CL,202711020101056,GP,2026-09-10,Iu6YXzV9GiRCnfLxHe7HuA,ZkfCu81QMPee22wu_nX_jQ,False,27,23,,False,Montpellier Handball,Dinamo Bucuresti
+CL,202711020101057,GP,2026-10-15,Iu6YXzV9GiRCnfLxHe7HuA,-lPesCzWVfLvHL3s76fx8A,True,30,38,,False,Montpellier Handball,SAH - Aarhus
+CL,202711020101057,GP,2026-10-15,-lPesCzWVfLvHL3s76fx8A,Iu6YXzV9GiRCnfLxHe7HuA,False,38,30,,False,SAH - Aarhus,Montpellier Handball
+CL,202711020101058,GP,2026-10-08,-lPesCzWVfLvHL3s76fx8A,Iu6YXzV9GiRCnfLxHe7HuA,True,36,32,,False,SAH - Aarhus,Montpellier Handball
+CL,202711020101058,GP,2026-10-08,Iu6YXzV9GiRCnfLxHe7HuA,-lPesCzWVfLvHL3s76fx8A,False,32,36,,False,Montpellier Handball,SAH - Aarhus
+CL,202711020101059,GP,2026-10-21,ZkfCu81QMPee22wu_nX_jQ,-lPesCzWVfLvHL3s76fx8A,True,37,23,,False,Dinamo Bucuresti,SAH - Aarhus
+CL,202711020101059,GP,2026-10-21,-lPesCzWVfLvHL3s76fx8A,ZkfCu81QMPee22wu_nX_jQ,False,23,37,,False,SAH - Aarhus,Dinamo Bucuresti
+CL,202711020101060,GP,2026-09-17,-lPesCzWVfLvHL3s76fx8A,ZkfCu81QMPee22wu_nX_jQ,True,25,25,,False,SAH - Aarhus,Dinamo Bucuresti
+CL,202711020101060,GP,2026-09-17,ZkfCu81QMPee22wu_nX_jQ,-lPesCzWVfLvHL3s76fx8A,False,25,25,,False,Dinamo Bucuresti,SAH - Aarhus
+CL,202711020101061,GP,2026-10-14,zKttAiKCyYIIy_T_l4gBLQ,puFBDRyrok_Gc2X-z9Jq0w,True,30,27,,False,SC Magdeburg,Industria Kielce
+CL,202711020101061,GP,2026-10-14,puFBDRyrok_Gc2X-z9Jq0w,zKttAiKCyYIIy_T_l4gBLQ,False,27,30,,False,Industria Kielce,SC Magdeburg
+CL,202711020101062,GP,2026-10-07,puFBDRyrok_Gc2X-z9Jq0w,zKttAiKCyYIIy_T_l4gBLQ,True,30,35,,False,Industria Kielce,SC Magdeburg
+CL,202711020101062,GP,2026-10-07,zKttAiKCyYIIy_T_l4gBLQ,puFBDRyrok_Gc2X-z9Jq0w,False,35,30,,False,SC Magdeburg,Industria Kielce
+CL,202711020101063,GP,2026-09-09,zKttAiKCyYIIy_T_l4gBLQ,kZVHhs7nxEhEqyCf6iK_Sw,True,37,22,,False,SC Magdeburg,Kolstad Håndball
+CL,202711020101063,GP,2026-09-09,kZVHhs7nxEhEqyCf6iK_Sw,zKttAiKCyYIIy_T_l4gBLQ,False,22,37,,False,Kolstad Håndball,SC Magdeburg
+CL,202711020101064,GP,2026-10-22,kZVHhs7nxEhEqyCf6iK_Sw,zKttAiKCyYIIy_T_l4gBLQ,True,32,35,,False,Kolstad Håndball,SC Magdeburg
+CL,202711020101064,GP,2026-10-22,zKttAiKCyYIIy_T_l4gBLQ,kZVHhs7nxEhEqyCf6iK_Sw,False,35,32,,False,SC Magdeburg,Kolstad Håndball
+CL,202711020101065,GP,2026-10-28,zKttAiKCyYIIy_T_l4gBLQ,LfHsb32bxgz_4MPSx52yKQ,True,36,29,,False,SC Magdeburg,HC Kriens-Luzern
+CL,202711020101065,GP,2026-10-28,LfHsb32bxgz_4MPSx52yKQ,zKttAiKCyYIIy_T_l4gBLQ,False,29,36,,False,HC Kriens-Luzern,SC Magdeburg
+CL,202711020101066,GP,2026-09-17,LfHsb32bxgz_4MPSx52yKQ,zKttAiKCyYIIy_T_l4gBLQ,True,29,39,,False,HC Kriens-Luzern,SC Magdeburg
+CL,202711020101066,GP,2026-09-17,zKttAiKCyYIIy_T_l4gBLQ,LfHsb32bxgz_4MPSx52yKQ,False,39,29,,False,SC Magdeburg,HC Kriens-Luzern
+CL,202711020101067,GP,2026-10-28,puFBDRyrok_Gc2X-z9Jq0w,kZVHhs7nxEhEqyCf6iK_Sw,True,40,35,,False,Industria Kielce,Kolstad Håndball
+CL,202711020101067,GP,2026-10-28,kZVHhs7nxEhEqyCf6iK_Sw,puFBDRyrok_Gc2X-z9Jq0w,False,35,40,,False,Kolstad Håndball,Industria Kielce
+CL,202711020101068,GP,2026-09-16,kZVHhs7nxEhEqyCf6iK_Sw,puFBDRyrok_Gc2X-z9Jq0w,True,29,36,,False,Kolstad Håndball,Industria Kielce
+CL,202711020101068,GP,2026-09-16,puFBDRyrok_Gc2X-z9Jq0w,kZVHhs7nxEhEqyCf6iK_Sw,False,36,29,,False,Industria Kielce,Kolstad Håndball
+CL,202711020101069,GP,2026-09-09,puFBDRyrok_Gc2X-z9Jq0w,LfHsb32bxgz_4MPSx52yKQ,True,30,29,,False,Industria Kielce,HC Kriens-Luzern
+CL,202711020101069,GP,2026-09-09,LfHsb32bxgz_4MPSx52yKQ,puFBDRyrok_Gc2X-z9Jq0w,False,29,30,,False,HC Kriens-Luzern,Industria Kielce
+CL,202711020101070,GP,2026-10-21,LfHsb32bxgz_4MPSx52yKQ,puFBDRyrok_Gc2X-z9Jq0w,True,30,32,,False,HC Kriens-Luzern,Industria Kielce
+CL,202711020101070,GP,2026-10-21,puFBDRyrok_Gc2X-z9Jq0w,LfHsb32bxgz_4MPSx52yKQ,False,32,30,,False,Industria Kielce,HC Kriens-Luzern
+CL,202711020101071,GP,2026-10-14,kZVHhs7nxEhEqyCf6iK_Sw,LfHsb32bxgz_4MPSx52yKQ,True,28,36,,False,Kolstad Håndball,HC Kriens-Luzern
+CL,202711020101071,GP,2026-10-14,LfHsb32bxgz_4MPSx52yKQ,kZVHhs7nxEhEqyCf6iK_Sw,False,36,28,,False,HC Kriens-Luzern,Kolstad Håndball
+CL,202711020101072,GP,2026-10-07,LfHsb32bxgz_4MPSx52yKQ,kZVHhs7nxEhEqyCf6iK_Sw,True,34,32,,False,HC Kriens-Luzern,Kolstad Håndball
+CL,202711020101072,GP,2026-10-07,kZVHhs7nxEhEqyCf6iK_Sw,LfHsb32bxgz_4MPSx52yKQ,False,32,34,,False,Kolstad Håndball,HC Kriens-Luzern
+CL,202711020103001,MR,2026-11-18,Qg5-SUEq-U2qV3euQZ48RQ,jV5CzKP5W_-TGMWEwA-jVQ,True,26,30,,False,Orlen Wisla Plock,One Veszprém HC
+CL,202711020103001,MR,2026-11-18,jV5CzKP5W_-TGMWEwA-jVQ,Qg5-SUEq-U2qV3euQZ48RQ,False,30,26,,False,One Veszprém HC,Orlen Wisla Plock
+CL,202711020103002,MR,2026-11-18,r3kx-fSDDsxclIR8-Kt8bA,djTz_stKMDorjkgRSoN_-A,True,34,31,,False,Aalborg Håndbold,Füchse Berlin
+CL,202711020103002,MR,2026-11-18,djTz_stKMDorjkgRSoN_-A,r3kx-fSDDsxclIR8-Kt8bA,False,31,34,,False,Füchse Berlin,Aalborg Håndbold
+CL,202711020103003,MR,2026-11-19,uKoszRGjxt-bSoiTc0_G5A,hputODilVqNbBbAttPlUww,True,33,35,,False,MT Melsungen,Paris Saint-Germain
+CL,202711020103003,MR,2026-11-19,hputODilVqNbBbAttPlUww,uKoszRGjxt-bSoiTc0_G5A,False,35,33,,False,Paris Saint-Germain,MT Melsungen
+CL,202711020103004,MR,2026-11-26,jV5CzKP5W_-TGMWEwA-jVQ,r3kx-fSDDsxclIR8-Kt8bA,True,28,28,,False,One Veszprém HC,Aalborg Håndbold
+CL,202711020103004,MR,2026-11-26,r3kx-fSDDsxclIR8-Kt8bA,jV5CzKP5W_-TGMWEwA-jVQ,False,28,28,,False,Aalborg Håndbold,One Veszprém HC
+CL,202711020103005,MR,2026-11-26,djTz_stKMDorjkgRSoN_-A,uKoszRGjxt-bSoiTc0_G5A,True,33,29,,False,Füchse Berlin,MT Melsungen
+CL,202711020103005,MR,2026-11-26,uKoszRGjxt-bSoiTc0_G5A,djTz_stKMDorjkgRSoN_-A,False,29,33,,False,MT Melsungen,Füchse Berlin
+CL,202711020103006,MR,2026-11-26,hputODilVqNbBbAttPlUww,Qg5-SUEq-U2qV3euQZ48RQ,True,29,29,,False,Paris Saint-Germain,Orlen Wisla Plock
+CL,202711020103006,MR,2026-11-26,Qg5-SUEq-U2qV3euQZ48RQ,hputODilVqNbBbAttPlUww,False,29,29,,False,Orlen Wisla Plock,Paris Saint-Germain
+CL,202711020103007,MR,2026-12-02,jV5CzKP5W_-TGMWEwA-jVQ,uKoszRGjxt-bSoiTc0_G5A,True,31,30,,False,One Veszprém HC,MT Melsungen
+CL,202711020103007,MR,2026-12-02,uKoszRGjxt-bSoiTc0_G5A,jV5CzKP5W_-TGMWEwA-jVQ,False,30,31,,False,MT Melsungen,One Veszprém HC
+CL,202711020103008,MR,2026-12-02,r3kx-fSDDsxclIR8-Kt8bA,Qg5-SUEq-U2qV3euQZ48RQ,True,35,34,,False,Aalborg Håndbold,Orlen Wisla Plock
+CL,202711020103008,MR,2026-12-02,Qg5-SUEq-U2qV3euQZ48RQ,r3kx-fSDDsxclIR8-Kt8bA,False,34,35,,False,Orlen Wisla Plock,Aalborg Håndbold
+CL,202711020103009,MR,2026-12-03,djTz_stKMDorjkgRSoN_-A,hputODilVqNbBbAttPlUww,True,34,38,,False,Füchse Berlin,Paris Saint-Germain
+CL,202711020103009,MR,2026-12-03,hputODilVqNbBbAttPlUww,djTz_stKMDorjkgRSoN_-A,False,38,34,,False,Paris Saint-Germain,Füchse Berlin
+CL,202711020103010,MR,2026-12-09,uKoszRGjxt-bSoiTc0_G5A,r3kx-fSDDsxclIR8-Kt8bA,True,31,28,,False,MT Melsungen,Aalborg Håndbold
+CL,202711020103010,MR,2026-12-09,r3kx-fSDDsxclIR8-Kt8bA,uKoszRGjxt-bSoiTc0_G5A,False,28,31,,False,Aalborg Håndbold,MT Melsungen
+CL,202711020103011,MR,2026-12-10,Qg5-SUEq-U2qV3euQZ48RQ,djTz_stKMDorjkgRSoN_-A,True,29,29,,False,Orlen Wisla Plock,Füchse Berlin
+CL,202711020103011,MR,2026-12-10,djTz_stKMDorjkgRSoN_-A,Qg5-SUEq-U2qV3euQZ48RQ,False,29,29,,False,Füchse Berlin,Orlen Wisla Plock
+CL,202711020103012,MR,2026-12-10,hputODilVqNbBbAttPlUww,jV5CzKP5W_-TGMWEwA-jVQ,True,29,38,,False,Paris Saint-Germain,One Veszprém HC
+CL,202711020103012,MR,2026-12-10,jV5CzKP5W_-TGMWEwA-jVQ,hputODilVqNbBbAttPlUww,False,38,29,,False,One Veszprém HC,Paris Saint-Germain
+CL,202711020103025,MR,2026-11-19,_q2ySU3AKuzidiJ8KmSvhw,ZkfCu81QMPee22wu_nX_jQ,True,36,27,,False,Sporting Clube de Portugal,Dinamo Bucuresti
+CL,202711020103025,MR,2026-11-19,ZkfCu81QMPee22wu_nX_jQ,_q2ySU3AKuzidiJ8KmSvhw,False,27,36,,False,Dinamo Bucuresti,Sporting Clube de Portugal
+CL,202711020103026,MR,2026-11-19,dzpyHR4kw7L5oI3flWtPSQ,zKttAiKCyYIIy_T_l4gBLQ,True,35,36,,False,GOG,SC Magdeburg
+CL,202711020103026,MR,2026-11-19,zKttAiKCyYIIy_T_l4gBLQ,dzpyHR4kw7L5oI3flWtPSQ,False,36,35,,False,SC Magdeburg,GOG
+CL,202711020103027,MR,2026-11-19,puFBDRyrok_Gc2X-z9Jq0w,BAR,True,24,32,,False,Industria Kielce,Barça
+CL,202711020103027,MR,2026-11-19,BAR,puFBDRyrok_Gc2X-z9Jq0w,False,32,24,,False,Barça,Industria Kielce
+CL,202711020103028,MR,2026-11-25,ZkfCu81QMPee22wu_nX_jQ,puFBDRyrok_Gc2X-z9Jq0w,True,25,32,,False,Dinamo Bucuresti,Industria Kielce
+CL,202711020103028,MR,2026-11-25,puFBDRyrok_Gc2X-z9Jq0w,ZkfCu81QMPee22wu_nX_jQ,False,32,25,,False,Industria Kielce,Dinamo Bucuresti
+CL,202711020103029,MR,2026-11-25,zKttAiKCyYIIy_T_l4gBLQ,_q2ySU3AKuzidiJ8KmSvhw,True,37,31,,False,SC Magdeburg,Sporting Clube de Portugal
+CL,202711020103029,MR,2026-11-25,_q2ySU3AKuzidiJ8KmSvhw,zKttAiKCyYIIy_T_l4gBLQ,False,31,37,,False,Sporting Clube de Portugal,SC Magdeburg
+CL,202711020103030,MR,2026-11-26,BAR,dzpyHR4kw7L5oI3flWtPSQ,True,35,28,,False,Barça,GOG
+CL,202711020103030,MR,2026-11-26,dzpyHR4kw7L5oI3flWtPSQ,BAR,False,28,35,,False,GOG,Barça
+CL,202711020103031,MR,2026-12-02,zKttAiKCyYIIy_T_l4gBLQ,ZkfCu81QMPee22wu_nX_jQ,True,38,31,,False,SC Magdeburg,Dinamo Bucuresti
+CL,202711020103031,MR,2026-12-02,ZkfCu81QMPee22wu_nX_jQ,zKttAiKCyYIIy_T_l4gBLQ,False,31,38,,False,Dinamo Bucuresti,SC Magdeburg
+CL,202711020103032,MR,2026-12-02,dzpyHR4kw7L5oI3flWtPSQ,puFBDRyrok_Gc2X-z9Jq0w,True,34,32,,False,GOG,Industria Kielce
+CL,202711020103032,MR,2026-12-02,puFBDRyrok_Gc2X-z9Jq0w,dzpyHR4kw7L5oI3flWtPSQ,False,32,34,,False,Industria Kielce,GOG
+CL,202711020103033,MR,2026-12-03,_q2ySU3AKuzidiJ8KmSvhw,BAR,True,32,33,,False,Sporting Clube de Portugal,Barça
+CL,202711020103033,MR,2026-12-03,BAR,_q2ySU3AKuzidiJ8KmSvhw,False,33,32,,False,Barça,Sporting Clube de Portugal
+CL,202711020103034,MR,2026-12-10,puFBDRyrok_Gc2X-z9Jq0w,_q2ySU3AKuzidiJ8KmSvhw,True,34,33,,False,Industria Kielce,Sporting Clube de Portugal
+CL,202711020103034,MR,2026-12-10,_q2ySU3AKuzidiJ8KmSvhw,puFBDRyrok_Gc2X-z9Jq0w,False,33,34,,False,Sporting Clube de Portugal,Industria Kielce
+CL,202711020103035,MR,2026-12-09,BAR,zKttAiKCyYIIy_T_l4gBLQ,True,32,34,,False,Barça,SC Magdeburg
+CL,202711020103035,MR,2026-12-09,zKttAiKCyYIIy_T_l4gBLQ,BAR,False,34,32,,False,SC Magdeburg,Barça
+CL,202711020103036,MR,2026-12-10,ZkfCu81QMPee22wu_nX_jQ,dzpyHR4kw7L5oI3flWtPSQ,True,30,30,,False,Dinamo Bucuresti,GOG
+CL,202711020103036,MR,2026-12-10,dzpyHR4kw7L5oI3flWtPSQ,ZkfCu81QMPee22wu_nX_jQ,False,30,30,,False,GOG,Dinamo Bucuresti
+ASOBAL,35405604,J1,2026-09-11,LOG,BAR,True,32,48,3 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Barça
+ASOBAL,35405604,J1,2026-09-11,BAR,LOG,False,48,32,1 optimal assignment(s),False,Barça,Dicorpebal Logroño La Rioja
+ASOBAL,35405605,J1,2026-09-11,GRA,CNG,True,38,34,1 optimal assignment(s),False,Fraikin BM. Granollers,Frigoríficos del Morrazo
+ASOBAL,35405605,J1,2026-09-11,CNG,GRA,False,34,38,37 optimal assignment(s),False,Frigoríficos del Morrazo,Fraikin BM. Granollers
+ASOBAL,35405606,J1,2026-09-12,BID,NAV,True,35,25,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Viveros Herol BM. Nava
+ASOBAL,35405606,J1,2026-09-12,NAV,BID,False,25,35,1 optimal assignment(s),False,Viveros Herol BM. Nava,IRUDEK Bidasoa Irun
+ASOBAL,35405607,J1,2026-09-12,EON,TLV,True,32,29,29 optimal assignment(s),False,HORNEO BM. Alicante,Bathco BM. Torrelavega
+ASOBAL,35405607,J1,2026-09-12,TLV,EON,False,29,32,2 optimal assignment(s),False,Bathco BM. Torrelavega,HORNEO BM. Alicante
+ASOBAL,35405608,J1,2026-09-13,VDA,CAS,True,30,30,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,BM Caserío Ciudad Real
+ASOBAL,35405608,J1,2026-09-13,CAS,VDA,False,30,30,2 optimal assignment(s),False,BM Caserío Ciudad Real,Tubos Aranda Villa de Aranda
+ASOBAL,35405609,J1,2026-09-12,CQN,ATV,True,26,28,8 optimal assignment(s),False,REBI Balonmano Cuenca,Recoletas Salud At. Valladolid
+ASOBAL,35405609,J1,2026-09-12,ATV,CQN,False,28,26,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,REBI Balonmano Cuenca
+ASOBAL,35405610,J1,2026-09-12,SEV,PGE,True,30,31,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405610,J1,2026-09-12,PGE,SEV,False,31,30,6 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Cajasol Sevilla Bm. Proin
+ASOBAL,35405611,J1,2026-09-13,PSG,ADE,True,39,38,2701 optimal assignment(s),False,Fertiberia Puerto Sagunto,ABANCA Ademar León
+ASOBAL,35405611,J1,2026-09-13,ADE,PSG,False,38,39,4 optimal assignment(s),False,ABANCA Ademar León,Fertiberia Puerto Sagunto
+ASOBAL,35405612,J2,2026-09-19,TLV,NAV,True,33,19,1 optimal assignment(s),False,Bathco BM. Torrelavega,Viveros Herol BM. Nava
+ASOBAL,35405612,J2,2026-09-19,NAV,TLV,False,19,33,1 optimal assignment(s),False,Viveros Herol BM. Nava,Bathco BM. Torrelavega
+ASOBAL,35405613,J2,2026-09-19,ATV,VDA,True,34,26,26 optimal assignment(s),False,Recoletas Salud At. Valladolid,Tubos Aranda Villa de Aranda
+ASOBAL,35405613,J2,2026-09-19,VDA,ATV,False,26,34,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Recoletas Salud At. Valladolid
+ASOBAL,35405614,J2,2026-09-20,ADE,CQN,True,32,35,19 optimal assignment(s),False,ABANCA Ademar León,REBI Balonmano Cuenca
+ASOBAL,35405614,J2,2026-09-20,CQN,ADE,False,35,32,94 optimal assignment(s),False,REBI Balonmano Cuenca,ABANCA Ademar León
+ASOBAL,35405615,J2,2026-09-20,CAS,EON,True,35,29,29 optimal assignment(s),False,BM Caserío Ciudad Real,HORNEO BM. Alicante
+ASOBAL,35405615,J2,2026-09-20,EON,CAS,False,29,35,1 optimal assignment(s),False,HORNEO BM. Alicante,BM Caserío Ciudad Real
+ASOBAL,35405616,J2,2026-09-19,CNG,BID,True,32,33,1 optimal assignment(s),False,Frigoríficos del Morrazo,IRUDEK Bidasoa Irun
+ASOBAL,35405616,J2,2026-09-19,BID,CNG,False,33,32,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Frigoríficos del Morrazo
+ASOBAL,35405617,J2,2026-09-20,PGE,BAR,True,27,39,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Barça
+ASOBAL,35405617,J2,2026-09-20,BAR,PGE,False,39,27,1 optimal assignment(s),False,Barça,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405618,J2,2026-09-18,SEV,LOG,True,27,33,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Dicorpebal Logroño La Rioja
+ASOBAL,35405618,J2,2026-09-18,LOG,SEV,False,33,27,2 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Cajasol Sevilla Bm. Proin
+ASOBAL,35405619,J2,2026-09-19,PSG,GRA,True,24,27,276 optimal assignment(s),False,Fertiberia Puerto Sagunto,Fraikin BM. Granollers
+ASOBAL,35405619,J2,2026-09-19,GRA,PSG,False,27,24,1 optimal assignment(s),False,Fraikin BM. Granollers,Fertiberia Puerto Sagunto
+ASOBAL,35405620,J3,2026-11-10,BAR,CAS,True,34,18,1 optimal assignment(s),False,Barça,BM Caserío Ciudad Real
+ASOBAL,35405620,J3,2026-11-10,CAS,BAR,False,18,34,34 optimal assignment(s),False,BM Caserío Ciudad Real,Barça
+ASOBAL,35405621,J3,2026-09-27,ATV,PSG,True,37,30,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Fertiberia Puerto Sagunto
+ASOBAL,35405621,J3,2026-09-27,PSG,ATV,False,30,37,2618 optimal assignment(s),False,Fertiberia Puerto Sagunto,Recoletas Salud At. Valladolid
+ASOBAL,35405622,J3,2026-09-25,ADE,CNG,True,33,32,1456 optimal assignment(s),False,ABANCA Ademar León,Frigoríficos del Morrazo
+ASOBAL,35405622,J3,2026-09-25,CNG,ADE,False,32,33,2 optimal assignment(s),False,Frigoríficos del Morrazo,ABANCA Ademar León
+ASOBAL,35405623,J3,2026-09-26,EON,GRA,True,31,41,294 optimal assignment(s),False,HORNEO BM. Alicante,Fraikin BM. Granollers
+ASOBAL,35405623,J3,2026-09-26,GRA,EON,False,41,31,5 optimal assignment(s),False,Fraikin BM. Granollers,HORNEO BM. Alicante
+ASOBAL,35405624,J3,2026-09-26,VDA,BID,True,32,39,4 optimal assignment(s),False,Tubos Aranda Villa de Aranda,IRUDEK Bidasoa Irun
+ASOBAL,35405624,J3,2026-09-26,BID,VDA,False,39,32,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Tubos Aranda Villa de Aranda
+ASOBAL,35405625,J3,2026-09-26,CQN,SEV,True,36,37,1 optimal assignment(s),False,REBI Balonmano Cuenca,Cajasol Sevilla Bm. Proin
+ASOBAL,35405625,J3,2026-09-26,SEV,CQN,False,37,36,8 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,REBI Balonmano Cuenca
+ASOBAL,35405626,J3,2026-09-26,PGE,TLV,True,28,35,3201 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Bathco BM. Torrelavega
+ASOBAL,35405626,J3,2026-09-26,TLV,PGE,False,35,28,1 optimal assignment(s),False,Bathco BM. Torrelavega,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405627,J3,2026-09-26,NAV,LOG,True,33,38,1 optimal assignment(s),False,Viveros Herol BM. Nava,Dicorpebal Logroño La Rioja
+ASOBAL,35405627,J3,2026-09-26,LOG,NAV,False,38,33,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Viveros Herol BM. Nava
+ASOBAL,35405628,J4,2026-10-03,LOG,PSG,True,36,32,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Fertiberia Puerto Sagunto
+ASOBAL,35405628,J4,2026-10-03,PSG,LOG,False,32,36,36 optimal assignment(s),False,Fertiberia Puerto Sagunto,Dicorpebal Logroño La Rioja
+ASOBAL,35405629,J4,2026-10-22,GRA,CQN,True,36,36,1 optimal assignment(s),False,Fraikin BM. Granollers,REBI Balonmano Cuenca
+ASOBAL,35405629,J4,2026-10-22,CQN,GRA,False,36,36,35 optimal assignment(s),False,REBI Balonmano Cuenca,Fraikin BM. Granollers
+ASOBAL,35405630,J4,2026-10-03,BID,PGE,True,31,25,4 optimal assignment(s),False,IRUDEK Bidasoa Irun,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405630,J4,2026-10-03,PGE,BID,False,25,31,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,IRUDEK Bidasoa Irun
+ASOBAL,35405631,J4,2026-10-02,CAS,ADE,True,35,33,11 optimal assignment(s),False,BM Caserío Ciudad Real,ABANCA Ademar León
+ASOBAL,35405631,J4,2026-10-02,ADE,CAS,False,33,35,1 optimal assignment(s),False,ABANCA Ademar León,BM Caserío Ciudad Real
+ASOBAL,35405632,J4,2026-10-03,BAR,EON,True,46,31,1 optimal assignment(s),False,Barça,HORNEO BM. Alicante
+ASOBAL,35405632,J4,2026-10-03,EON,BAR,False,31,46,1 optimal assignment(s),False,HORNEO BM. Alicante,Barça
+ASOBAL,35405633,J4,2026-10-03,TLV,VDA,True,28,21,21 optimal assignment(s),False,Bathco BM. Torrelavega,Tubos Aranda Villa de Aranda
+ASOBAL,35405633,J4,2026-10-03,VDA,TLV,False,21,28,2 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Bathco BM. Torrelavega
+ASOBAL,35405634,J4,2026-10-02,CNG,ATV,True,36,40,1772 optimal assignment(s),False,Frigoríficos del Morrazo,Recoletas Salud At. Valladolid
+ASOBAL,35405634,J4,2026-10-02,ATV,CNG,False,40,36,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Frigoríficos del Morrazo
+ASOBAL,35405635,J4,2026-10-03,NAV,SEV,True,34,35,1 optimal assignment(s),False,Viveros Herol BM. Nava,Cajasol Sevilla Bm. Proin
+ASOBAL,35405635,J4,2026-10-03,SEV,NAV,False,35,34,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Viveros Herol BM. Nava
+ASOBAL,35405636,J5,2026-10-11,VDA,BAR,True,33,40,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Barça
+ASOBAL,35405636,J5,2026-10-11,BAR,VDA,False,40,33,1 optimal assignment(s),False,Barça,Tubos Aranda Villa de Aranda
+ASOBAL,35405637,J5,2026-10-10,TLV,CNG,True,28,31,8 optimal assignment(s),False,Bathco BM. Torrelavega,Frigoríficos del Morrazo
+ASOBAL,35405637,J5,2026-10-10,CNG,TLV,False,31,28,1 optimal assignment(s),False,Frigoríficos del Morrazo,Bathco BM. Torrelavega
+ASOBAL,35405638,J5,2026-10-11,ATV,PGE,True,33,24,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405638,J5,2026-10-11,PGE,ATV,False,24,33,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Recoletas Salud At. Valladolid
+ASOBAL,35405639,J5,2026-10-10,ADE,NAV,True,36,38,144 optimal assignment(s),False,ABANCA Ademar León,Viveros Herol BM. Nava
+ASOBAL,35405639,J5,2026-10-10,NAV,ADE,False,38,36,1 optimal assignment(s),False,Viveros Herol BM. Nava,ABANCA Ademar León
+ASOBAL,35405640,J5,2026-10-09,CAS,GRA,True,34,33,1 optimal assignment(s),False,BM Caserío Ciudad Real,Fraikin BM. Granollers
+ASOBAL,35405640,J5,2026-10-09,GRA,CAS,False,33,34,5 optimal assignment(s),False,Fraikin BM. Granollers,BM Caserío Ciudad Real
+ASOBAL,35405641,J5,2026-10-09,CQN,LOG,True,32,36,36 optimal assignment(s),False,REBI Balonmano Cuenca,Dicorpebal Logroño La Rioja
+ASOBAL,35405641,J5,2026-10-09,LOG,CQN,False,36,32,64 optimal assignment(s),False,Dicorpebal Logroño La Rioja,REBI Balonmano Cuenca
+ASOBAL,35405642,J5,2026-10-10,BID,SEV,True,38,33,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Cajasol Sevilla Bm. Proin
+ASOBAL,35405642,J5,2026-10-10,SEV,BID,False,33,38,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,IRUDEK Bidasoa Irun
+ASOBAL,35405643,J5,2026-10-09,PSG,EON,True,18,22,22 optimal assignment(s),False,Fertiberia Puerto Sagunto,HORNEO BM. Alicante
+ASOBAL,35405643,J5,2026-10-09,EON,PSG,False,22,18,7 optimal assignment(s),False,HORNEO BM. Alicante,Fertiberia Puerto Sagunto
+ASOBAL,35405644,J6,2026-10-17,EON,BID,True,31,34,7 optimal assignment(s),False,HORNEO BM. Alicante,IRUDEK Bidasoa Irun
+ASOBAL,35405644,J6,2026-10-17,BID,EON,False,34,31,2 optimal assignment(s),False,IRUDEK Bidasoa Irun,HORNEO BM. Alicante
+ASOBAL,35405645,J6,2026-10-17,ATV,CAS,True,30,26,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,BM Caserío Ciudad Real
+ASOBAL,35405645,J6,2026-10-17,CAS,ATV,False,26,30,2 optimal assignment(s),False,BM Caserío Ciudad Real,Recoletas Salud At. Valladolid
+ASOBAL,35405646,J6,2026-10-16,ADE,VDA,True,40,35,4 optimal assignment(s),False,ABANCA Ademar León,Tubos Aranda Villa de Aranda
+ASOBAL,35405646,J6,2026-10-16,VDA,ADE,False,35,40,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,ABANCA Ademar León
+ASOBAL,35405647,J6,2026-10-17,CQN,TLV,True,31,31,2 optimal assignment(s),False,REBI Balonmano Cuenca,Bathco BM. Torrelavega
+ASOBAL,35405647,J6,2026-10-17,TLV,CQN,False,31,31,1 optimal assignment(s),False,Bathco BM. Torrelavega,REBI Balonmano Cuenca
+ASOBAL,35405648,J6,2026-10-18,CNG,BAR,True,28,37,666 optimal assignment(s),False,Frigoríficos del Morrazo,Barça
+ASOBAL,35405648,J6,2026-10-18,BAR,CNG,False,37,28,1 optimal assignment(s),False,Barça,Frigoríficos del Morrazo
+ASOBAL,35405649,J6,2026-10-17,PGE,LOG,True,32,32,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Dicorpebal Logroño La Rioja
+ASOBAL,35405649,J6,2026-10-17,LOG,PGE,False,32,32,41 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405650,J6,2026-10-18,SEV,GRA,True,29,31,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Fraikin BM. Granollers
+ASOBAL,35405650,J6,2026-10-18,GRA,SEV,False,31,29,1 optimal assignment(s),False,Fraikin BM. Granollers,Cajasol Sevilla Bm. Proin
+ASOBAL,35405651,J6,2026-10-17,PSG,NAV,True,39,24,2 optimal assignment(s),False,Fertiberia Puerto Sagunto,Viveros Herol BM. Nava
+ASOBAL,35405651,J6,2026-10-17,NAV,PSG,False,24,39,1 optimal assignment(s),False,Viveros Herol BM. Nava,Fertiberia Puerto Sagunto
+ASOBAL,35405652,J7,2026-10-23,BAR,CQN,True,45,27,1 optimal assignment(s),False,Barça,REBI Balonmano Cuenca
+ASOBAL,35405652,J7,2026-10-23,CQN,BAR,False,27,45,101270 optimal assignment(s),False,REBI Balonmano Cuenca,Barça
+ASOBAL,35405653,J7,2026-10-24,LOG,CNG,True,39,32,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Frigoríficos del Morrazo
+ASOBAL,35405653,J7,2026-10-24,CNG,LOG,False,32,39,1 optimal assignment(s),False,Frigoríficos del Morrazo,Dicorpebal Logroño La Rioja
+ASOBAL,35405654,J7,2026-10-25,GRA,PGE,True,32,31,1 optimal assignment(s),False,Fraikin BM. Granollers,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405654,J7,2026-10-25,PGE,GRA,False,31,32,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Fraikin BM. Granollers
+ASOBAL,35405655,J7,2026-10-23,BID,CAS,True,36,32,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,BM Caserío Ciudad Real
+ASOBAL,35405655,J7,2026-10-23,CAS,BID,False,32,36,1 optimal assignment(s),False,BM Caserío Ciudad Real,IRUDEK Bidasoa Irun
+ASOBAL,35405656,J7,2026-10-25,TLV,SEV,True,37,33,33 optimal assignment(s),False,Bathco BM. Torrelavega,Cajasol Sevilla Bm. Proin
+ASOBAL,35405656,J7,2026-10-25,SEV,TLV,False,33,37,37 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Bathco BM. Torrelavega
+ASOBAL,35405657,J7,2026-10-25,EON,ADE,True,32,35,10 optimal assignment(s),False,HORNEO BM. Alicante,ABANCA Ademar León
+ASOBAL,35405657,J7,2026-10-25,ADE,EON,False,35,32,1 optimal assignment(s),False,ABANCA Ademar León,HORNEO BM. Alicante
+ASOBAL,35405658,J7,2026-10-24,VDA,PSG,True,27,27,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Fertiberia Puerto Sagunto
+ASOBAL,35405658,J7,2026-10-24,PSG,VDA,False,27,27,2 optimal assignment(s),False,Fertiberia Puerto Sagunto,Tubos Aranda Villa de Aranda
+ASOBAL,35405659,J7,2026-10-24,NAV,ATV,True,35,35,390 optimal assignment(s),False,Viveros Herol BM. Nava,Recoletas Salud At. Valladolid
+ASOBAL,35405659,J7,2026-10-24,ATV,NAV,False,35,35,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Viveros Herol BM. Nava
+ASOBAL,35405660,J8,2026-11-01,GRA,BAR,True,25,36,1 optimal assignment(s),False,Fraikin BM. Granollers,Barça
+ASOBAL,35405660,J8,2026-11-01,BAR,GRA,False,36,25,1 optimal assignment(s),False,Barça,Fraikin BM. Granollers
+ASOBAL,35405661,J8,2026-10-30,ATV,TLV,True,28,29,34 optimal assignment(s),False,Recoletas Salud At. Valladolid,Bathco BM. Torrelavega
+ASOBAL,35405661,J8,2026-10-30,TLV,ATV,False,29,28,1 optimal assignment(s),False,Bathco BM. Torrelavega,Recoletas Salud At. Valladolid
+ASOBAL,35405662,J8,2026-10-31,ADE,BID,True,33,37,280 optimal assignment(s),False,ABANCA Ademar León,IRUDEK Bidasoa Irun
+ASOBAL,35405662,J8,2026-10-31,BID,ADE,False,37,33,4 optimal assignment(s),False,IRUDEK Bidasoa Irun,ABANCA Ademar León
+ASOBAL,35405663,J8,2026-10-30,CAS,LOG,True,29,29,1 optimal assignment(s),False,BM Caserío Ciudad Real,Dicorpebal Logroño La Rioja
+ASOBAL,35405663,J8,2026-10-30,LOG,CAS,False,29,29,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,BM Caserío Ciudad Real
+ASOBAL,35405664,J8,2026-11-01,CNG,EON,True,27,31,2 optimal assignment(s),False,Frigoríficos del Morrazo,HORNEO BM. Alicante
+ASOBAL,35405664,J8,2026-11-01,EON,CNG,False,31,27,3 optimal assignment(s),False,HORNEO BM. Alicante,Frigoríficos del Morrazo
+ASOBAL,35405665,J8,2026-10-31,PGE,VDA,True,32,34,15 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Tubos Aranda Villa de Aranda
+ASOBAL,35405665,J8,2026-10-31,VDA,PGE,False,34,32,8 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405666,J8,2026-10-31,NAV,CQN,True,34,37,1 optimal assignment(s),False,Viveros Herol BM. Nava,REBI Balonmano Cuenca
+ASOBAL,35405666,J8,2026-10-31,CQN,NAV,False,37,34,1 optimal assignment(s),False,REBI Balonmano Cuenca,Viveros Herol BM. Nava
+ASOBAL,35405667,J8,2026-11-01,SEV,PSG,True,29,28,25 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Fertiberia Puerto Sagunto
+ASOBAL,35405667,J8,2026-11-01,PSG,SEV,False,28,29,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Cajasol Sevilla Bm. Proin
+ASOBAL,35405668,J9,2026-11-13,BAR,SEV,True,37,28,1 optimal assignment(s),False,Barça,Cajasol Sevilla Bm. Proin
+ASOBAL,35405668,J9,2026-11-13,SEV,BAR,False,28,37,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Barça
+ASOBAL,35405669,J9,2026-11-14,LOG,GRA,True,35,32,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Fraikin BM. Granollers
+ASOBAL,35405669,J9,2026-11-14,GRA,LOG,False,32,35,1 optimal assignment(s),False,Fraikin BM. Granollers,Dicorpebal Logroño La Rioja
+ASOBAL,35405670,J9,2026-11-14,TLV,ADE,True,37,27,1 optimal assignment(s),False,Bathco BM. Torrelavega,ABANCA Ademar León
+ASOBAL,35405670,J9,2026-11-14,ADE,TLV,False,27,37,20 optimal assignment(s),False,ABANCA Ademar León,Bathco BM. Torrelavega
+ASOBAL,35405671,J9,2026-11-15,ATV,EON,True,24,26,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,HORNEO BM. Alicante
+ASOBAL,35405671,J9,2026-11-15,EON,ATV,False,26,24,2 optimal assignment(s),False,HORNEO BM. Alicante,Recoletas Salud At. Valladolid
+ASOBAL,35405672,J9,2026-11-13,VDA,NAV,True,33,22,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Viveros Herol BM. Nava
+ASOBAL,35405672,J9,2026-11-13,NAV,VDA,False,22,33,1 optimal assignment(s),False,Viveros Herol BM. Nava,Tubos Aranda Villa de Aranda
+ASOBAL,35405673,J9,2026-11-14,CQN,CAS,True,29,30,1 optimal assignment(s),False,REBI Balonmano Cuenca,BM Caserío Ciudad Real
+ASOBAL,35405673,J9,2026-11-14,CAS,CQN,False,30,29,1 optimal assignment(s),False,BM Caserío Ciudad Real,REBI Balonmano Cuenca
+ASOBAL,35405674,J9,2026-11-14,PGE,CNG,True,33,28,38 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Frigoríficos del Morrazo
+ASOBAL,35405674,J9,2026-11-14,CNG,PGE,False,28,33,1 optimal assignment(s),False,Frigoríficos del Morrazo,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405675,J9,2026-11-14,PSG,BID,True,24,34,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,IRUDEK Bidasoa Irun
+ASOBAL,35405675,J9,2026-11-14,BID,PSG,False,34,24,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Fertiberia Puerto Sagunto
+ASOBAL,35405676,J10,2026-11-21,LOG,ADE,True,33,29,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,ABANCA Ademar León
+ASOBAL,35405676,J10,2026-11-21,ADE,LOG,False,29,33,1 optimal assignment(s),False,ABANCA Ademar León,Dicorpebal Logroño La Rioja
+ASOBAL,35405677,J10,2026-11-20,GRA,ATV,True,26,34,34 optimal assignment(s),False,Fraikin BM. Granollers,Recoletas Salud At. Valladolid
+ASOBAL,35405677,J10,2026-11-20,ATV,GRA,False,34,26,27 optimal assignment(s),False,Recoletas Salud At. Valladolid,Fraikin BM. Granollers
+ASOBAL,35405678,J10,2026-11-21,BID,BAR,True,25,42,9 optimal assignment(s),False,IRUDEK Bidasoa Irun,Barça
+ASOBAL,35405678,J10,2026-11-21,BAR,BID,False,42,25,1 optimal assignment(s),False,Barça,IRUDEK Bidasoa Irun
+ASOBAL,35405679,J10,2026-11-20,CAS,TLV,True,27,26,1 optimal assignment(s),False,BM Caserío Ciudad Real,Bathco BM. Torrelavega
+ASOBAL,35405679,J10,2026-11-20,TLV,CAS,False,26,27,1 optimal assignment(s),False,Bathco BM. Torrelavega,BM Caserío Ciudad Real
+ASOBAL,35405680,J10,2026-11-22,EON,VDA,True,28,25,1 optimal assignment(s),False,HORNEO BM. Alicante,Tubos Aranda Villa de Aranda
+ASOBAL,35405680,J10,2026-11-22,VDA,EON,False,25,28,1 optimal assignment(s),False,Tubos Aranda Villa de Aranda,HORNEO BM. Alicante
+ASOBAL,35405681,J10,2026-11-21,PSG,CQN,True,23,25,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,REBI Balonmano Cuenca
+ASOBAL,35405681,J10,2026-11-21,CQN,PSG,False,25,23,23 optimal assignment(s),False,REBI Balonmano Cuenca,Fertiberia Puerto Sagunto
+ASOBAL,35405682,J10,2026-11-21,NAV,PGE,True,28,33,8 optimal assignment(s),False,Viveros Herol BM. Nava,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405682,J10,2026-11-21,PGE,NAV,False,33,28,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Viveros Herol BM. Nava
+ASOBAL,35405683,J10,2026-11-21,CNG,SEV,True,31,27,14961870 optimal assignment(s),False,Frigoríficos del Morrazo,Cajasol Sevilla Bm. Proin
+ASOBAL,35405683,J10,2026-11-21,SEV,CNG,False,27,31,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Frigoríficos del Morrazo
+ASOBAL,35405684,J11,2026-11-28,BAR,NAV,True,43,33,1 optimal assignment(s),False,Barça,Viveros Herol BM. Nava
+ASOBAL,35405684,J11,2026-11-28,NAV,BAR,False,33,43,3090 optimal assignment(s),False,Viveros Herol BM. Nava,Barça
+ASOBAL,35405685,J11,2026-11-27,TLV,BID,True,31,32,7 optimal assignment(s),False,Bathco BM. Torrelavega,IRUDEK Bidasoa Irun
+ASOBAL,35405685,J11,2026-11-27,BID,TLV,False,32,31,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Bathco BM. Torrelavega
+ASOBAL,35405686,J11,2026-11-27,ATV,LOG,True,36,32,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Dicorpebal Logroño La Rioja
+ASOBAL,35405686,J11,2026-11-27,LOG,ATV,False,32,36,36 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Recoletas Salud At. Valladolid
+ASOBAL,35405687,J11,2026-11-28,ADE,GRA,True,34,35,8 optimal assignment(s),False,ABANCA Ademar León,Fraikin BM. Granollers
+ASOBAL,35405687,J11,2026-11-28,GRA,ADE,False,35,34,1 optimal assignment(s),False,Fraikin BM. Granollers,ABANCA Ademar León
+ASOBAL,35405688,J11,2026-11-28,CQN,VDA,True,29,28,1 optimal assignment(s),False,REBI Balonmano Cuenca,Tubos Aranda Villa de Aranda
+ASOBAL,35405688,J11,2026-11-28,VDA,CQN,False,28,29,3 optimal assignment(s),False,Tubos Aranda Villa de Aranda,REBI Balonmano Cuenca
+ASOBAL,35405689,J11,2026-11-29,CNG,CAS,True,31,31,31 optimal assignment(s),False,Frigoríficos del Morrazo,BM Caserío Ciudad Real
+ASOBAL,35405689,J11,2026-11-29,CAS,CNG,False,31,31,8 optimal assignment(s),False,BM Caserío Ciudad Real,Frigoríficos del Morrazo
+ASOBAL,35405690,J11,2026-11-28,PGE,PSG,True,29,27,3 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,Fertiberia Puerto Sagunto
+ASOBAL,35405690,J11,2026-11-28,PSG,PGE,False,27,29,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405691,J11,2026-11-28,SEV,EON,True,36,29,2 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,HORNEO BM. Alicante
+ASOBAL,35405691,J11,2026-11-28,EON,SEV,False,29,36,55 optimal assignment(s),False,HORNEO BM. Alicante,Cajasol Sevilla Bm. Proin
+ASOBAL,35405692,J12,2026-12-05,BAR,ATV,True,40,25,14 optimal assignment(s),False,Barça,Recoletas Salud At. Valladolid
+ASOBAL,35405692,J12,2026-12-05,ATV,BAR,False,25,40,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,Barça
+ASOBAL,35405693,J12,2026-12-05,LOG,BID,True,33,31,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,IRUDEK Bidasoa Irun
+ASOBAL,35405693,J12,2026-12-05,BID,LOG,False,31,33,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Dicorpebal Logroño La Rioja
+ASOBAL,35405694,J12,2026-12-05,GRA,NAV,True,35,31,88 optimal assignment(s),False,Fraikin BM. Granollers,Viveros Herol BM. Nava
+ASOBAL,35405694,J12,2026-12-05,NAV,GRA,False,31,35,32 optimal assignment(s),False,Viveros Herol BM. Nava,Fraikin BM. Granollers
+ASOBAL,35405695,J12,2026-12-06,TLV,PSG,True,29,21,11 optimal assignment(s),False,Bathco BM. Torrelavega,Fertiberia Puerto Sagunto
+ASOBAL,35405695,J12,2026-12-06,PSG,TLV,False,21,29,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Bathco BM. Torrelavega
+ASOBAL,35405696,J12,2026-12-05,ADE,PGE,True,30,30,4 optimal assignment(s),False,ABANCA Ademar León,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405696,J12,2026-12-05,PGE,ADE,False,30,30,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,ABANCA Ademar León
+ASOBAL,35405697,J12,2026-12-06,CAS,SEV,True,34,33,32 optimal assignment(s),False,BM Caserío Ciudad Real,Cajasol Sevilla Bm. Proin
+ASOBAL,35405697,J12,2026-12-06,SEV,CAS,False,33,34,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,BM Caserío Ciudad Real
+ASOBAL,35405698,J12,2026-12-06,EON,CQN,True,31,27,25 optimal assignment(s),False,HORNEO BM. Alicante,REBI Balonmano Cuenca
+ASOBAL,35405698,J12,2026-12-06,CQN,EON,False,27,31,3 optimal assignment(s),False,REBI Balonmano Cuenca,HORNEO BM. Alicante
+ASOBAL,35405699,J12,2026-12-06,VDA,CNG,True,30,29,113 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Frigoríficos del Morrazo
+ASOBAL,35405699,J12,2026-12-06,CNG,VDA,False,29,30,1 optimal assignment(s),False,Frigoríficos del Morrazo,Tubos Aranda Villa de Aranda
+ASOBAL,35405700,J13,2026-12-12,LOG,TLV,True,34,32,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Bathco BM. Torrelavega
+ASOBAL,35405700,J13,2026-12-12,TLV,LOG,False,32,34,10 optimal assignment(s),False,Bathco BM. Torrelavega,Dicorpebal Logroño La Rioja
+ASOBAL,35405701,J13,2026-12-13,BID,GRA,True,32,32,1 optimal assignment(s),False,IRUDEK Bidasoa Irun,Fraikin BM. Granollers
+ASOBAL,35405701,J13,2026-12-13,GRA,BID,False,32,32,1 optimal assignment(s),False,Fraikin BM. Granollers,IRUDEK Bidasoa Irun
+ASOBAL,35405702,J13,2026-12-11,ATV,ADE,True,33,33,32 optimal assignment(s),False,Recoletas Salud At. Valladolid,ABANCA Ademar León
+ASOBAL,35405702,J13,2026-12-11,ADE,ATV,False,33,33,406 optimal assignment(s),False,ABANCA Ademar León,Recoletas Salud At. Valladolid
+ASOBAL,35405703,J13,2026-12-13,CNG,CQN,True,24,28,5 optimal assignment(s),False,Frigoríficos del Morrazo,REBI Balonmano Cuenca
+ASOBAL,35405703,J13,2026-12-13,CQN,CNG,False,28,24,1 optimal assignment(s),False,REBI Balonmano Cuenca,Frigoríficos del Morrazo
+ASOBAL,35405704,J13,2026-12-12,PGE,EON,True,25,26,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,HORNEO BM. Alicante
+ASOBAL,35405704,J13,2026-12-12,EON,PGE,False,26,25,25 optimal assignment(s),False,HORNEO BM. Alicante,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405705,J13,2026-12-13,NAV,CAS,True,34,37,1 optimal assignment(s),False,Viveros Herol BM. Nava,BM Caserío Ciudad Real
+ASOBAL,35405705,J13,2026-12-13,CAS,NAV,False,37,34,1 optimal assignment(s),False,BM Caserío Ciudad Real,Viveros Herol BM. Nava
+ASOBAL,35405706,J13,2026-12-12,SEV,VDA,True,32,32,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Tubos Aranda Villa de Aranda
+ASOBAL,35405706,J13,2026-12-12,VDA,SEV,False,32,32,11 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Cajasol Sevilla Bm. Proin
+ASOBAL,35405707,J13,2026-12-12,PSG,BAR,True,24,34,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Barça
+ASOBAL,35405707,J13,2026-12-12,BAR,PSG,False,34,24,1 optimal assignment(s),False,Barça,Fertiberia Puerto Sagunto

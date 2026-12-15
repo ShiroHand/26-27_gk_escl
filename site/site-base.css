@@ -1,0 +1,33 @@
+/* Stand-ins for the theme variables the Claude viewer provides, so the same page files work on GitHub Pages. */
+:root{
+  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-anthropic-serif: Georgia, "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  --color-bg:#ffffff; --color-fg:#1f1e1b; --color-fg-muted:#6b6a66; --color-panel:#f6f5f2; --color-border-line:#e2e0da;
+  --cds-border:#d6d3cc; --cds-text-secondary:#5f5e5a; --cds-chart-axis:#a9a69e; --cds-chart-grid:#ecebe7; --cds-chart-reference:#8f8c85;
+  --cds-surface-popover:#ffffff; --cds-shadow-popover:0 4px 14px rgba(0,0,0,.12); --cds-radius:8px;
+  --cds-font-size-caption:12px; --cds-font-size-body:14px; --cds-font-size-heading:17px; --cds-font-size-title:26px; --cds-font-weight-medium:600;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:12px; --cds-gap-lg:20px; --cds-gap-xl:32px; --cds-pad-md:10px; --cds-pad-lg:16px;
+}
+@media (prefers-color-scheme: dark){:root{
+  --color-bg:#1f1e1b; --color-fg:#f2f0ea; --color-fg-muted:#a8a69f; --color-panel:#2a2926; --color-border-line:#3b3a36;
+  --cds-border:#47453f; --cds-text-secondary:#b3b0a8; --cds-chart-axis:#6f6c65; --cds-chart-grid:#33322e; --cds-chart-reference:#8f8c85;
+  --cds-surface-popover:#2a2926; --cds-shadow-popover:0 4px 14px rgba(0,0,0,.5);
+}}
+html{background:var(--color-bg);color:var(--color-fg)}
+body{margin:0;font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body);line-height:1.5}
+.site-main{max-width:1100px;margin:0 auto;padding:28px 20px 12px}
+.site-foot{max-width:1100px;margin:0 auto;padding:12px 20px 32px;font-size:12px;color:var(--color-fg-muted)}
+.site-foot a{color:inherit}
+.dash-select{font:inherit;font-size:var(--cds-font-size-caption);padding:4px 8px;border:1px solid var(--cds-border);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);max-width:100%}
+.site-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 18px;padding:8px 12px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);font-size:12px;color:var(--color-fg-muted)}
+.site-btn{display:inline-block;padding:4px 10px;border:1px solid var(--cds-border);border-radius:var(--cds-radius);background:var(--color-panel);color:var(--color-fg);text-decoration:none;font-weight:600}
+.site-btn:hover{border-color:var(--color-fg-muted)}
+.site-run{font-variant-numeric:tabular-nums;color:var(--color-fg)}
+.site-run .ok{color:#2a9d6b}.site-run .bad{color:#c0504d}
+.site-hint{flex:1 1 260px}
+.site-season{display:inline-flex;gap:4px}
+.site-sbtn{padding:3px 9px;border:1px solid var(--cds-border);border-radius:var(--cds-radius);color:var(--color-fg);text-decoration:none;font-variant-numeric:tabular-nums}
+.site-sbtn[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.site-season-lab{font-weight:600;color:var(--color-fg)}
+.site-past,.site-leftout{flex-basis:100%}
+[hidden]{display:none !important}
