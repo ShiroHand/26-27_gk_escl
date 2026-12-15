@@ -198,13 +198,13 @@ window.gkApplyLang = function () {
 // court filters: competition, matches and minute range live in dash params (no query uses them)
 window.gkCourtP = function () {
   const p = dash.params() || {};
-  return {comp: p.court_comp || 'ALL', tier: p.court_tier || 'ALL', matches: Array.isArray(p.court_matches) ? p.court_matches.map(String) : [],
+  return {comp: p.court_comp || 'ALL', band: p.court_band || 'ALL', matches: Array.isArray(p.court_matches) ? p.court_matches.map(String) : [],
     from: Number.isFinite(+p.court_from) ? +p.court_from : 0, to: Number.isFinite(+p.court_to) && p.court_to !== '' && p.court_to != null ? +p.court_to : 60};
 };
 window.gkSyncCourt = function () {
   const p = gkCourtP();
   document.querySelectorAll('[data-ccomp]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ccomp === p.comp)));
-  document.querySelectorAll('[data-ctier]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ctier === p.tier)));
+  document.querySelectorAll('[data-cband]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cband === p.band)));
   document.querySelectorAll('#gk-t0').forEach((el) => { if (document.activeElement !== el) el.value = p.from; });
   document.querySelectorAll('#gk-t1').forEach((el) => { if (document.activeElement !== el) el.value = p.to; });
   document.querySelectorAll('.gk-range-fill').forEach((f) => { f.style.left = (p.from / 60 * 100) + '%'; f.style.width = ((p.to - p.from) / 60 * 100) + '%'; });

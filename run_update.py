@@ -64,8 +64,6 @@ def main():
     sv["fin"] = (sv["sum"] / (sv["count"] + analyze.SHOOTER_SHRINK)).round(5)
     sv[["comp", "opp", "opp_name", "shooter", "count", "fin"]].to_csv(C.DASH_DATA / "shooter_vs_BAR.csv", index=False)
     (C.DASH_DATA / "shooter_coef.json").write_text(json.dumps(shooter_coef, indent=2))
-    # the shooting team's attacking strength (three tiers per competition, leaving out the defending team)
-    S["opp_tier"], opp_rating = analyze.opponent_tier(S)
     # shot difficulty: thirds of the league's shots on target by expected save probability
     fin = analyze.on_target(S)
     cuts = analyze.difficulty_cuts(fin.loc[~fin.live, "p_exp"])
@@ -102,14 +100,14 @@ def main():
         print(f"{team} {parse.TEAM_NAMES.get(team)}: {analyze.GKS}")
     TM = pd.DataFrame(teams).sort_values(["comps", "name"])
     tables = {k: pd.concat(v, ignore_index=True) for k, v in out.items()}
-    tables.update(prior=pr, ranking=rk, teams=TM, difficulty=analyze.difficulty_table(S), opp_rating=opp_rating)
+    tables.update(prior=pr, ranking=rk, teams=TM, difficulty=analyze.difficulty_table(S))
     for name, df in tables.items():
         df.to_csv(C.PROCESSED / f"{name}.csv", index=False)
         df.to_csv(C.DASH_DATA / f"{name}.csv", index=False)
 
     # compact shot file for the dashboard's timeline
     cols = ["team", "match_id", "comp", "date", "opponent", "venue", "minute", "own_score", "opp_before", "numbers",
-            "shooter", "shooter_pos", "zone", "zone_group", "opp_tier", "shot_diff", "result", "on_target", "saved", "gk", "gk_src", "live"]
+            "shooter", "shooter_pos", "zone", "zone_group", "shot_diff", "result", "on_target", "saved", "gk", "gk_src", "live"]
     sh = S[cols].copy()
     sh["on_target"] = sh.on_target.astype(int)
     sh["live"] = sh.live.astype(int)

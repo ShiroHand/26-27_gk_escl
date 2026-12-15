@@ -10,8 +10,6 @@ team,key,gk,factor,level,order,shots,saves,sv_pct,ci_lo,ci_hi,h_vs_all,cramer_v,
 -lPesCzWVfLvHL3s76fx8A,ALL_numbers_even,ALL,numbers,even,0,224,67,29.9,24.3,36.2,-0.011,0.0,0.47
 -lPesCzWVfLvHL3s76fx8A,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,21,6,28.6,13.8,50.0,-0.041,0.0,0.47
 -lPesCzWVfLvHL3s76fx8A,ALL_numbers_powerplay,ALL,numbers,powerplay,2,8,4,50.0,21.5,78.5,0.402,0.0,0.47
--lPesCzWVfLvHL3s76fx8A,ALL_opp_tier_strong,ALL,opp_tier,strong,0,85,22,25.9,17.8,36.1,-0.101,0.031,0.263
--lPesCzWVfLvHL3s76fx8A,ALL_opp_tier_weak,ALL,opp_tier,weak,2,168,55,32.7,26.1,40.2,0.05,0.031,0.263
 -lPesCzWVfLvHL3s76fx8A,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,69,20,29.0,19.6,40.6,-0.032,0.0,0.7761
 -lPesCzWVfLvHL3s76fx8A,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,162,50,30.9,24.3,38.4,0.009,0.0,0.7761
 -lPesCzWVfLvHL3s76fx8A,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,37,7,18.9,9.5,34.2,-0.269,0.151,0.0562
@@ -61,8 +59,6 @@ team,key,gk,factor,level,order,shots,saves,sv_pct,ci_lo,ci_hi,h_vs_all,cramer_v,
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_gap_band_1_to_3min,Brandbyge,gap_band,1_to_3min,1,15,2,13.3,3.7,37.9,0.068,,
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_numbers_even,Brandbyge,numbers,even,0,16,1,6.2,1.1,28.3,-0.174,,
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_numbers_shorthanded,Brandbyge,numbers,shorthanded,1,2,1,50.0,9.5,90.5,0.891,,
--lPesCzWVfLvHL3s76fx8A,Brandbyge_opp_tier_strong,Brandbyge,opp_tier,strong,0,10,2,20.0,5.7,51.0,0.248,0.209,0.1797
--lPesCzWVfLvHL3s76fx8A,Brandbyge_opp_tier_weak,Brandbyge,opp_tier,weak,2,8,0,0.0,0.0,32.4,-0.68,0.209,0.1797
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_prev_band_prev_goal,Brandbyge,prev_band,prev_goal,1,10,0,0.0,-0.0,27.8,-0.68,,
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_shooter_pos_LW,Brandbyge,shooter_pos,LW,0,4,0,0.0,0.0,49.0,-0.68,,
 -lPesCzWVfLvHL3s76fx8A,Brandbyge_shooter_pos_LB,Brandbyge,shooter_pos,LB,1,2,0,0.0,0.0,65.8,-0.68,,
@@ -102,8 +98,6 @@ team,key,gk,factor,level,order,shots,saves,sv_pct,ci_lo,ci_hi,h_vs_all,cramer_v,
 -lPesCzWVfLvHL3s76fx8A,Petersen_numbers_even,Petersen,numbers,even,0,208,66,31.7,25.8,38.3,-0.004,0.0,0.4767
 -lPesCzWVfLvHL3s76fx8A,Petersen_numbers_shorthanded,Petersen,numbers,shorthanded,1,19,5,26.3,11.8,48.8,-0.123,0.0,0.4767
 -lPesCzWVfLvHL3s76fx8A,Petersen_numbers_powerplay,Petersen,numbers,powerplay,2,8,4,50.0,21.5,78.5,0.37,0.0,0.4767
--lPesCzWVfLvHL3s76fx8A,Petersen_opp_tier_strong,Petersen,opp_tier,strong,0,75,20,26.7,18.0,37.6,-0.115,0.041,0.2373
--lPesCzWVfLvHL3s76fx8A,Petersen_opp_tier_weak,Petersen,opp_tier,weak,2,160,55,34.4,27.5,42.0,0.052,0.041,0.2373
 -lPesCzWVfLvHL3s76fx8A,Petersen_prev_band_prev_save,Petersen,prev_band,prev_save,0,69,20,29.0,19.6,40.6,-0.064,0.0,0.5627
 -lPesCzWVfLvHL3s76fx8A,Petersen_prev_band_prev_goal,Petersen,prev_band,prev_goal,1,152,50,32.9,25.9,40.7,0.021,0.0,0.5627
 -lPesCzWVfLvHL3s76fx8A,Petersen_shooter_pos_LW,Petersen,shooter_pos,LW,0,33,7,21.2,10.7,37.8,-0.243,0.184,0.0244
@@ -157,9 +151,6 @@ ADE,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,25,6,24.0,11.5,43.4,0.035,0.
 ADE,ALL_numbers_even,ALL,numbers,even,0,476,109,22.9,19.4,26.9,0.009,0.0,0.8839
 ADE,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,43,9,20.9,11.4,35.2,-0.039,0.0,0.8839
 ADE,ALL_numbers_powerplay,ALL,numbers,powerplay,2,40,8,20.0,10.5,34.8,-0.062,0.0,0.8839
-ADE,ALL_opp_tier_strong,ALL,opp_tier,strong,0,127,35,27.6,20.5,35.9,0.116,0.08,0.0607
-ADE,ALL_opp_tier_middle,ALL,opp_tier,middle,1,132,35,26.5,19.7,34.6,0.092,0.08,0.0607
-ADE,ALL_opp_tier_weak,ALL,opp_tier,weak,2,300,56,18.7,14.7,23.5,-0.096,0.08,0.0607
 ADE,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,119,32,26.9,19.7,35.5,0.101,0.039,0.1782
 ADE,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,404,85,21.0,17.3,25.3,-0.036,0.039,0.1782
 ADE,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,76,16,21.1,13.4,31.5,-0.036,0.0,0.8109
@@ -213,8 +204,6 @@ ADE,Iván Hernández Mayo_gap_band_over_3min,Iván Hernández Mayo,gap_band,over
 ADE,Iván Hernández Mayo_numbers_even,Iván Hernández Mayo,numbers,even,0,10,2,20.0,5.7,51.0,0.0,,
 ADE,Iván Hernández Mayo_numbers_shorthanded,Iván Hernández Mayo,numbers,shorthanded,1,1,0,0.0,0.0,79.3,-0.927,,
 ADE,Iván Hernández Mayo_numbers_powerplay,Iván Hernández Mayo,numbers,powerplay,2,4,1,25.0,4.6,69.9,0.12,,
-ADE,Iván Hernández Mayo_opp_tier_middle,Iván Hernández Mayo,opp_tier,middle,1,1,0,0.0,0.0,79.3,-0.927,,
-ADE,Iván Hernández Mayo_opp_tier_weak,Iván Hernández Mayo,opp_tier,weak,2,14,3,21.4,7.6,47.6,0.035,,
 ADE,Iván Hernández Mayo_prev_band_prev_save,Iván Hernández Mayo,prev_band,prev_save,0,1,0,0.0,0.0,79.3,-0.927,,
 ADE,Iván Hernández Mayo_prev_band_prev_goal,Iván Hernández Mayo,prev_band,prev_goal,1,11,3,27.3,9.7,56.6,0.172,,
 ADE,Iván Hernández Mayo_shooter_pos_LW,Iván Hernández Mayo,shooter_pos,LW,0,4,1,25.0,4.6,69.9,0.12,,
@@ -252,7 +241,6 @@ ADE,Jorge Pérez_gap_band_over_3min,Jorge Pérez,gap_band,over_3min,2,2,1,50.0,9
 ADE,Jorge Pérez_numbers_even,Jorge Pérez,numbers,even,0,31,7,22.6,11.4,39.8,-0.023,,
 ADE,Jorge Pérez_numbers_shorthanded,Jorge Pérez,numbers,shorthanded,1,2,1,50.0,9.5,90.5,0.558,,
 ADE,Jorge Pérez_numbers_powerplay,Jorge Pérez,numbers,powerplay,2,1,0,0.0,0.0,79.3,-1.013,,
-ADE,Jorge Pérez_opp_tier_weak,Jorge Pérez,opp_tier,weak,2,34,8,23.5,12.4,40.0,0.0,,
 ADE,Jorge Pérez_prev_band_prev_save,Jorge Pérez,prev_band,prev_save,0,8,1,12.5,2.2,47.1,-0.29,0.0,0.4285
 ADE,Jorge Pérez_prev_band_prev_goal,Jorge Pérez,prev_band,prev_goal,1,23,6,26.1,12.5,46.5,0.059,0.0,0.4285
 ADE,Jorge Pérez_shooter_pos_LW,Jorge Pérez,shooter_pos,LW,0,9,1,11.1,2.0,43.5,-0.333,0.222,0.2135
@@ -299,9 +287,6 @@ ADE,Marcos García Peñacoba_gap_band_over_3min,Marcos García Peñacoba,gap_ban
 ADE,Marcos García Peñacoba_numbers_even,Marcos García Peñacoba,numbers,even,0,80,20,25.0,16.8,35.5,0.041,0.0,0.6656
 ADE,Marcos García Peñacoba_numbers_shorthanded,Marcos García Peñacoba,numbers,shorthanded,1,11,2,18.2,5.1,47.7,-0.125,0.0,0.6656
 ADE,Marcos García Peñacoba_numbers_powerplay,Marcos García Peñacoba,numbers,powerplay,2,8,1,12.5,2.2,47.1,-0.283,0.0,0.6656
-ADE,Marcos García Peñacoba_opp_tier_strong,Marcos García Peñacoba,opp_tier,strong,0,10,0,0.0,-0.0,27.8,-1.006,0.186,0.067
-ADE,Marcos García Peñacoba_opp_tier_middle,Marcos García Peñacoba,opp_tier,middle,1,32,11,34.4,20.4,51.7,0.247,0.186,0.067
-ADE,Marcos García Peñacoba_opp_tier_weak,Marcos García Peñacoba,opp_tier,weak,2,57,12,21.1,12.5,33.3,-0.053,0.186,0.067
 ADE,Marcos García Peñacoba_prev_band_prev_save,Marcos García Peñacoba,prev_band,prev_save,0,22,8,36.4,19.7,57.0,0.289,0.136,0.104
 ADE,Marcos García Peñacoba_prev_band_prev_goal,Marcos García Peñacoba,prev_band,prev_goal,1,67,13,19.4,11.7,30.4,-0.094,0.136,0.104
 ADE,Marcos García Peñacoba_shooter_pos_LW,Marcos García Peñacoba,shooter_pos,LW,0,15,3,20.0,7.0,45.2,-0.079,0.0,0.8451
@@ -352,9 +337,6 @@ ADE,Álvaro Pérez_gap_band_over_3min,Álvaro Pérez,gap_band,over_3min,2,14,4,2
 ADE,Álvaro Pérez_numbers_even,Álvaro Pérez,numbers,even,0,355,80,22.5,18.5,27.2,0.004,0.0,0.9738
 ADE,Álvaro Pérez_numbers_shorthanded,Álvaro Pérez,numbers,shorthanded,1,29,6,20.7,9.8,38.4,-0.041,0.0,0.9738
 ADE,Álvaro Pérez_numbers_powerplay,Álvaro Pérez,numbers,powerplay,2,27,6,22.2,10.6,40.8,-0.004,0.0,0.9738
-ADE,Álvaro Pérez_opp_tier_strong,Álvaro Pérez,opp_tier,strong,0,117,35,29.9,22.4,38.7,0.172,0.114,0.0252
-ADE,Álvaro Pérez_opp_tier_middle,Álvaro Pérez,opp_tier,middle,1,99,24,24.2,16.9,33.5,0.044,0.114,0.0252
-ADE,Álvaro Pérez_opp_tier_weak,Álvaro Pérez,opp_tier,weak,2,195,33,16.9,12.3,22.8,-0.138,0.114,0.0252
 ADE,Álvaro Pérez_prev_band_prev_save,Álvaro Pérez,prev_band,prev_save,0,88,23,26.1,18.1,36.2,0.088,0.018,0.2867
 ADE,Álvaro Pérez_prev_band_prev_goal,Álvaro Pérez,prev_band,prev_goal,1,303,63,20.8,16.6,25.7,-0.039,0.018,0.2867
 ADE,Álvaro Pérez_shooter_pos_LW,Álvaro Pérez,shooter_pos,LW,0,48,11,22.9,13.3,36.5,0.013,0.0,0.7637
@@ -410,9 +392,6 @@ ATV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,34,9,26.5,14.6,43.1,-0.075,0
 ATV,ALL_numbers_even,ALL,numbers,even,0,430,127,29.5,25.4,34.0,-0.006,0.073,0.0906
 ATV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,61,14,23.0,14.2,34.9,-0.156,0.073,0.0906
 ATV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,42,18,42.9,29.1,57.8,0.272,0.073,0.0906
-ATV,ALL_opp_tier_strong,ALL,opp_tier,strong,0,178,52,29.2,23.0,36.3,-0.014,0.0,0.4125
-ATV,ALL_opp_tier_middle,ALL,opp_tier,middle,1,197,65,33.0,26.8,39.8,0.068,0.0,0.4125
-ATV,ALL_opp_tier_weak,ALL,opp_tier,weak,2,158,42,26.6,20.3,34.0,-0.072,0.0,0.4125
 ATV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,152,45,29.6,22.9,37.3,-0.005,0.0,0.9502
 ATV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,358,105,29.3,24.9,34.2,-0.011,0.0,0.9502
 ATV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,70,15,21.4,13.4,32.4,-0.193,0.079,0.138
@@ -467,9 +446,6 @@ ATV,Benedek Lazslo Nagy_gap_band_over_3min,Benedek Lazslo Nagy,gap_band,over_3mi
 ATV,Benedek Lazslo Nagy_numbers_even,Benedek Lazslo Nagy,numbers,even,0,368,116,31.5,27.0,36.4,-0.006,0.075,0.1033
 ATV,Benedek Lazslo Nagy_numbers_shorthanded,Benedek Lazslo Nagy,numbers,shorthanded,1,50,12,24.0,14.3,37.4,-0.174,0.075,0.1033
 ATV,Benedek Lazslo Nagy_numbers_powerplay,Benedek Lazslo Nagy,numbers,powerplay,2,35,16,45.7,30.5,61.8,0.287,0.075,0.1033
-ATV,Benedek Lazslo Nagy_opp_tier_strong,Benedek Lazslo Nagy,opp_tier,strong,0,152,49,32.2,25.3,40.0,0.01,0.04,0.2559
-ATV,Benedek Lazslo Nagy_opp_tier_middle,Benedek Lazslo Nagy,opp_tier,middle,1,166,59,35.5,28.7,43.1,0.079,0.04,0.2559
-ATV,Benedek Lazslo Nagy_opp_tier_weak,Benedek Lazslo Nagy,opp_tier,weak,2,135,36,26.7,19.9,34.7,-0.113,0.04,0.2559
 ATV,Benedek Lazslo Nagy_prev_band_prev_save,Benedek Lazslo Nagy,prev_band,prev_save,0,139,43,30.9,23.9,39.0,-0.018,0.0,0.8606
 ATV,Benedek Lazslo Nagy_prev_band_prev_goal,Benedek Lazslo Nagy,prev_band,prev_goal,1,299,95,31.8,26.8,37.3,-0.0,0.0,0.8606
 ATV,Benedek Lazslo Nagy_shooter_pos_LW,Benedek Lazslo Nagy,shooter_pos,LW,0,57,13,22.8,13.8,35.2,-0.202,0.092,0.1172
@@ -524,9 +500,6 @@ ATV,César Pérez_gap_band_over_3min,César Pérez,gap_band,over_3min,2,5,1,20.0
 ATV,César Pérez_numbers_even,César Pérez,numbers,even,0,54,10,18.5,10.4,30.8,-0.045,0.0,0.7744
 ATV,César Pérez_numbers_shorthanded,César Pérez,numbers,shorthanded,1,8,2,25.0,7.1,59.1,0.113,0.0,0.7744
 ATV,César Pérez_numbers_powerplay,César Pérez,numbers,powerplay,2,7,2,28.6,8.2,64.1,0.193,0.0,0.7744
-ATV,César Pérez_opp_tier_strong,César Pérez,opp_tier,strong,0,26,3,11.5,4.0,29.0,-0.241,0.0,0.3709
-ATV,César Pérez_opp_tier_middle,César Pérez,opp_tier,middle,1,20,5,25.0,11.2,46.9,0.113,0.0,0.3709
-ATV,César Pérez_opp_tier_weak,César Pérez,opp_tier,weak,2,23,6,26.1,12.5,46.5,0.138,0.0,0.3709
 ATV,César Pérez_prev_band_prev_save,César Pérez,prev_band,prev_save,0,12,2,16.7,4.7,44.8,-0.093,0.0,0.8154
 ATV,César Pérez_prev_band_prev_goal,César Pérez,prev_band,prev_goal,1,51,10,19.6,11.0,32.5,-0.017,0.0,0.8154
 ATV,César Pérez_shooter_pos_LW,César Pérez,shooter_pos,LW,0,11,2,18.2,5.1,47.7,-0.054,0.0,0.799
@@ -572,7 +545,6 @@ ATV,Nicolas Giraldez Freiria_gap_band_under_1min,Nicolas Giraldez Freiria,gap_ba
 ATV,Nicolas Giraldez Freiria_gap_band_1_to_3min,Nicolas Giraldez Freiria,gap_band,1_to_3min,1,5,1,20.0,3.6,62.4,0.315,0.149,0.2506
 ATV,Nicolas Giraldez Freiria_numbers_even,Nicolas Giraldez Freiria,numbers,even,0,8,1,12.5,2.2,47.1,0.11,,
 ATV,Nicolas Giraldez Freiria_numbers_shorthanded,Nicolas Giraldez Freiria,numbers,shorthanded,1,3,0,0.0,0.0,56.2,-0.613,,
-ATV,Nicolas Giraldez Freiria_opp_tier_middle,Nicolas Giraldez Freiria,opp_tier,middle,1,11,1,9.1,1.6,37.7,0.0,,
 ATV,Nicolas Giraldez Freiria_prev_band_prev_save,Nicolas Giraldez Freiria,prev_band,prev_save,0,1,0,0.0,0.0,79.3,-0.613,,
 ATV,Nicolas Giraldez Freiria_prev_band_prev_goal,Nicolas Giraldez Freiria,prev_band,prev_goal,1,8,0,0.0,0.0,32.4,-0.613,,
 ATV,Nicolas Giraldez Freiria_shooter_pos_LW,Nicolas Giraldez Freiria,shooter_pos,LW,0,2,0,0.0,0.0,65.8,-0.613,,
@@ -609,9 +581,6 @@ BAR,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,69,15,21.7,13.6,32.8,-0.265,
 BAR,ALL_numbers_even,ALL,numbers,even,0,818,279,34.1,30.9,37.4,0.012,0.043,0.1532
 BAR,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,72,17,23.6,15.3,34.6,-0.221,0.043,0.1532
 BAR,ALL_numbers_powerplay,ALL,numbers,powerplay,2,64,24,37.5,26.7,49.7,0.083,0.043,0.1532
-BAR,ALL_opp_tier_strong,ALL,opp_tier,strong,0,323,92,28.5,23.8,33.6,-0.109,0.063,0.0541
-BAR,ALL_opp_tier_middle,ALL,opp_tier,middle,1,315,111,35.2,30.2,40.7,0.036,0.063,0.0541
-BAR,ALL_opp_tier_weak,ALL,opp_tier,weak,2,316,117,37.0,31.9,42.5,0.073,0.063,0.0541
 BAR,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,311,98,31.5,26.6,36.9,-0.043,0.0,0.5448
 BAR,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,594,199,33.5,29.8,37.4,-0.001,0.0,0.5448
 BAR,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,112,26,23.2,16.4,31.8,-0.23,0.115,0.0034
@@ -667,9 +636,6 @@ BAR,Hallgrímsson_gap_band_over_3min,Hallgrímsson,gap_band,over_3min,2,29,4,13.
 BAR,Hallgrímsson_numbers_even,Hallgrímsson,numbers,even,0,332,104,31.3,26.6,36.5,0.007,0.0,0.4602
 BAR,Hallgrímsson_numbers_shorthanded,Hallgrímsson,numbers,shorthanded,1,35,8,22.9,12.1,39.0,-0.184,0.0,0.4602
 BAR,Hallgrímsson_numbers_powerplay,Hallgrímsson,numbers,powerplay,2,30,11,36.7,21.9,54.5,0.12,0.0,0.4602
-BAR,Hallgrímsson_opp_tier_strong,Hallgrímsson,opp_tier,strong,0,212,64,30.2,24.4,36.7,-0.017,0.068,0.145
-BAR,Hallgrímsson_opp_tier_middle,Hallgrímsson,opp_tier,middle,1,88,22,25.0,17.1,35.0,-0.133,0.068,0.145
-BAR,Hallgrímsson_opp_tier_weak,Hallgrímsson,opp_tier,weak,2,97,37,38.1,29.1,48.1,0.151,0.068,0.145
 BAR,Hallgrímsson_prev_band_prev_save,Hallgrímsson,prev_band,prev_save,0,121,39,32.2,24.6,41.0,0.027,0.0,0.5784
 BAR,Hallgrímsson_prev_band_prev_goal,Hallgrímsson,prev_band,prev_goal,1,255,75,29.4,24.2,35.3,-0.034,0.0,0.5784
 BAR,Hallgrímsson_shooter_pos_LW,Hallgrímsson,shooter_pos,LW,0,45,10,22.2,12.5,36.3,-0.199,0.144,0.0217
@@ -724,9 +690,6 @@ BAR,Hernández_gap_band_over_3min,Hernández,gap_band,over_3min,2,30,7,23.3,11.8
 BAR,Hernández_numbers_even,Hernández,numbers,even,0,412,145,35.2,30.7,39.9,0.012,0.0,0.683
 BAR,Hernández_numbers_shorthanded,Hernández,numbers,shorthanded,1,26,7,26.9,13.7,46.1,-0.167,0.0,0.683
 BAR,Hernández_numbers_powerplay,Hernández,numbers,powerplay,2,30,10,33.3,19.2,51.2,-0.027,0.0,0.683
-BAR,Hernández_opp_tier_strong,Hernández,opp_tier,strong,0,91,19,20.9,13.8,30.3,-0.309,0.127,0.0083
-BAR,Hernández_opp_tier_middle,Hernández,opp_tier,middle,1,190,74,38.9,32.3,46.0,0.09,0.127,0.0083
-BAR,Hernández_opp_tier_weak,Hernández,opp_tier,weak,2,187,69,36.9,30.3,44.0,0.048,0.127,0.0083
 BAR,Hernández_prev_band_prev_save,Hernández,prev_band,prev_save,0,158,47,29.7,23.2,37.3,-0.104,0.042,0.1824
 BAR,Hernández_prev_band_prev_goal,Hernández,prev_band,prev_goal,1,289,104,36.0,30.7,41.7,0.029,0.042,0.1824
 BAR,Hernández_shooter_pos_LW,Hernández,shooter_pos,LW,0,56,13,23.2,14.1,35.8,-0.253,0.103,0.0767
@@ -778,9 +741,6 @@ BAR,Novaković_gap_band_over_3min,Novaković,gap_band,over_3min,2,10,4,40.0,16.8
 BAR,Novaković_numbers_even,Novaković,numbers,even,0,74,30,40.5,30.1,51.9,0.025,0.111,0.1533
 BAR,Novaković_numbers_shorthanded,Novaković,numbers,shorthanded,1,11,2,18.2,5.1,47.7,-0.475,0.111,0.1533
 BAR,Novaković_numbers_powerplay,Novaković,numbers,powerplay,2,4,3,75.0,30.1,95.4,0.739,0.111,0.1533
-BAR,Novaković_opp_tier_strong,Novaković,opp_tier,strong,0,20,9,45.0,25.8,65.8,0.115,0.0,0.7329
-BAR,Novaković_opp_tier_middle,Novaković,opp_tier,middle,1,37,15,40.5,26.3,56.5,0.025,0.0,0.7329
-BAR,Novaković_opp_tier_weak,Novaković,opp_tier,weak,2,32,11,34.4,20.4,51.7,-0.103,0.0,0.7329
 BAR,Novaković_prev_band_prev_save,Novaković,prev_band,prev_save,0,32,12,37.5,22.9,54.7,-0.038,0.0,0.8209
 BAR,Novaković_prev_band_prev_goal,Novaković,prev_band,prev_goal,1,50,20,40.0,27.6,53.8,0.014,0.0,0.8209
 BAR,Novaković_shooter_pos_LW,Novaković,shooter_pos,LW,0,11,3,27.3,9.7,56.6,-0.257,0.0,0.57
@@ -827,9 +787,6 @@ BID,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,37,9,24.3,13.4,40.1,-0.072,0
 BID,ALL_numbers_even,ALL,numbers,even,0,466,127,27.3,23.4,31.5,-0.005,0.0,0.9066
 BID,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,58,16,27.6,17.8,40.2,0.002,0.0,0.9066
 BID,ALL_numbers_powerplay,ALL,numbers,powerplay,2,29,9,31.0,17.3,49.2,0.078,0.0,0.9066
-BID,ALL_opp_tier_strong,ALL,opp_tier,strong,0,141,33,23.4,17.2,31.0,-0.094,0.033,0.2702
-BID,ALL_opp_tier_middle,ALL,opp_tier,middle,1,251,68,27.1,22.0,32.9,-0.009,0.033,0.2702
-BID,ALL_opp_tier_weak,ALL,opp_tier,weak,2,161,51,31.7,25.0,39.2,0.092,0.033,0.2702
 BID,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,144,44,30.6,23.6,38.5,0.068,0.036,0.1934
 BID,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,377,94,24.9,20.8,29.5,-0.058,0.036,0.1934
 BID,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,51,9,17.6,9.6,30.3,-0.237,0.149,0.0043
@@ -885,9 +842,6 @@ BID,David Faílde_gap_band_over_3min,David Faílde,gap_band,over_3min,2,10,0,0.0
 BID,David Faílde_numbers_even,David Faílde,numbers,even,0,131,33,25.2,18.5,33.3,0.031,0.0,0.6539
 BID,David Faílde_numbers_shorthanded,David Faílde,numbers,shorthanded,1,19,3,15.8,5.5,37.6,-0.204,0.0,0.6539
 BID,David Faílde_numbers_powerplay,David Faílde,numbers,powerplay,2,5,1,20.0,3.6,62.4,-0.094,0.0,0.6539
-BID,David Faílde_opp_tier_strong,David Faílde,opp_tier,strong,0,57,15,26.3,16.6,39.0,0.056,0.121,0.1185
-BID,David Faílde_opp_tier_middle,David Faílde,opp_tier,middle,1,81,15,18.5,11.6,28.3,-0.131,0.121,0.1185
-BID,David Faílde_opp_tier_weak,David Faílde,opp_tier,weak,2,17,7,41.2,21.6,64.0,0.372,0.121,0.1185
 BID,David Faílde_prev_band_prev_save,David Faílde,prev_band,prev_save,0,34,8,23.5,12.4,40.0,-0.008,0.0,0.9225
 BID,David Faílde_prev_band_prev_goal,David Faílde,prev_band,prev_goal,1,110,25,22.7,15.9,31.4,-0.027,0.0,0.9225
 BID,David Faílde_shooter_pos_LW,David Faílde,shooter_pos,LW,0,14,5,35.7,16.3,61.2,0.26,0.204,0.0445
@@ -942,8 +896,6 @@ BID,Jakub Skrzyniarz_gap_band_over_3min,Jakub Skrzyniarz,gap_band,over_3min,2,5,
 BID,Jakub Skrzyniarz_numbers_even,Jakub Skrzyniarz,numbers,even,0,48,17,35.4,23.4,49.6,-0.03,0.0,0.8388
 BID,Jakub Skrzyniarz_numbers_shorthanded,Jakub Skrzyniarz,numbers,shorthanded,1,5,2,40.0,11.8,76.9,0.065,0.0,0.8388
 BID,Jakub Skrzyniarz_numbers_powerplay,Jakub Skrzyniarz,numbers,powerplay,2,4,2,50.0,15.0,85.0,0.266,0.0,0.8388
-BID,Jakub Skrzyniarz_opp_tier_middle,Jakub Skrzyniarz,opp_tier,middle,1,20,8,40.0,21.9,61.3,0.065,0.0,0.7163
-BID,Jakub Skrzyniarz_opp_tier_weak,Jakub Skrzyniarz,opp_tier,weak,2,37,13,35.1,21.8,51.2,-0.036,0.0,0.7163
 BID,Jakub Skrzyniarz_prev_band_prev_save,Jakub Skrzyniarz,prev_band,prev_save,0,20,8,40.0,21.9,61.3,0.065,0.0,0.7295
 BID,Jakub Skrzyniarz_prev_band_prev_goal,Jakub Skrzyniarz,prev_band,prev_goal,1,34,12,35.3,21.5,52.1,-0.032,0.0,0.7295
 BID,Jakub Skrzyniarz_shooter_pos_LW,Jakub Skrzyniarz,shooter_pos,LW,0,8,1,12.5,2.2,47.1,-0.582,0.161,0.2577
@@ -994,9 +946,6 @@ BID,Leo Maciel_gap_band_over_3min,Leo Maciel,gap_band,over_3min,2,22,8,36.4,19.7
 BID,Leo Maciel_numbers_even,Leo Maciel,numbers,even,0,287,77,26.8,22.0,32.2,-0.017,0.0,0.7681
 BID,Leo Maciel_numbers_shorthanded,Leo Maciel,numbers,shorthanded,1,34,11,32.4,19.1,49.2,0.105,0.0,0.7681
 BID,Leo Maciel_numbers_powerplay,Leo Maciel,numbers,powerplay,2,20,6,30.0,14.5,51.9,0.054,0.0,0.7681
-BID,Leo Maciel_opp_tier_strong,Leo Maciel,opp_tier,strong,0,84,18,21.4,14.0,31.3,-0.143,0.02,0.3438
-BID,Leo Maciel_opp_tier_middle,Leo Maciel,opp_tier,middle,1,150,45,30.0,23.2,37.8,0.054,0.02,0.3438
-BID,Leo Maciel_opp_tier_weak,Leo Maciel,opp_tier,weak,2,107,31,29.0,21.2,38.2,0.031,0.02,0.3438
 BID,Leo Maciel_prev_band_prev_save,Leo Maciel,prev_band,prev_save,0,90,28,31.1,22.5,41.3,0.078,0.038,0.2238
 BID,Leo Maciel_prev_band_prev_goal,Leo Maciel,prev_band,prev_goal,1,233,57,24.5,19.4,30.4,-0.071,0.038,0.2238
 BID,Leo Maciel_shooter_pos_LW,Leo Maciel,shooter_pos,LW,0,29,3,10.3,3.6,26.4,-0.451,0.159,0.0187
@@ -1050,8 +999,6 @@ C5EvJSxoeurZXu04WtORYg,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,13,3,23.1
 C5EvJSxoeurZXu04WtORYg,ALL_numbers_even,ALL,numbers,even,0,219,37,16.9,12.5,22.4,-0.006,0.0,0.9383
 C5EvJSxoeurZXu04WtORYg,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,18,3,16.7,5.8,39.2,-0.012,0.0,0.9383
 C5EvJSxoeurZXu04WtORYg,ALL_numbers_powerplay,ALL,numbers,powerplay,2,20,4,20.0,8.1,41.6,0.074,0.0,0.9383
-C5EvJSxoeurZXu04WtORYg,ALL_opp_tier_middle,ALL,opp_tier,middle,1,181,31,17.1,12.3,23.3,0.0,0.0,0.9966
-C5EvJSxoeurZXu04WtORYg,ALL_opp_tier_weak,ALL,opp_tier,weak,2,76,13,17.1,10.3,27.1,-0.0,0.0,0.9966
 C5EvJSxoeurZXu04WtORYg,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,43,8,18.6,9.7,32.6,0.039,0.0,0.6214
 C5EvJSxoeurZXu04WtORYg,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,193,30,15.5,11.1,21.3,-0.043,0.0,0.6214
 C5EvJSxoeurZXu04WtORYg,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,44,6,13.6,6.4,26.7,-0.097,0.06,0.3132
@@ -1101,8 +1048,6 @@ C5EvJSxoeurZXu04WtORYg,Cordalija_gap_band_over_3min,Cordalija,gap_band,over_3min
 C5EvJSxoeurZXu04WtORYg,Cordalija_numbers_even,Cordalija,numbers,even,0,47,9,19.1,10.4,32.5,0.065,0.0,0.5198
 C5EvJSxoeurZXu04WtORYg,Cordalija_numbers_shorthanded,Cordalija,numbers,shorthanded,1,5,0,0.0,-0.0,43.4,-0.841,0.0,0.5198
 C5EvJSxoeurZXu04WtORYg,Cordalija_numbers_powerplay,Cordalija,numbers,powerplay,2,8,1,12.5,2.2,47.1,-0.118,0.0,0.5198
-C5EvJSxoeurZXu04WtORYg,Cordalija_opp_tier_middle,Cordalija,opp_tier,middle,1,36,6,16.7,7.9,31.9,0.0,0.0,1.0
-C5EvJSxoeurZXu04WtORYg,Cordalija_opp_tier_weak,Cordalija,opp_tier,weak,2,24,4,16.7,6.7,35.9,0.0,0.0,1.0
 C5EvJSxoeurZXu04WtORYg,Cordalija_prev_band_prev_save,Cordalija,prev_band,prev_save,0,9,2,22.2,6.3,54.7,0.141,0.0,0.4751
 C5EvJSxoeurZXu04WtORYg,Cordalija_prev_band_prev_goal,Cordalija,prev_band,prev_goal,1,46,6,13.0,6.1,25.7,-0.102,0.0,0.4751
 C5EvJSxoeurZXu04WtORYg,Cordalija_shooter_pos_LW,Cordalija,shooter_pos,LW,0,8,1,12.5,2.2,47.1,-0.118,0.0,0.8021
@@ -1150,8 +1095,6 @@ C5EvJSxoeurZXu04WtORYg,Krivokapić_gap_band_over_3min,Krivokapić,gap_band,over_
 C5EvJSxoeurZXu04WtORYg,Krivokapić_numbers_even,Krivokapić,numbers,even,0,96,15,15.6,9.7,24.2,-0.032,0.152,0.067
 C5EvJSxoeurZXu04WtORYg,Krivokapić_numbers_shorthanded,Krivokapić,numbers,shorthanded,1,4,0,0.0,0.0,49.0,-0.845,0.152,0.067
 C5EvJSxoeurZXu04WtORYg,Krivokapić_numbers_powerplay,Krivokapić,numbers,powerplay,2,7,3,42.9,15.8,75.0,0.582,0.152,0.067
-C5EvJSxoeurZXu04WtORYg,Krivokapić_opp_tier_middle,Krivokapić,opp_tier,middle,1,86,15,17.4,10.9,26.8,0.016,0.0,0.7289
-C5EvJSxoeurZXu04WtORYg,Krivokapić_opp_tier_weak,Krivokapić,opp_tier,weak,2,21,3,14.3,5.0,34.6,-0.07,0.0,0.7289
 C5EvJSxoeurZXu04WtORYg,Krivokapić_prev_band_prev_save,Krivokapić,prev_band,prev_save,0,18,4,22.2,9.0,45.2,0.137,0.0,0.44
 C5EvJSxoeurZXu04WtORYg,Krivokapić_prev_band_prev_goal,Krivokapić,prev_band,prev_goal,1,81,12,14.8,8.7,24.1,-0.055,0.0,0.44
 C5EvJSxoeurZXu04WtORYg,Krivokapić_shooter_pos_LW,Krivokapić,shooter_pos,LW,0,21,4,19.0,7.7,40.0,0.058,0.142,0.2122
@@ -1201,8 +1144,6 @@ C5EvJSxoeurZXu04WtORYg,Trnavac_gap_band_over_3min,Trnavac,gap_band,over_3min,2,4
 C5EvJSxoeurZXu04WtORYg,Trnavac_numbers_even,Trnavac,numbers,even,0,76,13,17.1,10.3,27.1,-0.018,0.08,0.2733
 C5EvJSxoeurZXu04WtORYg,Trnavac_numbers_shorthanded,Trnavac,numbers,shorthanded,1,9,3,33.3,12.1,64.6,0.36,0.08,0.2733
 C5EvJSxoeurZXu04WtORYg,Trnavac_numbers_powerplay,Trnavac,numbers,powerplay,2,5,0,0.0,-0.0,43.4,-0.87,0.08,0.2733
-C5EvJSxoeurZXu04WtORYg,Trnavac_opp_tier_middle,Trnavac,opp_tier,middle,1,59,10,16.9,9.5,28.5,-0.022,0.0,0.7767
-C5EvJSxoeurZXu04WtORYg,Trnavac_opp_tier_weak,Trnavac,opp_tier,weak,2,31,6,19.4,9.2,36.3,0.041,0.0,0.7767
 C5EvJSxoeurZXu04WtORYg,Trnavac_prev_band_prev_save,Trnavac,prev_band,prev_save,0,16,2,12.5,3.5,36.0,-0.148,0.0,0.5879
 C5EvJSxoeurZXu04WtORYg,Trnavac_prev_band_prev_goal,Trnavac,prev_band,prev_goal,1,66,12,18.2,10.7,29.1,0.011,0.0,0.5879
 C5EvJSxoeurZXu04WtORYg,Trnavac_shooter_pos_LW,Trnavac,shooter_pos,LW,0,15,1,6.7,1.2,29.8,-0.348,0.0,0.6101
@@ -1252,9 +1193,6 @@ CAS,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,37,10,27.0,15.4,43.0,0.017,0
 CAS,ALL_numbers_even,ALL,numbers,even,0,436,116,26.6,22.7,30.9,0.007,0.02,0.3293
 CAS,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,65,13,20.0,12.1,31.3,-0.149,0.02,0.3293
 CAS,ALL_numbers_powerplay,ALL,numbers,powerplay,2,43,14,32.6,20.5,47.5,0.138,0.02,0.3293
-CAS,ALL_opp_tier_strong,ALL,opp_tier,strong,0,158,38,24.1,18.1,31.3,-0.052,0.0,0.7144
-CAS,ALL_opp_tier_middle,ALL,opp_tier,middle,1,301,83,27.6,22.8,32.9,0.029,0.0,0.7144
-CAS,ALL_opp_tier_weak,ALL,opp_tier,weak,2,85,22,25.9,17.8,36.1,-0.009,0.0,0.7144
 CAS,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,135,31,23.0,16.7,30.7,-0.077,0.016,0.2857
 CAS,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,383,106,27.7,23.4,32.4,0.031,0.016,0.2857
 CAS,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,74,25,33.8,24.0,45.1,0.164,0.107,0.047
@@ -1310,9 +1248,6 @@ CAS,Juan Manuel Bar_gap_band_over_3min,Juan Manuel Bar,gap_band,over_3min,2,32,9
 CAS,Juan Manuel Bar_numbers_even,Juan Manuel Bar,numbers,even,0,333,87,26.1,21.7,31.1,-0.0,0.0,0.4416
 CAS,Juan Manuel Bar_numbers_shorthanded,Juan Manuel Bar,numbers,shorthanded,1,52,11,21.2,12.2,34.0,-0.117,0.0,0.4416
 CAS,Juan Manuel Bar_numbers_powerplay,Juan Manuel Bar,numbers,powerplay,2,36,12,33.3,20.2,49.7,0.158,0.0,0.4416
-CAS,Juan Manuel Bar_opp_tier_strong,Juan Manuel Bar,opp_tier,strong,0,129,32,24.8,18.2,32.9,-0.03,0.0,0.8454
-CAS,Juan Manuel Bar_opp_tier_middle,Juan Manuel Bar,opp_tier,middle,1,212,58,27.4,21.8,33.7,0.028,0.0,0.8454
-CAS,Juan Manuel Bar_opp_tier_weak,Juan Manuel Bar,opp_tier,weak,2,80,20,25.0,16.8,35.5,-0.026,0.0,0.8454
 CAS,Juan Manuel Bar_prev_band_prev_save,Juan Manuel Bar,prev_band,prev_save,0,104,19,18.3,12.0,26.8,-0.19,0.087,0.0448
 CAS,Juan Manuel Bar_prev_band_prev_goal,Juan Manuel Bar,prev_band,prev_goal,1,301,85,28.2,23.5,33.6,0.047,0.087,0.0448
 CAS,Juan Manuel Bar_shooter_pos_LW,Juan Manuel Bar,shooter_pos,LW,0,60,17,28.3,18.5,40.8,0.05,0.112,0.0688
@@ -1368,9 +1303,6 @@ CAS,Santiago Giovagnola_gap_band_over_3min,Santiago Giovagnola,gap_band,over_3mi
 CAS,Santiago Giovagnola_numbers_even,Santiago Giovagnola,numbers,even,0,103,29,28.2,20.4,37.5,0.03,0.0,0.6156
 CAS,Santiago Giovagnola_numbers_shorthanded,Santiago Giovagnola,numbers,shorthanded,1,13,2,15.4,4.3,42.2,-0.283,0.0,0.6156
 CAS,Santiago Giovagnola_numbers_powerplay,Santiago Giovagnola,numbers,powerplay,2,7,2,28.6,8.2,64.1,0.039,0.0,0.6156
-CAS,Santiago Giovagnola_opp_tier_strong,Santiago Giovagnola,opp_tier,strong,0,29,6,20.7,9.8,38.4,-0.145,0.0,0.5855
-CAS,Santiago Giovagnola_opp_tier_middle,Santiago Giovagnola,opp_tier,middle,1,89,25,28.1,19.8,38.2,0.028,0.0,0.5855
-CAS,Santiago Giovagnola_opp_tier_weak,Santiago Giovagnola,opp_tier,weak,2,5,2,40.0,11.8,76.9,0.28,0.0,0.5855
 CAS,Santiago Giovagnola_prev_band_prev_save,Santiago Giovagnola,prev_band,prev_save,0,31,12,38.7,23.7,56.2,0.254,0.088,0.1718
 CAS,Santiago Giovagnola_prev_band_prev_goal,Santiago Giovagnola,prev_band,prev_goal,1,82,21,25.6,17.4,36.0,-0.028,0.088,0.1718
 CAS,Santiago Giovagnola_shooter_pos_LW,Santiago Giovagnola,shooter_pos,LW,0,14,8,57.1,32.6,78.6,0.625,0.202,0.0763
@@ -1426,9 +1358,6 @@ CNG,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,40,8,20.0,10.5,34.8,-0.046,0
 CNG,ALL_numbers_even,ALL,numbers,even,0,401,91,22.7,18.9,27.0,0.02,0.046,0.2112
 CNG,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,80,12,15.0,8.8,24.4,-0.178,0.046,0.2112
 CNG,ALL_numbers_powerplay,ALL,numbers,powerplay,2,40,11,27.5,16.1,42.8,0.13,0.046,0.2112
-CNG,ALL_opp_tier_strong,ALL,opp_tier,strong,0,182,33,18.1,13.2,24.4,-0.094,0.083,0.0619
-CNG,ALL_opp_tier_middle,ALL,opp_tier,middle,1,265,69,26.0,21.1,31.6,0.097,0.083,0.0619
-CNG,ALL_opp_tier_weak,ALL,opp_tier,weak,2,74,12,16.2,9.5,26.2,-0.145,0.083,0.0619
 CNG,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,107,26,24.3,17.2,33.2,0.057,0.0,0.4618
 CNG,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,386,81,21.0,17.2,25.3,-0.022,0.0,0.4618
 CNG,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,57,14,24.6,15.2,37.1,0.064,0.044,0.3037
@@ -1483,9 +1412,6 @@ CNG,Ivan Panjan_gap_band_over_3min,Ivan Panjan,gap_band,over_3min,2,32,8,25.0,13
 CNG,Ivan Panjan_numbers_even,Ivan Panjan,numbers,even,0,289,66,22.8,18.4,28.0,0.01,0.0,0.5621
 CNG,Ivan Panjan_numbers_shorthanded,Ivan Panjan,numbers,shorthanded,1,61,11,18.0,10.4,29.5,-0.109,0.0,0.5621
 CNG,Ivan Panjan_numbers_powerplay,Ivan Panjan,numbers,powerplay,2,25,7,28.0,14.3,47.6,0.129,0.0,0.5621
-CNG,Ivan Panjan_opp_tier_strong,Ivan Panjan,opp_tier,strong,0,112,22,19.6,13.3,28.0,-0.068,0.077,0.1206
-CNG,Ivan Panjan_opp_tier_middle,Ivan Panjan,opp_tier,middle,1,207,54,26.1,20.6,32.5,0.086,0.077,0.1206
-CNG,Ivan Panjan_opp_tier_weak,Ivan Panjan,opp_tier,weak,2,56,8,14.3,7.4,25.7,-0.211,0.077,0.1206
 CNG,Ivan Panjan_prev_band_prev_save,Ivan Panjan,prev_band,prev_save,0,80,22,27.5,18.9,38.1,0.118,0.048,0.1784
 CNG,Ivan Panjan_prev_band_prev_goal,Ivan Panjan,prev_band,prev_goal,1,279,57,20.4,16.1,25.5,-0.048,0.048,0.1784
 CNG,Ivan Panjan_shooter_pos_LW,Ivan Panjan,shooter_pos,LW,0,39,9,23.1,12.6,38.3,0.016,0.0,0.637
@@ -1539,9 +1465,6 @@ CNG,Mateo Pallas_gap_band_over_3min,Mateo Pallas,gap_band,over_3min,2,8,0,0.0,0.
 CNG,Mateo Pallas_numbers_even,Mateo Pallas,numbers,even,0,112,25,22.3,15.6,30.9,0.043,0.093,0.1941
 CNG,Mateo Pallas_numbers_shorthanded,Mateo Pallas,numbers,shorthanded,1,19,1,5.3,0.9,24.6,-0.478,0.093,0.1941
 CNG,Mateo Pallas_numbers_powerplay,Mateo Pallas,numbers,powerplay,2,15,4,26.7,10.9,52.0,0.144,0.093,0.1941
-CNG,Mateo Pallas_opp_tier_strong,Mateo Pallas,opp_tier,strong,0,70,11,15.7,9.0,26.0,-0.126,0.012,0.3613
-CNG,Mateo Pallas_opp_tier_middle,Mateo Pallas,opp_tier,middle,1,58,15,25.9,16.3,38.4,0.126,0.012,0.3613
-CNG,Mateo Pallas_opp_tier_weak,Mateo Pallas,opp_tier,weak,2,18,4,22.2,9.0,45.2,0.041,0.012,0.3613
 CNG,Mateo Pallas_prev_band_prev_save,Mateo Pallas,prev_band,prev_save,0,27,4,14.8,5.9,32.5,-0.151,0.0,0.3845
 CNG,Mateo Pallas_prev_band_prev_goal,Mateo Pallas,prev_band,prev_goal,1,107,24,22.4,15.6,31.2,0.046,0.0,0.3845
 CNG,Mateo Pallas_shooter_pos_LW,Mateo Pallas,shooter_pos,LW,0,18,5,27.8,12.5,50.9,0.169,0.051,0.368
@@ -1593,9 +1516,6 @@ CQN,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,29,5,17.2,7.6,34.5,-0.182,0.
 CQN,ALL_numbers_even,ALL,numbers,even,0,422,104,24.6,20.8,29.0,0.001,0.0,0.7767
 CQN,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,63,17,27.0,17.6,39.0,0.054,0.0,0.7767
 CQN,ALL_numbers_powerplay,ALL,numbers,powerplay,2,43,9,20.9,11.4,35.2,-0.088,0.0,0.7767
-CQN,ALL_opp_tier_strong,ALL,opp_tier,strong,0,120,24,20.0,13.8,28.0,-0.111,0.0,0.4032
-CQN,ALL_opp_tier_middle,ALL,opp_tier,middle,1,253,65,25.7,20.7,31.4,0.025,0.0,0.4032
-CQN,ALL_opp_tier_weak,ALL,opp_tier,weak,2,155,41,26.5,20.1,33.9,0.042,0.0,0.4032
 CQN,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,124,32,25.8,18.9,34.2,0.027,0.0,0.6074
 CQN,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,374,88,23.5,19.5,28.1,-0.026,0.0,0.6074
 CQN,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,64,15,23.4,14.7,35.1,-0.028,0.017,0.3971
@@ -1651,9 +1571,6 @@ CQN,Daniel Arguillas_gap_band_over_3min,Daniel Arguillas,gap_band,over_3min,2,5,
 CQN,Daniel Arguillas_numbers_even,Daniel Arguillas,numbers,even,0,70,15,21.4,13.4,32.4,0.035,0.0,0.75
 CQN,Daniel Arguillas_numbers_shorthanded,Daniel Arguillas,numbers,shorthanded,1,6,1,16.7,3.0,56.4,-0.086,0.0,0.75
 CQN,Daniel Arguillas_numbers_powerplay,Daniel Arguillas,numbers,powerplay,2,9,1,11.1,2.0,43.5,-0.248,0.0,0.75
-CQN,Daniel Arguillas_opp_tier_strong,Daniel Arguillas,opp_tier,strong,0,25,4,16.0,6.4,34.7,-0.104,0.0,0.5291
-CQN,Daniel Arguillas_opp_tier_middle,Daniel Arguillas,opp_tier,middle,1,59,13,22.0,13.4,34.1,0.05,0.0,0.5291
-CQN,Daniel Arguillas_opp_tier_weak,Daniel Arguillas,opp_tier,weak,2,1,0,0.0,0.0,79.3,-0.927,0.0,0.5291
 CQN,Daniel Arguillas_prev_band_prev_save,Daniel Arguillas,prev_band,prev_save,0,17,4,23.5,9.6,47.3,0.086,0.0,0.479
 CQN,Daniel Arguillas_prev_band_prev_goal,Daniel Arguillas,prev_band,prev_goal,1,62,10,16.1,9.0,27.2,-0.101,0.0,0.479
 CQN,Daniel Arguillas_shooter_pos_LW,Daniel Arguillas,shooter_pos,LW,0,10,1,10.0,1.8,40.4,-0.284,0.105,0.3082
@@ -1707,9 +1624,6 @@ CQN,Decsi Gabor_gap_band_over_3min,Decsi Gabor,gap_band,over_3min,2,11,1,9.1,1.6
 CQN,Decsi Gabor_numbers_even,Decsi Gabor,numbers,even,0,194,42,21.6,16.4,28.0,0.02,0.0,0.4308
 CQN,Decsi Gabor_numbers_shorthanded,Decsi Gabor,numbers,shorthanded,1,37,8,21.6,11.4,37.2,0.02,0.0,0.4308
 CQN,Decsi Gabor_numbers_powerplay,Decsi Gabor,numbers,powerplay,2,14,1,7.1,1.3,31.5,-0.406,0.0,0.4308
-CQN,Decsi Gabor_opp_tier_strong,Decsi Gabor,opp_tier,strong,0,42,6,14.3,6.7,27.8,-0.172,0.014,0.3575
-CQN,Decsi Gabor_opp_tier_middle,Decsi Gabor,opp_tier,middle,1,129,31,24.0,17.5,32.1,0.077,0.014,0.3575
-CQN,Decsi Gabor_opp_tier_weak,Decsi Gabor,opp_tier,weak,2,74,14,18.9,11.6,29.3,-0.048,0.014,0.3575
 CQN,Decsi Gabor_prev_band_prev_save,Decsi Gabor,prev_band,prev_save,0,47,9,19.1,10.4,32.5,-0.042,0.0,0.7576
 CQN,Decsi Gabor_prev_band_prev_goal,Decsi Gabor,prev_band,prev_goal,1,184,39,21.2,15.9,27.7,0.009,0.0,0.7576
 CQN,Decsi Gabor_shooter_pos_LW,Decsi Gabor,shooter_pos,LW,0,32,9,28.1,15.6,45.4,0.17,0.103,0.1818
@@ -1760,8 +1674,6 @@ CQN,Guillem Jubany Garrote_gap_band_under_1min,Guillem Jubany Garrote,gap_band,u
 CQN,Guillem Jubany Garrote_gap_band_1_to_3min,Guillem Jubany Garrote,gap_band,1_to_3min,1,5,1,20.0,3.6,62.4,0.284,0.0,0.2918
 CQN,Guillem Jubany Garrote_numbers_even,Guillem Jubany Garrote,numbers,even,0,8,1,12.5,2.2,47.1,0.079,,
 CQN,Guillem Jubany Garrote_numbers_powerplay,Guillem Jubany Garrote,numbers,powerplay,2,2,0,0.0,0.0,65.8,-0.644,,
-CQN,Guillem Jubany Garrote_opp_tier_strong,Guillem Jubany Garrote,opp_tier,strong,0,9,1,11.1,2.0,43.5,0.036,,
-CQN,Guillem Jubany Garrote_opp_tier_middle,Guillem Jubany Garrote,opp_tier,middle,1,1,0,0.0,0.0,79.3,-0.644,,
 CQN,Guillem Jubany Garrote_prev_band_prev_save,Guillem Jubany Garrote,prev_band,prev_save,0,1,0,0.0,0.0,79.3,-0.644,,
 CQN,Guillem Jubany Garrote_prev_band_prev_goal,Guillem Jubany Garrote,prev_band,prev_goal,1,7,1,14.3,2.6,51.3,0.132,,
 CQN,Guillem Jubany Garrote_shooter_pos_LW,Guillem Jubany Garrote,shooter_pos,LW,0,2,0,0.0,0.0,65.8,-0.644,,
@@ -1792,7 +1704,6 @@ CQN,Juan Silvestre Sáez_gap_band_1_to_3min,Juan Silvestre Sáez,gap_band,1_to_3
 CQN,Juan Silvestre Sáez_numbers_even,Juan Silvestre Sáez,numbers,even,0,6,1,16.7,3.0,56.4,-0.141,,
 CQN,Juan Silvestre Sáez_numbers_shorthanded,Juan Silvestre Sáez,numbers,shorthanded,1,2,1,50.0,9.5,90.5,0.589,,
 CQN,Juan Silvestre Sáez_numbers_powerplay,Juan Silvestre Sáez,numbers,powerplay,2,1,0,0.0,0.0,79.3,-0.982,,
-CQN,Juan Silvestre Sáez_opp_tier_strong,Juan Silvestre Sáez,opp_tier,strong,0,9,2,22.2,6.3,54.7,0.0,,
 CQN,Juan Silvestre Sáez_prev_band_prev_save,Juan Silvestre Sáez,prev_band,prev_save,0,1,0,0.0,0.0,79.3,-0.982,,
 CQN,Juan Silvestre Sáez_prev_band_prev_goal,Juan Silvestre Sáez,prev_band,prev_goal,1,7,2,28.6,8.2,64.1,0.146,,
 CQN,Juan Silvestre Sáez_shooter_pos_LW,Juan Silvestre Sáez,shooter_pos,LW,0,2,1,50.0,9.5,90.5,0.589,,
@@ -1827,9 +1738,6 @@ CQN,Tomislav Olic_gap_band_over_3min,Tomislav Olic,gap_band,over_3min,2,13,3,23.
 CQN,Tomislav Olic_numbers_even,Tomislav Olic,numbers,even,0,144,45,31.2,24.2,39.2,-0.037,0.0,0.6077
 CQN,Tomislav Olic_numbers_shorthanded,Tomislav Olic,numbers,shorthanded,1,18,7,38.9,20.3,61.4,0.124,0.0,0.6077
 CQN,Tomislav Olic_numbers_powerplay,Tomislav Olic,numbers,powerplay,2,17,7,41.2,21.6,64.0,0.17,0.0,0.6077
-CQN,Tomislav Olic_opp_tier_strong,Tomislav Olic,opp_tier,strong,0,35,11,31.4,18.6,48.0,-0.033,0.0,0.9703
-CQN,Tomislav Olic_opp_tier_middle,Tomislav Olic,opp_tier,middle,1,64,21,32.8,22.6,45.0,-0.003,0.0,0.9703
-CQN,Tomislav Olic_opp_tier_weak,Tomislav Olic,opp_tier,weak,2,80,27,33.8,24.3,44.6,0.017,0.0,0.9703
 CQN,Tomislav Olic_prev_band_prev_save,Tomislav Olic,prev_band,prev_save,0,58,19,32.8,22.1,45.6,-0.004,0.0,0.8754
 CQN,Tomislav Olic_prev_band_prev_goal,Tomislav Olic,prev_band,prev_goal,1,114,36,31.6,23.8,40.6,-0.03,0.0,0.8754
 CQN,Tomislav Olic_shooter_pos_LW,Tomislav Olic,shooter_pos,LW,0,18,4,22.2,9.0,45.2,-0.241,0.0,0.8771
@@ -1885,9 +1793,6 @@ EON,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,39,14,35.9,22.7,51.6,0.1,0.0
 EON,ALL_numbers_even,ALL,numbers,even,0,435,138,31.7,27.5,36.2,0.011,0.089,0.0404
 EON,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,76,16,21.1,13.4,31.5,-0.232,0.089,0.0404
 EON,ALL_numbers_powerplay,ALL,numbers,powerplay,2,50,21,42.0,29.4,55.8,0.225,0.089,0.0404
-EON,ALL_opp_tier_strong,ALL,opp_tier,strong,0,227,62,27.3,21.9,33.5,-0.085,0.035,0.2621
-EON,ALL_opp_tier_middle,ALL,opp_tier,middle,1,166,56,33.7,27.0,41.2,0.054,0.035,0.2621
-EON,ALL_opp_tier_weak,ALL,opp_tier,weak,2,168,57,33.9,27.2,41.4,0.058,0.035,0.2621
 EON,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,164,59,36.0,29.0,43.6,0.101,0.061,0.087
 EON,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,361,103,28.5,24.1,33.4,-0.058,0.061,0.087
 EON,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,78,16,20.5,13.0,30.8,-0.245,0.131,0.0124
@@ -1943,9 +1848,6 @@ EON,Pau Guitart_gap_band_over_3min,Pau Guitart,gap_band,over_3min,2,33,12,36.4,2
 EON,Pau Guitart_numbers_even,Pau Guitart,numbers,even,0,334,115,34.4,29.5,39.7,0.025,0.097,0.0489
 EON,Pau Guitart_numbers_shorthanded,Pau Guitart,numbers,shorthanded,1,65,14,21.5,13.3,33.0,-0.264,0.097,0.0489
 EON,Pau Guitart_numbers_powerplay,Pau Guitart,numbers,powerplay,2,34,15,44.1,28.9,60.5,0.224,0.097,0.0489
-EON,Pau Guitart_opp_tier_strong,Pau Guitart,opp_tier,strong,0,158,47,29.7,23.2,37.3,-0.076,0.0,0.488
-EON,Pau Guitart_opp_tier_middle,Pau Guitart,opp_tier,middle,1,150,52,34.7,27.5,42.6,0.03,0.0,0.488
-EON,Pau Guitart_opp_tier_weak,Pau Guitart,opp_tier,weak,2,125,45,36.0,28.1,44.7,0.058,0.0,0.488
 EON,Pau Guitart_prev_band_prev_save,Pau Guitart,prev_band,prev_save,0,135,52,38.5,30.7,46.9,0.11,0.069,0.0868
 EON,Pau Guitart_prev_band_prev_goal,Pau Guitart,prev_band,prev_goal,1,276,83,30.1,25.0,35.7,-0.068,0.069,0.0868
 EON,Pau Guitart_shooter_pos_LW,Pau Guitart,shooter_pos,LW,0,59,15,25.4,16.1,37.8,-0.172,0.172,0.0035
@@ -2001,9 +1903,6 @@ EON,Roberto Domenech_gap_band_over_3min,Roberto Domenech,gap_band,over_3min,2,6,
 EON,Roberto Domenech_numbers_even,Roberto Domenech,numbers,even,0,101,23,22.8,15.7,31.9,-0.034,0.0,0.3923
 EON,Roberto Domenech_numbers_shorthanded,Roberto Domenech,numbers,shorthanded,1,11,2,18.2,5.1,47.7,-0.148,0.0,0.3923
 EON,Roberto Domenech_numbers_powerplay,Roberto Domenech,numbers,powerplay,2,16,6,37.5,18.5,61.4,0.289,0.0,0.3923
-EON,Roberto Domenech_opp_tier_strong,Roberto Domenech,opp_tier,strong,0,69,15,21.7,13.6,32.8,-0.059,0.0,0.7576
-EON,Roberto Domenech_opp_tier_middle,Roberto Domenech,opp_tier,middle,1,16,4,25.0,10.2,49.5,0.018,0.0,0.7576
-EON,Roberto Domenech_opp_tier_weak,Roberto Domenech,opp_tier,weak,2,43,12,27.9,16.7,42.7,0.084,0.0,0.7576
 EON,Roberto Domenech_prev_band_prev_save,Roberto Domenech,prev_band,prev_save,0,29,7,24.1,12.2,42.1,-0.002,0.0,0.9469
 EON,Roberto Domenech_prev_band_prev_goal,Roberto Domenech,prev_band,prev_goal,1,85,20,23.5,15.8,33.6,-0.016,0.0,0.9469
 EON,Roberto Domenech_shooter_pos_LW,Roberto Domenech,shooter_pos,LW,0,19,1,5.3,0.9,24.6,-0.566,0.17,0.1204
@@ -2056,9 +1955,6 @@ GRA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,36,7,19.4,9.8,35.0,-0.12,0.0
 GRA,ALL_numbers_even,ALL,numbers,even,0,445,121,27.2,23.3,31.5,0.064,0.121,0.0066
 GRA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,63,7,11.1,5.5,21.2,-0.354,0.121,0.0066
 GRA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,41,6,14.6,6.9,28.4,-0.248,0.121,0.0066
-GRA,ALL_opp_tier_strong,ALL,opp_tier,strong,0,184,46,25.0,19.3,31.7,0.014,0.0,0.9696
-GRA,ALL_opp_tier_middle,ALL,opp_tier,middle,1,209,50,23.9,18.6,30.1,-0.011,0.0,0.9696
-GRA,ALL_opp_tier_weak,ALL,opp_tier,weak,2,156,38,24.4,18.3,31.7,-0.001,0.0,0.9696
 GRA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,129,31,24.0,17.5,32.1,-0.009,0.0,0.7807
 GRA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,396,100,25.3,21.2,29.8,0.02,0.0,0.7807
 GRA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,71,11,15.5,8.9,25.7,-0.224,0.109,0.0417
@@ -2112,9 +2008,6 @@ GRA,Lluc Borrell_gap_band_over_3min,Lluc Borrell,gap_band,over_3min,2,5,1,20.0,3
 GRA,Lluc Borrell_numbers_even,Lluc Borrell,numbers,even,0,92,27,29.3,21.0,39.3,0.048,0.04,0.3331
 GRA,Lluc Borrell_numbers_shorthanded,Lluc Borrell,numbers,shorthanded,1,17,4,23.5,9.6,47.3,-0.084,0.04,0.3331
 GRA,Lluc Borrell_numbers_powerplay,Lluc Borrell,numbers,powerplay,2,5,0,0.0,-0.0,43.4,-1.097,0.04,0.3331
-GRA,Lluc Borrell_opp_tier_strong,Lluc Borrell,opp_tier,strong,0,41,14,34.1,21.6,49.5,0.151,0.0,0.3809
-GRA,Lluc Borrell_opp_tier_middle,Lluc Borrell,opp_tier,middle,1,38,10,26.3,15.0,42.0,-0.02,0.0,0.3809
-GRA,Lluc Borrell_opp_tier_weak,Lluc Borrell,opp_tier,weak,2,35,7,20.0,10.0,35.9,-0.17,0.0,0.3809
 GRA,Lluc Borrell_prev_band_prev_save,Lluc Borrell,prev_band,prev_save,0,29,8,27.6,14.7,45.7,0.009,0.0,0.8902
 GRA,Lluc Borrell_prev_band_prev_goal,Lluc Borrell,prev_band,prev_goal,1,76,22,28.9,20.0,40.0,0.039,0.0,0.8902
 GRA,Lluc Borrell_shooter_pos_LW,Lluc Borrell,shooter_pos,LW,0,14,1,7.1,1.3,31.5,-0.556,0.133,0.2164
@@ -2169,9 +2062,6 @@ GRA,Pau Panitti_gap_band_over_3min,Pau Panitti,gap_band,over_3min,2,31,6,19.4,9.
 GRA,Pau Panitti_numbers_even,Pau Panitti,numbers,even,0,353,94,26.6,22.3,31.5,0.068,0.137,0.0062
 GRA,Pau Panitti_numbers_shorthanded,Pau Panitti,numbers,shorthanded,1,46,3,6.5,2.2,17.5,-0.5,0.137,0.0062
 GRA,Pau Panitti_numbers_powerplay,Pau Panitti,numbers,powerplay,2,36,6,16.7,7.9,31.9,-0.175,0.137,0.0062
-GRA,Pau Panitti_opp_tier_strong,Pau Panitti,opp_tier,strong,0,143,32,22.4,16.3,29.9,-0.031,0.0,0.8212
-GRA,Pau Panitti_opp_tier_middle,Pau Panitti,opp_tier,middle,1,171,40,23.4,17.7,30.3,-0.007,0.0,0.8212
-GRA,Pau Panitti_opp_tier_weak,Pau Panitti,opp_tier,weak,2,121,31,25.6,18.7,34.1,0.045,0.0,0.8212
 GRA,Pau Panitti_prev_band_prev_save,Pau Panitti,prev_band,prev_save,0,100,23,23.0,15.8,32.2,-0.016,0.0,0.7788
 GRA,Pau Panitti_prev_band_prev_goal,Pau Panitti,prev_band,prev_goal,1,320,78,24.4,20.0,29.4,0.016,0.0,0.7788
 GRA,Pau Panitti_shooter_pos_LW,Pau Panitti,shooter_pos,LW,0,57,10,17.5,9.8,29.4,-0.152,0.073,0.197
@@ -2226,8 +2116,6 @@ Ho3NNL6A9g9hqo66bLkuTg,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,17,7,41.2
 Ho3NNL6A9g9hqo66bLkuTg,ALL_numbers_even,ALL,numbers,even,0,170,51,30.0,23.6,37.3,0.028,0.0,0.5892
 Ho3NNL6A9g9hqo66bLkuTg,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,29,6,20.7,9.8,38.4,-0.186,0.0,0.5892
 Ho3NNL6A9g9hqo66bLkuTg,ALL_numbers_powerplay,ALL,numbers,powerplay,2,10,3,30.0,10.8,60.3,0.028,0.0,0.5892
-Ho3NNL6A9g9hqo66bLkuTg,ALL_opp_tier_strong,ALL,opp_tier,strong,0,39,9,23.1,12.6,38.3,-0.129,0.0,0.3887
-Ho3NNL6A9g9hqo66bLkuTg,ALL_opp_tier_weak,ALL,opp_tier,weak,2,170,51,30.0,23.6,37.3,0.028,0.0,0.3887
 Ho3NNL6A9g9hqo66bLkuTg,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,59,16,27.1,17.4,39.6,-0.035,0.0,0.6913
 Ho3NNL6A9g9hqo66bLkuTg,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,137,41,29.9,22.9,38.1,0.027,0.0,0.6913
 Ho3NNL6A9g9hqo66bLkuTg,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,48,11,22.9,13.3,36.5,-0.133,0.0,0.4925
@@ -2279,8 +2167,6 @@ Ho3NNL6A9g9hqo66bLkuTg,Gogov_gap_band_over_3min,Gogov,gap_band,over_3min,2,4,1,2
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_numbers_even,Gogov,numbers,even,0,47,12,25.5,15.3,39.5,0.044,0.136,0.1594
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_numbers_shorthanded,Gogov,numbers,shorthanded,1,6,0,0.0,0.0,39.0,-1.015,0.136,0.1594
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_numbers_powerplay,Gogov,numbers,powerplay,2,2,1,50.0,9.5,90.5,0.555,0.136,0.1594
-Ho3NNL6A9g9hqo66bLkuTg,Gogov_opp_tier_strong,Gogov,opp_tier,strong,0,21,5,23.8,10.6,45.1,0.004,0.0,0.981
-Ho3NNL6A9g9hqo66bLkuTg,Gogov_opp_tier_weak,Gogov,opp_tier,weak,2,34,8,23.5,12.4,40.0,-0.003,0.0,0.981
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_prev_band_prev_save,Gogov,prev_band,prev_save,0,13,6,46.2,23.2,70.9,0.478,0.269,0.0341
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_prev_band_prev_goal,Gogov,prev_band,prev_goal,1,36,6,16.7,7.9,31.9,-0.174,0.269,0.0341
 Ho3NNL6A9g9hqo66bLkuTg,Gogov_shooter_pos_LW,Gogov,shooter_pos,LW,0,14,2,14.3,4.0,39.9,-0.24,0.19,0.2075
@@ -2330,8 +2216,6 @@ Ho3NNL6A9g9hqo66bLkuTg,Wałach_gap_band_over_3min,Wałach,gap_band,over_3min,2,1
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_numbers_even,Wałach,numbers,even,0,123,39,31.7,24.1,40.4,0.026,0.0,0.8147
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_numbers_shorthanded,Wałach,numbers,shorthanded,1,23,6,26.1,12.5,46.5,-0.098,0.0,0.8147
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_numbers_powerplay,Wałach,numbers,powerplay,2,8,2,25.0,7.1,59.1,-0.123,0.0,0.8147
-Ho3NNL6A9g9hqo66bLkuTg,Wałach_opp_tier_strong,Wałach,opp_tier,strong,0,18,4,22.2,9.0,45.2,-0.189,0.0,0.4159
-Ho3NNL6A9g9hqo66bLkuTg,Wałach_opp_tier_weak,Wałach,opp_tier,weak,2,136,43,31.6,24.4,39.8,0.024,0.0,0.4159
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_prev_band_prev_save,Wałach,prev_band,prev_save,0,46,10,21.7,12.3,35.6,-0.2,0.101,0.1152
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_prev_band_prev_goal,Wałach,prev_band,prev_goal,1,101,35,34.7,26.1,44.3,0.088,0.101,0.1152
 Ho3NNL6A9g9hqo66bLkuTg,Wałach_shooter_pos_LW,Wałach,shooter_pos,LW,0,34,9,26.5,14.6,43.1,-0.09,0.0,0.7706
@@ -2384,8 +2268,6 @@ Iu6YXzV9GiRCnfLxHe7HuA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,11,0,0.0,
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_numbers_even,ALL,numbers,even,0,217,54,24.9,19.6,31.0,-0.04,0.121,0.0543
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,31,8,25.8,13.7,43.2,-0.018,0.121,0.0543
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,15,8,53.3,30.1,75.2,0.553,0.121,0.0543
-Iu6YXzV9GiRCnfLxHe7HuA,ALL_opp_tier_strong,ALL,opp_tier,strong,0,88,24,27.3,19.1,37.4,0.015,0.0,0.8643
-Iu6YXzV9GiRCnfLxHe7HuA,ALL_opp_tier_weak,ALL,opp_tier,weak,2,175,46,26.3,20.3,33.3,-0.007,0.0,0.8643
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,67,20,29.9,20.2,41.7,0.072,0.0,0.3886
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,180,44,24.4,18.7,31.2,-0.05,0.0,0.3886
 Iu6YXzV9GiRCnfLxHe7HuA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,36,9,25.0,13.8,41.1,-0.037,0.122,0.1157
@@ -2437,8 +2319,6 @@ Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_gap_band_over_3min,Bolzinger,gap_band,over_3min
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_numbers_even,Bolzinger,numbers,even,0,80,20,25.0,16.8,35.5,-0.038,0.0,1.0
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_numbers_shorthanded,Bolzinger,numbers,shorthanded,1,8,2,25.0,7.1,59.1,-0.038,0.0,1.0
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_numbers_powerplay,Bolzinger,numbers,powerplay,2,2,2,100.0,34.2,100.0,2.056,0.0,1.0
-Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_opp_tier_strong,Bolzinger,opp_tier,strong,0,51,14,27.5,17.1,40.9,0.018,0.0,0.8474
-Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_opp_tier_weak,Bolzinger,opp_tier,weak,2,39,10,25.6,14.6,41.1,-0.023,0.0,0.8474
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_prev_band_prev_save,Bolzinger,prev_band,prev_save,0,23,7,30.4,15.6,50.9,0.083,0.0,0.5054
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_prev_band_prev_goal,Bolzinger,prev_band,prev_goal,1,60,14,23.3,14.4,35.4,-0.077,0.0,0.5054
 Iu6YXzV9GiRCnfLxHe7HuA,Bolzinger_shooter_pos_LW,Bolzinger,shooter_pos,LW,0,18,5,27.8,12.5,50.9,0.025,0.215,0.1046
@@ -2490,8 +2370,6 @@ Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_gap_band_over_3min,Desbonnet,gap_band,over_3min
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_numbers_even,Desbonnet,numbers,even,0,137,34,24.8,18.3,32.7,-0.041,0.067,0.25
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_numbers_shorthanded,Desbonnet,numbers,shorthanded,1,23,6,26.1,12.5,46.5,-0.011,0.067,0.25
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_numbers_powerplay,Desbonnet,numbers,powerplay,2,13,6,46.2,23.2,70.9,0.41,0.067,0.25
-Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_opp_tier_strong,Desbonnet,opp_tier,strong,0,37,10,27.0,15.4,43.0,0.01,0.0,0.9458
-Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_opp_tier_weak,Desbonnet,opp_tier,weak,2,136,36,26.5,19.8,34.5,-0.003,0.0,0.9458
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_prev_band_prev_save,Desbonnet,prev_band,prev_save,0,44,13,29.5,18.2,44.2,0.066,0.0,0.5576
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_prev_band_prev_goal,Desbonnet,prev_band,prev_goal,1,120,30,25.0,18.1,33.4,-0.036,0.0,0.5576
 Iu6YXzV9GiRCnfLxHe7HuA,Desbonnet_shooter_pos_LW,Desbonnet,shooter_pos,LW,0,18,4,22.2,9.0,45.2,-0.102,0.0,0.4439
@@ -2544,9 +2422,6 @@ LOG,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,23,11,47.8,29.2,67.0,0.392,0
 LOG,ALL_numbers_even,ALL,numbers,even,0,494,139,28.1,24.4,32.3,-0.017,0.0,0.6311
 LOG,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,56,18,32.1,21.4,45.2,0.071,0.0,0.6311
 LOG,ALL_numbers_powerplay,ALL,numbers,powerplay,2,35,12,34.3,20.8,50.8,0.116,0.0,0.6311
-LOG,ALL_opp_tier_strong,ALL,opp_tier,strong,0,261,67,25.7,20.8,31.3,-0.072,0.037,0.2475
-LOG,ALL_opp_tier_middle,ALL,opp_tier,middle,1,183,55,30.1,23.9,37.1,0.026,0.037,0.2475
-LOG,ALL_opp_tier_weak,ALL,opp_tier,weak,2,141,47,33.3,26.1,41.5,0.096,0.037,0.2475
 LOG,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,163,45,27.6,21.3,34.9,-0.028,0.0,0.7917
 LOG,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,397,114,28.7,24.5,33.4,-0.004,0.0,0.7917
 LOG,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,73,16,21.9,14.0,32.7,-0.16,0.102,0.052
@@ -2602,9 +2477,6 @@ LOG,Marcos Cancio_gap_band_over_3min,Marcos Cancio,gap_band,over_3min,2,6,2,33.3
 LOG,Marcos Cancio_numbers_even,Marcos Cancio,numbers,even,0,165,41,24.8,18.9,32.0,0.012,0.0,0.5565
 LOG,Marcos Cancio_numbers_shorthanded,Marcos Cancio,numbers,shorthanded,1,19,3,15.8,5.5,37.6,-0.215,0.0,0.5565
 LOG,Marcos Cancio_numbers_powerplay,Marcos Cancio,numbers,powerplay,2,9,3,33.3,12.1,64.6,0.199,0.0,0.5565
-LOG,Marcos Cancio_opp_tier_strong,Marcos Cancio,opp_tier,strong,0,63,14,22.2,13.7,33.9,-0.05,0.0,0.8499
-LOG,Marcos Cancio_opp_tier_middle,Marcos Cancio,opp_tier,middle,1,64,17,26.6,17.3,38.5,0.051,0.0,0.8499
-LOG,Marcos Cancio_opp_tier_weak,Marcos Cancio,opp_tier,weak,2,66,16,24.2,15.5,35.8,-0.003,0.0,0.8499
 LOG,Marcos Cancio_prev_band_prev_save,Marcos Cancio,prev_band,prev_save,0,46,9,19.6,10.7,33.2,-0.116,0.0,0.4114
 LOG,Marcos Cancio_prev_band_prev_goal,Marcos Cancio,prev_band,prev_goal,1,137,35,25.5,19.0,33.4,0.028,0.0,0.4114
 LOG,Marcos Cancio_shooter_pos_LW,Marcos Cancio,shooter_pos,LW,0,29,4,13.8,5.5,30.6,-0.271,0.132,0.1378
@@ -2660,9 +2532,6 @@ LOG,Xoan Ledo_gap_band_over_3min,Xoan Ledo,gap_band,over_3min,2,17,9,52.9,31.0,7
 LOG,Xoan Ledo_numbers_even,Xoan Ledo,numbers,even,0,329,98,29.8,25.1,34.9,-0.029,0.0,0.3767
 LOG,Xoan Ledo_numbers_shorthanded,Xoan Ledo,numbers,shorthanded,1,37,15,40.5,26.3,56.5,0.197,0.0,0.3767
 LOG,Xoan Ledo_numbers_powerplay,Xoan Ledo,numbers,powerplay,2,26,9,34.6,19.4,53.8,0.074,0.0,0.3767
-LOG,Xoan Ledo_opp_tier_strong,Xoan Ledo,opp_tier,strong,0,198,53,26.8,21.1,33.3,-0.096,0.094,0.066
-LOG,Xoan Ledo_opp_tier_middle,Xoan Ledo,opp_tier,middle,1,119,38,31.9,24.2,40.8,0.017,0.094,0.066
-LOG,Xoan Ledo_opp_tier_weak,Xoan Ledo,opp_tier,weak,2,75,31,41.3,30.9,52.6,0.213,0.094,0.066
 LOG,Xoan Ledo_prev_band_prev_save,Xoan Ledo,prev_band,prev_save,0,117,36,30.8,23.1,39.6,-0.008,0.0,0.9402
 LOG,Xoan Ledo_prev_band_prev_goal,Xoan Ledo,prev_band,prev_goal,1,260,79,30.4,25.1,36.2,-0.016,0.0,0.9402
 LOG,Xoan Ledo_shooter_pos_LW,Xoan Ledo,shooter_pos,LW,0,44,12,27.3,16.3,41.8,-0.085,0.07,0.228
@@ -2718,8 +2587,6 @@ LfHsb32bxgz_4MPSx52yKQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,13,5,38.5
 LfHsb32bxgz_4MPSx52yKQ,ALL_numbers_even,ALL,numbers,even,0,220,52,23.6,18.5,29.7,-0.027,0.053,0.2587
 LfHsb32bxgz_4MPSx52yKQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,15,4,26.7,10.9,52.0,0.043,0.053,0.2587
 LfHsb32bxgz_4MPSx52yKQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,11,5,45.5,21.3,72.0,0.437,0.053,0.2587
-LfHsb32bxgz_4MPSx52yKQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,86,18,20.9,13.7,30.7,-0.092,0.015,0.3032
-LfHsb32bxgz_4MPSx52yKQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,160,43,26.9,20.6,34.2,0.047,0.015,0.3032
 LfHsb32bxgz_4MPSx52yKQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,58,13,22.4,13.6,34.7,-0.056,0.0,0.7731
 LfHsb32bxgz_4MPSx52yKQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,173,42,24.3,18.5,31.2,-0.012,0.0,0.7731
 LfHsb32bxgz_4MPSx52yKQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,28,6,21.4,10.2,39.5,-0.08,0.18,0.0241
@@ -2769,8 +2636,6 @@ LfHsb32bxgz_4MPSx52yKQ,Car_gap_band_under_1min,Car,gap_band,under_1min,0,6,1,16.
 LfHsb32bxgz_4MPSx52yKQ,Car_gap_band_1_to_3min,Car,gap_band,1_to_3min,1,10,2,20.0,5.7,51.0,0.032,0.0,0.8686
 LfHsb32bxgz_4MPSx52yKQ,Car_numbers_even,Car,numbers,even,0,14,2,14.3,4.0,39.9,-0.12,,
 LfHsb32bxgz_4MPSx52yKQ,Car_numbers_powerplay,Car,numbers,powerplay,2,2,1,50.0,9.5,90.5,0.675,,
-LfHsb32bxgz_4MPSx52yKQ,Car_opp_tier_strong,Car,opp_tier,strong,0,10,2,20.0,5.7,51.0,0.032,0.0,0.8686
-LfHsb32bxgz_4MPSx52yKQ,Car_opp_tier_middle,Car,opp_tier,middle,1,6,1,16.7,3.0,56.4,-0.055,0.0,0.8686
 LfHsb32bxgz_4MPSx52yKQ,Car_prev_band_prev_save,Car,prev_band,prev_save,0,3,0,0.0,0.0,56.2,-0.896,,
 LfHsb32bxgz_4MPSx52yKQ,Car_prev_band_prev_goal,Car,prev_band,prev_goal,1,8,0,0.0,0.0,32.4,-0.896,,
 LfHsb32bxgz_4MPSx52yKQ,Car_shooter_pos_LW,Car,shooter_pos,LW,0,1,0,0.0,0.0,79.3,-0.896,,
@@ -2814,8 +2679,6 @@ LfHsb32bxgz_4MPSx52yKQ,Pilipovic_gap_band_over_3min,Pilipovic,gap_band,over_3min
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_numbers_even,Pilipovic,numbers,even,0,206,50,24.3,18.9,30.6,-0.022,0.0,0.3909
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_numbers_shorthanded,Pilipovic,numbers,shorthanded,1,15,4,26.7,10.9,52.0,0.033,0.0,0.3909
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_numbers_powerplay,Pilipovic,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.407,0.0,0.3909
-LfHsb32bxgz_4MPSx52yKQ,Pilipovic_opp_tier_strong,Pilipovic,opp_tier,strong,0,76,16,21.1,13.4,31.5,-0.099,0.013,0.3069
-LfHsb32bxgz_4MPSx52yKQ,Pilipovic_opp_tier_middle,Pilipovic,opp_tier,middle,1,154,42,27.3,20.9,34.8,0.047,0.013,0.3069
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_prev_band_prev_save,Pilipovic,prev_band,prev_save,0,55,13,23.6,14.4,36.3,-0.037,0.0,0.7874
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_prev_band_prev_goal,Pilipovic,prev_band,prev_goal,1,165,42,25.5,19.4,32.6,0.005,0.0,0.7874
 LfHsb32bxgz_4MPSx52yKQ,Pilipovic_shooter_pos_LW,Pilipovic,shooter_pos,LW,0,27,6,22.2,10.6,40.8,-0.07,0.173,0.0367
@@ -2868,9 +2731,6 @@ NAV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,20,5,25.0,11.2,46.9,0.022,0.
 NAV,ALL_numbers_even,ALL,numbers,even,0,485,120,24.7,21.1,28.8,0.016,0.054,0.1514
 NAV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,71,11,15.5,8.9,25.7,-0.216,0.054,0.1514
 NAV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,51,15,29.4,18.7,43.0,0.121,0.054,0.1514
-NAV,ALL_opp_tier_strong,ALL,opp_tier,strong,0,240,53,22.1,17.3,27.7,-0.047,0.0,0.4432
-NAV,ALL_opp_tier_middle,ALL,opp_tier,middle,1,183,50,27.3,21.4,34.2,0.075,0.0,0.4432
-NAV,ALL_opp_tier_weak,ALL,opp_tier,weak,2,184,43,23.4,17.8,30.0,-0.016,0.0,0.4432
 NAV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,140,33,23.6,17.3,31.2,-0.011,0.0,0.8263
 NAV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,437,107,24.5,20.7,28.7,0.01,0.0,0.8263
 NAV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,82,22,26.8,18.4,37.3,0.064,0.0,0.4396
@@ -2923,9 +2783,6 @@ NAV,Dzmitry Patotski_gap_band_over_3min,Dzmitry Patotski,gap_band,over_3min,2,5,
 NAV,Dzmitry Patotski_numbers_even,Dzmitry Patotski,numbers,even,0,167,43,25.7,19.7,32.9,0.063,0.171,0.0155
 NAV,Dzmitry Patotski_numbers_shorthanded,Dzmitry Patotski,numbers,shorthanded,1,31,1,3.2,0.6,16.2,-0.64,0.171,0.0155
 NAV,Dzmitry Patotski_numbers_powerplay,Dzmitry Patotski,numbers,powerplay,2,19,6,31.6,15.4,54.0,0.192,0.171,0.0155
-NAV,Dzmitry Patotski_opp_tier_strong,Dzmitry Patotski,opp_tier,strong,0,87,18,20.7,13.5,30.4,-0.057,0.011,0.3612
-NAV,Dzmitry Patotski_opp_tier_middle,Dzmitry Patotski,opp_tier,middle,1,61,12,19.7,11.6,31.3,-0.082,0.011,0.3612
-NAV,Dzmitry Patotski_opp_tier_weak,Dzmitry Patotski,opp_tier,weak,2,69,20,29.0,19.6,40.6,0.136,0.011,0.3612
 NAV,Dzmitry Patotski_prev_band_prev_save,Dzmitry Patotski,prev_band,prev_save,0,48,15,31.2,19.9,45.3,0.185,0.058,0.1955
 NAV,Dzmitry Patotski_prev_band_prev_goal,Dzmitry Patotski,prev_band,prev_goal,1,154,34,22.1,16.3,29.3,-0.023,0.058,0.1955
 NAV,Dzmitry Patotski_shooter_pos_LW,Dzmitry Patotski,shooter_pos,LW,0,40,8,20.0,10.5,34.8,-0.074,0.044,0.3634
@@ -2978,9 +2835,6 @@ NAV,Mateus Cristian Nascimiento Martins_gap_band_over_3min,Mateus Cristian Nasci
 NAV,Mateus Cristian Nascimiento Martins_numbers_even,Mateus Cristian Nascimiento Martins,numbers,even,0,318,77,24.2,19.8,29.2,-0.009,0.0,0.8855
 NAV,Mateus Cristian Nascimiento Martins_numbers_shorthanded,Mateus Cristian Nascimiento Martins,numbers,shorthanded,1,40,10,25.0,14.2,40.2,0.009,0.0,0.8855
 NAV,Mateus Cristian Nascimiento Martins_numbers_powerplay,Mateus Cristian Nascimiento Martins,numbers,powerplay,2,32,9,28.1,15.6,45.4,0.08,0.0,0.8855
-NAV,Mateus Cristian Nascimiento Martins_opp_tier_strong,Mateus Cristian Nascimiento Martins,opp_tier,strong,0,153,35,22.9,16.9,30.1,-0.041,0.078,0.1122
-NAV,Mateus Cristian Nascimiento Martins_opp_tier_middle,Mateus Cristian Nascimiento Martins,opp_tier,middle,1,122,38,31.1,23.6,39.8,0.146,0.078,0.1122
-NAV,Mateus Cristian Nascimiento Martins_opp_tier_weak,Mateus Cristian Nascimiento Martins,opp_tier,weak,2,115,23,20.0,13.7,28.2,-0.111,0.078,0.1122
 NAV,Mateus Cristian Nascimiento Martins_prev_band_prev_save,Mateus Cristian Nascimiento Martins,prev_band,prev_save,0,92,18,19.6,12.7,28.8,-0.122,0.035,0.2259
 NAV,Mateus Cristian Nascimiento Martins_prev_band_prev_goal,Mateus Cristian Nascimiento Martins,prev_band,prev_goal,1,283,73,25.8,21.0,31.2,0.027,0.035,0.2259
 NAV,Mateus Cristian Nascimiento Martins_shooter_pos_LW,Mateus Cristian Nascimiento Martins,shooter_pos,LW,0,42,14,33.3,21.0,48.4,0.193,0.0,0.4742
@@ -3035,9 +2889,6 @@ PGE,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,32,7,21.9,11.0,38.8,-0.131,0
 PGE,ALL_numbers_even,ALL,numbers,even,0,437,126,28.8,24.8,33.3,0.03,0.053,0.168
 PGE,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,54,9,16.7,9.0,28.7,-0.263,0.053,0.168
 PGE,ALL_numbers_powerplay,ALL,numbers,powerplay,2,58,16,27.6,17.8,40.2,0.002,0.053,0.168
-PGE,ALL_opp_tier_strong,ALL,opp_tier,strong,0,213,54,25.4,20.0,31.6,-0.049,0.0,0.5049
-PGE,ALL_opp_tier_middle,ALL,opp_tier,middle,1,173,53,30.6,24.2,37.9,0.069,0.0,0.5049
-PGE,ALL_opp_tier_weak,ALL,opp_tier,weak,2,163,44,27.0,20.8,34.3,-0.011,0.0,0.5049
 PGE,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,146,44,30.1,23.3,38.0,0.058,0.026,0.2456
 PGE,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,374,94,25.1,21.0,29.8,-0.054,0.026,0.2456
 PGE,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,84,23,27.4,19.0,37.7,-0.003,0.0,0.8918
@@ -3093,9 +2944,6 @@ PGE,Matej Asanin_gap_band_over_3min,Matej Asanin,gap_band,over_3min,2,18,6,33.3,
 PGE,Matej Asanin_numbers_even,Matej Asanin,numbers,even,0,276,87,31.5,26.3,37.2,0.023,0.049,0.2422
 PGE,Matej Asanin_numbers_shorthanded,Matej Asanin,numbers,shorthanded,1,41,8,19.5,10.2,34.0,-0.254,0.049,0.2422
 PGE,Matej Asanin_numbers_powerplay,Matej Asanin,numbers,powerplay,2,31,11,35.5,21.1,53.1,0.107,0.049,0.2422
-PGE,Matej Asanin_opp_tier_strong,Matej Asanin,opp_tier,strong,0,108,31,28.7,21.0,37.9,-0.038,0.078,0.1287
-PGE,Matej Asanin_opp_tier_middle,Matej Asanin,opp_tier,middle,1,128,47,36.7,28.9,45.3,0.133,0.078,0.1287
-PGE,Matej Asanin_opp_tier_weak,Matej Asanin,opp_tier,weak,2,112,28,25.0,17.9,33.8,-0.122,0.078,0.1287
 PGE,Matej Asanin_prev_band_prev_save,Matej Asanin,prev_band,prev_save,0,104,32,30.8,22.7,40.2,0.007,0.0,0.7357
 PGE,Matej Asanin_prev_band_prev_goal,Matej Asanin,prev_band,prev_goal,1,228,66,28.9,23.4,35.1,-0.033,0.0,0.7357
 PGE,Matej Asanin_shooter_pos_LW,Matej Asanin,shooter_pos,LW,0,54,18,33.3,22.2,46.6,0.062,0.0,0.7227
@@ -3151,9 +2999,6 @@ PGE,Álvaro De Hita_gap_band_over_3min,Álvaro De Hita,gap_band,over_3min,2,14,1
 PGE,Álvaro De Hita_numbers_even,Álvaro De Hita,numbers,even,0,161,39,24.2,18.3,31.4,0.043,0.027,0.3395
 PGE,Álvaro De Hita_numbers_shorthanded,Álvaro De Hita,numbers,shorthanded,1,13,1,7.7,1.4,33.3,-0.424,0.027,0.3395
 PGE,Álvaro De Hita_numbers_powerplay,Álvaro De Hita,numbers,powerplay,2,27,5,18.5,8.2,36.7,-0.096,0.027,0.3395
-PGE,Álvaro De Hita_opp_tier_strong,Álvaro De Hita,opp_tier,strong,0,105,23,21.9,15.1,30.7,-0.012,0.112,0.105
-PGE,Álvaro De Hita_opp_tier_middle,Álvaro De Hita,opp_tier,middle,1,45,6,13.3,6.3,26.2,-0.238,0.112,0.105
-PGE,Álvaro De Hita_opp_tier_weak,Álvaro De Hita,opp_tier,weak,2,51,16,31.4,20.3,45.0,0.203,0.112,0.105
 PGE,Álvaro De Hita_prev_band_prev_save,Álvaro De Hita,prev_band,prev_save,0,42,12,28.6,17.2,43.6,0.142,0.062,0.1899
 PGE,Álvaro De Hita_prev_band_prev_goal,Álvaro De Hita,prev_band,prev_goal,1,146,28,19.2,13.6,26.3,-0.079,0.062,0.1899
 PGE,Álvaro De Hita_shooter_pos_LW,Álvaro De Hita,shooter_pos,LW,0,30,5,16.7,7.3,33.6,-0.145,0.052,0.3515
@@ -3205,9 +3050,6 @@ PSG,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,36,10,27.8,15.8,44.0,0.072,0
 PSG,ALL_numbers_even,ALL,numbers,even,0,427,103,24.1,20.3,28.4,-0.011,0.0,0.8157
 PSG,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,42,11,26.2,15.3,41.1,0.036,0.0,0.8157
 PSG,ALL_numbers_powerplay,ALL,numbers,powerplay,2,35,10,28.6,16.3,45.1,0.09,0.0,0.8157
-PSG,ALL_opp_tier_strong,ALL,opp_tier,strong,0,158,37,23.4,17.5,30.6,-0.028,0.0,0.7473
-PSG,ALL_opp_tier_middle,ALL,opp_tier,middle,1,197,47,23.9,18.4,30.3,-0.017,0.0,0.7473
-PSG,ALL_opp_tier_weak,ALL,opp_tier,weak,2,149,40,26.8,20.4,34.5,0.051,0.0,0.7473
 PSG,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,114,28,24.6,17.6,33.2,-0.001,0.0,0.7514
 PSG,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,357,93,26.1,21.8,30.8,0.033,0.0,0.7514
 PSG,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,54,14,25.9,16.1,38.9,0.03,0.094,0.0935
@@ -3259,7 +3101,6 @@ PSG,Carlos Ramon Ordiñana_gap_band_1_to_3min,Carlos Ramon Ordiñana,gap_band,1_
 PSG,Carlos Ramon Ordiñana_gap_band_over_3min,Carlos Ramon Ordiñana,gap_band,over_3min,2,1,0,0.0,0.0,79.3,-0.903,0.0,1.0
 PSG,Carlos Ramon Ordiñana_numbers_even,Carlos Ramon Ordiñana,numbers,even,0,18,4,22.2,9.0,45.2,0.078,,
 PSG,Carlos Ramon Ordiñana_numbers_powerplay,Carlos Ramon Ordiñana,numbers,powerplay,2,3,0,0.0,0.0,56.2,-0.903,,
-PSG,Carlos Ramon Ordiñana_opp_tier_strong,Carlos Ramon Ordiñana,opp_tier,strong,0,21,4,19.0,7.7,40.0,0.0,,
 PSG,Carlos Ramon Ordiñana_prev_band_prev_save,Carlos Ramon Ordiñana,prev_band,prev_save,0,4,0,0.0,0.0,49.0,-0.903,,
 PSG,Carlos Ramon Ordiñana_prev_band_prev_goal,Carlos Ramon Ordiñana,prev_band,prev_goal,1,16,4,25.0,10.2,49.5,0.144,,
 PSG,Carlos Ramon Ordiñana_shooter_pos_LW,Carlos Ramon Ordiñana,shooter_pos,LW,0,2,0,0.0,0.0,65.8,-0.903,,
@@ -3302,9 +3143,6 @@ PSG,Daniel Martínez_gap_band_over_3min,Daniel Martínez,gap_band,over_3min,2,21
 PSG,Daniel Martínez_numbers_even,Daniel Martínez,numbers,even,0,217,58,26.7,21.3,33.0,-0.018,0.0,0.807
 PSG,Daniel Martínez_numbers_shorthanded,Daniel Martínez,numbers,shorthanded,1,22,7,31.8,16.4,52.7,0.094,0.0,0.807
 PSG,Daniel Martínez_numbers_powerplay,Daniel Martínez,numbers,powerplay,2,19,6,31.6,15.4,54.0,0.089,0.0,0.807
-PSG,Daniel Martínez_opp_tier_strong,Daniel Martínez,opp_tier,strong,0,65,19,29.2,19.6,41.2,0.038,0.0,0.6976
-PSG,Daniel Martínez_opp_tier_middle,Daniel Martínez,opp_tier,middle,1,109,27,24.8,17.6,33.6,-0.063,0.0,0.6976
-PSG,Daniel Martínez_opp_tier_weak,Daniel Martínez,opp_tier,weak,2,84,25,29.8,21.0,40.2,0.05,0.0,0.6976
 PSG,Daniel Martínez_prev_band_prev_save,Daniel Martínez,prev_band,prev_save,0,65,20,30.8,20.9,42.8,0.072,0.0,0.7015
 PSG,Daniel Martínez_prev_band_prev_goal,Daniel Martínez,prev_band,prev_goal,1,177,50,28.2,22.1,35.3,0.016,0.0,0.7015
 PSG,Daniel Martínez_shooter_pos_LW,Daniel Martínez,shooter_pos,LW,0,28,7,25.0,12.7,43.4,-0.057,0.0,0.7274
@@ -3359,9 +3197,6 @@ PSG,Juan Ignacio Villarreal_gap_band_over_3min,Juan Ignacio Villarreal,gap_band,
 PSG,Juan Ignacio Villarreal_numbers_even,Juan Ignacio Villarreal,numbers,even,0,192,41,21.4,16.1,27.7,-0.01,0.0,0.7138
 PSG,Juan Ignacio Villarreal_numbers_shorthanded,Juan Ignacio Villarreal,numbers,shorthanded,1,20,4,20.0,8.1,41.6,-0.044,0.0,0.7138
 PSG,Juan Ignacio Villarreal_numbers_powerplay,Juan Ignacio Villarreal,numbers,powerplay,2,13,4,30.8,12.7,57.6,0.205,0.0,0.7138
-PSG,Juan Ignacio Villarreal_opp_tier_strong,Juan Ignacio Villarreal,opp_tier,strong,0,72,14,19.4,12.0,30.0,-0.058,0.0,0.8432
-PSG,Juan Ignacio Villarreal_opp_tier_middle,Juan Ignacio Villarreal,opp_tier,middle,1,88,20,22.7,15.2,32.5,0.023,0.0,0.8432
-PSG,Juan Ignacio Villarreal_opp_tier_weak,Juan Ignacio Villarreal,opp_tier,weak,2,65,15,23.1,14.5,34.6,0.031,0.0,0.8432
 PSG,Juan Ignacio Villarreal_prev_band_prev_save,Juan Ignacio Villarreal,prev_band,prev_save,0,45,8,17.8,9.3,31.3,-0.101,0.0,0.3929
 PSG,Juan Ignacio Villarreal_prev_band_prev_goal,Juan Ignacio Villarreal,prev_band,prev_goal,1,164,39,23.8,17.9,30.8,0.048,0.0,0.3929
 PSG,Juan Ignacio Villarreal_shooter_pos_LW,Juan Ignacio Villarreal,shooter_pos,LW,0,24,7,29.2,14.9,49.2,0.17,0.085,0.2482
@@ -3417,9 +3252,6 @@ Qg5-SUEq-U2qV3euQZ48RQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,26,11,42.
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_numbers_even,ALL,numbers,even,0,283,77,27.2,22.4,32.7,0.018,0.0,0.4905
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,39,10,25.6,14.6,41.1,-0.018,0.0,0.4905
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,15,2,13.3,3.7,37.9,-0.332,0.0,0.4905
-Qg5-SUEq-U2qV3euQZ48RQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,82,23,28.0,19.5,38.6,0.037,0.043,0.2696
-Qg5-SUEq-U2qV3euQZ48RQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,65,12,18.5,10.9,29.6,-0.191,0.043,0.2696
-Qg5-SUEq-U2qV3euQZ48RQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,190,54,28.4,22.5,35.2,0.045,0.043,0.2696
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,83,24,28.9,20.3,39.4,0.056,0.0,0.5588
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,215,55,25.6,20.2,31.8,-0.019,0.0,0.5588
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,67,12,17.9,10.6,28.7,-0.205,0.0,0.4604
@@ -3472,9 +3304,6 @@ Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_gap_band_over_3min,Alilovic,gap_band,over_3min,2
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_numbers_even,Alilovic,numbers,even,0,98,22,22.4,15.3,31.7,0.001,0.0,0.9998
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_numbers_shorthanded,Alilovic,numbers,shorthanded,1,9,2,22.2,6.3,54.7,-0.005,0.0,0.9998
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_numbers_powerplay,Alilovic,numbers,powerplay,2,9,2,22.2,6.3,54.7,-0.005,0.0,0.9998
-Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_opp_tier_strong,Alilovic,opp_tier,strong,0,27,7,25.9,13.2,44.7,0.082,0.178,0.0589
-Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_opp_tier_middle,Alilovic,opp_tier,middle,1,35,3,8.6,3.0,22.4,-0.392,0.178,0.0589
-Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_opp_tier_weak,Alilovic,opp_tier,weak,2,54,16,29.6,19.1,42.8,0.165,0.178,0.0589
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_prev_band_prev_save,Alilovic,prev_band,prev_save,0,22,6,27.3,13.2,48.2,0.113,0.0,0.6551
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_prev_band_prev_goal,Alilovic,prev_band,prev_goal,1,75,17,22.7,14.7,33.3,0.006,0.0,0.6551
 Qg5-SUEq-U2qV3euQZ48RQ,Alilovic_shooter_pos_LW,Alilovic,shooter_pos,LW,0,21,4,19.0,7.7,40.0,-0.083,0.165,0.1506
@@ -3526,9 +3355,6 @@ Qg5-SUEq-U2qV3euQZ48RQ,Vujović_gap_band_over_3min,Vujović,gap_band,over_3min,2
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_numbers_even,Vujović,numbers,even,0,185,55,29.7,23.6,36.7,0.027,0.051,0.2755
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_numbers_shorthanded,Vujović,numbers,shorthanded,1,30,8,26.7,14.2,44.4,-0.041,0.051,0.2755
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_numbers_powerplay,Vujović,numbers,powerplay,2,6,0,0.0,0.0,39.0,-1.126,0.051,0.2755
-Qg5-SUEq-U2qV3euQZ48RQ,Vujović_opp_tier_strong,Vujović,opp_tier,strong,0,55,16,29.1,18.8,42.1,0.013,0.0,0.9688
-Qg5-SUEq-U2qV3euQZ48RQ,Vujović_opp_tier_middle,Vujović,opp_tier,middle,1,30,9,30.0,16.7,47.9,0.033,0.0,0.9688
-Qg5-SUEq-U2qV3euQZ48RQ,Vujović_opp_tier_weak,Vujović,opp_tier,weak,2,136,38,27.9,21.1,36.0,-0.013,0.0,0.9688
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_prev_band_prev_save,Vujović,prev_band,prev_save,0,61,18,29.5,19.6,41.9,0.022,0.0,0.7309
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_prev_band_prev_goal,Vujović,prev_band,prev_goal,1,140,38,27.1,20.5,35.0,-0.03,0.0,0.7309
 Qg5-SUEq-U2qV3euQZ48RQ,Vujović_shooter_pos_LW,Vujović,shooter_pos,LW,0,46,8,17.4,9.1,30.7,-0.266,0.131,0.1168
@@ -3581,9 +3407,6 @@ SEV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,38,11,28.9,17.0,44.8,0.084,0
 SEV,ALL_numbers_even,ALL,numbers,even,0,439,113,25.7,21.9,30.0,0.012,0.0,0.8387
 SEV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,74,18,24.3,16.0,35.2,-0.021,0.0,0.8387
 SEV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,54,12,22.2,13.2,34.9,-0.071,0.0,0.8387
-SEV,ALL_opp_tier_strong,ALL,opp_tier,strong,0,229,58,25.3,20.1,31.3,0.002,0.0,0.8901
-SEV,ALL_opp_tier_middle,ALL,opp_tier,middle,1,78,18,23.1,15.1,33.6,-0.05,0.0,0.8901
-SEV,ALL_opp_tier_weak,ALL,opp_tier,weak,2,260,67,25.8,20.8,31.4,0.013,0.0,0.8901
 SEV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,141,35,24.8,18.4,32.6,-0.009,0.0,0.963
 SEV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,402,99,24.6,20.7,29.1,-0.014,0.0,0.963
 SEV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,82,23,28.0,19.5,38.6,0.064,0.091,0.0849
@@ -3638,9 +3461,6 @@ SEV,Kilian Ramírez_gap_band_over_3min,Kilian Ramírez,gap_band,over_3min,2,15,3
 SEV,Kilian Ramírez_numbers_even,Kilian Ramírez,numbers,even,0,144,35,24.3,18.0,31.9,0.002,0.0,0.9758
 SEV,Kilian Ramírez_numbers_shorthanded,Kilian Ramírez,numbers,shorthanded,1,28,7,25.0,12.7,43.4,0.018,0.0,0.9758
 SEV,Kilian Ramírez_numbers_powerplay,Kilian Ramírez,numbers,powerplay,2,18,4,22.2,9.0,45.2,-0.047,0.0,0.9758
-SEV,Kilian Ramírez_opp_tier_strong,Kilian Ramírez,opp_tier,strong,0,93,26,28.0,19.9,37.8,0.085,0.104,0.1312
-SEV,Kilian Ramírez_opp_tier_middle,Kilian Ramírez,opp_tier,middle,1,30,3,10.0,3.5,25.6,-0.385,0.104,0.1312
-SEV,Kilian Ramírez_opp_tier_weak,Kilian Ramírez,opp_tier,weak,2,67,17,25.4,16.5,36.9,0.027,0.104,0.1312
 SEV,Kilian Ramírez_prev_band_prev_save,Kilian Ramírez,prev_band,prev_save,0,46,11,23.9,13.9,37.9,-0.007,0.0,0.9142
 SEV,Kilian Ramírez_prev_band_prev_goal,Kilian Ramírez,prev_band,prev_goal,1,134,31,23.1,16.8,31.0,-0.025,0.0,0.9142
 SEV,Kilian Ramírez_shooter_pos_LW,Kilian Ramírez,shooter_pos,LW,0,31,7,22.6,11.4,39.8,-0.039,0.237,0.0082
@@ -3693,9 +3513,6 @@ SEV,Leo Tercariol_gap_band_over_3min,Leo Tercariol,gap_band,over_3min,2,23,8,34.
 SEV,Leo Tercariol_numbers_even,Leo Tercariol,numbers,even,0,295,78,26.4,21.7,31.8,0.016,0.0,0.8231
 SEV,Leo Tercariol_numbers_shorthanded,Leo Tercariol,numbers,shorthanded,1,46,11,23.9,13.9,37.9,-0.042,0.0,0.8231
 SEV,Leo Tercariol_numbers_powerplay,Leo Tercariol,numbers,powerplay,2,36,8,22.2,11.7,38.1,-0.082,0.0,0.8231
-SEV,Leo Tercariol_opp_tier_strong,Leo Tercariol,opp_tier,strong,0,136,32,23.5,17.2,31.3,-0.051,0.0,0.5732
-SEV,Leo Tercariol_opp_tier_middle,Leo Tercariol,opp_tier,middle,1,48,15,31.2,19.9,45.3,0.122,0.0,0.5732
-SEV,Leo Tercariol_opp_tier_weak,Leo Tercariol,opp_tier,weak,2,193,50,25.9,20.2,32.5,0.004,0.0,0.5732
 SEV,Leo Tercariol_prev_band_prev_save,Leo Tercariol,prev_band,prev_save,0,95,24,25.3,17.6,34.8,-0.011,0.0,0.9831
 SEV,Leo Tercariol_prev_band_prev_goal,Leo Tercariol,prev_band,prev_goal,1,268,68,25.4,20.5,30.9,-0.008,0.0,0.9831
 SEV,Leo Tercariol_shooter_pos_LW,Leo Tercariol,shooter_pos,LW,0,51,16,31.4,20.3,45.0,0.125,0.0,0.7164
@@ -3751,9 +3568,6 @@ TLV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,37,16,43.2,28.7,59.1,0.261,0
 TLV,ALL_numbers_even,ALL,numbers,even,0,414,131,31.6,27.3,36.3,0.02,0.103,0.0233
 TLV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,63,11,17.5,10.0,28.6,-0.313,0.103,0.0233
 TLV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,44,18,40.9,27.7,55.6,0.213,0.103,0.0233
-TLV,ALL_opp_tier_strong,ALL,opp_tier,strong,0,223,68,30.5,24.8,36.8,-0.005,0.053,0.1784
-TLV,ALL_opp_tier_middle,ALL,opp_tier,middle,1,147,38,25.9,19.5,33.5,-0.108,0.053,0.1784
-TLV,ALL_opp_tier_weak,ALL,opp_tier,weak,2,151,54,35.8,28.6,43.7,0.107,0.053,0.1784
 TLV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,149,49,32.9,25.9,40.8,0.047,0.0,0.4462
 TLV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,333,98,29.4,24.8,34.5,-0.028,0.0,0.4462
 TLV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,59,18,30.5,20.3,43.1,-0.004,0.129,0.0176
@@ -3806,9 +3620,6 @@ TLV,Rangel Da Rosa_gap_band_over_3min,Rangel Da Rosa,gap_band,over_3min,2,20,12,
 TLV,Rangel Da Rosa_numbers_even,Rangel Da Rosa,numbers,even,0,246,84,34.1,28.5,40.3,0.022,0.084,0.1231
 TLV,Rangel Da Rosa_numbers_shorthanded,Rangel Da Rosa,numbers,shorthanded,1,33,6,18.2,8.6,34.4,-0.345,0.084,0.1231
 TLV,Rangel Da Rosa_numbers_powerplay,Rangel Da Rosa,numbers,powerplay,2,35,14,40.0,25.6,56.4,0.143,0.084,0.1231
-TLV,Rangel Da Rosa_opp_tier_strong,Rangel Da Rosa,opp_tier,strong,0,144,46,31.9,24.9,39.9,-0.025,0.092,0.0979
-TLV,Rangel Da Rosa_opp_tier_middle,Rangel Da Rosa,opp_tier,middle,1,56,13,23.2,14.1,35.8,-0.221,0.092,0.0979
-TLV,Rangel Da Rosa_opp_tier_weak,Rangel Da Rosa,opp_tier,weak,2,114,45,39.5,31.0,48.6,0.132,0.092,0.0979
 TLV,Rangel Da Rosa_prev_band_prev_save,Rangel Da Rosa,prev_band,prev_save,0,98,34,34.7,26.0,44.5,0.033,0.0,0.5977
 TLV,Rangel Da Rosa_prev_band_prev_goal,Rangel Da Rosa,prev_band,prev_goal,1,196,62,31.6,25.5,38.4,-0.032,0.0,0.5977
 TLV,Rangel Da Rosa_shooter_pos_LW,Rangel Da Rosa,shooter_pos,LW,0,31,8,25.8,13.7,43.2,-0.161,0.2,0.0036
@@ -3861,9 +3672,6 @@ TLV,Saeid Barkhordari_gap_band_over_3min,Saeid Barkhordari,gap_band,over_3min,2,
 TLV,Saeid Barkhordari_numbers_even,Saeid Barkhordari,numbers,even,0,168,47,28.0,21.7,35.2,0.021,0.072,0.2131
 TLV,Saeid Barkhordari_numbers_shorthanded,Saeid Barkhordari,numbers,shorthanded,1,30,5,16.7,7.3,33.6,-0.253,0.072,0.2131
 TLV,Saeid Barkhordari_numbers_powerplay,Saeid Barkhordari,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.365,0.072,0.2131
-TLV,Saeid Barkhordari_opp_tier_strong,Saeid Barkhordari,opp_tier,strong,0,79,22,27.8,19.2,38.6,0.018,0.0,0.9171
-TLV,Saeid Barkhordari_opp_tier_middle,Saeid Barkhordari,opp_tier,middle,1,91,25,27.5,19.4,37.4,0.009,0.0,0.9171
-TLV,Saeid Barkhordari_opp_tier_weak,Saeid Barkhordari,opp_tier,weak,2,37,9,24.3,13.4,40.1,-0.062,0.0,0.9171
 TLV,Saeid Barkhordari_prev_band_prev_save,Saeid Barkhordari,prev_band,prev_save,0,51,15,29.4,18.7,43.0,0.052,0.0,0.6674
 TLV,Saeid Barkhordari_prev_band_prev_goal,Saeid Barkhordari,prev_band,prev_goal,1,137,36,26.3,19.6,34.2,-0.018,0.0,0.6674
 TLV,Saeid Barkhordari_shooter_pos_LW,Saeid Barkhordari,shooter_pos,LW,0,28,10,35.7,20.7,54.2,0.187,0.102,0.2072
@@ -3915,8 +3723,6 @@ UlvtLsTlg8pJWiC7dxqtTg,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,17,8,47.1
 UlvtLsTlg8pJWiC7dxqtTg,ALL_numbers_even,ALL,numbers,even,0,195,53,27.2,21.4,33.8,0.013,0.0,0.5882
 UlvtLsTlg8pJWiC7dxqtTg,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,20,6,30.0,14.5,51.9,0.075,0.0,0.5882
 UlvtLsTlg8pJWiC7dxqtTg,ALL_numbers_powerplay,ALL,numbers,powerplay,2,18,3,16.7,5.8,39.2,-0.243,0.0,0.5882
-UlvtLsTlg8pJWiC7dxqtTg,ALL_opp_tier_middle,ALL,opp_tier,middle,1,77,19,24.7,16.4,35.4,-0.044,0.0,0.6388
-UlvtLsTlg8pJWiC7dxqtTg,ALL_opp_tier_weak,ALL,opp_tier,weak,2,156,43,27.6,21.2,35.1,0.021,0.0,0.6388
 UlvtLsTlg8pJWiC7dxqtTg,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,59,16,27.1,17.4,39.6,0.011,0.0,0.9367
 UlvtLsTlg8pJWiC7dxqtTg,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,158,42,26.6,20.3,34.0,-0.001,0.0,0.9367
 UlvtLsTlg8pJWiC7dxqtTg,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,37,5,13.5,5.9,28.0,-0.331,0.109,0.168
@@ -3968,8 +3774,6 @@ UlvtLsTlg8pJWiC7dxqtTg,Bonde_gap_band_over_3min,Bonde,gap_band,over_3min,2,16,8,
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_numbers_even,Bonde,numbers,even,0,170,50,29.4,23.1,36.7,0.019,0.0,0.7392
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_numbers_shorthanded,Bonde,numbers,shorthanded,1,18,5,27.8,12.5,50.9,-0.018,0.0,0.7392
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_numbers_powerplay,Bonde,numbers,powerplay,2,15,3,20.0,7.0,45.2,-0.201,0.0,0.7392
-UlvtLsTlg8pJWiC7dxqtTg,Bonde_opp_tier_middle,Bonde,opp_tier,middle,1,65,17,26.2,17.0,38.0,-0.054,0.0,0.6008
-UlvtLsTlg8pJWiC7dxqtTg,Bonde_opp_tier_weak,Bonde,opp_tier,weak,2,138,41,29.7,22.7,37.8,0.025,0.0,0.6008
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_prev_band_prev_save,Bonde,prev_band,prev_save,0,56,16,28.6,18.4,41.5,0.0,0.0,0.9067
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_prev_band_prev_goal,Bonde,prev_band,prev_goal,1,137,38,27.7,20.9,35.8,-0.019,0.0,0.9067
 UlvtLsTlg8pJWiC7dxqtTg,Bonde_shooter_pos_LW,Bonde,shooter_pos,LW,0,28,5,17.9,7.9,35.6,-0.255,0.0,0.4427
@@ -4019,8 +3823,6 @@ UlvtLsTlg8pJWiC7dxqtTg,Pesic_gap_band_over_3min,Pesic,gap_band,over_3min,2,1,0,0
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_numbers_even,Pesic,numbers,even,0,20,2,10.0,2.8,30.1,-0.064,,
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_numbers_shorthanded,Pesic,numbers,shorthanded,1,2,1,50.0,9.5,90.5,0.863,,
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_numbers_powerplay,Pesic,numbers,powerplay,2,3,0,0.0,0.0,56.2,-0.707,,
-UlvtLsTlg8pJWiC7dxqtTg,Pesic_opp_tier_middle,Pesic,opp_tier,middle,1,12,2,16.7,4.7,44.8,0.134,0.0,0.4903
-UlvtLsTlg8pJWiC7dxqtTg,Pesic_opp_tier_weak,Pesic,opp_tier,weak,2,13,1,7.7,1.4,33.3,-0.145,0.0,0.4903
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_prev_band_prev_save,Pesic,prev_band,prev_save,0,3,0,0.0,0.0,56.2,-0.707,,
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_prev_band_prev_goal,Pesic,prev_band,prev_goal,1,19,3,15.8,5.5,37.6,0.11,,
 UlvtLsTlg8pJWiC7dxqtTg,Pesic_shooter_pos_LW,Pesic,shooter_pos,LW,0,6,0,0.0,0.0,39.0,-0.707,0.394,0.0864
@@ -4058,7 +3860,6 @@ UlvtLsTlg8pJWiC7dxqtTg,Rambaud_comp_CL,Rambaud,comp,CL,1,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_diff_band_trailing,Rambaud,diff_band,trailing,0,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_gap_band_under_1min,Rambaud,gap_band,under_1min,0,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_numbers_even,Rambaud,numbers,even,0,1,0,0.0,0.0,79.3,0.0,,
-UlvtLsTlg8pJWiC7dxqtTg,Rambaud_opp_tier_weak,Rambaud,opp_tier,weak,2,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_shooter_pos_LW,Rambaud,shooter_pos,LW,0,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_shot_diff_hard,Rambaud,shot_diff,hard,0,1,0,0.0,0.0,79.3,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Rambaud_shot_in_stint_band_1-5,Rambaud,shot_in_stint_band,1-5,0,1,0,0.0,0.0,79.3,0.0,,
@@ -4071,7 +3872,6 @@ UlvtLsTlg8pJWiC7dxqtTg,Salmon_comp_CL,Salmon,comp,CL,1,4,1,25.0,4.6,69.9,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_diff_band_trailing,Salmon,diff_band,trailing,0,4,1,25.0,4.6,69.9,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_gap_band_1_to_3min,Salmon,gap_band,1_to_3min,1,4,1,25.0,4.6,69.9,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_numbers_even,Salmon,numbers,even,0,4,1,25.0,4.6,69.9,0.0,,
-UlvtLsTlg8pJWiC7dxqtTg,Salmon_opp_tier_weak,Salmon,opp_tier,weak,2,4,1,25.0,4.6,69.9,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_prev_band_prev_goal,Salmon,prev_band,prev_goal,1,2,1,50.0,9.5,90.5,0.524,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_shooter_pos_LW,Salmon,shooter_pos,LW,0,2,0,0.0,0.0,65.8,-1.047,,
 UlvtLsTlg8pJWiC7dxqtTg,Salmon_shooter_pos_CB,Salmon,shooter_pos,CB,2,2,1,50.0,9.5,90.5,0.524,,
@@ -4098,9 +3898,6 @@ VDA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,35,10,28.6,16.3,45.1,0.087,0
 VDA,ALL_numbers_even,ALL,numbers,even,0,421,102,24.2,20.4,28.5,-0.011,0.0,0.8696
 VDA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,59,16,27.1,17.4,39.6,0.055,0.0,0.8696
 VDA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,54,14,25.9,16.1,38.9,0.028,0.0,0.8696
-VDA,ALL_opp_tier_strong,ALL,opp_tier,strong,0,123,27,22.0,15.5,30.1,-0.065,0.0,0.469
-VDA,ALL_opp_tier_middle,ALL,opp_tier,middle,1,258,62,24.0,19.2,29.6,-0.016,0.0,0.469
-VDA,ALL_opp_tier_weak,ALL,opp_tier,weak,2,153,43,28.1,21.6,35.7,0.077,0.0,0.469
 VDA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,127,31,24.4,17.8,32.6,-0.007,0.0,0.9175
 VDA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,378,94,24.9,20.8,29.5,0.003,0.0,0.9175
 VDA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,57,17,29.8,19.5,42.7,0.115,0.0,0.5138
@@ -4156,9 +3953,6 @@ VDA,Filip Saric_gap_band_over_3min,Filip Saric,gap_band,over_3min,2,13,6,46.2,23
 VDA,Filip Saric_numbers_even,Filip Saric,numbers,even,0,179,34,19.0,13.9,25.4,-0.051,0.007,0.3639
 VDA,Filip Saric_numbers_shorthanded,Filip Saric,numbers,shorthanded,1,34,9,26.5,14.6,43.1,0.128,0.007,0.3639
 VDA,Filip Saric_numbers_powerplay,Filip Saric,numbers,powerplay,2,20,6,30.0,14.5,51.9,0.206,0.007,0.3639
-VDA,Filip Saric_opp_tier_strong,Filip Saric,opp_tier,strong,0,66,13,19.7,11.9,30.8,-0.033,0.012,0.3599
-VDA,Filip Saric_opp_tier_middle,Filip Saric,opp_tier,middle,1,109,20,18.3,12.2,26.6,-0.067,0.012,0.3599
-VDA,Filip Saric_opp_tier_weak,Filip Saric,opp_tier,weak,2,58,16,27.6,17.8,40.2,0.153,0.012,0.3599
 VDA,Filip Saric_prev_band_prev_save,Filip Saric,prev_band,prev_save,0,47,6,12.8,6.0,25.2,-0.222,0.088,0.1013
 VDA,Filip Saric_prev_band_prev_goal,Filip Saric,prev_band,prev_goal,1,172,41,23.8,18.1,30.7,0.067,0.088,0.1013
 VDA,Filip Saric_shooter_pos_LW,Filip Saric,shooter_pos,LW,0,28,6,21.4,10.2,39.5,0.01,0.011,0.4098
@@ -4214,9 +4008,6 @@ VDA,Vasco Teixeira_gap_band_over_3min,Vasco Teixeira,gap_band,over_3min,2,22,4,1
 VDA,Vasco Teixeira_numbers_even,Vasco Teixeira,numbers,even,0,242,68,28.1,22.8,34.1,0.012,0.0,0.8546
 VDA,Vasco Teixeira_numbers_shorthanded,Vasco Teixeira,numbers,shorthanded,1,25,7,28.0,14.3,47.6,0.009,0.0,0.8546
 VDA,Vasco Teixeira_numbers_powerplay,Vasco Teixeira,numbers,powerplay,2,34,8,23.5,12.4,40.0,-0.093,0.0,0.8546
-VDA,Vasco Teixeira_opp_tier_strong,Vasco Teixeira,opp_tier,strong,0,57,14,24.6,15.2,37.1,-0.069,0.0,0.8516
-VDA,Vasco Teixeira_opp_tier_middle,Vasco Teixeira,opp_tier,middle,1,149,42,28.2,21.6,35.9,0.014,0.0,0.8516
-VDA,Vasco Teixeira_opp_tier_weak,Vasco Teixeira,opp_tier,weak,2,95,27,28.4,20.3,38.2,0.019,0.0,0.8516
 VDA,Vasco Teixeira_prev_band_prev_save,Vasco Teixeira,prev_band,prev_save,0,80,25,31.2,22.2,42.1,0.081,0.0,0.3466
 VDA,Vasco Teixeira_prev_band_prev_goal,Vasco Teixeira,prev_band,prev_goal,1,206,53,25.7,20.2,32.1,-0.042,0.0,0.3466
 VDA,Vasco Teixeira_shooter_pos_LW,Vasco Teixeira,shooter_pos,LW,0,29,11,37.9,22.7,56.0,0.221,0.095,0.1718
@@ -4269,9 +4060,6 @@ ZkfCu81QMPee22wu_nX_jQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,24,7,29.2
 ZkfCu81QMPee22wu_nX_jQ,ALL_numbers_even,ALL,numbers,even,0,357,101,28.3,23.9,33.2,0.012,0.0,0.6062
 ZkfCu81QMPee22wu_nX_jQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,30,6,20.0,9.5,37.3,-0.183,0.0,0.6062
 ZkfCu81QMPee22wu_nX_jQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,20,6,30.0,14.5,51.9,0.049,0.0,0.6062
-ZkfCu81QMPee22wu_nX_jQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,125,25,20.0,13.9,27.9,-0.183,0.095,0.0592
-ZkfCu81QMPee22wu_nX_jQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,207,63,30.4,24.6,37.0,0.059,0.095,0.0592
-ZkfCu81QMPee22wu_nX_jQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,75,25,33.3,23.7,44.6,0.121,0.095,0.0592
 ZkfCu81QMPee22wu_nX_jQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,110,34,30.9,23.0,40.1,0.069,0.0,0.3694
 ZkfCu81QMPee22wu_nX_jQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,273,72,26.4,21.5,31.9,-0.031,0.0,0.3694
 ZkfCu81QMPee22wu_nX_jQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,48,14,29.2,18.2,43.2,0.031,0.077,0.1921
@@ -4324,9 +4112,6 @@ ZkfCu81QMPee22wu_nX_jQ,Bellahcene_gap_band_over_3min,Bellahcene,gap_band,over_3m
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_numbers_even,Bellahcene,numbers,even,0,113,35,31.0,23.2,40.0,0.021,0.0,0.7657
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_numbers_shorthanded,Bellahcene,numbers,shorthanded,1,10,2,20.0,5.7,51.0,-0.232,0.0,0.7657
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_numbers_powerplay,Bellahcene,numbers,powerplay,2,7,2,28.6,8.2,64.1,-0.031,0.0,0.7657
-ZkfCu81QMPee22wu_nX_jQ,Bellahcene_opp_tier_strong,Bellahcene,opp_tier,strong,0,44,12,27.3,16.3,41.8,-0.06,0.0,0.7477
-ZkfCu81QMPee22wu_nX_jQ,Bellahcene_opp_tier_middle,Bellahcene,opp_tier,middle,1,47,16,34.0,22.2,48.3,0.087,0.0,0.7477
-ZkfCu81QMPee22wu_nX_jQ,Bellahcene_opp_tier_weak,Bellahcene,opp_tier,weak,2,39,11,28.2,16.5,43.8,-0.04,0.0,0.7477
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_prev_band_prev_save,Bellahcene,prev_band,prev_save,0,37,13,35.1,21.8,51.2,0.11,0.0,0.4607
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_prev_band_prev_goal,Bellahcene,prev_band,prev_goal,1,81,23,28.4,19.7,39.0,-0.035,0.0,0.4607
 ZkfCu81QMPee22wu_nX_jQ,Bellahcene_shooter_pos_LW,Bellahcene,shooter_pos,LW,0,20,8,40.0,21.9,61.3,0.21,0.22,0.0461
@@ -4378,9 +4163,6 @@ ZkfCu81QMPee22wu_nX_jQ,Iancu_gap_band_over_3min,Iancu,gap_band,over_3min,2,17,5,
 ZkfCu81QMPee22wu_nX_jQ,Iancu_numbers_even,Iancu,numbers,even,0,244,66,27.0,21.9,32.9,0.008,0.0,0.7469
 ZkfCu81QMPee22wu_nX_jQ,Iancu_numbers_shorthanded,Iancu,numbers,shorthanded,1,20,4,20.0,8.1,41.6,-0.159,0.0,0.7469
 ZkfCu81QMPee22wu_nX_jQ,Iancu_numbers_powerplay,Iancu,numbers,powerplay,2,13,4,30.8,12.7,57.6,0.09,0.0,0.7469
-ZkfCu81QMPee22wu_nX_jQ,Iancu_opp_tier_strong,Iancu,opp_tier,strong,0,81,13,16.0,9.6,25.5,-0.262,0.147,0.0182
-ZkfCu81QMPee22wu_nX_jQ,Iancu_opp_tier_middle,Iancu,opp_tier,middle,1,160,47,29.4,22.9,36.8,0.059,0.147,0.0182
-ZkfCu81QMPee22wu_nX_jQ,Iancu_opp_tier_weak,Iancu,opp_tier,weak,2,36,14,38.9,24.8,55.1,0.26,0.147,0.0182
 ZkfCu81QMPee22wu_nX_jQ,Iancu_prev_band_prev_save,Iancu,prev_band,prev_save,0,73,21,28.8,19.7,40.0,0.046,0.0,0.5923
 ZkfCu81QMPee22wu_nX_jQ,Iancu_prev_band_prev_goal,Iancu,prev_band,prev_goal,1,192,49,25.5,19.9,32.1,-0.027,0.0,0.5923
 ZkfCu81QMPee22wu_nX_jQ,Iancu_shooter_pos_LW,Iancu,shooter_pos,LW,0,28,6,21.4,10.2,39.5,-0.124,0.111,0.136
@@ -4434,9 +4216,6 @@ _q2ySU3AKuzidiJ8KmSvhw,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,26,7,26.9
 _q2ySU3AKuzidiJ8KmSvhw,ALL_numbers_even,ALL,numbers,even,0,322,69,21.4,17.3,26.2,-0.024,0.0,0.4925
 _q2ySU3AKuzidiJ8KmSvhw,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,52,15,28.8,18.3,42.3,0.147,0.0,0.4925
 _q2ySU3AKuzidiJ8KmSvhw,ALL_numbers_powerplay,ALL,numbers,powerplay,2,36,8,22.2,11.7,38.1,-0.005,0.0,0.4925
-_q2ySU3AKuzidiJ8KmSvhw,ALL_opp_tier_strong,ALL,opp_tier,strong,0,209,46,22.0,16.9,28.1,-0.01,0.053,0.2084
-_q2ySU3AKuzidiJ8KmSvhw,ALL_opp_tier_middle,ALL,opp_tier,middle,1,79,13,16.5,9.9,26.1,-0.152,0.053,0.2084
-_q2ySU3AKuzidiJ8KmSvhw,ALL_opp_tier_weak,ALL,opp_tier,weak,2,122,33,27.0,20.0,35.5,0.107,0.053,0.2084
 _q2ySU3AKuzidiJ8KmSvhw,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,82,22,26.8,18.4,37.3,0.102,0.023,0.2725
 _q2ySU3AKuzidiJ8KmSvhw,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,289,61,21.1,16.8,26.2,-0.032,0.023,0.2725
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,49,13,26.5,16.2,40.3,0.095,0.099,0.11
@@ -4489,9 +4268,6 @@ _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_gap_band_over_3min,Aly Abdelmotaleb 
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_numbers_even,Aly Abdelmotaleb Aly,numbers,even,0,134,33,24.6,18.1,32.6,-0.037,0.0,0.595
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_numbers_shorthanded,Aly Abdelmotaleb Aly,numbers,shorthanded,1,17,6,35.3,17.3,58.7,0.197,0.0,0.595
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_numbers_powerplay,Aly Abdelmotaleb Aly,numbers,powerplay,2,13,4,30.8,12.7,57.6,0.101,0.0,0.595
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_opp_tier_strong,Aly Abdelmotaleb Aly,opp_tier,strong,0,79,16,20.3,12.9,30.4,-0.142,0.148,0.0616
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_opp_tier_middle,Aly Abdelmotaleb Aly,opp_tier,middle,1,5,0,0.0,-0.0,43.4,-1.075,0.148,0.0616
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_opp_tier_weak,Aly Abdelmotaleb Aly,opp_tier,weak,2,80,27,33.8,24.3,44.6,0.165,0.148,0.0616
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_prev_band_prev_save,Aly Abdelmotaleb Aly,prev_band,prev_save,0,39,12,30.8,18.6,46.4,0.101,0.0,0.4474
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_prev_band_prev_goal,Aly Abdelmotaleb Aly,prev_band,prev_goal,1,110,27,24.5,17.5,33.4,-0.038,0.0,0.4474
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shooter_pos_LW,Aly Abdelmotaleb Aly,shooter_pos,LW,0,15,5,33.3,15.2,58.3,0.156,0.197,0.046
@@ -4543,9 +4319,6 @@ _q2ySU3AKuzidiJ8KmSvhw,Kristensen_gap_band_over_3min,Kristensen,gap_band,over_3m
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_numbers_even,Kristensen,numbers,even,0,180,36,20.0,14.8,26.4,-0.021,0.0,0.607
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_numbers_shorthanded,Kristensen,numbers,shorthanded,1,33,9,27.3,15.1,44.2,0.151,0.0,0.607
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_numbers_powerplay,Kristensen,numbers,powerplay,2,22,4,18.2,7.3,38.5,-0.067,0.0,0.607
-_q2ySU3AKuzidiJ8KmSvhw,Kristensen_opp_tier_strong,Kristensen,opp_tier,strong,0,130,30,23.1,16.7,31.0,0.054,0.0,0.6423
-_q2ySU3AKuzidiJ8KmSvhw,Kristensen_opp_tier_middle,Kristensen,opp_tier,middle,1,73,13,17.8,10.7,28.1,-0.077,0.0,0.6423
-_q2ySU3AKuzidiJ8KmSvhw,Kristensen_opp_tier_weak,Kristensen,opp_tier,weak,2,32,6,18.8,8.9,35.3,-0.053,0.0,0.6423
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_prev_band_prev_save,Kristensen,prev_band,prev_save,0,43,10,23.3,13.2,37.7,0.058,0.0,0.6247
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_prev_band_prev_goal,Kristensen,prev_band,prev_goal,1,171,34,19.9,14.6,26.5,-0.024,0.0,0.6247
 _q2ySU3AKuzidiJ8KmSvhw,Kristensen_shooter_pos_LW,Kristensen,shooter_pos,LW,0,34,8,23.5,12.4,40.0,0.064,0.0,0.9791
@@ -4596,8 +4369,6 @@ _q2ySU3AKuzidiJ8KmSvhw,Póvoas_gap_band_over_3min,Póvoas,gap_band,over_3min,2,1
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_numbers_even,Póvoas,numbers,even,0,8,0,0.0,0.0,32.4,0.0,,
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_numbers_shorthanded,Póvoas,numbers,shorthanded,1,2,0,0.0,0.0,65.8,0.0,,
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_numbers_powerplay,Póvoas,numbers,powerplay,2,1,0,0.0,0.0,79.3,0.0,,
-_q2ySU3AKuzidiJ8KmSvhw,Póvoas_opp_tier_middle,Póvoas,opp_tier,middle,1,1,0,0.0,0.0,79.3,0.0,,
-_q2ySU3AKuzidiJ8KmSvhw,Póvoas_opp_tier_weak,Póvoas,opp_tier,weak,2,10,0,0.0,-0.0,27.8,0.0,,
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_prev_band_prev_goal,Póvoas,prev_band,prev_goal,1,8,0,0.0,0.0,32.4,0.0,,
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_shooter_pos_CB,Póvoas,shooter_pos,CB,2,6,0,0.0,0.0,39.0,0.0,,
 _q2ySU3AKuzidiJ8KmSvhw,Póvoas_shooter_pos_RB,Póvoas,shooter_pos,RB,3,2,0,0.0,0.0,65.8,0.0,,
@@ -4635,9 +4406,6 @@ djTz_stKMDorjkgRSoN_-A,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,19,6,31.6
 djTz_stKMDorjkgRSoN_-A,ALL_numbers_even,ALL,numbers,even,0,361,91,25.2,21.0,29.9,-0.01,0.0,0.9012
 djTz_stKMDorjkgRSoN_-A,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,36,10,27.8,15.8,44.0,0.048,0.0,0.9012
 djTz_stKMDorjkgRSoN_-A,ALL_numbers_powerplay,ALL,numbers,powerplay,2,36,10,27.8,15.8,44.0,0.048,0.0,0.9012
-djTz_stKMDorjkgRSoN_-A,ALL_opp_tier_strong,ALL,opp_tier,strong,0,170,39,22.9,17.3,29.8,-0.063,0.0,0.5696
-djTz_stKMDorjkgRSoN_-A,ALL_opp_tier_middle,ALL,opp_tier,middle,1,87,23,26.4,18.3,36.6,0.018,0.0,0.5696
-djTz_stKMDorjkgRSoN_-A,ALL_opp_tier_weak,ALL,opp_tier,weak,2,176,49,27.8,21.7,34.9,0.05,0.0,0.5696
 djTz_stKMDorjkgRSoN_-A,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,105,28,26.7,19.1,35.8,0.023,0.0,0.8051
 djTz_stKMDorjkgRSoN_-A,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,287,73,25.4,20.7,30.8,-0.005,0.0,0.8051
 djTz_stKMDorjkgRSoN_-A,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,40,8,20.0,10.5,34.8,-0.135,0.081,0.1714
@@ -4690,9 +4458,6 @@ djTz_stKMDorjkgRSoN_-A,Ludwig_gap_band_over_3min,Ludwig,gap_band,over_3min,2,9,4
 djTz_stKMDorjkgRSoN_-A,Ludwig_numbers_even,Ludwig,numbers,even,0,158,39,24.7,18.6,32.0,0.002,0.057,0.2711
 djTz_stKMDorjkgRSoN_-A,Ludwig_numbers_shorthanded,Ludwig,numbers,shorthanded,1,13,5,38.5,17.7,64.5,0.3,0.057,0.2711
 djTz_stKMDorjkgRSoN_-A,Ludwig_numbers_powerplay,Ludwig,numbers,powerplay,2,16,2,12.5,3.5,36.0,-0.315,0.057,0.2711
-djTz_stKMDorjkgRSoN_-A,Ludwig_opp_tier_strong,Ludwig,opp_tier,strong,0,42,8,19.0,10.0,33.3,-0.135,0.0,0.6376
-djTz_stKMDorjkgRSoN_-A,Ludwig_opp_tier_middle,Ludwig,opp_tier,middle,1,61,16,26.2,16.8,38.4,0.037,0.0,0.6376
-djTz_stKMDorjkgRSoN_-A,Ludwig_opp_tier_weak,Ludwig,opp_tier,weak,2,84,22,26.2,18.0,36.5,0.037,0.0,0.6376
 djTz_stKMDorjkgRSoN_-A,Ludwig_prev_band_prev_save,Ludwig,prev_band,prev_save,0,43,8,18.6,9.7,32.6,-0.146,0.053,0.2233
 djTz_stKMDorjkgRSoN_-A,Ludwig_prev_band_prev_goal,Ludwig,prev_band,prev_goal,1,125,35,28.0,20.9,36.4,0.077,0.053,0.2233
 djTz_stKMDorjkgRSoN_-A,Ludwig_shooter_pos_LW,Ludwig,shooter_pos,LW,0,20,4,20.0,8.1,41.6,-0.111,0.0,0.9711
@@ -4745,9 +4510,6 @@ djTz_stKMDorjkgRSoN_-A,Palicka_gap_band_over_3min,Palicka,gap_band,over_3min,2,1
 djTz_stKMDorjkgRSoN_-A,Palicka_numbers_even,Palicka,numbers,even,0,203,52,25.6,20.1,32.0,-0.018,0.03,0.3289
 djTz_stKMDorjkgRSoN_-A,Palicka_numbers_shorthanded,Palicka,numbers,shorthanded,1,23,5,21.7,9.7,41.9,-0.11,0.03,0.3289
 djTz_stKMDorjkgRSoN_-A,Palicka_numbers_powerplay,Palicka,numbers,powerplay,2,20,8,40.0,21.9,61.3,0.29,0.03,0.3289
-djTz_stKMDorjkgRSoN_-A,Palicka_opp_tier_strong,Palicka,opp_tier,strong,0,128,31,24.2,17.6,32.3,-0.051,0.0,0.6949
-djTz_stKMDorjkgRSoN_-A,Palicka_opp_tier_middle,Palicka,opp_tier,middle,1,26,7,26.9,13.7,46.1,0.011,0.0,0.6949
-djTz_stKMDorjkgRSoN_-A,Palicka_opp_tier_weak,Palicka,opp_tier,weak,2,92,27,29.3,21.0,39.3,0.065,0.0,0.6949
 djTz_stKMDorjkgRSoN_-A,Palicka_prev_band_prev_save,Palicka,prev_band,prev_save,0,62,20,32.3,22.0,44.6,0.128,0.06,0.1785
 djTz_stKMDorjkgRSoN_-A,Palicka_prev_band_prev_goal,Palicka,prev_band,prev_goal,1,162,38,23.5,17.6,30.5,-0.069,0.06,0.1785
 djTz_stKMDorjkgRSoN_-A,Palicka_shooter_pos_LW,Palicka,shooter_pos,LW,0,20,4,20.0,8.1,41.6,-0.152,0.136,0.0913
@@ -4799,9 +4561,6 @@ dzpyHR4kw7L5oI3flWtPSQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,24,6,25.0
 dzpyHR4kw7L5oI3flWtPSQ,ALL_numbers_even,ALL,numbers,even,0,348,67,19.3,15.5,23.7,-0.08,0.179,0.0005
 dzpyHR4kw7L5oI3flWtPSQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,31,9,29.0,16.1,46.6,0.15,0.179,0.0005
 dzpyHR4kw7L5oI3flWtPSQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,39,18,46.2,31.6,61.4,0.506,0.179,0.0005
-dzpyHR4kw7L5oI3flWtPSQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,129,22,17.1,11.5,24.5,-0.137,0.068,0.1389
-dzpyHR4kw7L5oI3flWtPSQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,169,39,23.1,17.4,30.0,0.014,0.068,0.1389
-dzpyHR4kw7L5oI3flWtPSQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,120,33,27.5,20.3,36.1,0.116,0.068,0.1389
 dzpyHR4kw7L5oI3flWtPSQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,85,23,27.1,18.8,37.3,0.106,0.065,0.106
 dzpyHR4kw7L5oI3flWtPSQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,300,57,19.0,15.0,23.8,-0.086,0.065,0.106
 dzpyHR4kw7L5oI3flWtPSQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,50,10,20.0,11.2,33.0,-0.061,0.123,0.045
@@ -4853,9 +4612,6 @@ dzpyHR4kw7L5oI3flWtPSQ,Møller_gap_band_over_3min,Møller,gap_band,over_3min,2,1
 dzpyHR4kw7L5oI3flWtPSQ,Møller_numbers_even,Møller,numbers,even,0,246,45,18.3,14.0,23.6,-0.12,0.285,0.0
 dzpyHR4kw7L5oI3flWtPSQ,Møller_numbers_shorthanded,Møller,numbers,shorthanded,1,22,7,31.8,16.4,52.7,0.195,0.285,0.0
 dzpyHR4kw7L5oI3flWtPSQ,Møller_numbers_powerplay,Møller,numbers,powerplay,2,26,16,61.5,42.5,77.6,0.8,0.285,0.0
-dzpyHR4kw7L5oI3flWtPSQ,Møller_opp_tier_strong,Møller,opp_tier,strong,0,92,16,17.4,11.0,26.4,-0.143,0.064,0.1995
-dzpyHR4kw7L5oI3flWtPSQ,Møller_opp_tier_middle,Møller,opp_tier,middle,1,145,35,24.1,17.9,31.7,0.024,0.064,0.1995
-dzpyHR4kw7L5oI3flWtPSQ,Møller_opp_tier_weak,Møller,opp_tier,weak,2,57,17,29.8,19.5,42.7,0.152,0.064,0.1995
 dzpyHR4kw7L5oI3flWtPSQ,Møller_prev_band_prev_save,Møller,prev_band,prev_save,0,61,17,27.9,18.2,40.2,0.109,0.065,0.1413
 dzpyHR4kw7L5oI3flWtPSQ,Møller_prev_band_prev_goal,Møller,prev_band,prev_goal,1,214,41,19.2,14.4,25.0,-0.097,0.065,0.1413
 dzpyHR4kw7L5oI3flWtPSQ,Møller_shooter_pos_LW,Møller,shooter_pos,LW,0,35,6,17.1,8.1,32.7,-0.15,0.143,0.0518
@@ -4907,9 +4663,6 @@ dzpyHR4kw7L5oI3flWtPSQ,Wolff_gap_band_over_3min,Wolff,gap_band,over_3min,2,9,1,1
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_numbers_even,Wolff,numbers,even,0,102,22,21.6,14.7,30.5,0.015,0.0,0.8714
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_numbers_shorthanded,Wolff,numbers,shorthanded,1,9,2,22.2,6.3,54.7,0.03,0.0,0.8714
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_numbers_powerplay,Wolff,numbers,powerplay,2,13,2,15.4,4.3,42.2,-0.145,0.0,0.8714
-dzpyHR4kw7L5oI3flWtPSQ,Wolff_opp_tier_strong,Wolff,opp_tier,strong,0,37,6,16.2,7.7,31.1,-0.122,0.0,0.4682
-dzpyHR4kw7L5oI3flWtPSQ,Wolff_opp_tier_middle,Wolff,opp_tier,middle,1,24,4,16.7,6.7,35.9,-0.11,0.0,0.4682
-dzpyHR4kw7L5oI3flWtPSQ,Wolff_opp_tier_weak,Wolff,opp_tier,weak,2,63,16,25.4,16.3,37.3,0.105,0.0,0.4682
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_prev_band_prev_save,Wolff,prev_band,prev_save,0,24,6,25.0,12.0,44.9,0.096,0.0,0.4886
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_prev_band_prev_goal,Wolff,prev_band,prev_goal,1,86,16,18.6,11.8,28.1,-0.059,0.0,0.4886
 dzpyHR4kw7L5oI3flWtPSQ,Wolff_shooter_pos_LW,Wolff,shooter_pos,LW,0,15,4,26.7,10.9,52.0,0.134,0.105,0.2688
@@ -4960,8 +4713,6 @@ fPt471s6HJshvKo2LhvMJQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,15,6,40.0
 fPt471s6HJshvKo2LhvMJQ,ALL_numbers_even,ALL,numbers,even,0,205,57,27.8,22.1,34.3,0.014,0.0,0.7592
 fPt471s6HJshvKo2LhvMJQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,28,6,21.4,10.2,39.5,-0.135,0.0,0.7592
 fPt471s6HJshvKo2LhvMJQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,17,5,29.4,13.3,53.1,0.049,0.0,0.7592
-fPt471s6HJshvKo2LhvMJQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,76,18,23.7,15.5,34.4,-0.081,0.0,0.409
-fPt471s6HJshvKo2LhvMJQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,174,50,28.7,22.5,35.9,0.034,0.0,0.409
 fPt471s6HJshvKo2LhvMJQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,65,20,30.8,20.9,42.8,0.079,0.0,0.399
 fPt471s6HJshvKo2LhvMJQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,166,42,25.3,19.3,32.4,-0.043,0.0,0.399
 fPt471s6HJshvKo2LhvMJQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,25,9,36.0,20.2,55.5,0.19,0.0,0.8974
@@ -5015,8 +4766,6 @@ fPt471s6HJshvKo2LhvMJQ,Kastelic_gap_band_over_3min,Kastelic,gap_band,over_3min,2
 fPt471s6HJshvKo2LhvMJQ,Kastelic_numbers_even,Kastelic,numbers,even,0,123,36,29.3,22.0,37.8,0.043,0.0,0.4657
 fPt471s6HJshvKo2LhvMJQ,Kastelic_numbers_shorthanded,Kastelic,numbers,shorthanded,1,19,3,15.8,5.5,37.6,-0.283,0.0,0.4657
 fPt471s6HJshvKo2LhvMJQ,Kastelic_numbers_powerplay,Kastelic,numbers,powerplay,2,8,2,25.0,7.1,59.1,-0.053,0.0,0.4657
-fPt471s6HJshvKo2LhvMJQ,Kastelic_opp_tier_strong,Kastelic,opp_tier,strong,0,33,5,15.2,6.7,30.9,-0.301,0.12,0.0754
-fPt471s6HJshvKo2LhvMJQ,Kastelic_opp_tier_middle,Kastelic,opp_tier,middle,1,117,36,30.8,23.1,39.6,0.076,0.12,0.0754
 fPt471s6HJshvKo2LhvMJQ,Kastelic_prev_band_prev_save,Kastelic,prev_band,prev_save,0,38,11,28.9,17.0,44.8,0.036,0.0,0.7032
 fPt471s6HJshvKo2LhvMJQ,Kastelic_prev_band_prev_goal,Kastelic,prev_band,prev_goal,1,101,26,25.7,18.2,35.0,-0.036,0.0,0.7032
 fPt471s6HJshvKo2LhvMJQ,Kastelic_shooter_pos_LW,Kastelic,shooter_pos,LW,0,17,6,35.3,17.3,58.7,0.172,0.0,0.9841
@@ -5069,8 +4818,6 @@ fPt471s6HJshvKo2LhvMJQ,Meštric_gap_band_over_3min,Meštric,gap_band,over_3min,2
 fPt471s6HJshvKo2LhvMJQ,Meštric_numbers_even,Meštric,numbers,even,0,82,21,25.6,17.4,36.0,-0.032,0.0,0.7998
 fPt471s6HJshvKo2LhvMJQ,Meštric_numbers_shorthanded,Meštric,numbers,shorthanded,1,9,3,33.3,12.1,64.6,0.138,0.0,0.7998
 fPt471s6HJshvKo2LhvMJQ,Meštric_numbers_powerplay,Meštric,numbers,powerplay,2,9,3,33.3,12.1,64.6,0.138,0.0,0.7998
-fPt471s6HJshvKo2LhvMJQ,Meštric_opp_tier_strong,Meštric,opp_tier,strong,0,43,13,30.2,18.6,45.1,0.072,0.0,0.5271
-fPt471s6HJshvKo2LhvMJQ,Meštric_opp_tier_middle,Meštric,opp_tier,middle,1,57,14,24.6,15.2,37.1,-0.056,0.0,0.5271
 fPt471s6HJshvKo2LhvMJQ,Meštric_prev_band_prev_save,Meštric,prev_band,prev_save,0,27,9,33.3,18.6,52.2,0.138,0.0,0.392
 fPt471s6HJshvKo2LhvMJQ,Meštric_prev_band_prev_goal,Meštric,prev_band,prev_goal,1,65,16,24.6,15.8,36.3,-0.055,0.0,0.392
 fPt471s6HJshvKo2LhvMJQ,Meštric_shooter_pos_LW,Meštric,shooter_pos,LW,0,8,3,37.5,13.7,69.4,0.225,0.0,0.9274
@@ -5121,9 +4868,6 @@ hputODilVqNbBbAttPlUww,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,25,9,36.0
 hputODilVqNbBbAttPlUww,ALL_numbers_even,ALL,numbers,even,0,371,92,24.8,20.7,29.4,0.008,0.0,0.8145
 hputODilVqNbBbAttPlUww,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,26,5,19.2,8.5,37.9,-0.127,0.0,0.8145
 hputODilVqNbBbAttPlUww,ALL_numbers_powerplay,ALL,numbers,powerplay,2,16,4,25.0,10.2,49.5,0.013,0.0,0.8145
-hputODilVqNbBbAttPlUww,ALL_opp_tier_strong,ALL,opp_tier,strong,0,43,9,20.9,11.4,35.2,-0.084,0.035,0.2856
-hputODilVqNbBbAttPlUww,ALL_opp_tier_middle,ALL,opp_tier,middle,1,157,33,21.0,15.4,28.0,-0.082,0.035,0.2856
-hputODilVqNbBbAttPlUww,ALL_opp_tier_weak,ALL,opp_tier,weak,2,213,59,27.7,22.1,34.1,0.074,0.035,0.2856
 hputODilVqNbBbAttPlUww,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,95,21,22.1,14.9,31.4,-0.056,0.0,0.33
 hputODilVqNbBbAttPlUww,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,291,79,27.1,22.4,32.5,0.062,0.0,0.33
 hputODilVqNbBbAttPlUww,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,39,5,12.8,5.6,26.7,-0.302,0.069,0.2218
@@ -5176,9 +4920,6 @@ hputODilVqNbBbAttPlUww,Corrales_gap_band_over_3min,Corrales,gap_band,over_3min,2
 hputODilVqNbBbAttPlUww,Corrales_numbers_even,Corrales,numbers,even,0,201,43,21.4,16.3,27.6,-0.003,0.0,0.865
 hputODilVqNbBbAttPlUww,Corrales_numbers_shorthanded,Corrales,numbers,shorthanded,1,11,3,27.3,9.7,56.6,0.134,0.0,0.865
 hputODilVqNbBbAttPlUww,Corrales_numbers_powerplay,Corrales,numbers,powerplay,2,11,2,18.2,5.1,47.7,-0.084,0.0,0.865
-hputODilVqNbBbAttPlUww,Corrales_opp_tier_strong,Corrales,opp_tier,strong,0,11,3,27.3,9.7,56.6,0.134,0.0,0.6807
-hputODilVqNbBbAttPlUww,Corrales_opp_tier_middle,Corrales,opp_tier,middle,1,114,22,19.3,13.1,27.5,-0.055,0.0,0.6807
-hputODilVqNbBbAttPlUww,Corrales_opp_tier_weak,Corrales,opp_tier,weak,2,98,23,23.5,16.2,32.8,0.047,0.0,0.6807
 hputODilVqNbBbAttPlUww,Corrales_prev_band_prev_save,Corrales,prev_band,prev_save,0,46,6,13.0,6.1,25.7,-0.226,0.105,0.07
 hputODilVqNbBbAttPlUww,Corrales_prev_band_prev_goal,Corrales,prev_band,prev_goal,1,163,42,25.8,19.7,33.0,0.1,0.105,0.07
 hputODilVqNbBbAttPlUww,Corrales_shooter_pos_LW,Corrales,shooter_pos,LW,0,23,3,13.0,4.5,32.1,-0.226,0.0,0.9003
@@ -5230,9 +4971,6 @@ hputODilVqNbBbAttPlUww,Løvkvist_gap_band_over_3min,Løvkvist,gap_band,over_3min
 hputODilVqNbBbAttPlUww,Løvkvist_numbers_even,Løvkvist,numbers,even,0,170,49,28.8,22.5,36.0,0.021,0.006,0.3645
 hputODilVqNbBbAttPlUww,Løvkvist_numbers_shorthanded,Løvkvist,numbers,shorthanded,1,15,2,13.3,3.7,37.9,-0.365,0.006,0.3645
 hputODilVqNbBbAttPlUww,Løvkvist_numbers_powerplay,Løvkvist,numbers,powerplay,2,5,2,40.0,11.8,76.9,0.257,0.006,0.3645
-hputODilVqNbBbAttPlUww,Løvkvist_opp_tier_strong,Løvkvist,opp_tier,strong,0,32,6,18.8,8.9,35.3,-0.217,0.023,0.3483
-hputODilVqNbBbAttPlUww,Løvkvist_opp_tier_middle,Løvkvist,opp_tier,middle,1,43,11,25.6,14.9,40.2,-0.052,0.023,0.3483
-hputODilVqNbBbAttPlUww,Løvkvist_opp_tier_weak,Løvkvist,opp_tier,weak,2,115,36,31.3,23.5,40.3,0.075,0.023,0.3483
 hputODilVqNbBbAttPlUww,Løvkvist_prev_band_prev_save,Løvkvist,prev_band,prev_save,0,49,15,30.6,19.5,44.5,0.06,0.0,0.8236
 hputODilVqNbBbAttPlUww,Løvkvist_prev_band_prev_goal,Løvkvist,prev_band,prev_goal,1,128,37,28.9,21.8,37.3,0.022,0.0,0.8236
 hputODilVqNbBbAttPlUww,Løvkvist_shooter_pos_LW,Løvkvist,shooter_pos,LW,0,16,2,12.5,3.5,36.0,-0.39,0.106,0.2092
@@ -5285,9 +5023,6 @@ jV5CzKP5W_-TGMWEwA-jVQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,22,6,27.3
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_numbers_even,ALL,numbers,even,0,342,121,35.4,30.5,40.6,-0.006,0.014,0.3508
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,55,17,30.9,20.3,44.0,-0.101,0.014,0.3508
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,35,16,45.7,30.5,61.8,0.205,0.014,0.3508
-jV5CzKP5W_-TGMWEwA-jVQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,167,49,29.3,23.0,36.6,-0.135,0.1,0.0432
-jV5CzKP5W_-TGMWEwA-jVQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,226,93,41.2,34.9,47.7,0.113,0.1,0.0432
-jV5CzKP5W_-TGMWEwA-jVQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,39,12,30.8,18.6,46.4,-0.104,0.1,0.0432
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,147,53,36.1,28.7,44.1,0.008,0.0,0.7175
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,251,86,34.3,28.7,40.3,-0.029,0.0,0.7175
 jV5CzKP5W_-TGMWEwA-jVQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,52,14,26.9,16.8,40.3,-0.189,0.17,0.0038
@@ -5339,9 +5074,6 @@ jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_gap_band_over_3min,Appelgren,gap_band,over_3min
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_numbers_even,Appelgren,numbers,even,0,81,28,34.6,25.1,45.4,-0.041,0.0,0.7229
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_numbers_shorthanded,Appelgren,numbers,shorthanded,1,12,5,41.7,19.3,68.0,0.105,0.0,0.7229
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_numbers_powerplay,Appelgren,numbers,powerplay,2,11,5,45.5,21.3,72.0,0.182,0.0,0.7229
-jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_opp_tier_strong,Appelgren,opp_tier,strong,0,10,2,20.0,5.7,51.0,-0.371,0.0,0.5098
-jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_opp_tier_middle,Appelgren,opp_tier,middle,1,69,26,37.7,27.2,49.5,0.024,0.0,0.5098
-jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_opp_tier_weak,Appelgren,opp_tier,weak,2,25,10,40.0,23.4,59.3,0.071,0.0,0.5098
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_prev_band_prev_save,Appelgren,prev_band,prev_save,0,36,13,36.1,22.5,52.4,-0.009,0.0,0.7859
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_prev_band_prev_goal,Appelgren,prev_band,prev_goal,1,54,18,33.3,22.2,46.6,-0.067,0.0,0.7859
 jV5CzKP5W_-TGMWEwA-jVQ,Appelgren_shooter_pos_LW,Appelgren,shooter_pos,LW,0,13,4,30.8,12.7,57.6,-0.122,0.226,0.0707
@@ -5393,9 +5125,6 @@ jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_gap_band_over_3min,Nielsen,gap_band,over_3min,2,1
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_numbers_even,Nielsen,numbers,even,0,261,93,35.6,30.1,41.6,0.006,0.025,0.332
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_numbers_shorthanded,Nielsen,numbers,shorthanded,1,43,12,27.9,16.7,42.7,-0.161,0.025,0.332
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_numbers_powerplay,Nielsen,numbers,powerplay,2,24,11,45.8,27.9,64.9,0.214,0.025,0.332
-jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_opp_tier_strong,Nielsen,opp_tier,strong,0,157,47,29.9,23.3,37.5,-0.116,0.14,0.0149
-jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_opp_tier_middle,Nielsen,opp_tier,middle,1,157,67,42.7,35.2,50.5,0.15,0.14,0.0149
-jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_opp_tier_weak,Nielsen,opp_tier,weak,2,14,2,14.3,4.0,39.9,-0.499,0.14,0.0149
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_prev_band_prev_save,Nielsen,prev_band,prev_save,0,111,40,36.0,27.7,45.3,0.014,0.0,0.7886
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_prev_band_prev_goal,Nielsen,prev_band,prev_goal,1,197,68,34.5,28.2,41.4,-0.018,0.0,0.7886
 jV5CzKP5W_-TGMWEwA-jVQ,Nielsen_shooter_pos_LW,Nielsen,shooter_pos,LW,0,39,10,25.6,14.6,41.1,-0.212,0.146,0.0351
@@ -5446,8 +5175,6 @@ kZVHhs7nxEhEqyCf6iK_Sw,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,15,3,20.0
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_numbers_even,ALL,numbers,even,0,230,36,15.7,11.5,20.9,-0.019,0.0,0.4805
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,17,3,17.6,6.2,41.0,0.035,0.0,0.4805
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_numbers_powerplay,ALL,numbers,powerplay,2,10,3,30.0,10.8,60.3,0.327,0.0,0.4805
-kZVHhs7nxEhEqyCf6iK_Sw,ALL_opp_tier_strong,ALL,opp_tier,strong,0,85,13,15.3,9.2,24.4,-0.029,0.0,0.7493
-kZVHhs7nxEhEqyCf6iK_Sw,ALL_opp_tier_middle,ALL,opp_tier,middle,1,172,29,16.9,12.0,23.2,0.014,0.0,0.7493
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,41,6,14.6,6.9,28.4,-0.047,0.0,0.7581
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,199,33,16.6,12.1,22.4,0.006,0.0,0.7581
 kZVHhs7nxEhEqyCf6iK_Sw,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,29,3,10.3,3.6,26.4,-0.177,0.0,0.8792
@@ -5494,7 +5221,6 @@ kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_diff_band_trailing,Engeset-Nord
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_gap_band_under_1min,Engeset-Nordanger Knudsen,gap_band,under_1min,0,1,0,0.0,0.0,79.3,0.0,,
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_gap_band_1_to_3min,Engeset-Nordanger Knudsen,gap_band,1_to_3min,1,2,0,0.0,0.0,65.8,0.0,,
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_numbers_even,Engeset-Nordanger Knudsen,numbers,even,0,3,0,0.0,0.0,56.2,0.0,,
-kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_opp_tier_middle,Engeset-Nordanger Knudsen,opp_tier,middle,1,3,0,0.0,0.0,56.2,0.0,,
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_prev_band_prev_goal,Engeset-Nordanger Knudsen,prev_band,prev_goal,1,1,0,0.0,0.0,79.3,0.0,,
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_shooter_pos_LB,Engeset-Nordanger Knudsen,shooter_pos,LB,1,2,0,0.0,0.0,65.8,0.0,,
 kZVHhs7nxEhEqyCf6iK_Sw,Engeset-Nordanger Knudsen_shooter_pos_CB,Engeset-Nordanger Knudsen,shooter_pos,CB,2,1,0,0.0,0.0,79.3,0.0,,
@@ -5519,8 +5245,6 @@ kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_gap_band_over_3min,Knudsen,gap_band,over_3min,2,7
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_numbers_even,Knudsen,numbers,even,0,35,6,17.1,8.1,32.7,0.058,,
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_numbers_shorthanded,Knudsen,numbers,shorthanded,1,3,0,0.0,0.0,56.2,-0.795,,
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_numbers_powerplay,Knudsen,numbers,powerplay,2,2,0,0.0,0.0,65.8,-0.795,,
-kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_opp_tier_strong,Knudsen,opp_tier,strong,0,6,0,0.0,0.0,39.0,-0.795,0.075,0.2644
-kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_opp_tier_middle,Knudsen,opp_tier,middle,1,34,6,17.6,8.3,33.5,0.072,0.075,0.2644
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_prev_band_prev_save,Knudsen,prev_band,prev_save,0,6,1,16.7,3.0,56.4,0.046,0.0,0.9729
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_prev_band_prev_goal,Knudsen,prev_band,prev_goal,1,29,5,17.2,7.6,34.5,0.061,0.0,0.9729
 kZVHhs7nxEhEqyCf6iK_Sw,Knudsen_shooter_pos_LW,Knudsen,shooter_pos,LW,0,4,0,0.0,0.0,49.0,-0.795,0.324,0.1093
@@ -5568,8 +5292,6 @@ kZVHhs7nxEhEqyCf6iK_Sw,Neupart_gap_band_over_3min,Neupart,gap_band,over_3min,2,8
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_numbers_even,Neupart,numbers,even,0,192,30,15.6,11.2,21.4,-0.032,0.063,0.2401
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_numbers_shorthanded,Neupart,numbers,shorthanded,1,14,3,21.4,7.6,47.6,0.117,0.063,0.2401
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_numbers_powerplay,Neupart,numbers,powerplay,2,8,3,37.5,13.7,69.4,0.473,0.063,0.2401
-kZVHhs7nxEhEqyCf6iK_Sw,Neupart_opp_tier_strong,Neupart,opp_tier,strong,0,79,13,16.5,9.9,26.1,-0.01,0.0,0.9126
-kZVHhs7nxEhEqyCf6iK_Sw,Neupart_opp_tier_middle,Neupart,opp_tier,middle,1,135,23,17.0,11.6,24.3,0.006,0.0,0.9126
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_prev_band_prev_save,Neupart,prev_band,prev_save,0,35,5,14.3,6.3,29.4,-0.07,0.0,0.7386
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_prev_band_prev_goal,Neupart,prev_band,prev_goal,1,169,28,16.6,11.7,22.9,-0.007,0.0,0.7386
 kZVHhs7nxEhEqyCf6iK_Sw,Neupart_shooter_pos_LW,Neupart,shooter_pos,LW,0,25,3,12.0,4.2,30.0,-0.138,0.0,0.7615
@@ -5622,7 +5344,6 @@ o6ldhiKKGS3pSYfUOHfy-Q,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,14,4,28.6
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_numbers_even,ALL,numbers,even,0,199,54,27.1,21.4,33.7,0.019,0.141,0.0296
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,35,4,11.4,4.5,26.0,-0.387,0.141,0.0296
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_numbers_powerplay,ALL,numbers,powerplay,2,21,9,42.9,24.5,63.5,0.351,0.141,0.0296
-o6ldhiKKGS3pSYfUOHfy-Q,ALL_opp_tier_strong,ALL,opp_tier,strong,0,255,67,26.3,21.3,32.0,0.0,,
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,63,25,39.7,28.5,52.0,0.287,0.158,0.0088
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,173,39,22.5,17.0,29.3,-0.087,0.158,0.0088
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,28,7,25.0,12.7,43.4,-0.029,0.0,0.6732
@@ -5675,7 +5396,6 @@ o6ldhiKKGS3pSYfUOHfy-Q,Mikler_gap_band_over_3min,Mikler,gap_band,over_3min,2,6,2
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_numbers_even,Mikler,numbers,even,0,103,34,33.0,24.7,42.6,0.06,0.201,0.0275
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_numbers_shorthanded,Mikler,numbers,shorthanded,1,14,0,0.0,0.0,21.5,-1.164,0.201,0.0275
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_numbers_powerplay,Mikler,numbers,powerplay,2,12,5,41.7,19.3,68.0,0.239,0.201,0.0275
-o6ldhiKKGS3pSYfUOHfy-Q,Mikler_opp_tier_strong,Mikler,opp_tier,strong,0,129,39,30.2,23.0,38.6,0.0,,
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_prev_band_prev_save,Mikler,prev_band,prev_save,0,37,16,43.2,28.7,59.1,0.271,0.155,0.0494
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_prev_band_prev_goal,Mikler,prev_band,prev_goal,1,83,21,25.3,17.2,35.6,-0.11,0.155,0.0494
 o6ldhiKKGS3pSYfUOHfy-Q,Mikler_shooter_pos_LW,Mikler,shooter_pos,LW,0,13,5,38.5,17.7,64.5,0.174,0.0,0.7789
@@ -5727,7 +5447,6 @@ o6ldhiKKGS3pSYfUOHfy-Q,Portner_gap_band_over_3min,Portner,gap_band,over_3min,2,8
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_numbers_even,Portner,numbers,even,0,96,20,20.8,13.9,30.0,-0.034,0.079,0.2465
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_numbers_shorthanded,Portner,numbers,shorthanded,1,21,4,19.0,7.7,40.0,-0.078,0.079,0.2465
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_numbers_powerplay,Portner,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.478,0.079,0.2465
-o6ldhiKKGS3pSYfUOHfy-Q,Portner_opp_tier_strong,Portner,opp_tier,strong,0,126,28,22.2,15.8,30.2,0.0,,
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_prev_band_prev_save,Portner,prev_band,prev_save,0,26,9,34.6,19.4,53.8,0.276,0.111,0.1203
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_prev_band_prev_goal,Portner,prev_band,prev_goal,1,90,18,20.0,13.0,29.4,-0.054,0.111,0.1203
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shooter_pos_LW,Portner,shooter_pos,LW,0,15,2,13.3,3.7,37.9,-0.234,0.0,0.5392
@@ -5780,9 +5499,6 @@ puFBDRyrok_Gc2X-z9Jq0w,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,20,8,40.0
 puFBDRyrok_Gc2X-z9Jq0w,ALL_numbers_even,ALL,numbers,even,0,344,98,28.5,24.0,33.5,0.066,0.143,0.0056
 puFBDRyrok_Gc2X-z9Jq0w,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,43,3,7.0,2.4,18.6,-0.525,0.143,0.0056
 puFBDRyrok_Gc2X-z9Jq0w,ALL_numbers_powerplay,ALL,numbers,powerplay,2,24,4,16.7,6.7,35.9,-0.219,0.143,0.0056
-puFBDRyrok_Gc2X-z9Jq0w,ALL_opp_tier_strong,ALL,opp_tier,strong,0,245,58,23.7,18.8,29.4,-0.044,0.04,0.2643
-puFBDRyrok_Gc2X-z9Jq0w,ALL_opp_tier_middle,ALL,opp_tier,middle,1,127,33,26.0,19.1,34.2,0.01,0.04,0.2643
-puFBDRyrok_Gc2X-z9Jq0w,ALL_opp_tier_weak,ALL,opp_tier,weak,2,39,14,35.9,22.7,51.6,0.225,0.04,0.2643
 puFBDRyrok_Gc2X-z9Jq0w,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,102,26,25.5,18.0,34.7,-0.001,0.0,0.8507
 puFBDRyrok_Gc2X-z9Jq0w,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,276,73,26.4,21.6,32.0,0.021,0.0,0.8507
 puFBDRyrok_Gc2X-z9Jq0w,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,45,11,24.4,14.2,38.7,-0.025,0.043,0.3298
@@ -5830,7 +5546,6 @@ puFBDRyrok_Gc2X-z9Jq0w,Kaleta_gap_band_under_1min,Kaleta,gap_band,under_1min,0,2
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_gap_band_1_to_3min,Kaleta,gap_band,1_to_3min,1,3,0,0.0,0.0,56.2,0.0,,
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_numbers_even,Kaleta,numbers,even,0,3,0,0.0,0.0,56.2,0.0,,
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_numbers_shorthanded,Kaleta,numbers,shorthanded,1,2,0,0.0,0.0,65.8,0.0,,
-puFBDRyrok_Gc2X-z9Jq0w,Kaleta_opp_tier_middle,Kaleta,opp_tier,middle,1,5,0,0.0,-0.0,43.4,0.0,,
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_prev_band_prev_goal,Kaleta,prev_band,prev_goal,1,3,0,0.0,0.0,56.2,0.0,,
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_shooter_pos_LW,Kaleta,shooter_pos,LW,0,1,0,0.0,0.0,79.3,0.0,,
 puFBDRyrok_Gc2X-z9Jq0w,Kaleta_shooter_pos_LB,Kaleta,shooter_pos,LB,1,4,0,0.0,0.0,49.0,0.0,,
@@ -5858,9 +5573,6 @@ puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_gap_band_over_3min,Milosavljev,gap_band,over_
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_numbers_even,Milosavljev,numbers,even,0,251,76,30.3,24.9,36.2,0.075,0.171,0.0049
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_numbers_shorthanded,Milosavljev,numbers,shorthanded,1,28,1,3.6,0.6,17.7,-0.71,0.171,0.0049
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_numbers_powerplay,Milosavljev,numbers,powerplay,2,15,2,13.3,3.7,37.9,-0.342,0.171,0.0049
-puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_opp_tier_strong,Milosavljev,opp_tier,strong,0,174,45,25.9,19.9,32.8,-0.023,0.0,0.4243
-puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_opp_tier_middle,Milosavljev,opp_tier,middle,1,87,22,25.3,17.3,35.3,-0.036,0.0,0.4243
-puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_opp_tier_weak,Milosavljev,opp_tier,weak,2,33,12,36.4,22.2,53.4,0.205,0.0,0.4243
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_prev_band_prev_save,Milosavljev,prev_band,prev_save,0,78,22,28.2,19.4,39.0,0.03,0.0,0.7735
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_prev_band_prev_goal,Milosavljev,prev_band,prev_goal,1,200,53,26.5,20.9,33.0,-0.008,0.0,0.7735
 puFBDRyrok_Gc2X-z9Jq0w,Milosavljev_shooter_pos_LW,Milosavljev,shooter_pos,LW,0,30,7,23.3,11.8,40.9,-0.082,0.12,0.1022
@@ -5912,9 +5624,6 @@ puFBDRyrok_Gc2X-z9Jq0w,Morawski_gap_band_over_3min,Morawski,gap_band,over_3min,2
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_numbers_even,Morawski,numbers,even,0,90,22,24.4,16.7,34.2,0.029,0.0,0.7678
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_numbers_shorthanded,Morawski,numbers,shorthanded,1,13,2,15.4,4.3,42.2,-0.199,0.0,0.7678
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_numbers_powerplay,Morawski,numbers,powerplay,2,9,2,22.2,6.3,54.7,-0.024,0.0,0.7678
-puFBDRyrok_Gc2X-z9Jq0w,Morawski_opp_tier_strong,Morawski,opp_tier,strong,0,71,13,18.3,11.0,28.8,-0.121,0.074,0.2688
-puFBDRyrok_Gc2X-z9Jq0w,Morawski_opp_tier_middle,Morawski,opp_tier,middle,1,35,11,31.4,18.6,48.0,0.185,0.074,0.2688
-puFBDRyrok_Gc2X-z9Jq0w,Morawski_opp_tier_weak,Morawski,opp_tier,weak,2,6,2,33.3,9.7,70.0,0.226,0.074,0.2688
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_prev_band_prev_save,Morawski,prev_band,prev_save,0,24,4,16.7,6.7,35.9,-0.164,0.033,0.2906
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_prev_band_prev_goal,Morawski,prev_band,prev_goal,1,73,20,27.4,18.5,38.6,0.096,0.033,0.2906
 puFBDRyrok_Gc2X-z9Jq0w,Morawski_shooter_pos_LW,Morawski,shooter_pos,LW,0,14,4,28.6,11.7,54.6,0.122,0.0,0.9413
@@ -5967,9 +5676,6 @@ r3kx-fSDDsxclIR8-Kt8bA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,31,10,32.
 r3kx-fSDDsxclIR8-Kt8bA,ALL_numbers_even,ALL,numbers,even,0,320,80,25.0,20.6,30.0,-0.019,0.0,0.7417
 r3kx-fSDDsxclIR8-Kt8bA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,48,14,29.2,18.2,43.2,0.075,0.0,0.7417
 r3kx-fSDDsxclIR8-Kt8bA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,27,8,29.6,15.9,48.5,0.085,0.0,0.7417
-r3kx-fSDDsxclIR8-Kt8bA,ALL_opp_tier_strong,ALL,opp_tier,strong,0,159,39,24.5,18.5,31.8,-0.03,0.0,0.8829
-r3kx-fSDDsxclIR8-Kt8bA,ALL_opp_tier_middle,ALL,opp_tier,middle,1,196,52,26.5,20.8,33.1,0.016,0.0,0.8829
-r3kx-fSDDsxclIR8-Kt8bA,ALL_opp_tier_weak,ALL,opp_tier,weak,2,40,11,27.5,16.1,42.8,0.038,0.0,0.8829
 r3kx-fSDDsxclIR8-Kt8bA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,99,24,24.2,16.9,33.5,-0.036,0.0,0.7029
 r3kx-fSDDsxclIR8-Kt8bA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,271,71,26.2,21.3,31.7,0.009,0.0,0.7029
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,50,12,24.0,14.3,37.4,-0.042,0.166,0.0073
@@ -6021,9 +5727,6 @@ r3kx-fSDDsxclIR8-Kt8bA,Landin_gap_band_over_3min,Landin,gap_band,over_3min,2,19,
 r3kx-fSDDsxclIR8-Kt8bA,Landin_numbers_even,Landin,numbers,even,0,206,54,26.2,20.7,32.6,-0.028,0.0,0.6545
 r3kx-fSDDsxclIR8-Kt8bA,Landin_numbers_shorthanded,Landin,numbers,shorthanded,1,33,11,33.3,19.8,50.4,0.128,0.0,0.6545
 r3kx-fSDDsxclIR8-Kt8bA,Landin_numbers_powerplay,Landin,numbers,powerplay,2,16,5,31.2,14.2,55.6,0.083,0.0,0.6545
-r3kx-fSDDsxclIR8-Kt8bA,Landin_opp_tier_strong,Landin,opp_tier,strong,0,129,34,26.4,19.5,34.6,-0.025,0.0,0.8009
-r3kx-fSDDsxclIR8-Kt8bA,Landin_opp_tier_middle,Landin,opp_tier,middle,1,105,31,29.5,21.6,38.8,0.046,0.0,0.8009
-r3kx-fSDDsxclIR8-Kt8bA,Landin_opp_tier_weak,Landin,opp_tier,weak,2,21,5,23.8,10.6,45.1,-0.083,0.0,0.8009
 r3kx-fSDDsxclIR8-Kt8bA,Landin_prev_band_prev_save,Landin,prev_band,prev_save,0,69,16,23.2,14.8,34.4,-0.098,0.0,0.3547
 r3kx-fSDDsxclIR8-Kt8bA,Landin_prev_band_prev_goal,Landin,prev_band,prev_goal,1,172,50,29.1,22.8,36.3,0.036,0.0,0.3547
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shooter_pos_LW,Landin,shooter_pos,LW,0,28,8,28.6,15.3,47.1,0.025,0.136,0.0839
@@ -6075,9 +5778,6 @@ r3kx-fSDDsxclIR8-Kt8bA,Norsten_gap_band_over_3min,Norsten,gap_band,over_3min,2,1
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_numbers_even,Norsten,numbers,even,0,114,26,22.8,16.1,31.3,-0.001,0.0,0.9088
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_numbers_shorthanded,Norsten,numbers,shorthanded,1,15,3,20.0,7.0,45.2,-0.07,0.0,0.9088
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_numbers_powerplay,Norsten,numbers,powerplay,2,11,3,27.3,9.7,56.6,0.102,0.0,0.9088
-r3kx-fSDDsxclIR8-Kt8bA,Norsten_opp_tier_strong,Norsten,opp_tier,strong,0,30,5,16.7,7.3,33.6,-0.156,0.0,0.4785
-r3kx-fSDDsxclIR8-Kt8bA,Norsten_opp_tier_middle,Norsten,opp_tier,middle,1,91,21,23.1,15.6,32.7,0.005,0.0,0.4785
-r3kx-fSDDsxclIR8-Kt8bA,Norsten_opp_tier_weak,Norsten,opp_tier,weak,2,19,6,31.6,15.4,54.0,0.197,0.0,0.4785
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_prev_band_prev_save,Norsten,prev_band,prev_save,0,30,8,26.7,14.2,44.4,0.088,0.0,0.5307
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_prev_band_prev_goal,Norsten,prev_band,prev_goal,1,99,21,21.2,14.3,30.3,-0.04,0.0,0.5307
 r3kx-fSDDsxclIR8-Kt8bA,Norsten_shooter_pos_LW,Norsten,shooter_pos,LW,0,22,4,18.2,7.3,38.5,-0.116,0.122,0.2133
@@ -6128,8 +5828,6 @@ u9lazDtoBl4JBHql7Hn3IQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,11,2,18.2
 u9lazDtoBl4JBHql7Hn3IQ,ALL_numbers_even,ALL,numbers,even,0,231,42,18.2,13.7,23.7,0.027,0.095,0.1092
 u9lazDtoBl4JBHql7Hn3IQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,19,0,0.0,0.0,16.8,-0.854,0.095,0.1092
 u9lazDtoBl4JBHql7Hn3IQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,18,4,22.2,9.0,45.2,0.127,0.095,0.1092
-u9lazDtoBl4JBHql7Hn3IQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,175,25,14.3,9.9,20.2,-0.079,0.085,0.0865
-u9lazDtoBl4JBHql7Hn3IQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,93,21,22.6,15.3,32.1,0.136,0.085,0.0865
 u9lazDtoBl4JBHql7Hn3IQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,44,6,13.6,6.4,26.7,-0.098,0.0,0.3994
 u9lazDtoBl4JBHql7Hn3IQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,205,39,19.0,14.2,24.9,0.048,0.0,0.3994
 u9lazDtoBl4JBHql7Hn3IQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,33,5,15.2,6.7,30.9,-0.055,0.13,0.0897
@@ -6181,8 +5879,6 @@ u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_gap_band_over_3min,Al-Khafadji,gap_band,over_
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_numbers_even,Al-Khafadji,numbers,even,0,167,27,16.2,11.4,22.5,0.003,0.084,0.1866
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_numbers_shorthanded,Al-Khafadji,numbers,shorthanded,1,11,0,0.0,0.0,25.9,-0.825,0.084,0.1866
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_numbers_powerplay,Al-Khafadji,numbers,powerplay,2,15,4,26.7,10.9,52.0,0.261,0.084,0.1866
-u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_opp_tier_strong,Al-Khafadji,opp_tier,strong,0,129,15,11.6,7.2,18.3,-0.129,0.156,0.0172
-u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_opp_tier_middle,Al-Khafadji,opp_tier,middle,1,64,16,25.0,16.0,36.8,0.222,0.156,0.0172
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_prev_band_prev_save,Al-Khafadji,prev_band,prev_save,0,31,2,6.5,1.8,20.7,-0.311,0.098,0.0984
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_prev_band_prev_goal,Al-Khafadji,prev_band,prev_goal,1,151,28,18.5,13.2,25.5,0.066,0.098,0.0984
 u9lazDtoBl4JBHql7Hn3IQ,Al-Khafadji_shooter_pos_LW,Al-Khafadji,shooter_pos,LW,0,20,1,5.0,0.9,23.6,-0.374,0.222,0.013
@@ -6228,7 +5924,6 @@ u9lazDtoBl4JBHql7Hn3IQ,Oredsson_comp_CL,Oredsson,comp,CL,1,1,0,0.0,0.0,79.3,0.0,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_diff_band_trailing,Oredsson,diff_band,trailing,0,1,0,0.0,0.0,79.3,0.0,,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_gap_band_1_to_3min,Oredsson,gap_band,1_to_3min,1,1,0,0.0,0.0,79.3,0.0,,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_numbers_shorthanded,Oredsson,numbers,shorthanded,1,1,0,0.0,0.0,79.3,0.0,,
-u9lazDtoBl4JBHql7Hn3IQ,Oredsson_opp_tier_middle,Oredsson,opp_tier,middle,1,1,0,0.0,0.0,79.3,0.0,,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_shooter_pos_RW,Oredsson,shooter_pos,RW,4,1,0,0.0,0.0,79.3,0.0,,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_shot_diff_hard,Oredsson,shot_diff,hard,0,1,0,0.0,0.0,79.3,0.0,,
 u9lazDtoBl4JBHql7Hn3IQ,Oredsson_shot_in_stint_band_1-5,Oredsson,shot_in_stint_band,1-5,0,1,0,0.0,0.0,79.3,0.0,,
@@ -6246,8 +5941,6 @@ u9lazDtoBl4JBHql7Hn3IQ,Skoog_gap_band_over_3min,Skoog,gap_band,over_3min,2,4,0,0
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_numbers_even,Skoog,numbers,even,0,64,15,23.4,14.7,35.1,0.077,0.123,0.1492
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_numbers_shorthanded,Skoog,numbers,shorthanded,1,7,0,0.0,0.0,35.4,-0.934,0.123,0.1492
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_numbers_powerplay,Skoog,numbers,powerplay,2,3,0,0.0,0.0,56.2,-0.934,0.123,0.1492
-u9lazDtoBl4JBHql7Hn3IQ,Skoog_opp_tier_strong,Skoog,opp_tier,strong,0,46,10,21.7,12.3,35.6,0.036,0.0,0.687
-u9lazDtoBl4JBHql7Hn3IQ,Skoog_opp_tier_middle,Skoog,opp_tier,middle,1,28,5,17.9,7.9,35.6,-0.061,0.0,0.687
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_prev_band_prev_save,Skoog,prev_band,prev_save,0,13,4,30.8,12.7,57.6,0.242,0.0,0.4194
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_prev_band_prev_goal,Skoog,prev_band,prev_goal,1,54,11,20.4,11.8,32.9,0.002,0.0,0.4194
 u9lazDtoBl4JBHql7Hn3IQ,Skoog_shooter_pos_LW,Skoog,shooter_pos,LW,0,13,4,30.8,12.7,57.6,0.242,0.0,0.4856
@@ -6298,8 +5991,6 @@ uKoszRGjxt-bSoiTc0_G5A,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,26,6,23.1
 uKoszRGjxt-bSoiTc0_G5A,ALL_numbers_even,ALL,numbers,even,0,337,105,31.2,26.4,36.3,0.023,0.0,0.5607
 uKoszRGjxt-bSoiTc0_G5A,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,39,10,25.6,14.6,41.1,-0.1,0.0,0.5607
 uKoszRGjxt-bSoiTc0_G5A,ALL_numbers_powerplay,ALL,numbers,powerplay,2,26,6,23.1,11.0,42.1,-0.159,0.0,0.5607
-uKoszRGjxt-bSoiTc0_G5A,ALL_opp_tier_strong,ALL,opp_tier,strong,0,234,67,28.6,23.2,34.7,-0.032,0.0,0.4492
-uKoszRGjxt-bSoiTc0_G5A,ALL_opp_tier_middle,ALL,opp_tier,middle,1,168,54,32.1,25.5,39.5,0.044,0.0,0.4492
 uKoszRGjxt-bSoiTc0_G5A,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,118,35,29.7,22.2,38.4,-0.01,0.0,0.8587
 uKoszRGjxt-bSoiTc0_G5A,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,265,81,30.6,25.3,36.4,0.01,0.0,0.8587
 uKoszRGjxt-bSoiTc0_G5A,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,58,18,31.0,20.6,43.8,0.02,0.067,0.2348
@@ -6352,8 +6043,6 @@ uKoszRGjxt-bSoiTc0_G5A,Palasics_gap_band_over_3min,Palasics,gap_band,over_3min,2
 uKoszRGjxt-bSoiTc0_G5A,Palasics_numbers_even,Palasics,numbers,even,0,24,4,16.7,6.7,35.9,-0.049,,
 uKoszRGjxt-bSoiTc0_G5A,Palasics_numbers_shorthanded,Palasics,numbers,shorthanded,1,2,1,50.0,9.5,90.5,0.681,,
 uKoszRGjxt-bSoiTc0_G5A,Palasics_numbers_powerplay,Palasics,numbers,powerplay,2,1,0,0.0,0.0,79.3,-0.89,,
-uKoszRGjxt-bSoiTc0_G5A,Palasics_opp_tier_strong,Palasics,opp_tier,strong,0,11,1,9.1,1.6,37.7,-0.277,0.046,0.2957
-uKoszRGjxt-bSoiTc0_G5A,Palasics_opp_tier_middle,Palasics,opp_tier,middle,1,16,4,25.0,10.2,49.5,0.157,0.046,0.2957
 uKoszRGjxt-bSoiTc0_G5A,Palasics_prev_band_prev_save,Palasics,prev_band,prev_save,0,4,0,0.0,0.0,49.0,-0.89,,
 uKoszRGjxt-bSoiTc0_G5A,Palasics_prev_band_prev_goal,Palasics,prev_band,prev_goal,1,18,5,27.8,12.5,50.9,0.221,,
 uKoszRGjxt-bSoiTc0_G5A,Palasics_shooter_pos_LW,Palasics,shooter_pos,LW,0,3,0,0.0,0.0,56.2,-0.89,0.0,0.8846
@@ -6401,8 +6090,6 @@ uKoszRGjxt-bSoiTc0_G5A,Simić_gap_band_over_3min,Simić,gap_band,over_3min,2,23,
 uKoszRGjxt-bSoiTc0_G5A,Simić_numbers_even,Simić,numbers,even,0,313,101,32.3,27.3,37.6,0.029,0.0,0.4538
 uKoszRGjxt-bSoiTc0_G5A,Simić_numbers_shorthanded,Simić,numbers,shorthanded,1,37,9,24.3,13.4,40.1,-0.148,0.0,0.4538
 uKoszRGjxt-bSoiTc0_G5A,Simić_numbers_powerplay,Simić,numbers,powerplay,2,25,6,24.0,11.5,43.4,-0.156,0.0,0.4538
-uKoszRGjxt-bSoiTc0_G5A,Simić_opp_tier_strong,Simić,opp_tier,strong,0,223,66,29.6,24.0,35.9,-0.029,0.0,0.4975
-uKoszRGjxt-bSoiTc0_G5A,Simić_opp_tier_middle,Simić,opp_tier,middle,1,152,50,32.9,25.9,40.7,0.042,0.0,0.4975
 uKoszRGjxt-bSoiTc0_G5A,Simić_prev_band_prev_save,Simić,prev_band,prev_save,0,114,35,30.7,23.0,39.7,-0.005,0.0,0.9897
 uKoszRGjxt-bSoiTc0_G5A,Simić_prev_band_prev_goal,Simić,prev_band,prev_goal,1,247,76,30.8,25.3,36.8,-0.004,0.0,0.9897
 uKoszRGjxt-bSoiTc0_G5A,Simić_shooter_pos_LW,Simić,shooter_pos,LW,0,55,18,32.7,21.8,45.9,0.039,0.046,0.3244
@@ -6454,8 +6141,6 @@ uTYputEzhQwfzaP-rRzXPg,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,7,2,28.6,
 uTYputEzhQwfzaP-rRzXPg,ALL_numbers_even,ALL,numbers,even,0,221,46,20.8,16.0,26.6,-0.025,0.0,0.5771
 uTYputEzhQwfzaP-rRzXPg,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,36,8,22.2,11.7,38.1,0.009,0.0,0.5771
 uTYputEzhQwfzaP-rRzXPg,ALL_numbers_powerplay,ALL,numbers,powerplay,2,27,8,29.6,15.9,48.5,0.179,0.0,0.5771
-uTYputEzhQwfzaP-rRzXPg,ALL_opp_tier_middle,ALL,opp_tier,middle,1,194,39,20.1,15.1,26.3,-0.042,0.015,0.3007
-uTYputEzhQwfzaP-rRzXPg,ALL_opp_tier_weak,ALL,opp_tier,weak,2,90,23,25.6,17.7,35.4,0.088,0.015,0.3007
 uTYputEzhQwfzaP-rRzXPg,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,60,13,21.7,13.1,33.6,-0.004,0.0,0.8375
 uTYputEzhQwfzaP-rRzXPg,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,205,47,22.9,17.7,29.1,0.026,0.0,0.8375
 uTYputEzhQwfzaP-rRzXPg,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,35,6,17.1,8.1,32.7,-0.119,0.0,0.6087
@@ -6504,7 +6189,6 @@ uTYputEzhQwfzaP-rRzXPg,Cešek_gap_band_1_to_3min,Cešek,gap_band,1_to_3min,1,10,
 uTYputEzhQwfzaP-rRzXPg,Cešek_gap_band_over_3min,Cešek,gap_band,over_3min,2,1,0,0.0,0.0,79.3,-0.881,0.0,0.9156
 uTYputEzhQwfzaP-rRzXPg,Cešek_numbers_even,Cešek,numbers,even,0,21,4,19.0,7.7,40.0,0.022,,
 uTYputEzhQwfzaP-rRzXPg,Cešek_numbers_powerplay,Cešek,numbers,powerplay,2,1,0,0.0,0.0,79.3,-0.881,,
-uTYputEzhQwfzaP-rRzXPg,Cešek_opp_tier_middle,Cešek,opp_tier,middle,1,22,4,18.2,7.3,38.5,0.0,,
 uTYputEzhQwfzaP-rRzXPg,Cešek_prev_band_prev_save,Cešek,prev_band,prev_save,0,3,0,0.0,0.0,56.2,-0.881,,
 uTYputEzhQwfzaP-rRzXPg,Cešek_prev_band_prev_goal,Cešek,prev_band,prev_goal,1,16,4,25.0,10.2,49.5,0.166,,
 uTYputEzhQwfzaP-rRzXPg,Cešek_shooter_pos_LW,Cešek,shooter_pos,LW,0,1,0,0.0,0.0,79.3,-0.881,0.0,0.8865
@@ -6547,8 +6231,6 @@ uTYputEzhQwfzaP-rRzXPg,Gaberšek_gap_band_over_3min,Gaberšek,gap_band,over_3min
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_numbers_even,Gaberšek,numbers,even,0,146,34,23.3,17.2,30.8,-0.013,0.02,0.3513
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_numbers_shorthanded,Gaberšek,numbers,shorthanded,1,28,5,17.9,7.9,35.6,-0.148,0.02,0.3513
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_numbers_powerplay,Gaberšek,numbers,powerplay,2,23,8,34.8,18.8,55.1,0.241,0.02,0.3513
-uTYputEzhQwfzaP-rRzXPg,Gaberšek_opp_tier_middle,Gaberšek,opp_tier,middle,1,121,28,23.1,16.5,31.4,-0.017,0.0,0.7656
-uTYputEzhQwfzaP-rRzXPg,Gaberšek_opp_tier_weak,Gaberšek,opp_tier,weak,2,76,19,25.0,16.6,35.8,0.027,0.0,0.7656
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_prev_band_prev_save,Gaberšek,prev_band,prev_save,0,47,11,23.4,13.6,37.2,-0.011,0.0,0.9026
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_prev_band_prev_goal,Gaberšek,prev_band,prev_goal,1,140,34,24.3,17.9,32.0,0.01,0.0,0.9026
 uTYputEzhQwfzaP-rRzXPg,Gaberšek_shooter_pos_LW,Gaberšek,shooter_pos,LW,0,22,6,27.3,13.2,48.2,0.078,0.027,0.3961
@@ -6598,8 +6280,6 @@ uTYputEzhQwfzaP-rRzXPg,Mlakar_gap_band_over_3min,Mlakar,gap_band,over_3min,2,1,0
 uTYputEzhQwfzaP-rRzXPg,Mlakar_numbers_even,Mlakar,numbers,even,0,54,8,14.8,7.7,26.6,-0.058,0.154,0.117
 uTYputEzhQwfzaP-rRzXPg,Mlakar_numbers_shorthanded,Mlakar,numbers,shorthanded,1,8,3,37.5,13.7,69.4,0.47,0.154,0.117
 uTYputEzhQwfzaP-rRzXPg,Mlakar_numbers_powerplay,Mlakar,numbers,powerplay,2,3,0,0.0,0.0,56.2,-0.848,0.154,0.117
-uTYputEzhQwfzaP-rRzXPg,Mlakar_opp_tier_middle,Mlakar,opp_tier,middle,1,51,7,13.7,6.8,25.7,-0.089,0.105,0.1894
-uTYputEzhQwfzaP-rRzXPg,Mlakar_opp_tier_weak,Mlakar,opp_tier,weak,2,14,4,28.6,11.7,54.6,0.28,0.105,0.1894
 uTYputEzhQwfzaP-rRzXPg,Mlakar_prev_band_prev_save,Mlakar,prev_band,prev_save,0,10,2,20.0,5.7,51.0,0.079,0.0,0.9038
 uTYputEzhQwfzaP-rRzXPg,Mlakar_prev_band_prev_goal,Mlakar,prev_band,prev_goal,1,49,9,18.4,10.0,31.4,0.038,0.0,0.9038
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shooter_pos_LW,Mlakar,shooter_pos,LW,0,12,0,0.0,0.0,24.3,-0.848,0.349,0.0245
@@ -6650,9 +6330,6 @@ uYb9EPpc0qKlB7v804qRWQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,11,5,45.5
 uYb9EPpc0qKlB7v804qRWQ,ALL_numbers_even,ALL,numbers,even,0,144,36,25.0,18.6,32.7,0.013,0.1,0.1492
 uYb9EPpc0qKlB7v804qRWQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,24,3,12.5,4.3,31.0,-0.312,0.1,0.1492
 uYb9EPpc0qKlB7v804qRWQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,12,5,41.7,19.3,68.0,0.369,0.1,0.1492
-uYb9EPpc0qKlB7v804qRWQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,88,22,25.0,17.1,35.0,0.013,0.071,0.2328
-uYb9EPpc0qKlB7v804qRWQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,15,1,6.7,1.2,29.8,-0.512,0.071,0.2328
-uYb9EPpc0qKlB7v804qRWQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,77,21,27.3,18.6,38.1,0.065,0.071,0.2328
 uYb9EPpc0qKlB7v804qRWQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,41,8,19.5,10.2,34.0,-0.119,0.0,0.36
 uYb9EPpc0qKlB7v804qRWQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,120,32,26.7,19.6,35.2,0.051,0.0,0.36
 uYb9EPpc0qKlB7v804qRWQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,23,3,13.0,4.5,32.1,-0.295,0.121,0.1783
@@ -6705,9 +6382,6 @@ uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_gap_band_over_3min,Abrahamsson,gap_band,over_
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_numbers_even,Abrahamsson,numbers,even,0,99,27,27.3,19.5,36.8,0.019,0.125,0.1434
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_numbers_shorthanded,Abrahamsson,numbers,shorthanded,1,13,1,7.7,1.4,33.3,-0.518,0.125,0.1434
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_numbers_powerplay,Abrahamsson,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.379,0.125,0.1434
-uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_opp_tier_strong,Abrahamsson,opp_tier,strong,0,41,11,26.8,15.7,41.9,0.009,0.116,0.1617
-uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_opp_tier_middle,Abrahamsson,opp_tier,middle,1,15,1,6.7,1.2,29.8,-0.558,0.116,0.1617
-uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_opp_tier_weak,Abrahamsson,opp_tier,weak,2,65,20,30.8,20.9,42.8,0.096,0.116,0.1617
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_prev_band_prev_save,Abrahamsson,prev_band,prev_save,0,31,5,16.1,7.1,32.6,-0.254,0.11,0.127
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_prev_band_prev_goal,Abrahamsson,prev_band,prev_goal,1,79,24,30.4,21.3,41.2,0.087,0.11,0.127
 uYb9EPpc0qKlB7v804qRWQ,Abrahamsson_shooter_pos_LW,Abrahamsson,shooter_pos,LW,0,14,1,7.1,1.3,31.5,-0.539,0.136,0.2016
@@ -6760,8 +6434,6 @@ uYb9EPpc0qKlB7v804qRWQ,Marques_gap_band_over_3min,Marques,gap_band,over_3min,2,3
 uYb9EPpc0qKlB7v804qRWQ,Marques_numbers_even,Marques,numbers,even,0,38,8,21.1,11.1,36.3,-0.002,0.0,0.8352
 uYb9EPpc0qKlB7v804qRWQ,Marques_numbers_shorthanded,Marques,numbers,shorthanded,1,11,2,18.2,5.1,47.7,-0.075,0.0,0.8352
 uYb9EPpc0qKlB7v804qRWQ,Marques_numbers_powerplay,Marques,numbers,powerplay,2,3,1,33.3,6.1,79.2,0.275,0.0,0.8352
-uYb9EPpc0qKlB7v804qRWQ,Marques_opp_tier_strong,Marques,opp_tier,strong,0,40,10,25.0,14.2,40.2,0.091,0.101,0.215
-uYb9EPpc0qKlB7v804qRWQ,Marques_opp_tier_weak,Marques,opp_tier,weak,2,12,1,8.3,1.5,35.4,-0.37,0.101,0.215
 uYb9EPpc0qKlB7v804qRWQ,Marques_prev_band_prev_save,Marques,prev_band,prev_save,0,9,3,33.3,12.1,64.6,0.275,0.0,0.3471
 uYb9EPpc0qKlB7v804qRWQ,Marques_prev_band_prev_goal,Marques,prev_band,prev_goal,1,37,7,18.9,9.5,34.2,-0.056,0.0,0.3471
 uYb9EPpc0qKlB7v804qRWQ,Marques_shooter_pos_LW,Marques,shooter_pos,LW,0,7,2,28.6,8.2,64.1,0.172,0.018,0.3922
@@ -6806,7 +6478,6 @@ uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_diff_band_trailing,da Silva Antunes,diff
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_gap_band_under_1min,da Silva Antunes,gap_band,under_1min,0,2,0,0.0,0.0,65.8,-0.775,,
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_gap_band_1_to_3min,da Silva Antunes,gap_band,1_to_3min,1,5,1,20.0,3.6,62.4,0.152,,
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_numbers_even,da Silva Antunes,numbers,even,0,7,1,14.3,2.6,51.3,0.0,,
-uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_opp_tier_strong,da Silva Antunes,opp_tier,strong,0,7,1,14.3,2.6,51.3,0.0,,
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_prev_band_prev_save,da Silva Antunes,prev_band,prev_save,0,1,0,0.0,0.0,79.3,-0.775,,
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_prev_band_prev_goal,da Silva Antunes,prev_band,prev_goal,1,4,1,25.0,4.6,69.9,0.272,,
 uYb9EPpc0qKlB7v804qRWQ,da Silva Antunes_shooter_pos_LW,da Silva Antunes,shooter_pos,LW,0,2,0,0.0,0.0,65.8,-0.775,,
@@ -6843,9 +6514,6 @@ zKttAiKCyYIIy_T_l4gBLQ,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,19,5,26.3
 zKttAiKCyYIIy_T_l4gBLQ,ALL_numbers_even,ALL,numbers,even,0,352,100,28.4,24.0,33.3,-0.016,0.0,0.74
 zKttAiKCyYIIy_T_l4gBLQ,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,36,12,33.3,20.2,49.7,0.091,0.0,0.74
 zKttAiKCyYIIy_T_l4gBLQ,ALL_numbers_powerplay,ALL,numbers,powerplay,2,24,8,33.3,18.0,53.3,0.091,0.0,0.74
-zKttAiKCyYIIy_T_l4gBLQ,ALL_opp_tier_strong,ALL,opp_tier,strong,0,249,75,30.1,24.8,36.1,0.022,0.0,0.859
-zKttAiKCyYIIy_T_l4gBLQ,ALL_opp_tier_middle,ALL,opp_tier,middle,1,120,33,27.5,20.3,36.1,-0.036,0.0,0.859
-zKttAiKCyYIIy_T_l4gBLQ,ALL_opp_tier_weak,ALL,opp_tier,weak,2,43,12,27.9,16.7,42.7,-0.027,0.0,0.859
 zKttAiKCyYIIy_T_l4gBLQ,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,112,32,28.6,21.0,37.5,-0.012,0.0,0.7806
 zKttAiKCyYIIy_T_l4gBLQ,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,270,81,30.0,24.8,35.7,0.019,0.0,0.7806
 zKttAiKCyYIIy_T_l4gBLQ,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,49,13,26.5,16.2,40.3,-0.058,0.006,0.4125
@@ -6897,9 +6565,6 @@ zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_gap_band_over_3min,Kuzmanović,gap_band,over_
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_numbers_even,Kuzmanović,numbers,even,0,206,58,28.2,22.5,34.7,-0.004,0.0,0.8357
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_numbers_shorthanded,Kuzmanović,numbers,shorthanded,1,15,5,33.3,15.2,58.3,0.109,0.0,0.8357
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_numbers_powerplay,Kuzmanović,numbers,powerplay,2,5,1,20.0,3.6,62.4,-0.195,0.0,0.8357
-zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_opp_tier_strong,Kuzmanović,opp_tier,strong,0,143,41,28.7,21.9,36.6,0.008,0.0,0.9873
-zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_opp_tier_middle,Kuzmanović,opp_tier,middle,1,40,11,27.5,16.1,42.8,-0.018,0.0,0.9873
-zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_opp_tier_weak,Kuzmanović,opp_tier,weak,2,43,12,27.9,16.7,42.7,-0.009,0.0,0.9873
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_prev_band_prev_save,Kuzmanović,prev_band,prev_save,0,58,18,31.0,20.6,43.8,0.059,0.0,0.7882
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_prev_band_prev_goal,Kuzmanović,prev_band,prev_goal,1,151,44,29.1,22.5,36.8,0.018,0.0,0.7882
 zKttAiKCyYIIy_T_l4gBLQ,Kuzmanović_shooter_pos_LW,Kuzmanović,shooter_pos,LW,0,22,6,27.3,13.2,48.2,-0.023,0.043,0.3654
@@ -6951,8 +6616,6 @@ zKttAiKCyYIIy_T_l4gBLQ,Mandić_gap_band_over_3min,Mandić,gap_band,over_3min,2,5
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_numbers_even,Mandić,numbers,even,0,146,42,28.8,22.0,36.6,-0.029,0.0,0.7269
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_numbers_shorthanded,Mandić,numbers,shorthanded,1,21,7,33.3,17.2,54.6,0.069,0.0,0.7269
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_numbers_powerplay,Mandić,numbers,powerplay,2,19,7,36.8,19.1,59.0,0.143,0.0,0.7269
-zKttAiKCyYIIy_T_l4gBLQ,Mandić_opp_tier_strong,Mandić,opp_tier,strong,0,106,34,32.1,24.0,41.5,0.043,0.0,0.5006
-zKttAiKCyYIIy_T_l4gBLQ,Mandić_opp_tier_middle,Mandić,opp_tier,middle,1,80,22,27.5,18.9,38.1,-0.058,0.0,0.5006
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_prev_band_prev_save,Mandić,prev_band,prev_save,0,54,14,25.9,16.1,38.9,-0.093,0.0,0.4898
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_prev_band_prev_goal,Mandić,prev_band,prev_goal,1,119,37,31.1,23.5,39.9,0.021,0.0,0.4898
 zKttAiKCyYIIy_T_l4gBLQ,Mandić_shooter_pos_LW,Mandić,shooter_pos,LW,0,27,7,25.9,13.2,44.7,-0.093,0.0,0.8051

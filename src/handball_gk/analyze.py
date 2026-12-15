@@ -14,13 +14,12 @@ GKS = ["Hernández", "Hallgrímsson", "Novaković"]
 SHOTS_PER_MATCH = 50
 SWC_PTS = 100 / SHOTS_PER_MATCH
 
-FACTORS = ["zone", "zone_group", "shot_diff", "opp_tier", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
+FACTORS = ["zone", "zone_group", "shot_diff", "shooter_pos", "time_band", "diff_band", "numbers", "stint_band",
            "shot_in_stint_band", "prev_band", "gap_band", "venue", "comp"]
 LEVEL_ORDER = {
     "zone": ["6m_L", "6m_C", "6m_R", "9m_L", "9m_C", "9m_R", "wing_L", "wing_R", "7m", "own_half"],
     "zone_group": ["6m", "9m", "wing", "7m", "own", "unknown"],
     "shot_diff": ["hard", "medium", "easy"],
-    "opp_tier": ["strong", "middle", "weak"],
     "shooter_pos": ["LW", "LB", "CB", "RB", "RW", "PV", "GK"],
     "time_band": ["0-10", "10-20", "20-30", "30-40", "40-50", "50-60"],
     "diff_band": ["trailing", "0_to_2", "3_to_5", "6_plus"],
@@ -405,17 +404,16 @@ def difficulty_table(S):
     """Each goalkeeper's (and each team's) shots on target: how hard they were (the expected save % from shot zone
     and competition, and the mix of zones) and saves above expected per 100 shots, which already allows for that
     difficulty, with a 95% interval from the binomial spread of the expected probabilities. Per competition
-    (ALL / ASOBAL / CL) and per opponent attack tier (ALL / strong / middle / weak)."""
+    (ALL / ASOBAL / CL) and per shot difficulty (ALL / hard / medium / easy)."""
     OT = on_target(S)
     OT = OT[~OT.live.astype(bool) & OT.p_exp.notna()].copy()
     OT["v"] = OT.p_exp * (1 - OT.p_exp)
     rows = []
     for comp in ["ALL", "ASOBAL", "CL"]:
         C_ = OT if comp == "ALL" else OT[OT.comp == comp]
-        for tier in ["ALL", "strong", "middle", "weak"]:
-          for dband in ["ALL", "hard", "medium", "easy"]:
-            T_ = C_ if tier == "ALL" else C_[C_.opp_tier == tier]
-            T_ = T_ if dband == "ALL" else T_[T_.shot_diff == dband]
+        tier = "ALL"
+        for dband in ["ALL", "hard", "medium", "easy"]:
+            T_ = C_ if dband == "ALL" else C_[C_.shot_diff == dband]
             for keys, gkcol in [(["team", "gk"], True), (["team"], False)]:
                 for k, g in T_.groupby(keys):
                     team, gk = (k if gkcol else (k if isinstance(k, str) else k[0], "ALL"))

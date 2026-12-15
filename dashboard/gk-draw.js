@@ -7,8 +7,8 @@ document.querySelectorAll('[data-setlang]').forEach((b) => b.addEventListener('c
   gkDraws.forEach((n) => dash.draw(n));
 }));
 // court filters
-document.querySelectorAll('[data-ctier]').forEach((b) => b.addEventListener('click', () => {
-  dash.setParams({court_tier: b.dataset.ctier});
+document.querySelectorAll('[data-cband]').forEach((b) => b.addEventListener('click', () => {
+  dash.setParams({court_band: b.dataset.cband});
   gkSyncCourt();
 }));
 document.querySelectorAll('[data-ccomp]').forEach((b) => b.addEventListener('click', () => {
@@ -32,7 +32,7 @@ document.querySelectorAll('[data-cpreset]').forEach((b) => b.addEventListener('c
   gkSyncCourt();
 }));
 document.querySelectorAll('[data-creset]').forEach((b) => b.addEventListener('click', () => {
-  dash.setParams({court_comp: 'ALL', court_tier: 'ALL', court_matches: [], court_from: 0, court_to: 60});
+  dash.setParams({court_comp: 'ALL', court_band: 'ALL', court_matches: [], court_from: 0, court_to: 60});
   gkSyncCourt();
 }));
 gkSyncCourt();
@@ -43,7 +43,7 @@ dash.calc('court_stats', {
   description: 'Shots on target with a known goalkeeper, kept if they match the court filters (competition, chosen matches, minute range), then counted by goalkeeper and zone, with Wilson 95% intervals.',
   fn: (shots) => {
     const p = gkCourtP();
-    const keep = shots.filter((r) => r.on_target === '1' && r.gk && (p.comp === 'ALL' || r.comp === p.comp) && (p.tier === 'ALL' || r.opp_tier === p.tier) &&
+    const keep = shots.filter((r) => r.on_target === '1' && r.gk && (p.comp === 'ALL' || r.comp === p.comp) && (p.band === 'ALL' || r.shot_diff === p.band) &&
       (p.matches.length ? p.matches.includes(String(r.match_id)) : r.live !== '1') && +r.minute >= p.from && (p.to >= 60 || +r.minute < p.to));
     const wilson = (k, n) => {
       const z = 1.96, ph = k / n, d = 1 + z * z / n, c = (ph + z * z / (2 * n)) / d, h = z * Math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / d;
@@ -650,7 +650,7 @@ dash.draw('cond-gk-select', (sel) => {
 
 dash.draw('cond-f-select', (sel) => {
   const L = gkL();
-  const keys = ['zone', 'zone_group', 'shot_diff', 'opp_tier', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
+  const keys = ['zone', 'zone_group', 'shot_diff', 'shooter_pos', 'time_band', 'diff_band', 'numbers', 'stint_band', 'shot_in_stint_band', 'prev_band', 'gap_band', 'venue', 'comp'];
   sel.replaceChildren(...keys.map((k) => new Option(L.factors[k], k)));
   sel.value = gkUI.factor;
   sel.onchange = () => { gkUI.factor = sel.value; dash.draw('cond'); };
@@ -873,8 +873,8 @@ dash.draw('rank-chart', (el) => {
 
 
 // ---------------------------------------------------------------- shot difficulty and the difficulty-adjusted rating
-gkUI.dcomp = 'ALL'; gkUI.dtier = 'ALL'; gkUI.dband = 'ALL';
-['dcomp', 'dtier', 'dband'].forEach((k) => document.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener('click', () => {
+gkUI.dcomp = 'ALL'; gkUI.dband = 'ALL';
+['dcomp', 'dband'].forEach((k) => document.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener('click', () => {
   gkUI[k] = b.dataset[k];
   document.querySelectorAll(`[data-${k}]`).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset[k] === gkUI[k])));
   dash.draw('diff-table'); dash.draw('diff-chart');
@@ -890,7 +890,7 @@ const gkDiffT = {
 const gkDT = () => gkDiffT[gkUI.lang] || gkDiffT.ja;
 const gkDiffRows = () => {
   const d = dash.data('difficulty');
-  return d.status === 'ok' ? d.data.filter((r) => r.comp === gkUI.dcomp && r.tier === gkUI.dtier && r.dband === gkUI.dband) : null;
+  return d.status === 'ok' ? d.data.filter((r) => r.comp === gkUI.dcomp && r.dband === gkUI.dband) : null;
 };
 dash.draw('diff-table', (tb) => {
   const rows = gkDiffRows();
