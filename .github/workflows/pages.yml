@@ -1,4 +1,5 @@
 name: Publish dashboard
+# (first publish of the all-teams dashboard)
 
 # Rebuild the GitHub Pages site when the dashboard or its data change,
 # after each scheduled data update, and on demand from the Actions tab.
