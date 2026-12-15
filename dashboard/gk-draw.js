@@ -291,9 +291,9 @@ window.gkDrawAgg = (el, comp) => {
   });
   svg.append('line').attr('x1', x(30)).attr('x2', x(30)).attr('y1', m.t).attr('y2', yLine0 + lineH).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3');
   // middle: save percentage per 5 minutes, one line per goalkeeper
-  const y = d3.scaleLinear().domain([0, 100]).range([yLine0 + lineH, yLine0 + 6]);
-  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75, 100]).join('line').attr('x1', x(0)).attr('x2', x(60)).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
-  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75, 100]).tickFormat((v) => v + '%'));
+  const y = d3.scaleLinear().domain([0, 75]).range([yLine0 + lineH, yLine0 + 6]).clamp(true);  // top at 75% so movement shows; higher values sit on the top line
+  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75]).join('line').attr('x1', x(0)).attr('x2', x(60)).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75]).tickFormat((v) => v + '%'));
   svg.append('text').attr('x', m.l + 4).attr('y', yLine0 - 4).text(L.aggLine);
   const pr = gkPrior(comp);
   gks.forEach((g) => {
@@ -439,10 +439,10 @@ dash.draw('timeline', (el) => {
         .on('pointerenter pointermove', showShot).on('pointerleave', () => tip.hide());
     }
   });
-  const y = d3.scaleLinear().domain([0, 100]).range([yLine0 + lineH, yLine0 + 6]);
-  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75, 100]).join('line')
+  const y = d3.scaleLinear().domain([0, 75]).range([yLine0 + lineH, yLine0 + 6]).clamp(true);  // top at 75% so movement shows; higher values sit on the top line
+  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75]).join('line')
     .attr('x1', x(0)).attr('x2', x(60)).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
-  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75, 100]).tickFormat((v) => v + '%'));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75]).tickFormat((v) => v + '%'));
   svg.append('text').attr('x', m.l + 4).attr('y', yLine0 - 4).attr('text-anchor', 'start').text(L.cum);
   const comp = (d.data.find((r) => r.match_id === gkUI.match) || {}).comp;
   const pr = gkPrior(comp);
@@ -613,9 +613,9 @@ dash.draw('trend', (el) => {
   const W = el.clientWidth || 600, H = 260, m = {l: 44, r: 16, t: 10, b: 30};
   const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', gkUI.lang === 'ja' ? '試合別セーブ率の推移' : 'Save percentage by match');
   const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.dt)).nice().range([m.l, W - m.r]);
-  const y = d3.scaleLinear().domain([0, 100]).range([H - m.b, m.t]);
-  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 20, 40, 60, 80, 100]).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
-  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 20, 40, 60, 80, 100]).tickFormat((v) => v + '%'));
+  const y = d3.scaleLinear().domain([0, 75]).range([H - m.b, m.t]).clamp(true);  // top at 75%; higher values sit on the top line
+  svg.append('g').attr('class', 'grid').selectAll('line').data([0, 15, 30, 45, 60, 75]).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 15, 30, 45, 60, 75]).tickFormat((v) => v + '%'));
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat(d3.utcFormat(gkUI.lang === 'ja' ? '%-m/%-d' : '%-d %b')));
   const tip = gkTip(el);
   d3.groups(rows, (r) => r.gk).forEach(([g, rs]) => {
