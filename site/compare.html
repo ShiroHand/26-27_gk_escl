@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handball GK 2026-27 GKの比較（ASOBAL・CL 全チーム）</title>
+<link rel="stylesheet" href="site-base.css">
+<link rel="stylesheet" href="gk-style.css">
+<link rel="stylesheet" href="compare.css">
+<script src="d3.min.js"></script>
+<script src="gk-core.js"></script>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main class="site-main">
+<div class="gk-wrap">
+  <header class="gk-top">
+    <div>
+      <p class="cmp-back"><a id="cmp-back" href="./">← <span class="gk-t" lang="ja">チーム別のダッシュボード</span><span class="gk-t" lang="en" hidden>Team dashboard</span><span class="gk-t" lang="es" hidden>Panel por equipo</span></a></p>
+      <h1 class="gk-title"><span class="gk-t" lang="ja">GKを並べて比較する（2026-27・ASOBAL・EHFチャンピオンズリーグ）</span><span class="gk-t" lang="en" hidden>Goalkeepers side by side (2026-27 · Liga ASOBAL · EHF Champions League)</span><span class="gk-t" lang="es" hidden>Porteros lado a lado (2026-27 · Liga ASOBAL · EHF Champions League)</span></h1>
+      <p class="gk-lede"><span class="gk-t" lang="ja">どのチームのGKでも、最大4人まで選んで同じ図に並べます。見込み（期待）は、シュート位置・大会・シューターから求めた「その大会の平均的なGKならどれだけ止めるか」で、期待との差は100本あたりの「実際のセーブ − 見込み」です（＋は平均より多く止めている）。選んだGKはページのURLに入るので、そのまま共有できます。</span><span class="gk-t" lang="en" hidden>Pick up to four goalkeepers from any team and see them in the same charts. The expectation is how many an average goalkeeper of the competition would save, from shot zone, competition and shooter; saves above expected is actual minus expected saves per 100 shots (+ = more saves than average). The chosen goalkeepers are kept in the page address, so the link can be shared as it is.</span><span class="gk-t" lang="es" hidden>Elige hasta cuatro porteros de cualquier equipo y míralos en los mismos gráficos. Lo esperado es lo que pararía el portero medio de la competición según la zona, la competición y el lanzador; paradas sobre lo esperado son las paradas reales menos las esperadas por 100 lanzamientos (+ = más paradas que la media). Los porteros elegidos quedan en la dirección de la página, así que el enlace se puede compartir tal cual.</span></p>
+      <p class="gk-cover" id="cmp-cover">—</p>
+    </div>
+    <div class="gk-lang" role="group" aria-label="Language">
+      <button type="button" data-setlang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-setlang="en" aria-pressed="false">English</button>
+      <button type="button" data-setlang="es" aria-pressed="false">Español</button>
+    </div>
+  </header>
+
+  <div class="cmp-bar" id="cmp-bar">
+    <div class="cmp-chips" id="cmp-chips"></div>
+    <div class="cmp-add" id="cmp-add">
+      <select class="dash-select" id="cmp-team" aria-label="Team"></select>
+      <select class="dash-select" id="cmp-gk" aria-label="Goalkeeper"></select>
+      <button type="button" class="site-btn" id="cmp-addbtn"><span class="gk-t" lang="ja">＋ 追加</span><span class="gk-t" lang="en" hidden>+ Add</span><span class="gk-t" lang="es" hidden>+ Añadir</span></button>
+      <span class="cmp-full" id="cmp-full" hidden><span class="gk-t" lang="ja">4人まで。外してから追加してください。</span><span class="gk-t" lang="en" hidden>Up to four: remove one first.</span><span class="gk-t" lang="es" hidden>Hasta cuatro: quita uno antes.</span></span>
+    </div>
+    <div class="cmp-comp"><span class="gk-t" lang="ja">大会</span><span class="gk-t" lang="en" hidden>Competition</span><span class="gk-t" lang="es" hidden>Competición</span>
+      <span class="gk-toggle" role="group" aria-label="Competition"><button type="button" data-ccomp2="ALL" aria-pressed="true"><span class="gk-t" lang="ja">全大会</span><span class="gk-t" lang="en" hidden>All</span><span class="gk-t" lang="es" hidden>Todas</span></button><button type="button" data-ccomp2="ASOBAL" aria-pressed="false">ASOBAL</button><button type="button" data-ccomp2="CL" aria-pressed="false">CL</button></span>
+    </div>
+  </div>
+
+  <section class="gk-sec" id="cmp-sum">
+    <h2><span class="gk-t" lang="ja">1. 期待との差と、受けるシュートの難易度</span><span class="gk-t" lang="en" hidden>1. Saves above expected and how hard the shots were</span><span class="gk-t" lang="es" hidden>1. Paradas sobre lo esperado y dificultad de los lanzamientos</span></h2>
+    <div class="gk-cards" id="cmp-cards"></div>
+    <h3 class="cmp-h3"><span class="gk-t" lang="ja">推定値（本数の少なさを割り引いた値）と95%区間</span><span class="gk-t" lang="en" hidden>Estimate (allowing for few shots) and 95% interval</span><span class="gk-t" lang="es" hidden>Estimación (teniendo en cuenta los pocos lanzamientos) e intervalo del 95%</span></h3>
+    <p class="gk-note"><span class="gk-t" lang="ja">ランキングと同じ値です。●は推定値、横線は95%区間、○は割り引く前の値。灰色の帯は「意味のある最小の差」（1試合1点＝50本換算で±2ポイント）。いちばん上の行の灰色の点は、この大会で100本以上受けた全GKの推定値です。</span><span class="gk-t" lang="en" hidden>The same values as the ranking. ● is the estimate, the line its 95% interval, ○ the raw value. The grey band is the smallest worthwhile difference (one goal per match = ±2 points at 50 shots). The grey dots in the top row are the estimates of every goalkeeper with 100+ shots in the competition.</span><span class="gk-t" lang="es" hidden>Los mismos valores que la clasificación. ● es la estimación, la línea su intervalo del 95%, ○ el valor bruto. La franja gris es la diferencia mínima relevante (un gol por partido = ±2 puntos con 50 lanzamientos). Los puntos grises de la primera fila son las estimaciones de todos los porteros con 100+ lanzamientos en la competición.</span></p>
+    <div class="gk-chart cmp-chart-s" id="cmp-est"></div>
+    <h3 class="cmp-h3"><span class="gk-t" lang="ja">シュートの難易度別の期待との差</span><span class="gk-t" lang="en" hidden>Saves above expected by shot difficulty</span><span class="gk-t" lang="es" hidden>Paradas sobre lo esperado por dificultad</span></h3>
+    <p class="gk-note"><span class="gk-t" lang="ja">シュート1本ごとの見込みで全シュートを3等分した区分（難しい＝見込み21.7%以下、易しい＝28.3%超）。値は割り引く前の値で、縦線は95%区間。白抜きは30本未満。</span><span class="gk-t" lang="en" hidden>Shots split into thirds by their expected save probability (hard = 21.7% or less, easy = over 28.3%). Raw values with 95% intervals; hollow = under 30 shots.</span><span class="gk-t" lang="es" hidden>Lanzamientos divididos en tercios según su probabilidad esperada de parada (difícil = 21,7% o menos, fácil = más de 28,3%). Valores brutos con intervalos del 95%; hueco = menos de 30 lanzamientos.</span></p>
+    <div class="gk-chart" id="cmp-band"></div>
+    <h3 class="cmp-h3"><span class="gk-t" lang="ja">受けたシュートの難易度と位置の内訳</span><span class="gk-t" lang="en" hidden>Difficulty of the shots faced and their zones</span><span class="gk-t" lang="es" hidden>Dificultad de los lanzamientos recibidos y sus zonas</span></h3>
+    <p class="gk-note"><span class="gk-t" lang="ja">棒は受けた枠内シュートの位置の割合（左ほど止めにくい位置）。右の数字が難易度（見込みセーブ率、低いほど難しい）。</span><span class="gk-t" lang="en" hidden>Bars: share of shots on target by zone (harder zones to the left). The number on the right is the difficulty (expected save %, lower = harder).</span><span class="gk-t" lang="es" hidden>Barras: reparto de los lanzamientos a puerta por zona (las más difíciles a la izquierda). El número de la derecha es la dificultad (% esperado de paradas; más bajo = más difícil).</span></p>
+    <div class="gk-chart cmp-chart-s" id="cmp-mix"></div>
+  </section>
+
+  <section class="gk-sec" id="cmp-court-sec">
+    <h2><span class="gk-t" lang="ja">2. 位置別（コート図）</span><span class="gk-t" lang="en" hidden>2. By shot zone (court)</span><span class="gk-t" lang="es" hidden>2. Por zona (pista)</span></h2>
+    <p class="gk-note"><span class="gk-t" lang="ja">攻撃側から見た向き（ゴールが上）。色を「セーブ率」と「期待との差」（実際 − 見込み、ポイント）で切り替えられます。薄い色は10本未満。位置にポインタを合わせると詳しい数字が出ます。</span><span class="gk-t" lang="en" hidden>Seen from the attack (goal at the top). Colour by save % or by saves above expected (actual − expected, points). Faint = under 10 shots. Point at a zone for details.</span><span class="gk-t" lang="es" hidden>Vista desde el ataque (portería arriba). Color por % de paradas o por paradas sobre lo esperado (real − esperado, puntos). Tenue = menos de 10 lanzamientos. Señala una zona para ver el detalle.</span></p>
+    <div class="gk-court-ctrl">
+      <div class="gk-grp"><span class="gk-t" lang="ja">色</span><span class="gk-t" lang="en" hidden>Colour</span><span class="gk-t" lang="es" hidden>Color</span>
+        <span class="gk-toggle" role="group" aria-label="Colour"><button type="button" data-cmetric="sax" aria-pressed="true"><span class="gk-t" lang="ja">期待との差</span><span class="gk-t" lang="en" hidden>Above expected</span><span class="gk-t" lang="es" hidden>Sobre lo esperado</span></button><button type="button" data-cmetric="sv" aria-pressed="false"><span class="gk-t" lang="ja">セーブ率</span><span class="gk-t" lang="en" hidden>Save %</span><span class="gk-t" lang="es" hidden>% de paradas</span></button></span></div>
+      <div class="gk-grp"><span class="gk-t" lang="ja">シュートの難易度</span><span class="gk-t" lang="en" hidden>Shot difficulty</span><span class="gk-t" lang="es" hidden>Dificultad</span>
+        <span class="gk-toggle" role="group" aria-label="Shot difficulty"><button type="button" data-cband2="ALL" aria-pressed="true"><span class="gk-t" lang="ja">すべて</span><span class="gk-t" lang="en" hidden>All</span><span class="gk-t" lang="es" hidden>Todos</span></button><button type="button" data-cband2="hard" aria-pressed="false"><span class="gk-t" lang="ja">難しい</span><span class="gk-t" lang="en" hidden>Hard</span><span class="gk-t" lang="es" hidden>Difícil</span></button><button type="button" data-cband2="medium" aria-pressed="false"><span class="gk-t" lang="ja">普通</span><span class="gk-t" lang="en" hidden>Medium</span><span class="gk-t" lang="es" hidden>Media</span></button><button type="button" data-cband2="easy" aria-pressed="false"><span class="gk-t" lang="ja">易しい</span><span class="gk-t" lang="en" hidden>Easy</span><span class="gk-t" lang="es" hidden>Fácil</span></button></span></div>
+    </div>
+    <div class="gk-chart" id="cmp-court"></div>
+  </section>
+
+  <section class="gk-sec" id="cmp-trend-sec">
+    <h2><span class="gk-t" lang="ja">3. 試合ごとの推移</span><span class="gk-t" lang="en" hidden>3. Match by match</span><span class="gk-t" lang="es" hidden>3. Partido a partido</span></h2>
+    <p class="gk-note"><span class="gk-t" lang="ja">「累積」はシーズン初めからその試合までの期待との差（100本あたり）で、本数が増えるほど落ち着きます。「試合ごと」は1試合だけの値で、薄い印は枠内10本未満の試合。</span><span class="gk-t" lang="en" hidden>“Running” is saves above expected per 100 from the start of the season up to each match; it settles as shots add up. “Per match” is each match alone; faint marks are matches with under 10 shots on target.</span><span class="gk-t" lang="es" hidden>«Acumulado» son las paradas sobre lo esperado por 100 desde el inicio de la temporada hasta cada partido; se estabiliza al sumar lanzamientos. «Por partido» es cada partido por separado; las marcas tenues son partidos con menos de 10 lanzamientos a puerta.</span></p>
+    <div class="gk-court-ctrl">
+      <div class="gk-grp"><span class="gk-t" lang="ja">表示</span><span class="gk-t" lang="en" hidden>Show</span><span class="gk-t" lang="es" hidden>Mostrar</span>
+        <span class="gk-toggle" role="group" aria-label="Metric"><button type="button" data-tmetric="cum" aria-pressed="true"><span class="gk-t" lang="ja">累積の期待との差</span><span class="gk-t" lang="en" hidden>Running above expected</span><span class="gk-t" lang="es" hidden>Acumulado sobre lo esperado</span></button><button type="button" data-tmetric="sax" aria-pressed="false"><span class="gk-t" lang="ja">試合ごとの期待との差</span><span class="gk-t" lang="en" hidden>Above expected per match</span><span class="gk-t" lang="es" hidden>Sobre lo esperado por partido</span></button><button type="button" data-tmetric="sv" aria-pressed="false"><span class="gk-t" lang="ja">試合ごとのセーブ率</span><span class="gk-t" lang="en" hidden>Save % per match</span><span class="gk-t" lang="es" hidden>% de paradas por partido</span></button></span></div>
+      <div class="gk-grp"><span class="gk-t" lang="ja">シュートの難易度</span><span class="gk-t" lang="en" hidden>Shot difficulty</span><span class="gk-t" lang="es" hidden>Dificultad</span>
+        <span class="gk-toggle" role="group" aria-label="Shot difficulty"><button type="button" data-tband2="ALL" aria-pressed="true"><span class="gk-t" lang="ja">すべて</span><span class="gk-t" lang="en" hidden>All</span><span class="gk-t" lang="es" hidden>Todos</span></button><button type="button" data-tband2="hard" aria-pressed="false"><span class="gk-t" lang="ja">難しい</span><span class="gk-t" lang="en" hidden>Hard</span><span class="gk-t" lang="es" hidden>Difícil</span></button><button type="button" data-tband2="medium" aria-pressed="false"><span class="gk-t" lang="ja">普通</span><span class="gk-t" lang="en" hidden>Medium</span><span class="gk-t" lang="es" hidden>Media</span></button><button type="button" data-tband2="easy" aria-pressed="false"><span class="gk-t" lang="ja">易しい</span><span class="gk-t" lang="en" hidden>Easy</span><span class="gk-t" lang="es" hidden>Fácil</span></button></span></div>
+    </div>
+    <div class="gk-chart" id="cmp-trend"></div>
+  </section>
+
+  <section class="gk-sec" id="cmp-time-sec">
+    <h2><span class="gk-t" lang="ja">4. 時間帯と、出場してからの経過時間</span><span class="gk-t" lang="en" hidden>4. Match time and time since coming on</span><span class="gk-t" lang="es" hidden>4. Minuto de partido y tiempo desde que entró</span></h2>
+    <p class="gk-note"><span class="gk-t" lang="ja">5分ごとの期待との差（100本あたり）と95%区間。GKごとに少し横にずらしてあります。白抜きは20本未満の区間。区間が広いところは偶然のぶれが大きく、差を読み取りにくい点に注意してください。シュートの難易度の絞り込みはここには効きません。</span><span class="gk-t" lang="en" hidden>Saves above expected per 100 in 5-minute bands, with 95% intervals; goalkeepers are offset slightly sideways. Hollow = under 20 shots. Wide intervals mean a lot of chance variation, so differences are hard to read there. The shot-difficulty filter does not apply here.</span><span class="gk-t" lang="es" hidden>Paradas sobre lo esperado por 100 en franjas de 5 minutos, con intervalos del 95%; los porteros están algo desplazados en horizontal. Hueco = menos de 20 lanzamientos. Los intervalos anchos indican mucha variación por azar, así que ahí las diferencias se leen mal. El filtro de dificultad no se aplica aquí.</span></p>
+    <h3 class="cmp-h3"><span class="gk-t" lang="ja">試合時間（5分ごと）</span><span class="gk-t" lang="en" hidden>Match time (5-minute bands)</span><span class="gk-t" lang="es" hidden>Minuto de partido (franjas de 5 minutos)</span></h3>
+    <div class="gk-chart" id="cmp-time"></div>
+    <h3 class="cmp-h3"><span class="gk-t" lang="ja">出場してからの経過時間（5分ごと）</span><span class="gk-t" lang="en" hidden>Time since coming on (5-minute bands)</span><span class="gk-t" lang="es" hidden>Tiempo desde que entró (franjas de 5 minutos)</span></h3>
+    <div class="gk-court-ctrl">
+      <div class="gk-grp"><span class="gk-t" lang="ja">出場のしかた</span><span class="gk-t" lang="en" hidden>How they came on</span><span class="gk-t" lang="es" hidden>Cómo entró</span>
+        <span class="gk-toggle" role="group" aria-label="Stint"><button type="button" data-ewho2="all" aria-pressed="true"><span class="gk-t" lang="ja">すべて</span><span class="gk-t" lang="en" hidden>All</span><span class="gk-t" lang="es" hidden>Todas</span></button><button type="button" data-ewho2="start" aria-pressed="false"><span class="gk-t" lang="ja">先発</span><span class="gk-t" lang="en" hidden>Started</span><span class="gk-t" lang="es" hidden>Titular</span></button><button type="button" data-ewho2="sub" aria-pressed="false"><span class="gk-t" lang="ja">途中出場</span><span class="gk-t" lang="en" hidden>From the bench</span><span class="gk-t" lang="es" hidden>Desde el banquillo</span></button></span></div>
+    </div>
+    <div class="gk-chart" id="cmp-elapsed"></div>
+  </section>
+
+  <section class="gk-sec">
+    <details class="gk-method">
+      <summary><span class="gk-t" lang="ja">方法：このページの数字</span><span class="gk-t" lang="en" hidden>Method: the numbers on this page</span><span class="gk-t" lang="es" hidden>Método: los números de esta página</span></summary>
+      <div class="gk-t" lang="ja">
+        <p>数字はチーム別のダッシュボードと同じデータ・同じ計算です。1の推定値はGKランキング（経験ベイズで、本数の少ないGKほど0に寄せた値）、難易度別の値と難易度・位置の内訳は「受けるシュートの難易度」セクションの表、4は「時間帯ごとの期待との差」「出場してからの経過時間」の表から取っています。2と3は、終了した試合の枠内シュート（GKがいたもの）から、このページで集計しています。見込みは1本ごとに、その大会の全GKの同じ位置のセーブ率（その試合自身は除く）にシューターのポジションと個人の決定力の補正を加えたもので、どのGKにも同じ基準を使っているので、チームや大会が違うGKどうしでも同じ物差しで比べられます。</p>
+        <p>「全大会」は ASOBAL と CL を合わせた値です（見込みはそれぞれの大会の基準）。片方の大会にしか出ていないGKは、もう一方の大会を選ぶと「この大会の記録なし」になります。ASOBAL の失点のGKは公式記録から推定したものです。1試合あたりの点数は、枠内50本の試合に直した値です。</p>
+      </div>
+      <div class="gk-t" lang="en" hidden>
+        <p>The numbers use the same data and calculations as the team dashboard. The estimates in 1 are the goalkeeper ranking (empirical Bayes, pulling goalkeepers with few shots toward zero); the values by difficulty and the difficulty and zone mix come from the shot-difficulty table; 4 comes from the match-time and time-since-coming-on tables. 2 and 3 are counted on this page from shots on target with a goalkeeper in goal, in finished matches. Each shot's expectation is the save rate for its zone among all goalkeepers of the competition (leaving out the shot's own match), adjusted for the shooter's position and own finishing. Every goalkeeper is measured against the same baseline, so goalkeepers of different teams and competitions can be compared on one scale.</p>
+        <p>“All” combines ASOBAL and CL (each against its own competition's baseline). A goalkeeper who played in only one competition shows “no record in this competition” when the other is chosen. For ASOBAL the goalkeeper behind each goal conceded is inferred from the official record. Goals per match are for a match of 50 shots on target.</p>
+      </div>
+      <div class="gk-t" lang="es" hidden>
+        <p>Los números usan los mismos datos y cálculos que el panel por equipo. Las estimaciones de 1 son las de la clasificación de porteros (Bayes empírico, que acerca a cero a los porteros con pocos lanzamientos); los valores por dificultad y el reparto de dificultad y zonas salen de la tabla de dificultad; 4 sale de las tablas de minuto de partido y de tiempo desde que entró. 2 y 3 se cuentan en esta página a partir de los lanzamientos a puerta con portero, en partidos terminados. Lo esperado de cada lanzamiento es el porcentaje de su zona entre todos los porteros de la competición (sin el propio partido), ajustado por la posición y el acierto del lanzador. Todos los porteros se miden con la misma referencia, así que se pueden comparar porteros de equipos y competiciones distintos en una misma escala.</p>
+        <p>«Todas» junta ASOBAL y la Champions (cada una frente a la referencia de su competición). Un portero que solo jugó una competición aparece como «sin registros en esta competición» al elegir la otra. En ASOBAL, el portero de cada gol encajado se infiere del registro oficial. Los goles por partido son para un partido de 50 lanzamientos a puerta.</p>
+      </div>
+    </details>
+  </section>
+</div>
+</main>
+<footer class="site-foot">Data: ASOBAL / EHF Champions League official statistics · last match <span id="site-updated">—</span> · <a href="https://github.com/ShiroHand/26-27_gk_escl">GitHub</a></footer>
+<script src="gk-compare.js"></script>
+</body>
+</html>
