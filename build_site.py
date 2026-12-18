@@ -24,8 +24,7 @@ def main():
     (OUT / "index.html").write_text(shell.replace("<!--BODY-->", body), encoding="utf-8")
     for name in ["gk-style.css", "gk-core.js", "gk-draw.js"]:
         shutil.copy(ROOT / "dashboard" / name, OUT / name)
-    for name in ["site-base.css", "dash-shim.js", "d3.min.js", "d3-LICENSE.txt",
-                 "compare.html", "compare.css", "gk-compare.js"]:   # compare.html: goalkeepers side by side
+    for name in ["site-base.css", "dash-shim.js", "d3.min.js", "d3-LICENSE.txt"]:
         shutil.copy(ROOT / "site" / name, OUT / name)
     for f in (ROOT / "dashboard" / "data").iterdir():
         shutil.copy(f, OUT / "data" / f.name)

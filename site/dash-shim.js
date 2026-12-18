@@ -64,13 +64,6 @@
     }
   };
 
-  // Link to the comparison page with the chosen team's goalkeepers (most shots first, up to four).
-  dash.draw('cmp-link', (a) => {
-    const d = data('gk_season');
-    const gks = d.status === 'ok' ? d.data.filter((r) => /^ALL_.+_all$/.test(r.key) && r.key !== 'ALL_ALL_all').sort((x, y) => +y.shots - +x.shots).slice(0, 4).map((r) => r.key.slice(4, -4)) : [];
-    a.href = gks.length ? `compare.html?gk=${gks.map((g) => encodeURIComponent(`${team()}:${g}`)).join(',')}` : 'compare.html';
-  });
-
   async function chooseSeason() {
     let seasons = [{id: null, path: 'data/'}];
     try { seasons = await (await fetch('data/seasons.json', {cache: 'no-cache'})).json(); } catch (e) {}
