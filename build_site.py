@@ -3,6 +3,7 @@
 The dashboard files (dashboard/*.html, *.css, *.js) are the same ones the Claude viewer shows;
 site/ adds an HTML shell, theme variables and a small stand-in for the viewer's data layer.
 """
+import hashlib
 import json
 import re
 import shutil
@@ -41,6 +42,18 @@ def main():
                 shutil.copy(f, OUT / "data" / season / f.name)
             seasons.append({"id": season, "path": f"data/{season}/"})
     (OUT / "data" / "seasons.json").write_text(json.dumps(seasons))
+    # Versioned links to the page's own scripts and styles (gk-compare.js?v=<hash>): a browser that kept an
+    # older copy (GitHub Pages lets it keep files for 10 minutes) then always loads the new one with the new page.
+    for page in OUT.glob("*.html"):
+        html = page.read_text(encoding="utf-8")
+        def stamp(m):
+            f = OUT / m.group(2)
+            if not f.is_file():
+                return m.group(0)
+            v = hashlib.sha1(f.read_bytes()).hexdigest()[:8]
+            return f'{m.group(1)}="{m.group(2)}?v={v}"'
+        html = re.sub(r'(src|href)="([\w.-]+\.(?:js|css))"', stamp, html)
+        page.write_text(html, encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     print("built", OUT)
 
