@@ -253,7 +253,7 @@ window.gkDrawAgg = (el, comp) => {
   const bins5 = d3.range(12), bins10 = d3.range(6);
   const color = d3.scaleSequential(d3.interpolateBlues).domain([0, 65]).clamp(true);
   const ink = (p) => p > 42 ? '#fff' : '#1f1e1b';   // follows the cell colour, not the page theme
-  const blocks = gks.map((g) => ({g, zs: [...[...gkZones, 'own_half', 'unknown'].filter((z) => on.some((r) => r.gk === g && (r.zone || 'unknown') === z)), ...(off.some((r) => r.gk === g) ? ['off'] : [])]}));
+  const blocks = window.gkNoZoneRows ? [] : gks.map((g) => ({g, zs: [...[...gkZones, 'own_half', 'unknown'].filter((z) => on.some((r) => r.gk === g && (r.zone || 'unknown') === z)), ...(off.some((r) => r.gk === g) ? ['off'] : [])]}));
   const W = el.clientWidth || 600, laneH = 46, lineH = 170, subH = 20, headH = 24, gap = 50;
   const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', L.aggAria);
   const labels = svg.append('g');
@@ -263,7 +263,7 @@ window.gkDrawAgg = (el, comp) => {
   const m = {l: Math.max(70, Math.ceil(lw) + 14), r: 96, t: 22, b: 30};
   const blocksH = blocks.reduce((t, b) => t + headH + b.zs.length * subH, 0);
   const yLine0 = m.t + gks.length * laneH + 34;
-  const H = yLine0 + lineH + gap + blocksH + 26 + m.b;
+  const H = yLine0 + lineH + (blocks.length ? gap + blocksH : 0) + 26 + m.b;
   svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
   const x = d3.scaleLinear().domain([0, 60]).range([m.l, W - m.r]);
   const tip = gkTip(el);
@@ -320,6 +320,7 @@ window.gkDrawAgg = (el, comp) => {
   });
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${yLine0 + lineH})`).call(d3.axisBottom(x).tickValues([0, 10, 20, 30, 40, 50, 60]).tickFormat((v) => v + "'"));
   // bottom: goalkeeper × shot zone, a cell per 10 minutes; off-target shots counted in their own row
+  if (!blocks.length) return;
   let yb = yLine0 + lineH + gap;
   const yTop = yb;
   svg.append('text').attr('x', 0).attr('y', yb - 12).style('font-size', '12px').style('font-weight', 600).style('fill', 'var(--color-fg)').text(L.aggZone);
@@ -405,7 +406,7 @@ dash.draw('timeline', (el) => {
   const svg = d3.select(el).append('svg').attr('role', 'img')
     .attr('aria-label', ({ja: 'GK別の枠内シュートの結果と累積セーブ率', en: 'Shots on target and running save percentage', es: 'Lanzamientos a puerta y % de paradas acumulado'})[gkUI.lang]);
   const labels = svg.append('g');
-  const blocks = gks.map((g) => ({g, zs: [...[...gkZones, 'own_half', 'unknown'].filter((z) => shots.some((s) => s.gk === g && (s.zone || 'unknown') === z)), ...(misses.some((s) => s.gk === g) ? ['off'] : [])]}));
+  const blocks = window.gkNoZoneRows ? [] : gks.map((g) => ({g, zs: [...[...gkZones, 'own_half', 'unknown'].filter((z) => shots.some((s) => s.gk === g && (s.zone || 'unknown') === z)), ...(misses.some((s) => s.gk === g) ? ['off'] : [])]}));
   [...lanes.map(laneLabel), ...blocks.flatMap((b) => b.zs.map((z) => z === 'off' ? L.miss : gkLv(z)))].forEach((t) => labels.append('text').style('font-size', '12px').text(t));
   let lw = 0; labels.selectAll('text').each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
   labels.remove();

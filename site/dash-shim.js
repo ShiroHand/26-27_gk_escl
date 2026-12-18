@@ -15,6 +15,8 @@
   // other sections are hidden and not drawn, and nothing is read from or saved to localStorage.
   const EMBED = new URLSearchParams(location.search).get('embed');
   if (EMBED) document.documentElement.classList.add('gk-embed');
+  // &zones=0: the timeline without its goalkeeper × shot-zone rows (compare.html)
+  if (new URLSearchParams(location.search).get('zones') === '0') window.gkNoZoneRows = true;
   let base = 'data/';
   let params = {};
   const pkey = () => 'gk-params-' + (window.gkSeasonId || 'current');

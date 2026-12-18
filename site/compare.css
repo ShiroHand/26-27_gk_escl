@@ -44,7 +44,7 @@
 .cmp-teamhead .cmp-chip-n{margin-right:2px}
 .cmp-open{margin-left:auto;font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted);text-decoration:none}
 .cmp-open:hover{color:var(--color-fg)}
-.cmp-frame iframe{display:block;width:100%;height:900px;border:0;background:transparent;color-scheme:normal}
+.cmp-frame iframe{display:block;width:100%;height:600px;border:0;background:transparent;color-scheme:normal}
 .cmp-gklist{margin-top:8px;font-size:var(--cds-font-size-caption);line-height:1.8;font-variant-numeric:tabular-nums}
 .cmp-gklist > div{display:block}
 .cmp-gklist svg.cmp-sym{vertical-align:-1px;margin-right:4px}
