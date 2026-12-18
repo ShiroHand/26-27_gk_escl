@@ -31,5 +31,3 @@ body{margin:0;font-family:var(--font-anthropic-sans);font-size:var(--cds-font-si
 .site-season-lab{font-weight:600;color:var(--color-fg)}
 .site-past,.site-leftout{flex-basis:100%}
 [hidden]{display:none !important}
-.site-cmp{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
-.site-cmp:hover{opacity:.88}
