@@ -32,3 +32,26 @@
 .cmp-card h3 small{flex-basis:100%;padding-left:22px}
 .cmp-court-team{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:-2px 0 2px 20px}
 .gk-legend{gap:6px 16px}
+.cmp-chip{border-left-width:1px;padding:3px 4px 3px 6px}
+.cmp-chip-n{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;border-radius:9px;background:var(--color-fg);color:var(--color-bg);font-size:11px;font-weight:600;margin-right:6px;flex:none}
+.cmp-chip-gks{display:inline-flex;flex-wrap:wrap;gap:2px 8px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cmp-chip-gks > span{display:inline-flex;align-items:center;gap:3px}
+.cmp-nav{display:inline-flex;gap:4px}
+.cmp-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);color:var(--color-fg);text-decoration:none;font-weight:600}
+.cmp-nav a:hover{background:var(--color-panel)}
+.gk-sec{scroll-margin-top:110px}
+.cmp-teamhead{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-lg) 0 var(--cds-gap-sm);padding-top:var(--cds-gap-sm);border-top:2px solid var(--color-fg)}
+.cmp-teamhead .cmp-chip-n{margin-right:2px}
+.cmp-open{margin-left:auto;font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted);text-decoration:none}
+.cmp-open:hover{color:var(--color-fg)}
+.cmp-frame iframe{display:block;width:100%;height:900px;border:0;background:transparent;color-scheme:normal}
+.cmp-gklist{margin-top:8px;font-size:var(--cds-font-size-caption);line-height:1.8;font-variant-numeric:tabular-nums}
+.cmp-gklist > div{display:block}
+.cmp-gklist svg.cmp-sym{vertical-align:-1px;margin-right:4px}
+.cmp-gklist b{margin-right:2px}
+.cmp-card h3{align-items:center}
+.cmp-card .gk-big .cmp-unit{font-family:var(--font-anthropic-sans)}
+.cmp-teamlegend{margin-top:6px;align-items:center}
+.cmp-teamlegend b{display:inline-flex;align-items:center;color:var(--color-fg);font-size:var(--cds-font-size-body);margin-right:4px}
+.cmp-dash{display:inline-block;width:16px;border-top:2px dashed var(--color-fg)}
+.cmp-chip{flex-wrap:wrap;max-width:100%;white-space:normal}

@@ -2,7 +2,7 @@
 
 公開ページ：https://shirohand.github.io/26-27_gk_escl/ （`?team=BAR` のようにチームを指定して開けます）
 
-GKの比較ページ：https://shirohand.github.io/26-27_gk_escl/compare.html （どのチームのGKでも最大4人を並べて表示。`?gk=BAR:Hernández,TLV:Rangel Da Rosa&comp=CL` のようにGKと大会を指定して開けます）
+チームのGKの比較ページ：https://shirohand.github.io/26-27_gk_escl/compare.html （最大5チームを選び、各チームのGK全員を並べて表示。`?teams=BAR,TLV&comp=CL` のようにチームと大会を指定して開けます）
 
 [バルサ版（ShiroHand/barca_GK）](https://github.com/ShiroHand/barca_GK) と同じ分析を、Liga ASOBAL と EHF チャンピオンズリーグの全チーム・全GKに広げたものです。
 
@@ -22,7 +22,7 @@ GKの比較ページ：https://shirohand.github.io/26-27_gk_escl/compare.html �
 | `run_update.py` | 取得 → 解析 → `data/processed/` と `dashboard/data/` |
 | `build_site.py` | 公開ページを `_site/` に組み立て |
 | `dashboard/`, `site/` | ページ部品（バルサ版と共通の作り）。`site/dash-shim.js` が選択中のチームの行だけを各図に渡す |
-| `site/compare.html`, `site/gk-compare.js`, `site/compare.css` | GKの比較ページ（公開ページのみ）。同じ CSV を読み、期待との差・難易度、コート図、試合ごとの推移、時間帯・経過時間を選んだGKで並べる |
+| `site/compare.html`, `site/gk-compare.js`, `site/compare.css` | チームのGKの比較ページ（公開ページのみ）。「試合ごとのセーブの流れ」はメインページを `?team=X&embed=timeline-sec`（その節だけを表示し、localStorage を使わないモード）で埋め込み、チームごとに縦に並べる。他の図は同じ CSV からチーム合計とGK全員を並べる |
 
 チームのキー：ASOBAL のクラブは略称（BAR、LOG など）、CL のみのクラブは EHF のクラブID。
 
