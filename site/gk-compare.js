@@ -179,7 +179,8 @@
   // ------------------------------------------------------------------ 1. the team dashboard's match chart, one frame per team
   const frames = new Map();   // team -> {box, frame, head, open}
   function fitFrame(f) {
-    try { const d = f.contentDocument; if (d && d.body) f.style.height = Math.ceil(d.documentElement.scrollHeight) + 'px'; } catch (e) {}
+    // the content's own height (the document's height never drops below the frame's, so it cannot shrink the frame)
+    try { const d = f.contentDocument; if (d && d.body) f.style.height = Math.ceil(d.body.getBoundingClientRect().height) + 4 + 'px'; } catch (e) {}
   }
   function setFrameMatch(f, m) {
     try {
@@ -201,10 +202,10 @@
         const wrap = document.createElement('div'); wrap.className = 'cmp-frame';
         const h = document.createElement('h3'); h.className = 'cmp-teamhead';
         const a = document.createElement('a'); a.className = 'cmp-open'; a.href = `./?team=${encodeURIComponent(t)}`; a.target = '_blank'; a.rel = 'noopener';
-        const f = document.createElement('iframe'); f.title = teamName(t); f.src = `./?team=${encodeURIComponent(t)}&embed=timeline-sec`;
+        const f = document.createElement('iframe'); f.title = teamName(t); f.src = `./?team=${encodeURIComponent(t)}&embed=timeline-sec&zones=0`;
         f.addEventListener('load', () => {
           try {
-            new ResizeObserver(() => fitFrame(f)).observe(f.contentDocument.documentElement);
+            new ResizeObserver(() => fitFrame(f)).observe(f.contentDocument.body);
             // once the frame's data has arrived, apply the page-wide match choice and the language
             let n = 0;
             const wait = setInterval(() => {
