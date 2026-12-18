@@ -1,0 +1,57 @@
+/* The goalkeeper comparison page (compare.html). Builds on gk-style.css. */
+.cmp-back{margin:0 0 6px;font-size:var(--cds-font-size-caption)}
+.cmp-back a{color:var(--color-fg-muted);text-decoration:none}
+.cmp-back a:hover{color:var(--color-fg)}
+.cmp-bar{position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 12px;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);box-shadow:0 2px 8px rgba(0,0,0,.06);font-size:var(--cds-font-size-caption)}
+.cmp-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.cmp-chip{display:inline-flex;align-items:center;gap:6px;padding:3px 4px 3px 8px;border:1px solid var(--color-border-line);border-left-width:4px;border-radius:var(--cds-radius);background:var(--color-panel);font-size:var(--cds-font-size-body);white-space:nowrap}
+.cmp-chip svg{flex:none}
+.cmp-chip b{font-weight:var(--cds-font-weight-medium)}
+.cmp-chip small{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cmp-chip button{font:inherit;border:0;background:transparent;color:var(--color-fg-muted);cursor:pointer;padding:0 6px;font-size:16px;line-height:1}
+.cmp-chip button:hover{color:var(--color-fg)}
+.cmp-empty{color:var(--color-fg-muted)}
+.cmp-add{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.cmp-add select{max-width:240px}
+.cmp-add .site-btn{font:inherit;font-size:var(--cds-font-size-caption);cursor:pointer}
+.cmp-add .site-btn:disabled{opacity:.45;cursor:default}
+.cmp-full{color:var(--color-fg-muted)}
+.cmp-comp{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.cmp-h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-lg) 0 2px}
+.cmp-chart-s{min-height:80px}
+.cmp-card h3 small{font-weight:400;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cmp-card{border-top-width:4px}
+.cmp-card .gk-big{font-size:2rem}
+.cmp-card .cmp-unit{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-left:4px}
+.cmp-card .cmp-none{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cmp-courts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md)}
+.cmp-courts .gk-court-sum{min-height:2.6em}
+@media (max-width:640px){.cmp-bar{position:static}.cmp-comp{margin-left:0}.cmp-add select{max-width:46vw}}
+.gk-chart svg.cmp-sym,.cmp-bar svg.cmp-sym,.gk-card svg.cmp-sym{display:inline-block;width:auto;flex:none}
+.cmp-card h3{flex-wrap:wrap}
+.cmp-card h3 small{flex-basis:100%;padding-left:22px}
+.cmp-court-team{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:-2px 0 2px 20px}
+.gk-legend{gap:6px 16px}
+.cmp-chip{border-left-width:1px;padding:3px 4px 3px 6px}
+.cmp-chip-n{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;border-radius:9px;background:var(--color-fg);color:var(--color-bg);font-size:11px;font-weight:600;margin-right:6px;flex:none}
+.cmp-chip-gks{display:inline-flex;flex-wrap:wrap;gap:2px 8px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cmp-chip-gks > span{display:inline-flex;align-items:center;gap:3px}
+.cmp-nav{display:inline-flex;gap:4px}
+.cmp-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);color:var(--color-fg);text-decoration:none;font-weight:600}
+.cmp-nav a:hover{background:var(--color-panel)}
+.gk-sec{scroll-margin-top:110px}
+.cmp-teamhead{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-lg) 0 var(--cds-gap-sm);padding-top:var(--cds-gap-sm);border-top:2px solid var(--color-fg)}
+.cmp-teamhead .cmp-chip-n{margin-right:2px}
+.cmp-open{margin-left:auto;font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted);text-decoration:none}
+.cmp-open:hover{color:var(--color-fg)}
+.cmp-frame iframe{display:block;width:100%;height:900px;border:0;background:transparent;color-scheme:normal}
+.cmp-gklist{margin-top:8px;font-size:var(--cds-font-size-caption);line-height:1.8;font-variant-numeric:tabular-nums}
+.cmp-gklist > div{display:block}
+.cmp-gklist svg.cmp-sym{vertical-align:-1px;margin-right:4px}
+.cmp-gklist b{margin-right:2px}
+.cmp-card h3{align-items:center}
+.cmp-card .gk-big .cmp-unit{font-family:var(--font-anthropic-sans)}
+.cmp-teamlegend{margin-top:6px;align-items:center}
+.cmp-teamlegend b{display:inline-flex;align-items:center;color:var(--color-fg);font-size:var(--cds-font-size-body);margin-right:4px}
+.cmp-dash{display:inline-block;width:16px;border-top:2px dashed var(--color-fg)}
+.cmp-chip{flex-wrap:wrap;max-width:100%;white-space:normal}

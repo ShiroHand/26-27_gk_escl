@@ -11,6 +11,10 @@
   const drawers = {};          // name -> fn(el)
   // seasons: chosen with ?season=, data from that season's folder (see data/seasons.json)
   const wanted = new URLSearchParams(location.search).get('season');
+  // ?embed=timeline-sec shows one section only (used by compare.html, one frame per team):
+  // other sections are hidden and not drawn, and nothing is read from or saved to localStorage.
+  const EMBED = new URLSearchParams(location.search).get('embed');
+  if (EMBED) document.documentElement.classList.add('gk-embed');
   let base = 'data/';
   let params = {};
   const pkey = () => 'gk-params-' + (window.gkSeasonId || 'current');
@@ -41,6 +45,7 @@
     const fn = drawers[name];
     if (!fn) return;
     document.querySelectorAll(`[data-draw="${name}"]`).forEach((el) => {
+      if (EMBED && !el.closest('#' + CSS.escape(EMBED))) return;
       try { fn(el); } catch (e) { console.error(name, e); }
     });
   }
@@ -58,18 +63,21 @@
     params() { return params; },
     setParams(p) {
       params = Object.assign({}, params, p);
-      try { localStorage.setItem(pkey(), JSON.stringify(params)); } catch (e) {}
+      if (!EMBED) { try { localStorage.setItem(pkey(), JSON.stringify(params)); } catch (e) {} }
       if (window.gkSyncCourt) gkSyncCourt();
       drawAll();
     }
   };
+
+  // Link to the comparison page with the chosen team first.
+  dash.draw('cmp-link', (a) => { const t = team(); a.href = t ? `compare.html?teams=${encodeURIComponent(t)}` : 'compare.html'; });
 
   async function chooseSeason() {
     let seasons = [{id: null, path: 'data/'}];
     try { seasons = await (await fetch('data/seasons.json', {cache: 'no-cache'})).json(); } catch (e) {}
     const cur = seasons[0], pick = seasons.find((x) => x.id === wanted) || cur;
     base = pick.path; window.gkSeasonId = pick.id; window.gkSeasonIsCurrent = pick === cur;
-    try { params = JSON.parse(localStorage.getItem(pkey()) || '{}') || {}; } catch (e) { params = {}; }
+    try { params = EMBED ? {} : JSON.parse(localStorage.getItem(pkey()) || '{}') || {}; } catch (e) { params = {}; }
     const qt = new URLSearchParams(location.search).get('team');   // ?team=BAR links to one team
     if (qt) params.team = qt;
     const box = document.getElementById('site-season');
@@ -85,6 +93,10 @@
   }
 
   async function load() {
+    if (EMBED) {
+      const wrap = document.querySelector('.gk-wrap');
+      if (wrap) [...wrap.children].forEach((c) => { if (c.id !== EMBED) c.style.display = 'none'; });
+    }
     await chooseSeason();
     await Promise.all(datasets.map(async (n) => {
       try {
@@ -114,7 +126,7 @@
   // Latest run of the data-update workflow, from GitHub's public API (no sign-in needed).
   async function showRun() {
     const el = document.getElementById('site-run');
-    if (!el) return;
+    if (!el || EMBED) return;
     try {
       const r = await fetch('https://api.github.com/repos/ShiroHand/26-27_gk_escl/actions/workflows/update.yml/runs?per_page=1');
       const lang = (window.gkUI && gkUI.lang) || 'ja';
