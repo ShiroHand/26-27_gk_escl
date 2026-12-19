@@ -160,9 +160,9 @@ ADE,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,108,20,18.5,12.3,26.9,-0.1,0.0,0.810
 ADE,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,79,14,17.7,10.9,27.6,-0.12,0.0,0.8109
 ADE,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,63,16,25.4,16.3,37.3,0.067,0.0,0.8109
 ADE,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-0.989,0.0,0.8109
-ADE,ALL_shot_diff_hard,ALL,shot_diff,hard,0,140,31,22.1,16.1,29.7,-0.01,0.0,0.5648
-ADE,ALL_shot_diff_medium,ALL,shot_diff,medium,1,170,43,25.3,19.4,32.3,0.065,0.0,0.5648
-ADE,ALL_shot_diff_easy,ALL,shot_diff,easy,2,249,52,20.9,16.3,26.4,-0.04,0.0,0.5648
+ADE,ALL_shot_diff_hard,ALL,shot_diff,hard,0,143,31,21.7,15.7,29.1,-0.021,0.0,0.5838
+ADE,ALL_shot_diff_medium,ALL,shot_diff,medium,1,170,43,25.3,19.4,32.3,0.065,0.0,0.5838
+ADE,ALL_shot_diff_easy,ALL,shot_diff,easy,2,246,52,21.1,16.5,26.7,-0.034,0.0,0.5838
 ADE,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,169,44,26.0,20.0,33.1,0.082,0.033,0.3076
 ADE,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,129,27,20.9,14.8,28.7,-0.039,0.033,0.3076
 ADE,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,150,27,18.0,12.7,24.9,-0.113,0.033,0.3076
@@ -295,9 +295,9 @@ ADE,Marcos García Peñacoba_shooter_pos_CB,Marcos García Peñacoba,shooter_pos
 ADE,Marcos García Peñacoba_shooter_pos_RB,Marcos García Peñacoba,shooter_pos,RB,3,28,7,25.0,12.7,43.4,0.041,0.0,0.8451
 ADE,Marcos García Peñacoba_shooter_pos_RW,Marcos García Peñacoba,shooter_pos,RW,4,13,2,15.4,4.3,42.2,-0.2,0.0,0.8451
 ADE,Marcos García Peñacoba_shooter_pos_PV,Marcos García Peñacoba,shooter_pos,PV,5,8,2,25.0,7.1,59.1,0.041,0.0,0.8451
-ADE,Marcos García Peñacoba_shot_diff_hard,Marcos García Peñacoba,shot_diff,hard,0,16,3,18.8,6.6,43.0,-0.11,0.0,0.4254
-ADE,Marcos García Peñacoba_shot_diff_medium,Marcos García Peñacoba,shot_diff,medium,1,32,10,31.2,18.0,48.6,0.181,0.0,0.4254
-ADE,Marcos García Peñacoba_shot_diff_easy,Marcos García Peñacoba,shot_diff,easy,2,51,10,19.6,11.0,32.5,-0.088,0.0,0.4254
+ADE,Marcos García Peñacoba_shot_diff_hard,Marcos García Peñacoba,shot_diff,hard,0,16,3,18.8,6.6,43.0,-0.11,0.0,0.497
+ADE,Marcos García Peñacoba_shot_diff_medium,Marcos García Peñacoba,shot_diff,medium,1,33,10,30.3,17.4,47.3,0.16,0.0,0.497
+ADE,Marcos García Peñacoba_shot_diff_easy,Marcos García Peñacoba,shot_diff,easy,2,50,10,20.0,11.2,33.0,-0.079,0.0,0.497
 ADE,Marcos García Peñacoba_shot_in_stint_band_1-5,Marcos García Peñacoba,shot_in_stint_band,1-5,0,46,12,26.1,15.6,40.3,0.066,0.0,0.7949
 ADE,Marcos García Peñacoba_shot_in_stint_band_6-10,Marcos García Peñacoba,shot_in_stint_band,6-10,1,26,5,19.2,8.5,37.9,-0.098,0.0,0.7949
 ADE,Marcos García Peñacoba_shot_in_stint_band_11-20,Marcos García Peñacoba,shot_in_stint_band,11-20,2,27,6,22.2,10.6,40.8,-0.024,0.0,0.7949
@@ -346,9 +346,9 @@ ADE,Álvaro Pérez_shooter_pos_RB,Álvaro Pérez,shooter_pos,RB,3,66,10,15.2,8.4
 ADE,Álvaro Pérez_shooter_pos_RW,Álvaro Pérez,shooter_pos,RW,4,65,12,18.5,10.9,29.6,-0.097,0.0,0.7637
 ADE,Álvaro Pérez_shooter_pos_PV,Álvaro Pérez,shooter_pos,PV,5,50,13,26.0,15.9,39.6,0.084,0.0,0.7637
 ADE,Álvaro Pérez_shooter_pos_GK,Álvaro Pérez,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-0.986,0.0,0.7637
-ADE,Álvaro Pérez_shot_diff_hard,Álvaro Pérez,shot_diff,hard,0,112,26,23.2,16.4,31.8,0.02,0.0,0.8329
-ADE,Álvaro Pérez_shot_diff_medium,Álvaro Pérez,shot_diff,medium,1,127,30,23.6,17.1,31.7,0.029,0.0,0.8329
-ADE,Álvaro Pérez_shot_diff_easy,Álvaro Pérez,shot_diff,easy,2,172,36,20.9,15.5,27.6,-0.035,0.0,0.8329
+ADE,Álvaro Pérez_shot_diff_hard,Álvaro Pérez,shot_diff,hard,0,115,26,22.6,15.9,31.1,0.005,0.0,0.8636
+ADE,Álvaro Pérez_shot_diff_medium,Álvaro Pérez,shot_diff,medium,1,126,30,23.8,17.2,32.0,0.034,0.0,0.8636
+ADE,Álvaro Pérez_shot_diff_easy,Álvaro Pérez,shot_diff,easy,2,170,36,21.2,15.7,27.9,-0.029,0.0,0.8636
 ADE,Álvaro Pérez_shot_in_stint_band_1-5,Álvaro Pérez,shot_in_stint_band,1-5,0,100,28,28.0,20.1,37.5,0.13,0.064,0.1951
 ADE,Álvaro Pérez_shot_in_stint_band_6-10,Álvaro Pérez,shot_in_stint_band,6-10,1,88,17,19.3,12.4,28.8,-0.076,0.064,0.1951
 ADE,Álvaro Pérez_shot_in_stint_band_11-20,Álvaro Pérez,shot_in_stint_band,11-20,2,112,19,17.0,11.1,25.0,-0.137,0.064,0.1951
@@ -400,9 +400,9 @@ ATV,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,110,43,39.1,30.5,48.4,0.195,0.079,0.
 ATV,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,122,38,31.1,23.6,39.8,0.029,0.079,0.138
 ATV,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,82,24,29.3,20.5,39.9,-0.012,0.079,0.138
 ATV,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,68,16,23.5,15.0,34.9,-0.143,0.079,0.138
-ATV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,147,32,21.8,15.9,29.1,-0.185,0.111,0.0136
-ATV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,200,59,29.5,23.6,36.2,-0.007,0.111,0.0136
-ATV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,186,68,36.6,30.0,43.7,0.143,0.111,0.0136
+ATV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,149,32,21.5,15.6,28.7,-0.192,0.115,0.0112
+ATV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,198,59,29.8,23.9,36.5,-0.001,0.115,0.0112
+ATV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,186,68,36.6,30.0,43.7,0.143,0.115,0.0112
 ATV,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,104,28,26.9,19.3,36.2,-0.065,0.0,0.7143
 ATV,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,90,24,26.7,18.6,36.6,-0.07,0.0,0.7143
 ATV,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,132,41,31.1,23.8,39.4,0.027,0.0,0.7143
@@ -454,9 +454,9 @@ ATV,Benedek Lazslo Nagy_shooter_pos_CB,Benedek Lazslo Nagy,shooter_pos,CB,2,89,3
 ATV,Benedek Lazslo Nagy_shooter_pos_RB,Benedek Lazslo Nagy,shooter_pos,RB,3,105,36,34.3,25.9,43.8,0.053,0.092,0.1172
 ATV,Benedek Lazslo Nagy_shooter_pos_RW,Benedek Lazslo Nagy,shooter_pos,RW,4,69,20,29.0,19.6,40.6,-0.061,0.092,0.1172
 ATV,Benedek Lazslo Nagy_shooter_pos_PV,Benedek Lazslo Nagy,shooter_pos,PV,5,59,15,25.4,16.1,37.8,-0.141,0.092,0.1172
-ATV,Benedek Lazslo Nagy_shot_diff_hard,Benedek Lazslo Nagy,shot_diff,hard,0,123,29,23.6,16.9,31.8,-0.184,0.117,0.0167
-ATV,Benedek Lazslo Nagy_shot_diff_medium,Benedek Lazslo Nagy,shot_diff,medium,1,170,52,30.6,24.2,37.9,-0.026,0.117,0.0167
-ATV,Benedek Lazslo Nagy_shot_diff_easy,Benedek Lazslo Nagy,shot_diff,easy,2,160,63,39.4,32.1,47.1,0.159,0.117,0.0167
+ATV,Benedek Lazslo Nagy_shot_diff_hard,Benedek Lazslo Nagy,shot_diff,hard,0,124,29,23.4,16.8,31.6,-0.188,0.119,0.0153
+ATV,Benedek Lazslo Nagy_shot_diff_medium,Benedek Lazslo Nagy,shot_diff,medium,1,169,52,30.8,24.3,38.1,-0.022,0.119,0.0153
+ATV,Benedek Lazslo Nagy_shot_diff_easy,Benedek Lazslo Nagy,shot_diff,easy,2,160,63,39.4,32.1,47.1,0.159,0.119,0.0153
 ATV,Benedek Lazslo Nagy_shot_in_stint_band_1-5,Benedek Lazslo Nagy,shot_in_stint_band,1-5,0,72,21,29.2,19.9,40.5,-0.057,0.0,0.8993
 ATV,Benedek Lazslo Nagy_shot_in_stint_band_6-10,Benedek Lazslo Nagy,shot_in_stint_band,6-10,1,68,20,29.4,19.9,41.1,-0.052,0.0,0.8993
 ATV,Benedek Lazslo Nagy_shot_in_stint_band_11-20,Benedek Lazslo Nagy,shot_in_stint_band,11-20,2,112,37,33.0,25.0,42.2,0.027,0.0,0.8993
@@ -508,9 +508,9 @@ ATV,César Pérez_shooter_pos_CB,César Pérez,shooter_pos,CB,2,16,5,31.2,14.2,5
 ATV,César Pérez_shooter_pos_RB,César Pérez,shooter_pos,RB,3,15,2,13.3,3.7,37.9,-0.187,0.0,0.799
 ATV,César Pérez_shooter_pos_RW,César Pérez,shooter_pos,RW,4,12,3,25.0,8.9,53.2,0.113,0.0,0.799
 ATV,César Pérez_shooter_pos_PV,César Pérez,shooter_pos,PV,5,9,1,11.1,2.0,43.5,-0.255,0.0,0.799
-ATV,César Pérez_shot_diff_hard,César Pérez,shot_diff,hard,0,18,3,16.7,5.8,39.2,-0.093,0.0,0.7898
-ATV,César Pérez_shot_diff_medium,César Pérez,shot_diff,medium,1,29,7,24.1,12.2,42.1,0.093,0.0,0.7898
-ATV,César Pérez_shot_diff_easy,César Pérez,shot_diff,easy,2,22,4,18.2,7.3,38.5,-0.054,0.0,0.7898
+ATV,César Pérez_shot_diff_hard,César Pérez,shot_diff,hard,0,19,3,15.8,5.5,37.6,-0.117,0.0,0.7109
+ATV,César Pérez_shot_diff_medium,César Pérez,shot_diff,medium,1,28,7,25.0,12.7,43.4,0.113,0.0,0.7109
+ATV,César Pérez_shot_diff_easy,César Pérez,shot_diff,easy,2,22,4,18.2,7.3,38.5,-0.054,0.0,0.7109
 ATV,César Pérez_shot_in_stint_band_1-5,César Pérez,shot_in_stint_band,1-5,0,26,6,23.1,11.0,42.1,0.068,0.0,0.6229
 ATV,César Pérez_shot_in_stint_band_6-10,César Pérez,shot_in_stint_band,6-10,1,17,4,23.5,9.6,47.3,0.078,0.0,0.6229
 ATV,César Pérez_shot_in_stint_band_11-20,César Pérez,shot_in_stint_band,11-20,2,20,4,20.0,8.1,41.6,-0.007,0.0,0.6229
@@ -644,9 +644,9 @@ BAR,Hallgrímsson_shooter_pos_CB,Hallgrímsson,shooter_pos,CB,2,115,44,38.3,29.9
 BAR,Hallgrímsson_shooter_pos_RB,Hallgrímsson,shooter_pos,RB,3,79,29,36.7,26.9,47.7,0.121,0.144,0.0217
 BAR,Hallgrímsson_shooter_pos_RW,Hallgrímsson,shooter_pos,RW,4,34,13,38.2,23.9,55.0,0.153,0.144,0.0217
 BAR,Hallgrímsson_shooter_pos_PV,Hallgrímsson,shooter_pos,PV,5,55,9,16.4,8.9,28.3,-0.348,0.144,0.0217
-BAR,Hallgrímsson_shot_diff_hard,Hallgrímsson,shot_diff,hard,0,103,22,21.4,14.5,30.2,-0.22,0.123,0.0188
-BAR,Hallgrímsson_shot_diff_medium,Hallgrímsson,shot_diff,medium,1,147,45,30.6,23.7,38.5,-0.008,0.123,0.0188
-BAR,Hallgrímsson_shot_diff_easy,Hallgrímsson,shot_diff,easy,2,147,56,38.1,30.6,46.2,0.15,0.123,0.0188
+BAR,Hallgrímsson_shot_diff_hard,Hallgrímsson,shot_diff,hard,0,103,22,21.4,14.5,30.2,-0.22,0.125,0.0166
+BAR,Hallgrímsson_shot_diff_medium,Hallgrímsson,shot_diff,medium,1,148,45,30.4,23.6,38.2,-0.013,0.125,0.0166
+BAR,Hallgrímsson_shot_diff_easy,Hallgrímsson,shot_diff,easy,2,146,56,38.4,30.9,46.4,0.155,0.125,0.0166
 BAR,Hallgrímsson_shot_in_stint_band_1-5,Hallgrímsson,shot_in_stint_band,1-5,0,88,29,33.0,24.0,43.3,0.042,0.0,0.8103
 BAR,Hallgrímsson_shot_in_stint_band_6-10,Hallgrímsson,shot_in_stint_band,6-10,1,69,23,33.3,23.4,45.1,0.05,0.0,0.8103
 BAR,Hallgrímsson_shot_in_stint_band_11-20,Hallgrímsson,shot_in_stint_band,11-20,2,114,36,31.6,23.8,40.6,0.013,0.0,0.8103
@@ -749,9 +749,9 @@ BAR,Novaković_shooter_pos_CB,Novaković,shooter_pos,CB,2,16,5,31.2,14.2,55.6,-0
 BAR,Novaković_shooter_pos_RB,Novaković,shooter_pos,RB,3,15,7,46.7,24.8,69.9,0.148,0.0,0.57
 BAR,Novaković_shooter_pos_RW,Novaković,shooter_pos,RW,4,9,3,33.3,12.1,64.6,-0.125,0.0,0.57
 BAR,Novaković_shooter_pos_PV,Novaković,shooter_pos,PV,5,14,4,28.6,11.7,54.6,-0.228,0.0,0.57
-BAR,Novaković_shot_diff_hard,Novaković,shot_diff,hard,0,16,4,25.0,10.2,49.5,-0.308,0.0,0.4312
-BAR,Novaković_shot_diff_medium,Novaković,shot_diff,medium,1,35,15,42.9,28.0,59.1,0.072,0.0,0.4312
-BAR,Novaković_shot_diff_easy,Novaković,shot_diff,easy,2,38,16,42.1,27.9,57.8,0.057,0.0,0.4312
+BAR,Novaković_shot_diff_hard,Novaković,shot_diff,hard,0,16,4,25.0,10.2,49.5,-0.308,0.0,0.4167
+BAR,Novaković_shot_diff_medium,Novaković,shot_diff,medium,1,34,15,44.1,28.9,60.5,0.097,0.0,0.4167
+BAR,Novaković_shot_diff_easy,Novaković,shot_diff,easy,2,39,16,41.0,27.1,56.6,0.035,0.0,0.4167
 BAR,Novaković_shot_in_stint_band_1-5,Novaković,shot_in_stint_band,1-5,0,31,10,32.3,18.6,49.9,-0.148,0.0,0.7083
 BAR,Novaković_shot_in_stint_band_6-10,Novaković,shot_in_stint_band,6-10,1,30,12,40.0,24.6,57.7,0.014,0.0,0.7083
 BAR,Novaković_shot_in_stint_band_11-20,Novaković,shot_in_stint_band,11-20,2,26,11,42.3,25.5,61.1,0.061,0.0,0.7083
@@ -796,9 +796,9 @@ BID,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,120,44,36.7,28.6,45.6,0.197,0.149,0.
 BID,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,69,11,15.9,9.1,26.3,-0.282,0.149,0.0043
 BID,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,81,16,19.8,12.5,29.7,-0.183,0.149,0.0043
 BID,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,1,1,100.0,20.7,100.0,2.038,0.149,0.0043
-BID,ALL_shot_diff_hard,ALL,shot_diff,hard,0,143,25,17.5,12.1,24.5,-0.241,0.141,0.0015
-BID,ALL_shot_diff_medium,ALL,shot_diff,medium,1,175,46,26.3,20.3,33.3,-0.027,0.141,0.0015
-BID,ALL_shot_diff_easy,ALL,shot_diff,easy,2,235,81,34.5,28.7,40.8,0.151,0.141,0.0015
+BID,ALL_shot_diff_hard,ALL,shot_diff,hard,0,145,26,17.9,12.5,25.0,-0.229,0.138,0.0019
+BID,ALL_shot_diff_medium,ALL,shot_diff,medium,1,176,46,26.1,20.2,33.1,-0.03,0.138,0.0019
+BID,ALL_shot_diff_easy,ALL,shot_diff,easy,2,232,80,34.5,28.7,40.8,0.152,0.138,0.0019
 BID,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,138,45,32.6,25.4,40.8,0.112,0.04,0.2742
 BID,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,117,33,28.2,20.8,37.0,0.016,0.04,0.2742
 BID,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,170,46,27.1,20.9,34.2,-0.01,0.04,0.2742
@@ -904,9 +904,9 @@ BID,Jakub Skrzyniarz_shooter_pos_CB,Jakub Skrzyniarz,shooter_pos,CB,2,9,2,22.2,6
 BID,Jakub Skrzyniarz_shooter_pos_RB,Jakub Skrzyniarz,shooter_pos,RB,3,17,9,52.9,31.0,73.8,0.325,0.161,0.2577
 BID,Jakub Skrzyniarz_shooter_pos_RW,Jakub Skrzyniarz,shooter_pos,RW,4,5,1,20.0,3.6,62.4,-0.377,0.161,0.2577
 BID,Jakub Skrzyniarz_shooter_pos_PV,Jakub Skrzyniarz,shooter_pos,PV,5,5,3,60.0,23.1,88.2,0.468,0.161,0.2577
-BID,Jakub Skrzyniarz_shot_diff_hard,Jakub Skrzyniarz,shot_diff,hard,0,12,5,41.7,19.3,68.0,0.099,0.0,0.7299
-BID,Jakub Skrzyniarz_shot_diff_medium,Jakub Skrzyniarz,shot_diff,medium,1,20,6,30.0,14.5,51.9,-0.145,0.0,0.7299
-BID,Jakub Skrzyniarz_shot_diff_easy,Jakub Skrzyniarz,shot_diff,easy,2,25,10,40.0,23.4,59.3,0.065,0.0,0.7299
+BID,Jakub Skrzyniarz_shot_diff_hard,Jakub Skrzyniarz,shot_diff,hard,0,13,6,46.2,23.2,70.9,0.189,0.0,0.6404
+BID,Jakub Skrzyniarz_shot_diff_medium,Jakub Skrzyniarz,shot_diff,medium,1,20,6,30.0,14.5,51.9,-0.145,0.0,0.6404
+BID,Jakub Skrzyniarz_shot_diff_easy,Jakub Skrzyniarz,shot_diff,easy,2,24,9,37.5,21.2,57.3,0.014,0.0,0.6404
 BID,Jakub Skrzyniarz_shot_in_stint_band_1-5,Jakub Skrzyniarz,shot_in_stint_band,1-5,0,15,4,26.7,10.9,52.0,-0.219,0.256,0.0815
 BID,Jakub Skrzyniarz_shot_in_stint_band_6-10,Jakub Skrzyniarz,shot_in_stint_band,6-10,1,10,1,10.0,1.8,40.4,-0.661,0.256,0.0815
 BID,Jakub Skrzyniarz_shot_in_stint_band_11-20,Jakub Skrzyniarz,shot_in_stint_band,11-20,2,20,9,45.0,25.8,65.8,0.166,0.256,0.0815
@@ -955,9 +955,9 @@ BID,Leo Maciel_shooter_pos_RB,Leo Maciel,shooter_pos,RB,3,79,25,31.6,22.4,42.5,0
 BID,Leo Maciel_shooter_pos_RW,Leo Maciel,shooter_pos,RW,4,45,6,13.3,6.3,26.2,-0.358,0.159,0.0187
 BID,Leo Maciel_shooter_pos_PV,Leo Maciel,shooter_pos,PV,5,51,12,23.5,14.0,36.8,-0.093,0.159,0.0187
 BID,Leo Maciel_shooter_pos_GK,Leo Maciel,shooter_pos,GK,6,1,1,100.0,20.7,100.0,2.036,0.159,0.0187
-BID,Leo Maciel_shot_diff_hard,Leo Maciel,shot_diff,hard,0,88,13,14.8,8.8,23.7,-0.316,0.173,0.0022
-BID,Leo Maciel_shot_diff_medium,Leo Maciel,shot_diff,medium,1,108,29,26.9,19.4,35.9,-0.016,0.173,0.0022
-BID,Leo Maciel_shot_diff_easy,Leo Maciel,shot_diff,easy,2,145,52,35.9,28.5,43.9,0.179,0.173,0.0022
+BID,Leo Maciel_shot_diff_hard,Leo Maciel,shot_diff,hard,0,89,13,14.6,8.7,23.4,-0.321,0.18,0.0014
+BID,Leo Maciel_shot_diff_medium,Leo Maciel,shot_diff,medium,1,109,29,26.6,19.2,35.6,-0.022,0.18,0.0014
+BID,Leo Maciel_shot_diff_easy,Leo Maciel,shot_diff,easy,2,143,52,36.4,28.9,44.5,0.189,0.18,0.0014
 BID,Leo Maciel_shot_in_stint_band_1-5,Leo Maciel,shot_in_stint_band,1-5,0,79,28,35.4,25.8,46.4,0.17,0.102,0.0868
 BID,Leo Maciel_shot_in_stint_band_6-10,Leo Maciel,shot_in_stint_band,6-10,1,72,24,33.3,23.5,44.8,0.125,0.102,0.0868
 BID,Leo Maciel_shot_in_stint_band_11-20,Leo Maciel,shot_in_stint_band,11-20,2,108,23,21.3,14.6,29.9,-0.146,0.102,0.0868
@@ -1202,9 +1202,9 @@ CAS,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,101,35,34.7,26.1,44.3,0.182,0.107,0.
 CAS,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,85,15,17.6,11.0,27.1,-0.21,0.107,0.047
 CAS,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,74,19,25.7,17.1,36.7,-0.014,0.107,0.047
 CAS,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,2,0,0.0,0.0,65.8,-1.077,0.107,0.047
-CAS,ALL_shot_diff_hard,ALL,shot_diff,hard,0,155,27,17.4,12.3,24.2,-0.216,0.132,0.0032
-CAS,ALL_shot_diff_medium,ALL,shot_diff,medium,1,205,54,26.3,20.8,32.8,0.001,0.132,0.0032
-CAS,ALL_shot_diff_easy,ALL,shot_diff,easy,2,184,62,33.7,27.3,40.8,0.162,0.132,0.0032
+CAS,ALL_shot_diff_hard,ALL,shot_diff,hard,0,154,27,17.5,12.3,24.3,-0.213,0.134,0.0029
+CAS,ALL_shot_diff_medium,ALL,shot_diff,medium,1,201,52,25.9,20.3,32.3,-0.009,0.134,0.0029
+CAS,ALL_shot_diff_easy,ALL,shot_diff,easy,2,189,64,33.9,27.5,40.9,0.165,0.134,0.0029
 CAS,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,115,30,26.1,18.9,34.8,-0.005,0.0,0.7172
 CAS,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,92,20,21.7,14.5,31.2,-0.107,0.0,0.7172
 CAS,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,156,42,26.9,20.6,34.4,0.014,0.0,0.7172
@@ -1257,9 +1257,9 @@ CAS,Juan Manuel Bar_shooter_pos_RB,Juan Manuel Bar,shooter_pos,RB,3,83,31,37.3,2
 CAS,Juan Manuel Bar_shooter_pos_RW,Juan Manuel Bar,shooter_pos,RW,4,60,10,16.7,9.3,28.0,-0.232,0.112,0.0688
 CAS,Juan Manuel Bar_shooter_pos_PV,Juan Manuel Bar,shooter_pos,PV,5,59,13,22.0,13.4,34.1,-0.096,0.112,0.0688
 CAS,Juan Manuel Bar_shooter_pos_GK,Juan Manuel Bar,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-1.073,0.112,0.0688
-CAS,Juan Manuel Bar_shot_diff_hard,Juan Manuel Bar,shot_diff,hard,0,118,21,17.8,11.9,25.7,-0.202,0.147,0.0039
-CAS,Juan Manuel Bar_shot_diff_medium,Juan Manuel Bar,shot_diff,medium,1,159,38,23.9,17.9,31.1,-0.051,0.147,0.0039
-CAS,Juan Manuel Bar_shot_diff_easy,Juan Manuel Bar,shot_diff,easy,2,144,51,35.4,28.1,43.5,0.202,0.147,0.0039
+CAS,Juan Manuel Bar_shot_diff_hard,Juan Manuel Bar,shot_diff,hard,0,116,21,18.1,12.2,26.1,-0.194,0.15,0.0032
+CAS,Juan Manuel Bar_shot_diff_medium,Juan Manuel Bar,shot_diff,medium,1,156,36,23.1,17.2,30.3,-0.071,0.15,0.0032
+CAS,Juan Manuel Bar_shot_diff_easy,Juan Manuel Bar,shot_diff,easy,2,149,53,35.6,28.3,43.5,0.205,0.15,0.0032
 CAS,Juan Manuel Bar_shot_in_stint_band_1-5,Juan Manuel Bar,shot_in_stint_band,1-5,0,72,22,30.6,21.1,42.0,0.098,0.0,0.6795
 CAS,Juan Manuel Bar_shot_in_stint_band_6-10,Juan Manuel Bar,shot_in_stint_band,6-10,1,65,14,21.5,13.3,33.0,-0.108,0.0,0.6795
 CAS,Juan Manuel Bar_shot_in_stint_band_11-20,Juan Manuel Bar,shot_in_stint_band,11-20,2,115,29,25.2,18.2,33.9,-0.021,0.0,0.6795
@@ -1312,9 +1312,9 @@ CAS,Santiago Giovagnola_shooter_pos_RB,Santiago Giovagnola,shooter_pos,RB,3,18,4
 CAS,Santiago Giovagnola_shooter_pos_RW,Santiago Giovagnola,shooter_pos,RW,4,25,5,20.0,8.9,39.1,-0.162,0.202,0.0763
 CAS,Santiago Giovagnola_shooter_pos_PV,Santiago Giovagnola,shooter_pos,PV,5,15,6,40.0,19.8,64.3,0.28,0.202,0.0763
 CAS,Santiago Giovagnola_shooter_pos_GK,Santiago Giovagnola,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-1.089,0.202,0.0763
-CAS,Santiago Giovagnola_shot_diff_hard,Santiago Giovagnola,shot_diff,hard,0,37,6,16.2,7.7,31.1,-0.26,0.114,0.1641
-CAS,Santiago Giovagnola_shot_diff_medium,Santiago Giovagnola,shot_diff,medium,1,46,16,34.8,22.7,49.2,0.173,0.114,0.1641
-CAS,Santiago Giovagnola_shot_diff_easy,Santiago Giovagnola,shot_diff,easy,2,40,11,27.5,16.1,42.8,0.015,0.114,0.1641
+CAS,Santiago Giovagnola_shot_diff_hard,Santiago Giovagnola,shot_diff,hard,0,38,6,15.8,7.4,30.4,-0.272,0.131,0.1278
+CAS,Santiago Giovagnola_shot_diff_medium,Santiago Giovagnola,shot_diff,medium,1,45,16,35.6,23.2,50.2,0.189,0.131,0.1278
+CAS,Santiago Giovagnola_shot_diff_easy,Santiago Giovagnola,shot_diff,easy,2,40,11,27.5,16.1,42.8,0.015,0.131,0.1278
 CAS,Santiago Giovagnola_shot_in_stint_band_1-5,Santiago Giovagnola,shot_in_stint_band,1-5,0,43,8,18.6,9.7,32.6,-0.197,0.144,0.1355
 CAS,Santiago Giovagnola_shot_in_stint_band_6-10,Santiago Giovagnola,shot_in_stint_band,6-10,1,27,6,22.2,10.6,40.8,-0.107,0.144,0.1355
 CAS,Santiago Giovagnola_shot_in_stint_band_11-20,Santiago Giovagnola,shot_in_stint_band,11-20,2,41,13,31.7,19.6,47.0,0.107,0.144,0.1355
@@ -1366,9 +1366,9 @@ CNG,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,130,27,20.8,14.7,28.5,-0.027,0.044,0
 CNG,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,86,22,25.6,17.5,35.7,0.087,0.044,0.3037
 CNG,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,91,14,15.4,9.4,24.2,-0.167,0.044,0.3037
 CNG,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,80,14,17.5,10.7,27.3,-0.11,0.044,0.3037
-CNG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,142,21,14.8,9.9,21.6,-0.184,0.12,0.0085
-CNG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,207,43,20.8,15.8,26.8,-0.027,0.12,0.0085
-CNG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,172,50,29.1,22.8,36.3,0.165,0.12,0.0085
+CNG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,145,21,14.5,9.7,21.1,-0.193,0.122,0.0079
+CNG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,203,43,21.2,16.1,27.3,-0.017,0.122,0.0079
+CNG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,173,50,28.9,22.7,36.1,0.162,0.122,0.0079
 CNG,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,125,24,19.2,13.3,27.0,-0.066,0.076,0.1129
 CNG,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,100,20,20.0,13.3,28.9,-0.046,0.076,0.1129
 CNG,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,151,28,18.5,13.2,25.5,-0.083,0.076,0.1129
@@ -1420,9 +1420,9 @@ CNG,Ivan Panjan_shooter_pos_CB,Ivan Panjan,shooter_pos,CB,2,92,20,21.7,14.5,31.2
 CNG,Ivan Panjan_shooter_pos_RB,Ivan Panjan,shooter_pos,RB,3,61,16,26.2,16.8,38.4,0.089,0.0,0.637
 CNG,Ivan Panjan_shooter_pos_RW,Ivan Panjan,shooter_pos,RW,4,68,10,14.7,8.2,25.0,-0.199,0.0,0.637
 CNG,Ivan Panjan_shooter_pos_PV,Ivan Panjan,shooter_pos,PV,5,51,11,21.6,12.5,34.6,-0.02,0.0,0.637
-CNG,Ivan Panjan_shot_diff_hard,Ivan Panjan,shot_diff,hard,0,103,16,15.5,9.8,23.8,-0.176,0.109,0.0404
-CNG,Ivan Panjan_shot_diff_medium,Ivan Panjan,shot_diff,medium,1,142,30,21.1,15.2,28.6,-0.031,0.109,0.0404
-CNG,Ivan Panjan_shot_diff_easy,Ivan Panjan,shot_diff,easy,2,130,38,29.2,22.1,37.6,0.156,0.109,0.0404
+CNG,Ivan Panjan_shot_diff_hard,Ivan Panjan,shot_diff,hard,0,105,16,15.2,9.6,23.3,-0.184,0.101,0.0536
+CNG,Ivan Panjan_shot_diff_medium,Ivan Panjan,shot_diff,medium,1,140,31,22.1,16.1,29.7,-0.006,0.101,0.0536
+CNG,Ivan Panjan_shot_diff_easy,Ivan Panjan,shot_diff,easy,2,130,37,28.5,21.4,36.7,0.139,0.101,0.0536
 CNG,Ivan Panjan_shot_in_stint_band_1-5,Ivan Panjan,shot_in_stint_band,1-5,0,78,14,17.9,11.0,27.9,-0.111,0.097,0.09
 CNG,Ivan Panjan_shot_in_stint_band_6-10,Ivan Panjan,shot_in_stint_band,6-10,1,65,11,16.9,9.7,27.8,-0.138,0.097,0.09
 CNG,Ivan Panjan_shot_in_stint_band_11-20,Ivan Panjan,shot_in_stint_band,11-20,2,105,21,20.0,13.5,28.6,-0.059,0.097,0.09
@@ -1473,9 +1473,9 @@ CNG,Mateo Pallas_shooter_pos_CB,Mateo Pallas,shooter_pos,CB,2,38,7,18.4,9.2,33.4
 CNG,Mateo Pallas_shooter_pos_RB,Mateo Pallas,shooter_pos,RB,3,25,6,24.0,11.5,43.4,0.083,0.051,0.368
 CNG,Mateo Pallas_shooter_pos_RW,Mateo Pallas,shooter_pos,RW,4,23,4,17.4,7.0,37.1,-0.081,0.051,0.368
 CNG,Mateo Pallas_shooter_pos_PV,Mateo Pallas,shooter_pos,PV,5,29,3,10.3,3.6,26.4,-0.286,0.051,0.368
-CNG,Mateo Pallas_shot_diff_hard,Mateo Pallas,shot_diff,hard,0,39,5,12.8,5.6,26.7,-0.209,0.086,0.2128
-CNG,Mateo Pallas_shot_diff_medium,Mateo Pallas,shot_diff,medium,1,65,13,20.0,12.1,31.3,-0.014,0.086,0.2128
-CNG,Mateo Pallas_shot_diff_easy,Mateo Pallas,shot_diff,easy,2,42,12,28.6,17.2,43.6,0.187,0.086,0.2128
+CNG,Mateo Pallas_shot_diff_hard,Mateo Pallas,shot_diff,hard,0,40,5,12.5,5.5,26.1,-0.218,0.121,0.1259
+CNG,Mateo Pallas_shot_diff_medium,Mateo Pallas,shot_diff,medium,1,63,12,19.0,11.2,30.4,-0.038,0.121,0.1259
+CNG,Mateo Pallas_shot_diff_easy,Mateo Pallas,shot_diff,easy,2,43,13,30.2,18.6,45.1,0.223,0.121,0.1259
 CNG,Mateo Pallas_shot_in_stint_band_1-5,Mateo Pallas,shot_in_stint_band,1-5,0,47,10,21.3,12.0,34.9,0.018,0.0,0.7011
 CNG,Mateo Pallas_shot_in_stint_band_6-10,Mateo Pallas,shot_in_stint_band,6-10,1,35,9,25.7,14.2,42.1,0.123,0.0,0.7011
 CNG,Mateo Pallas_shot_in_stint_band_11-20,Mateo Pallas,shot_in_stint_band,11-20,2,46,7,15.2,7.6,28.2,-0.139,0.0,0.7011
@@ -1525,9 +1525,9 @@ CQN,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,92,22,23.9,16.4,33.6,-0.017,0.017,0.
 CQN,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,85,17,20.0,12.9,29.7,-0.111,0.017,0.3971
 CQN,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,60,14,23.3,14.4,35.4,-0.03,0.017,0.3971
 CQN,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,4,2,50.0,15.0,85.0,0.532,0.017,0.3971
-CQN,ALL_shot_diff_hard,ALL,shot_diff,hard,0,156,31,19.9,14.4,26.8,-0.114,0.065,0.1187
-CQN,ALL_shot_diff_medium,ALL,shot_diff,medium,1,166,39,23.5,17.7,30.5,-0.026,0.065,0.1187
-CQN,ALL_shot_diff_easy,ALL,shot_diff,easy,2,206,60,29.1,23.3,35.7,0.102,0.065,0.1187
+CQN,ALL_shot_diff_hard,ALL,shot_diff,hard,0,158,31,19.6,14.2,26.5,-0.121,0.06,0.1404
+CQN,ALL_shot_diff_medium,ALL,shot_diff,medium,1,164,40,24.4,18.5,31.5,-0.005,0.06,0.1404
+CQN,ALL_shot_diff_easy,ALL,shot_diff,easy,2,206,59,28.6,22.9,35.2,0.091,0.06,0.1404
 CQN,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,132,42,31.8,24.5,40.2,0.16,0.079,0.0972
 CQN,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,106,28,26.4,19.0,35.5,0.041,0.079,0.0972
 CQN,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,153,31,20.3,14.7,27.3,-0.105,0.079,0.0972
@@ -1633,9 +1633,9 @@ CQN,Decsi Gabor_shooter_pos_RB,Decsi Gabor,shooter_pos,RB,3,45,8,17.8,9.3,31.3,-
 CQN,Decsi Gabor_shooter_pos_RW,Decsi Gabor,shooter_pos,RW,4,39,6,15.4,7.2,29.7,-0.141,0.103,0.1818
 CQN,Decsi Gabor_shooter_pos_PV,Decsi Gabor,shooter_pos,PV,5,35,5,14.3,6.3,29.4,-0.172,0.103,0.1818
 CQN,Decsi Gabor_shooter_pos_GK,Decsi Gabor,shooter_pos,GK,6,3,1,33.3,6.1,79.2,0.283,0.103,0.1818
-CQN,Decsi Gabor_shot_diff_hard,Decsi Gabor,shot_diff,hard,0,74,11,14.9,8.5,24.7,-0.156,0.035,0.3149
-CQN,Decsi Gabor_shot_diff_medium,Decsi Gabor,shot_diff,medium,1,79,18,22.8,14.9,33.2,0.048,0.035,0.3149
-CQN,Decsi Gabor_shot_diff_easy,Decsi Gabor,shot_diff,easy,2,92,22,23.9,16.4,33.6,0.074,0.035,0.3149
+CQN,Decsi Gabor_shot_diff_hard,Decsi Gabor,shot_diff,hard,0,76,11,14.5,8.3,24.1,-0.167,0.056,0.2496
+CQN,Decsi Gabor_shot_diff_medium,Decsi Gabor,shot_diff,medium,1,77,19,24.7,16.4,35.4,0.092,0.056,0.2496
+CQN,Decsi Gabor_shot_diff_easy,Decsi Gabor,shot_diff,easy,2,92,21,22.8,15.4,32.4,0.049,0.056,0.2496
 CQN,Decsi Gabor_shot_in_stint_band_1-5,Decsi Gabor,shot_in_stint_band,1-5,0,61,17,27.9,18.2,40.2,0.165,0.098,0.1487
 CQN,Decsi Gabor_shot_in_stint_band_6-10,Decsi Gabor,shot_in_stint_band,6-10,1,49,13,26.5,16.2,40.3,0.135,0.098,0.1487
 CQN,Decsi Gabor_shot_in_stint_band_11-20,Decsi Gabor,shot_in_stint_band,11-20,2,72,10,13.9,7.7,23.7,-0.184,0.098,0.1487
@@ -1802,9 +1802,9 @@ EON,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,103,41,39.8,30.9,49.5,0.18,0.131,0.0
 EON,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,84,18,21.4,14.0,31.3,-0.223,0.131,0.0124
 EON,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,65,16,24.6,15.8,36.3,-0.147,0.131,0.0124
 EON,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,2,2,100.0,34.2,100.0,1.956,0.131,0.0124
-EON,ALL_shot_diff_hard,ALL,shot_diff,hard,0,153,33,21.6,15.8,28.7,-0.219,0.229,0.0
-EON,ALL_shot_diff_medium,ALL,shot_diff,medium,1,207,50,24.2,18.8,30.4,-0.158,0.229,0.0
-EON,ALL_shot_diff_easy,ALL,shot_diff,easy,2,201,92,45.8,39.0,52.7,0.301,0.229,0.0
+EON,ALL_shot_diff_hard,ALL,shot_diff,hard,0,156,33,21.2,15.5,28.2,-0.229,0.232,0.0
+EON,ALL_shot_diff_medium,ALL,shot_diff,medium,1,205,50,24.4,19.0,30.7,-0.152,0.232,0.0
+EON,ALL_shot_diff_easy,ALL,shot_diff,easy,2,200,92,46.0,39.2,52.9,0.306,0.232,0.0
 EON,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,142,50,35.2,27.8,43.4,0.085,0.021,0.355
 EON,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,111,29,26.1,18.9,35.0,-0.112,0.021,0.355
 EON,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,166,48,28.9,22.6,36.2,-0.05,0.021,0.355
@@ -1857,9 +1857,9 @@ EON,Pau Guitart_shooter_pos_RB,Pau Guitart,shooter_pos,RB,3,80,35,43.8,33.4,54.7
 EON,Pau Guitart_shooter_pos_RW,Pau Guitart,shooter_pos,RW,4,66,10,15.2,8.4,25.7,-0.43,0.172,0.0035
 EON,Pau Guitart_shooter_pos_PV,Pau Guitart,shooter_pos,PV,5,41,11,26.8,15.7,41.9,-0.14,0.172,0.0035
 EON,Pau Guitart_shooter_pos_GK,Pau Guitart,shooter_pos,GK,6,2,2,100.0,34.2,100.0,1.912,0.172,0.0035
-EON,Pau Guitart_shot_diff_hard,Pau Guitart,shot_diff,hard,0,114,23,20.2,13.8,28.5,-0.298,0.252,0.0
-EON,Pau Guitart_shot_diff_medium,Pau Guitart,shot_diff,medium,1,157,42,26.8,20.4,34.2,-0.142,0.252,0.0
-EON,Pau Guitart_shot_diff_easy,Pau Guitart,shot_diff,easy,2,162,79,48.8,41.2,56.4,0.317,0.252,0.0
+EON,Pau Guitart_shot_diff_hard,Pau Guitart,shot_diff,hard,0,117,23,19.7,13.5,27.8,-0.311,0.257,0.0
+EON,Pau Guitart_shot_diff_medium,Pau Guitart,shot_diff,medium,1,155,42,27.1,20.7,34.6,-0.134,0.257,0.0
+EON,Pau Guitart_shot_diff_easy,Pau Guitart,shot_diff,easy,2,161,79,49.1,41.5,56.7,0.323,0.257,0.0
 EON,Pau Guitart_shot_in_stint_band_1-5,Pau Guitart,shot_in_stint_band,1-5,0,97,37,38.1,29.1,48.1,0.102,0.0,0.3997
 EON,Pau Guitart_shot_in_stint_band_6-10,Pau Guitart,shot_in_stint_band,6-10,1,85,26,30.6,21.8,41.0,-0.057,0.0,0.3997
 EON,Pau Guitart_shot_in_stint_band_11-20,Pau Guitart,shot_in_stint_band,11-20,2,132,38,28.8,21.8,37.0,-0.097,0.0,0.3997
@@ -1944,167 +1944,167 @@ EON,Roberto Domenech_zone_group_9m,Roberto Domenech,zone_group,9m,1,35,11,31.4,1
 EON,Roberto Domenech_zone_group_wing,Roberto Domenech,zone_group,wing,2,15,4,26.7,10.9,52.0,0.056,0.294,0.0031
 EON,Roberto Domenech_zone_group_7m,Roberto Domenech,zone_group,7m,3,12,7,58.3,32.0,80.7,0.709,0.294,0.0031
 EON,Roberto Domenech_zone_group_unknown,Roberto Domenech,zone_group,unknown,5,1,1,100.0,20.7,100.0,2.113,0.294,0.0031
-GRA,ALL_comp_ASOBAL,ALL,comp,ASOBAL,0,549,134,24.4,21.0,28.2,0.0,,
-GRA,ALL_diff_band_trailing,ALL,diff_band,trailing,0,211,59,28.0,22.3,34.4,0.081,0.091,0.0576
-GRA,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,213,42,19.7,14.9,25.6,-0.113,0.091,0.0576
-GRA,ALL_diff_band_3_to_5,ALL,diff_band,3_to_5,2,97,22,22.7,15.5,32.0,-0.041,0.091,0.0576
-GRA,ALL_diff_band_6_plus,ALL,diff_band,6_plus,3,28,11,39.3,23.6,57.6,0.321,0.091,0.0576
-GRA,ALL_gap_band_under_1min,ALL,gap_band,under_1min,0,227,57,25.1,19.9,31.1,0.016,0.0,0.7415
-GRA,ALL_gap_band_1_to_3min,ALL,gap_band,1_to_3min,1,273,69,25.3,20.5,30.7,0.02,0.0,0.7415
-GRA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,36,7,19.4,9.8,35.0,-0.12,0.0,0.7415
-GRA,ALL_numbers_even,ALL,numbers,even,0,445,121,27.2,23.3,31.5,0.064,0.121,0.0066
-GRA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,63,7,11.1,5.5,21.2,-0.354,0.121,0.0066
-GRA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,41,6,14.6,6.9,28.4,-0.248,0.121,0.0066
-GRA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,129,31,24.0,17.5,32.1,-0.009,0.0,0.7807
-GRA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,396,100,25.3,21.2,29.8,0.02,0.0,0.7807
-GRA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,71,11,15.5,8.9,25.7,-0.224,0.109,0.0417
-GRA,ALL_shooter_pos_LB,ALL,shooter_pos,LB,1,93,27,29.0,20.8,38.9,0.105,0.109,0.0417
-GRA,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,124,35,28.2,21.1,36.7,0.087,0.109,0.0417
-GRA,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,105,32,30.5,22.5,39.8,0.136,0.109,0.0417
-GRA,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,86,13,15.1,9.1,24.2,-0.235,0.109,0.0417
-GRA,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,69,15,21.7,13.6,32.8,-0.063,0.109,0.0417
-GRA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,144,27,18.8,13.2,25.9,-0.138,0.073,0.085
-GRA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,202,48,23.8,18.4,30.1,-0.015,0.073,0.085
-GRA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,203,59,29.1,23.3,35.7,0.105,0.073,0.085
-GRA,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,114,25,21.9,15.3,30.4,-0.059,0.0,0.8455
-GRA,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,101,25,24.8,17.4,34.0,0.008,0.0,0.8455
-GRA,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,162,43,26.5,20.3,33.8,0.049,0.0,0.8455
-GRA,ALL_shot_in_stint_band_21+,ALL,shot_in_stint_band,21+,3,172,41,23.8,18.1,30.7,-0.013,0.0,0.8455
-GRA,ALL_stint_band_0-10,ALL,stint_band,0-10,0,176,42,23.9,18.2,30.7,-0.013,0.0,0.9399
-GRA,ALL_stint_band_10-20,ALL,stint_band,10-20,1,116,28,24.1,17.3,32.7,-0.006,0.0,0.9399
-GRA,ALL_stint_band_20-30,ALL,stint_band,20-30,2,92,21,22.8,15.4,32.4,-0.037,0.0,0.9399
-GRA,ALL_stint_band_30+,ALL,stint_band,30+,3,165,43,26.1,20.0,33.2,0.038,0.0,0.9399
-GRA,ALL_time_band_0-10,ALL,time_band,0-10,0,93,18,19.4,12.6,28.5,-0.122,0.032,0.3495
-GRA,ALL_time_band_10-20,ALL,time_band,10-20,1,86,16,18.6,11.8,28.1,-0.142,0.032,0.3495
-GRA,ALL_time_band_20-30,ALL,time_band,20-30,2,85,19,22.4,14.8,32.3,-0.049,0.032,0.3495
-GRA,ALL_time_band_30-40,ALL,time_band,30-40,3,90,25,27.8,19.6,37.8,0.077,0.032,0.3495
-GRA,ALL_time_band_40-50,ALL,time_band,40-50,4,95,27,28.4,20.3,38.2,0.091,0.032,0.3495
-GRA,ALL_time_band_50-60,ALL,time_band,50-60,5,100,29,29.0,21.0,38.5,0.104,0.032,0.3495
-GRA,ALL_venue_home,ALL,venue,home,0,259,61,23.6,18.8,29.1,-0.02,0.0,0.6591
-GRA,ALL_venue_away,ALL,venue,away,1,290,73,25.2,20.5,30.5,0.018,0.0,0.6591
-GRA,ALL_zone_6m_L,ALL,zone,6m_L,0,70,19,27.1,18.1,38.5,0.063,0.089,0.1427
-GRA,ALL_zone_6m_C,ALL,zone,6m_C,1,151,31,20.5,14.9,27.7,-0.093,0.089,0.1427
-GRA,ALL_zone_6m_R,ALL,zone,6m_R,2,34,7,20.6,10.3,36.8,-0.092,0.089,0.1427
-GRA,ALL_zone_9m_L,ALL,zone,9m_L,3,18,6,33.3,16.3,56.3,0.197,0.089,0.1427
-GRA,ALL_zone_9m_C,ALL,zone,9m_C,4,81,27,33.3,24.0,44.1,0.197,0.089,0.1427
-GRA,ALL_zone_9m_R,ALL,zone,9m_R,5,66,20,30.3,20.6,42.2,0.132,0.089,0.1427
-GRA,ALL_zone_wing_L,ALL,zone,wing_L,6,27,3,11.1,3.9,28.1,-0.354,0.089,0.1427
-GRA,ALL_zone_wing_R,ALL,zone,wing_R,7,39,7,17.9,9.0,32.7,-0.159,0.089,0.1427
-GRA,ALL_zone_7m,ALL,zone,7m,8,37,6,16.2,7.7,31.1,-0.205,0.089,0.1427
-GRA,ALL_zone_own_half,ALL,zone,own_half,9,3,1,33.3,6.1,79.2,0.197,0.089,0.1427
-GRA,ALL_zone_group_6m,ALL,zone_group,6m,0,255,57,22.4,17.7,27.9,-0.049,0.111,0.0291
-GRA,ALL_zone_group_9m,ALL,zone_group,9m,1,165,53,32.1,25.5,39.6,0.172,0.111,0.0291
-GRA,ALL_zone_group_wing,ALL,zone_group,wing,2,66,10,15.2,8.4,25.7,-0.234,0.111,0.0291
-GRA,ALL_zone_group_7m,ALL,zone_group,7m,3,37,6,16.2,7.7,31.1,-0.205,0.111,0.0291
-GRA,ALL_zone_group_own,ALL,zone_group,own,4,3,1,33.3,6.1,79.2,0.197,0.111,0.0291
-GRA,ALL_zone_group_unknown,ALL,zone_group,unknown,5,23,7,30.4,15.6,50.9,0.135,0.111,0.0291
-GRA,Lluc Borrell_comp_ASOBAL,Lluc Borrell,comp,ASOBAL,0,114,31,27.2,19.9,36.0,0.0,,
-GRA,Lluc Borrell_diff_band_trailing,Lluc Borrell,diff_band,trailing,0,93,29,31.2,22.7,41.2,0.088,0.207,0.0161
-GRA,Lluc Borrell_diff_band_0_to_2,Lluc Borrell,diff_band,0_to_2,1,20,1,5.0,0.9,23.6,-0.646,0.207,0.0161
-GRA,Lluc Borrell_diff_band_6_plus,Lluc Borrell,diff_band,6_plus,3,1,1,100.0,20.7,100.0,2.044,0.207,0.0161
-GRA,Lluc Borrell_gap_band_under_1min,Lluc Borrell,gap_band,under_1min,0,47,15,31.9,20.4,46.2,0.104,0.0,0.6758
-GRA,Lluc Borrell_gap_band_1_to_3min,Lluc Borrell,gap_band,1_to_3min,1,60,15,25.0,15.8,37.2,-0.05,0.0,0.6758
-GRA,Lluc Borrell_gap_band_over_3min,Lluc Borrell,gap_band,over_3min,2,5,1,20.0,3.6,62.4,-0.17,0.0,0.6758
-GRA,Lluc Borrell_numbers_even,Lluc Borrell,numbers,even,0,92,27,29.3,21.0,39.3,0.048,0.04,0.3331
-GRA,Lluc Borrell_numbers_shorthanded,Lluc Borrell,numbers,shorthanded,1,17,4,23.5,9.6,47.3,-0.084,0.04,0.3331
-GRA,Lluc Borrell_numbers_powerplay,Lluc Borrell,numbers,powerplay,2,5,0,0.0,-0.0,43.4,-1.097,0.04,0.3331
-GRA,Lluc Borrell_prev_band_prev_save,Lluc Borrell,prev_band,prev_save,0,29,8,27.6,14.7,45.7,0.009,0.0,0.8902
-GRA,Lluc Borrell_prev_band_prev_goal,Lluc Borrell,prev_band,prev_goal,1,76,22,28.9,20.0,40.0,0.039,0.0,0.8902
-GRA,Lluc Borrell_shooter_pos_LW,Lluc Borrell,shooter_pos,LW,0,14,1,7.1,1.3,31.5,-0.556,0.133,0.2164
-GRA,Lluc Borrell_shooter_pos_LB,Lluc Borrell,shooter_pos,LB,1,17,7,41.2,21.6,64.0,0.296,0.133,0.2164
-GRA,Lluc Borrell_shooter_pos_CB,Lluc Borrell,shooter_pos,CB,2,29,8,27.6,14.7,45.7,0.009,0.133,0.2164
-GRA,Lluc Borrell_shooter_pos_RB,Lluc Borrell,shooter_pos,RB,3,18,7,38.9,20.3,61.4,0.25,0.133,0.2164
-GRA,Lluc Borrell_shooter_pos_RW,Lluc Borrell,shooter_pos,RW,4,19,3,15.8,5.5,37.6,-0.28,0.133,0.2164
-GRA,Lluc Borrell_shooter_pos_PV,Lluc Borrell,shooter_pos,PV,5,17,5,29.4,13.3,53.1,0.049,0.133,0.2164
-GRA,Lluc Borrell_shot_diff_hard,Lluc Borrell,shot_diff,hard,0,34,4,11.8,4.7,26.6,-0.397,0.192,0.0458
-GRA,Lluc Borrell_shot_diff_medium,Lluc Borrell,shot_diff,medium,1,39,12,30.8,18.6,46.4,0.079,0.192,0.0458
-GRA,Lluc Borrell_shot_diff_easy,Lluc Borrell,shot_diff,easy,2,41,15,36.6,23.6,51.9,0.202,0.192,0.0458
-GRA,Lluc Borrell_shot_in_stint_band_1-5,Lluc Borrell,shot_in_stint_band,1-5,0,39,8,20.5,10.8,35.5,-0.157,0.0,0.5893
-GRA,Lluc Borrell_shot_in_stint_band_6-10,Lluc Borrell,shot_in_stint_band,6-10,1,26,9,34.6,19.4,53.8,0.161,0.0,0.5893
-GRA,Lluc Borrell_shot_in_stint_band_11-20,Lluc Borrell,shot_in_stint_band,11-20,2,36,11,30.6,18.0,46.9,0.074,0.0,0.5893
-GRA,Lluc Borrell_shot_in_stint_band_21+,Lluc Borrell,shot_in_stint_band,21+,3,13,3,23.1,8.2,50.3,-0.095,0.0,0.5893
-GRA,Lluc Borrell_stint_band_0-10,Lluc Borrell,stint_band,0-10,0,58,15,25.9,16.3,38.4,-0.03,0.1,0.2443
-GRA,Lluc Borrell_stint_band_10-20,Lluc Borrell,stint_band,10-20,1,28,11,39.3,23.6,57.6,0.258,0.1,0.2443
-GRA,Lluc Borrell_stint_band_20-30,Lluc Borrell,stint_band,20-30,2,17,2,11.8,3.3,34.3,-0.397,0.1,0.2443
-GRA,Lluc Borrell_stint_band_30+,Lluc Borrell,stint_band,30+,3,11,3,27.3,9.7,56.6,0.002,0.1,0.2443
-GRA,Lluc Borrell_time_band_0-10,Lluc Borrell,time_band,0-10,0,11,1,9.1,1.6,37.7,-0.485,0.0,0.7059
-GRA,Lluc Borrell_time_band_10-20,Lluc Borrell,time_band,10-20,1,15,4,26.7,10.9,52.0,-0.012,0.0,0.7059
-GRA,Lluc Borrell_time_band_20-30,Lluc Borrell,time_band,20-30,2,18,4,22.2,9.0,45.2,-0.115,0.0,0.7059
-GRA,Lluc Borrell_time_band_30-40,Lluc Borrell,time_band,30-40,3,18,6,33.3,16.3,56.3,0.134,0.0,0.7059
-GRA,Lluc Borrell_time_band_40-50,Lluc Borrell,time_band,40-50,4,22,6,27.3,13.2,48.2,0.002,0.0,0.7059
-GRA,Lluc Borrell_time_band_50-60,Lluc Borrell,time_band,50-60,5,30,10,33.3,19.2,51.2,0.134,0.0,0.7059
-GRA,Lluc Borrell_venue_home,Lluc Borrell,venue,home,0,80,23,28.8,20.0,39.5,0.035,0.0,0.5666
-GRA,Lluc Borrell_venue_away,Lluc Borrell,venue,away,1,34,8,23.5,12.4,40.0,-0.084,0.0,0.5666
-GRA,Lluc Borrell_zone_6m_L,Lluc Borrell,zone,6m_L,0,14,3,21.4,7.6,47.6,-0.135,0.173,0.157
-GRA,Lluc Borrell_zone_6m_C,Lluc Borrell,zone,6m_C,1,36,8,22.2,11.7,38.1,-0.115,0.173,0.157
-GRA,Lluc Borrell_zone_6m_R,Lluc Borrell,zone,6m_R,2,4,1,25.0,4.6,69.9,-0.05,0.173,0.157
-GRA,Lluc Borrell_zone_9m_L,Lluc Borrell,zone,9m_L,3,4,2,50.0,15.0,85.0,0.474,0.173,0.157
-GRA,Lluc Borrell_zone_9m_C,Lluc Borrell,zone,9m_C,4,18,8,44.4,24.6,66.3,0.362,0.173,0.157
-GRA,Lluc Borrell_zone_9m_R,Lluc Borrell,zone,9m_R,5,14,6,42.9,21.4,67.4,0.33,0.173,0.157
-GRA,Lluc Borrell_zone_wing_L,Lluc Borrell,zone,wing_L,6,4,0,0.0,0.0,49.0,-1.097,0.173,0.157
-GRA,Lluc Borrell_zone_wing_R,Lluc Borrell,zone,wing_R,7,10,2,20.0,5.7,51.0,-0.17,0.173,0.157
-GRA,Lluc Borrell_zone_7m,Lluc Borrell,zone,7m,8,7,0,0.0,0.0,35.4,-1.097,0.173,0.157
-GRA,Lluc Borrell_zone_own_half,Lluc Borrell,zone,own_half,9,1,1,100.0,20.7,100.0,2.044,0.173,0.157
-GRA,Lluc Borrell_zone_group_6m,Lluc Borrell,zone_group,6m,0,54,12,22.2,13.2,34.9,-0.115,0.25,0.0193
-GRA,Lluc Borrell_zone_group_9m,Lluc Borrell,zone_group,9m,1,36,16,44.4,29.5,60.4,0.362,0.25,0.0193
-GRA,Lluc Borrell_zone_group_wing,Lluc Borrell,zone_group,wing,2,14,2,14.3,4.0,39.9,-0.322,0.25,0.0193
-GRA,Lluc Borrell_zone_group_7m,Lluc Borrell,zone_group,7m,3,7,0,0.0,0.0,35.4,-1.097,0.25,0.0193
-GRA,Lluc Borrell_zone_group_own,Lluc Borrell,zone_group,own,4,1,1,100.0,20.7,100.0,2.044,0.25,0.0193
-GRA,Lluc Borrell_zone_group_unknown,Lluc Borrell,zone_group,unknown,5,2,0,0.0,0.0,65.8,-1.097,0.25,0.0193
-GRA,Pau Panitti_comp_ASOBAL,Pau Panitti,comp,ASOBAL,0,435,103,23.7,19.9,27.9,0.0,,
-GRA,Pau Panitti_diff_band_trailing,Pau Panitti,diff_band,trailing,0,118,30,25.4,18.4,34.0,0.041,0.035,0.3141
-GRA,Pau Panitti_diff_band_0_to_2,Pau Panitti,diff_band,0_to_2,1,193,41,21.2,16.1,27.5,-0.058,0.035,0.3141
-GRA,Pau Panitti_diff_band_3_to_5,Pau Panitti,diff_band,3_to_5,2,97,22,22.7,15.5,32.0,-0.024,0.035,0.3141
-GRA,Pau Panitti_diff_band_6_plus,Pau Panitti,diff_band,6_plus,3,27,10,37.0,21.5,55.8,0.292,0.035,0.3141
-GRA,Pau Panitti_gap_band_under_1min,Pau Panitti,gap_band,under_1min,0,180,42,23.3,17.8,30.0,-0.008,0.0,0.7326
-GRA,Pau Panitti_gap_band_1_to_3min,Pau Panitti,gap_band,1_to_3min,1,213,54,25.4,20.0,31.6,0.039,0.0,0.7326
-GRA,Pau Panitti_gap_band_over_3min,Pau Panitti,gap_band,over_3min,2,31,6,19.4,9.2,36.3,-0.105,0.0,0.7326
-GRA,Pau Panitti_numbers_even,Pau Panitti,numbers,even,0,353,94,26.6,22.3,31.5,0.068,0.137,0.0062
-GRA,Pau Panitti_numbers_shorthanded,Pau Panitti,numbers,shorthanded,1,46,3,6.5,2.2,17.5,-0.5,0.137,0.0062
-GRA,Pau Panitti_numbers_powerplay,Pau Panitti,numbers,powerplay,2,36,6,16.7,7.9,31.9,-0.175,0.137,0.0062
-GRA,Pau Panitti_prev_band_prev_save,Pau Panitti,prev_band,prev_save,0,100,23,23.0,15.8,32.2,-0.016,0.0,0.7788
-GRA,Pau Panitti_prev_band_prev_goal,Pau Panitti,prev_band,prev_goal,1,320,78,24.4,20.0,29.4,0.016,0.0,0.7788
-GRA,Pau Panitti_shooter_pos_LW,Pau Panitti,shooter_pos,LW,0,57,10,17.5,9.8,29.4,-0.152,0.073,0.197
-GRA,Pau Panitti_shooter_pos_LB,Pau Panitti,shooter_pos,LB,1,76,20,26.3,17.7,37.2,0.061,0.073,0.197
-GRA,Pau Panitti_shooter_pos_CB,Pau Panitti,shooter_pos,CB,2,95,27,28.4,20.3,38.2,0.108,0.073,0.197
-GRA,Pau Panitti_shooter_pos_RB,Pau Panitti,shooter_pos,RB,3,87,25,28.7,20.3,39.0,0.115,0.073,0.197
-GRA,Pau Panitti_shooter_pos_RW,Pau Panitti,shooter_pos,RW,4,67,10,14.9,8.3,25.3,-0.223,0.073,0.197
-GRA,Pau Panitti_shooter_pos_PV,Pau Panitti,shooter_pos,PV,5,52,10,19.2,10.8,31.9,-0.108,0.073,0.197
-GRA,Pau Panitti_shot_diff_hard,Pau Panitti,shot_diff,hard,0,110,23,20.9,14.4,29.4,-0.067,0.0,0.4101
-GRA,Pau Panitti_shot_diff_medium,Pau Panitti,shot_diff,medium,1,163,36,22.1,16.4,29.1,-0.038,0.0,0.4101
-GRA,Pau Panitti_shot_diff_easy,Pau Panitti,shot_diff,easy,2,162,44,27.2,20.9,34.5,0.08,0.0,0.4101
-GRA,Pau Panitti_shot_in_stint_band_1-5,Pau Panitti,shot_in_stint_band,1-5,0,75,17,22.7,14.7,33.3,-0.024,0.0,0.9231
-GRA,Pau Panitti_shot_in_stint_band_6-10,Pau Panitti,shot_in_stint_band,6-10,1,75,16,21.3,13.6,31.9,-0.056,0.0,0.9231
-GRA,Pau Panitti_shot_in_stint_band_11-20,Pau Panitti,shot_in_stint_band,11-20,2,126,32,25.4,18.6,33.6,0.04,0.0,0.9231
-GRA,Pau Panitti_shot_in_stint_band_21+,Pau Panitti,shot_in_stint_band,21+,3,159,38,23.9,17.9,31.1,0.005,0.0,0.9231
-GRA,Pau Panitti_stint_band_0-10,Pau Panitti,stint_band,0-10,0,118,27,22.9,16.2,31.2,-0.019,0.0,0.6754
-GRA,Pau Panitti_stint_band_10-20,Pau Panitti,stint_band,10-20,1,88,17,19.3,12.4,28.8,-0.106,0.0,0.6754
-GRA,Pau Panitti_stint_band_20-30,Pau Panitti,stint_band,20-30,2,75,19,25.3,16.9,36.2,0.038,0.0,0.6754
-GRA,Pau Panitti_stint_band_30+,Pau Panitti,stint_band,30+,3,154,40,26.0,19.7,33.4,0.053,0.0,0.6754
-GRA,Pau Panitti_time_band_0-10,Pau Panitti,time_band,0-10,0,82,17,20.7,13.4,30.7,-0.071,0.0,0.5403
-GRA,Pau Panitti_time_band_10-20,Pau Panitti,time_band,10-20,1,71,12,16.9,9.9,27.3,-0.169,0.0,0.5403
-GRA,Pau Panitti_time_band_20-30,Pau Panitti,time_band,20-30,2,67,15,22.4,14.1,33.7,-0.031,0.0,0.5403
-GRA,Pau Panitti_time_band_30-40,Pau Panitti,time_band,30-40,3,72,19,26.4,17.6,37.6,0.063,0.0,0.5403
-GRA,Pau Panitti_time_band_40-50,Pau Panitti,time_band,40-50,4,73,21,28.8,19.7,40.0,0.116,0.0,0.5403
-GRA,Pau Panitti_time_band_50-60,Pau Panitti,time_band,50-60,5,70,19,27.1,18.1,38.5,0.08,0.0,0.5403
-GRA,Pau Panitti_venue_home,Pau Panitti,venue,home,0,179,38,21.2,15.9,27.8,-0.059,0.004,0.315
-GRA,Pau Panitti_venue_away,Pau Panitti,venue,away,1,256,65,25.4,20.4,31.1,0.04,0.004,0.315
-GRA,Pau Panitti_zone_6m_L,Pau Panitti,zone,6m_L,0,56,16,28.6,18.4,41.5,0.111,0.0,0.6311
-GRA,Pau Panitti_zone_6m_C,Pau Panitti,zone,6m_C,1,115,23,20.0,13.7,28.2,-0.089,0.0,0.6311
-GRA,Pau Panitti_zone_6m_R,Pau Panitti,zone,6m_R,2,30,6,20.0,9.5,37.3,-0.089,0.0,0.6311
-GRA,Pau Panitti_zone_9m_L,Pau Panitti,zone,9m_L,3,14,4,28.6,11.7,54.6,0.111,0.0,0.6311
-GRA,Pau Panitti_zone_9m_C,Pau Panitti,zone,9m_C,4,63,19,30.2,20.2,42.4,0.146,0.0,0.6311
-GRA,Pau Panitti_zone_9m_R,Pau Panitti,zone,9m_R,5,52,14,26.9,16.8,40.3,0.075,0.0,0.6311
-GRA,Pau Panitti_zone_wing_L,Pau Panitti,zone,wing_L,6,23,3,13.0,4.5,32.1,-0.277,0.0,0.6311
-GRA,Pau Panitti_zone_wing_R,Pau Panitti,zone,wing_R,7,29,5,17.2,7.6,34.5,-0.16,0.0,0.6311
-GRA,Pau Panitti_zone_7m,Pau Panitti,zone,7m,8,30,6,20.0,9.5,37.3,-0.089,0.0,0.6311
-GRA,Pau Panitti_zone_own_half,Pau Panitti,zone,own_half,9,2,0,0.0,0.0,65.8,-1.016,0.0,0.6311
-GRA,Pau Panitti_zone_group_6m,Pau Panitti,zone_group,6m,0,201,45,22.4,17.2,28.6,-0.031,0.053,0.2635
-GRA,Pau Panitti_zone_group_9m,Pau Panitti,zone_group,9m,1,129,37,28.7,21.6,37.0,0.114,0.053,0.2635
-GRA,Pau Panitti_zone_group_wing,Pau Panitti,zone_group,wing,2,52,8,15.4,8.0,27.5,-0.21,0.053,0.2635
-GRA,Pau Panitti_zone_group_7m,Pau Panitti,zone_group,7m,3,30,6,20.0,9.5,37.3,-0.089,0.053,0.2635
-GRA,Pau Panitti_zone_group_own,Pau Panitti,zone_group,own,4,2,0,0.0,0.0,65.8,-1.016,0.053,0.2635
-GRA,Pau Panitti_zone_group_unknown,Pau Panitti,zone_group,unknown,5,21,7,33.3,17.2,54.6,0.215,0.053,0.2635
+GRA,ALL_comp_ASOBAL,ALL,comp,ASOBAL,0,596,141,23.7,20.4,27.2,0.0,,
+GRA,ALL_diff_band_trailing,ALL,diff_band,trailing,0,255,66,25.9,20.9,31.6,0.052,0.078,0.0836
+GRA,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,216,42,19.4,14.7,25.2,-0.103,0.078,0.0836
+GRA,ALL_diff_band_3_to_5,ALL,diff_band,3_to_5,2,97,22,22.7,15.5,32.0,-0.023,0.078,0.0836
+GRA,ALL_diff_band_6_plus,ALL,diff_band,6_plus,3,28,11,39.3,23.6,57.6,0.339,0.078,0.0836
+GRA,ALL_gap_band_under_1min,ALL,gap_band,under_1min,0,245,59,24.1,19.2,29.8,0.01,0.0,0.9009
+GRA,ALL_gap_band_1_to_3min,ALL,gap_band,1_to_3min,1,299,73,24.4,19.9,29.6,0.018,0.0,0.9009
+GRA,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,38,8,21.1,11.1,36.3,-0.063,0.0,0.9009
+GRA,ALL_numbers_even,ALL,numbers,even,0,484,128,26.4,22.7,30.5,0.064,0.124,0.0038
+GRA,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,65,7,10.8,5.3,20.6,-0.347,0.124,0.0038
+GRA,ALL_numbers_powerplay,ALL,numbers,powerplay,2,47,6,12.8,6.0,25.2,-0.285,0.124,0.0038
+GRA,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,136,32,23.5,17.2,31.3,-0.003,0.0,0.8214
+GRA,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,433,106,24.5,20.7,28.7,0.019,0.0,0.8214
+GRA,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,75,12,16.0,9.4,25.9,-0.193,0.093,0.0713
+GRA,ALL_shooter_pos_LB,ALL,shooter_pos,LB,1,111,30,27.0,19.6,36.0,0.077,0.093,0.0713
+GRA,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,127,35,27.6,20.5,35.9,0.089,0.093,0.0713
+GRA,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,113,33,29.2,21.6,38.2,0.126,0.093,0.0713
+GRA,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,92,14,15.2,9.3,23.9,-0.214,0.093,0.0713
+GRA,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,77,16,20.8,13.2,31.1,-0.069,0.093,0.0713
+GRA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,151,28,18.5,13.2,25.5,-0.126,0.067,0.0982
+GRA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,220,50,22.7,17.7,28.7,-0.022,0.067,0.0982
+GRA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,225,63,28.0,22.5,34.2,0.099,0.067,0.0982
+GRA,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,129,26,20.2,14.1,27.9,-0.085,0.0,0.7295
+GRA,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,116,29,25.0,18.0,33.6,0.031,0.0,0.7295
+GRA,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,177,45,25.4,19.6,32.3,0.041,0.0,0.7295
+GRA,ALL_shot_in_stint_band_21+,ALL,shot_in_stint_band,21+,3,174,41,23.6,17.9,30.4,-0.002,0.0,0.7295
+GRA,ALL_stint_band_0-10,ALL,stint_band,0-10,0,200,46,23.0,17.7,29.3,-0.016,0.0,0.8573
+GRA,ALL_stint_band_10-20,ALL,stint_band,10-20,1,131,29,22.1,15.9,30.0,-0.036,0.0,0.8573
+GRA,ALL_stint_band_20-30,ALL,stint_band,20-30,2,100,23,23.0,15.8,32.2,-0.016,0.0,0.8573
+GRA,ALL_stint_band_30+,ALL,stint_band,30+,3,165,43,26.1,20.0,33.2,0.056,0.0,0.8573
+GRA,ALL_time_band_0-10,ALL,time_band,0-10,0,102,19,18.6,12.3,27.3,-0.123,0.04,0.3088
+GRA,ALL_time_band_10-20,ALL,time_band,10-20,1,92,17,18.5,11.9,27.6,-0.127,0.04,0.3088
+GRA,ALL_time_band_20-30,ALL,time_band,20-30,2,95,20,21.1,14.1,30.3,-0.063,0.04,0.3088
+GRA,ALL_time_band_30-40,ALL,time_band,30-40,3,98,27,27.6,19.7,37.1,0.089,0.04,0.3088
+GRA,ALL_time_band_40-50,ALL,time_band,40-50,4,100,27,27.0,19.3,36.4,0.077,0.04,0.3088
+GRA,ALL_time_band_50-60,ALL,time_band,50-60,5,109,31,28.4,20.8,37.5,0.109,0.04,0.3088
+GRA,ALL_venue_home,ALL,venue,home,0,306,68,22.2,17.9,27.2,-0.034,0.0,0.397
+GRA,ALL_venue_away,ALL,venue,away,1,290,73,25.2,20.5,30.5,0.035,0.0,0.397
+GRA,ALL_zone_6m_L,ALL,zone,6m_L,0,79,20,25.3,17.0,35.9,0.039,0.074,0.1955
+GRA,ALL_zone_6m_C,ALL,zone,6m_C,1,157,32,20.4,14.8,27.4,-0.079,0.074,0.1955
+GRA,ALL_zone_6m_R,ALL,zone,6m_R,2,37,7,18.9,9.5,34.2,-0.116,0.074,0.1955
+GRA,ALL_zone_9m_L,ALL,zone,9m_L,3,24,7,29.2,14.9,49.2,0.125,0.074,0.1955
+GRA,ALL_zone_9m_C,ALL,zone,9m_C,4,89,28,31.5,22.8,41.7,0.175,0.074,0.1955
+GRA,ALL_zone_9m_R,ALL,zone,9m_R,5,73,22,30.1,20.8,41.4,0.146,0.074,0.1955
+GRA,ALL_zone_wing_L,ALL,zone,wing_L,6,31,4,12.9,5.1,28.9,-0.281,0.074,0.1955
+GRA,ALL_zone_wing_R,ALL,zone,wing_R,7,42,7,16.7,8.3,30.6,-0.175,0.074,0.1955
+GRA,ALL_zone_7m,ALL,zone,7m,8,38,6,15.8,7.4,30.4,-0.199,0.074,0.1955
+GRA,ALL_zone_own_half,ALL,zone,own_half,9,3,1,33.3,6.1,79.2,0.215,0.074,0.1955
+GRA,ALL_zone_group_6m,ALL,zone_group,6m,0,273,59,21.6,17.1,26.9,-0.049,0.105,0.0322
+GRA,ALL_zone_group_9m,ALL,zone_group,9m,1,186,57,30.6,24.5,37.6,0.157,0.105,0.0322
+GRA,ALL_zone_group_wing,ALL,zone_group,wing,2,73,11,15.1,8.6,25.0,-0.219,0.105,0.0322
+GRA,ALL_zone_group_7m,ALL,zone_group,7m,3,38,6,15.8,7.4,30.4,-0.199,0.105,0.0322
+GRA,ALL_zone_group_own,ALL,zone_group,own,4,3,1,33.3,6.1,79.2,0.215,0.105,0.0322
+GRA,ALL_zone_group_unknown,ALL,zone_group,unknown,5,23,7,30.4,15.6,50.9,0.153,0.105,0.0322
+GRA,Lluc Borrell_comp_ASOBAL,Lluc Borrell,comp,ASOBAL,0,127,33,26.0,19.1,34.2,0.0,,
+GRA,Lluc Borrell_diff_band_trailing,Lluc Borrell,diff_band,trailing,0,106,31,29.2,21.4,38.5,0.073,0.184,0.0223
+GRA,Lluc Borrell_diff_band_0_to_2,Lluc Borrell,diff_band,0_to_2,1,20,1,5.0,0.9,23.6,-0.619,0.184,0.0223
+GRA,Lluc Borrell_diff_band_6_plus,Lluc Borrell,diff_band,6_plus,3,1,1,100.0,20.7,100.0,2.072,0.184,0.0223
+GRA,Lluc Borrell_gap_band_under_1min,Lluc Borrell,gap_band,under_1min,0,52,15,28.8,18.3,42.3,0.064,0.0,0.7682
+GRA,Lluc Borrell_gap_band_1_to_3min,Lluc Borrell,gap_band,1_to_3min,1,67,16,23.9,15.3,35.3,-0.049,0.0,0.7682
+GRA,Lluc Borrell_gap_band_over_3min,Lluc Borrell,gap_band,over_3min,2,6,2,33.3,9.7,70.0,0.161,0.0,0.7682
+GRA,Lluc Borrell_numbers_even,Lluc Borrell,numbers,even,0,102,29,28.4,20.6,37.8,0.055,0.096,0.204
+GRA,Lluc Borrell_numbers_shorthanded,Lluc Borrell,numbers,shorthanded,1,17,4,23.5,9.6,47.3,-0.057,0.096,0.204
+GRA,Lluc Borrell_numbers_powerplay,Lluc Borrell,numbers,powerplay,2,8,0,0.0,0.0,32.4,-1.07,0.096,0.204
+GRA,Lluc Borrell_prev_band_prev_save,Lluc Borrell,prev_band,prev_save,0,31,8,25.8,13.7,43.2,-0.004,0.0,0.822
+GRA,Lluc Borrell_prev_band_prev_goal,Lluc Borrell,prev_band,prev_goal,1,86,24,27.9,19.5,38.2,0.043,0.0,0.822
+GRA,Lluc Borrell_shooter_pos_LW,Lluc Borrell,shooter_pos,LW,0,15,1,6.7,1.2,29.8,-0.547,0.0,0.4148
+GRA,Lluc Borrell_shooter_pos_LB,Lluc Borrell,shooter_pos,LB,1,22,8,36.4,19.7,57.0,0.225,0.0,0.4148
+GRA,Lluc Borrell_shooter_pos_CB,Lluc Borrell,shooter_pos,CB,2,31,8,25.8,13.7,43.2,-0.004,0.0,0.4148
+GRA,Lluc Borrell_shooter_pos_RB,Lluc Borrell,shooter_pos,RB,3,22,7,31.8,16.4,52.7,0.129,0.0,0.4148
+GRA,Lluc Borrell_shooter_pos_RW,Lluc Borrell,shooter_pos,RW,4,20,4,20.0,8.1,41.6,-0.142,0.0,0.4148
+GRA,Lluc Borrell_shooter_pos_PV,Lluc Borrell,shooter_pos,PV,5,17,5,29.4,13.3,53.1,0.077,0.0,0.4148
+GRA,Lluc Borrell_shot_diff_hard,Lluc Borrell,shot_diff,hard,0,34,4,11.8,4.7,26.6,-0.37,0.154,0.0822
+GRA,Lluc Borrell_shot_diff_medium,Lluc Borrell,shot_diff,medium,1,44,13,29.5,18.2,44.2,0.08,0.154,0.0822
+GRA,Lluc Borrell_shot_diff_easy,Lluc Borrell,shot_diff,easy,2,49,16,32.7,21.2,46.6,0.147,0.154,0.0822
+GRA,Lluc Borrell_shot_in_stint_band_1-5,Lluc Borrell,shot_in_stint_band,1-5,0,44,9,20.5,11.2,34.5,-0.131,0.0,0.6843
+GRA,Lluc Borrell_shot_in_stint_band_6-10,Lluc Borrell,shot_in_stint_band,6-10,1,31,10,32.3,18.6,49.9,0.138,0.0,0.6843
+GRA,Lluc Borrell_shot_in_stint_band_11-20,Lluc Borrell,shot_in_stint_band,11-20,2,39,11,28.2,16.5,43.8,0.05,0.0,0.6843
+GRA,Lluc Borrell_shot_in_stint_band_21+,Lluc Borrell,shot_in_stint_band,21+,3,13,3,23.1,8.2,50.3,-0.068,0.0,0.6843
+GRA,Lluc Borrell_stint_band_0-10,Lluc Borrell,stint_band,0-10,0,65,16,24.6,15.8,36.3,-0.031,0.054,0.335
+GRA,Lluc Borrell_stint_band_10-20,Lluc Borrell,stint_band,10-20,1,34,12,35.3,21.5,52.1,0.202,0.054,0.335
+GRA,Lluc Borrell_stint_band_20-30,Lluc Borrell,stint_band,20-30,2,17,2,11.8,3.3,34.3,-0.37,0.054,0.335
+GRA,Lluc Borrell_stint_band_30+,Lluc Borrell,stint_band,30+,3,11,3,27.3,9.7,56.6,0.029,0.054,0.335
+GRA,Lluc Borrell_time_band_0-10,Lluc Borrell,time_band,0-10,0,11,1,9.1,1.6,37.7,-0.457,0.0,0.5507
+GRA,Lluc Borrell_time_band_10-20,Lluc Borrell,time_band,10-20,1,18,5,27.8,12.5,50.9,0.04,0.0,0.5507
+GRA,Lluc Borrell_time_band_20-30,Lluc Borrell,time_band,20-30,2,28,5,17.9,7.9,35.6,-0.197,0.0,0.5507
+GRA,Lluc Borrell_time_band_30-40,Lluc Borrell,time_band,30-40,3,18,6,33.3,16.3,56.3,0.161,0.0,0.5507
+GRA,Lluc Borrell_time_band_40-50,Lluc Borrell,time_band,40-50,4,22,6,27.3,13.2,48.2,0.029,0.0,0.5507
+GRA,Lluc Borrell_time_band_50-60,Lluc Borrell,time_band,50-60,5,30,10,33.3,19.2,51.2,0.161,0.0,0.5507
+GRA,Lluc Borrell_venue_home,Lluc Borrell,venue,home,0,93,25,26.9,18.9,36.7,0.02,0.0,0.7029
+GRA,Lluc Borrell_venue_away,Lluc Borrell,venue,away,1,34,8,23.5,12.4,40.0,-0.057,0.0,0.7029
+GRA,Lluc Borrell_zone_6m_L,Lluc Borrell,zone,6m_L,0,15,3,20.0,7.0,45.2,-0.142,0.0,0.4594
+GRA,Lluc Borrell_zone_6m_C,Lluc Borrell,zone,6m_C,1,36,8,22.2,11.7,38.1,-0.088,0.0,0.4594
+GRA,Lluc Borrell_zone_6m_R,Lluc Borrell,zone,6m_R,2,5,1,20.0,3.6,62.4,-0.142,0.0,0.4594
+GRA,Lluc Borrell_zone_9m_L,Lluc Borrell,zone,9m_L,3,9,3,33.3,12.1,64.6,0.161,0.0,0.4594
+GRA,Lluc Borrell_zone_9m_C,Lluc Borrell,zone,9m_C,4,21,8,38.1,20.8,59.1,0.261,0.0,0.4594
+GRA,Lluc Borrell_zone_9m_R,Lluc Borrell,zone,9m_R,5,14,6,42.9,21.4,67.4,0.358,0.0,0.4594
+GRA,Lluc Borrell_zone_wing_L,Lluc Borrell,zone,wing_L,6,7,1,14.3,2.6,51.3,-0.295,0.0,0.4594
+GRA,Lluc Borrell_zone_wing_R,Lluc Borrell,zone,wing_R,7,10,2,20.0,5.7,51.0,-0.142,0.0,0.4594
+GRA,Lluc Borrell_zone_7m,Lluc Borrell,zone,7m,8,7,0,0.0,0.0,35.4,-1.07,0.0,0.4594
+GRA,Lluc Borrell_zone_own_half,Lluc Borrell,zone,own_half,9,1,1,100.0,20.7,100.0,2.072,0.0,0.4594
+GRA,Lluc Borrell_zone_group_6m,Lluc Borrell,zone_group,6m,0,56,12,21.4,12.7,33.8,-0.107,0.188,0.061
+GRA,Lluc Borrell_zone_group_9m,Lluc Borrell,zone_group,9m,1,44,17,38.6,25.7,53.4,0.272,0.188,0.061
+GRA,Lluc Borrell_zone_group_wing,Lluc Borrell,zone_group,wing,2,17,3,17.6,6.2,41.0,-0.203,0.188,0.061
+GRA,Lluc Borrell_zone_group_7m,Lluc Borrell,zone_group,7m,3,7,0,0.0,0.0,35.4,-1.07,0.188,0.061
+GRA,Lluc Borrell_zone_group_own,Lluc Borrell,zone_group,own,4,1,1,100.0,20.7,100.0,2.072,0.188,0.061
+GRA,Lluc Borrell_zone_group_unknown,Lluc Borrell,zone_group,unknown,5,2,0,0.0,0.0,65.8,-1.07,0.188,0.061
+GRA,Pau Panitti_comp_ASOBAL,Pau Panitti,comp,ASOBAL,0,469,108,23.0,19.4,27.0,0.0,,
+GRA,Pau Panitti_diff_band_trailing,Pau Panitti,diff_band,trailing,0,149,35,23.5,17.4,30.9,0.011,0.033,0.32
+GRA,Pau Panitti_diff_band_0_to_2,Pau Panitti,diff_band,0_to_2,1,196,41,20.9,15.8,27.1,-0.051,0.033,0.32
+GRA,Pau Panitti_diff_band_3_to_5,Pau Panitti,diff_band,3_to_5,2,97,22,22.7,15.5,32.0,-0.008,0.033,0.32
+GRA,Pau Panitti_diff_band_6_plus,Pau Panitti,diff_band,6_plus,3,27,10,37.0,21.5,55.8,0.308,0.033,0.32
+GRA,Pau Panitti_gap_band_under_1min,Pau Panitti,gap_band,under_1min,0,193,44,22.8,17.4,29.2,-0.005,0.0,0.7402
+GRA,Pau Panitti_gap_band_1_to_3min,Pau Panitti,gap_band,1_to_3min,1,232,57,24.6,19.5,30.5,0.036,0.0,0.7402
+GRA,Pau Panitti_gap_band_over_3min,Pau Panitti,gap_band,over_3min,2,32,6,18.8,8.9,35.3,-0.105,0.0,0.7402
+GRA,Pau Panitti_numbers_even,Pau Panitti,numbers,even,0,382,99,25.9,21.8,30.5,0.067,0.136,0.0047
+GRA,Pau Panitti_numbers_shorthanded,Pau Panitti,numbers,shorthanded,1,48,3,6.2,2.1,16.8,-0.496,0.136,0.0047
+GRA,Pau Panitti_numbers_powerplay,Pau Panitti,numbers,powerplay,2,39,6,15.4,7.2,29.7,-0.195,0.136,0.0047
+GRA,Pau Panitti_prev_band_prev_save,Pau Panitti,prev_band,prev_save,0,105,24,22.9,15.9,31.8,-0.004,0.0,0.8697
+GRA,Pau Panitti_prev_band_prev_goal,Pau Panitti,prev_band,prev_goal,1,347,82,23.6,19.5,28.4,0.014,0.0,0.8697
+GRA,Pau Panitti_shooter_pos_LW,Pau Panitti,shooter_pos,LW,0,60,11,18.3,10.6,29.9,-0.116,0.081,0.1537
+GRA,Pau Panitti_shooter_pos_LB,Pau Panitti,shooter_pos,LB,1,89,22,24.7,16.9,34.6,0.04,0.081,0.1537
+GRA,Pau Panitti_shooter_pos_CB,Pau Panitti,shooter_pos,CB,2,96,27,28.1,20.1,37.8,0.117,0.081,0.1537
+GRA,Pau Panitti_shooter_pos_RB,Pau Panitti,shooter_pos,RB,3,91,26,28.6,20.3,38.6,0.127,0.081,0.1537
+GRA,Pau Panitti_shooter_pos_RW,Pau Panitti,shooter_pos,RW,4,72,10,13.9,7.7,23.7,-0.237,0.081,0.1537
+GRA,Pau Panitti_shooter_pos_PV,Pau Panitti,shooter_pos,PV,5,60,11,18.3,10.6,29.9,-0.116,0.081,0.1537
+GRA,Pau Panitti_shot_diff_hard,Pau Panitti,shot_diff,hard,0,117,24,20.5,14.2,28.7,-0.061,0.018,0.3398
+GRA,Pau Panitti_shot_diff_medium,Pau Panitti,shot_diff,medium,1,176,37,21.0,15.7,27.6,-0.048,0.018,0.3398
+GRA,Pau Panitti_shot_diff_easy,Pau Panitti,shot_diff,easy,2,176,47,26.7,20.7,33.7,0.085,0.018,0.3398
+GRA,Pau Panitti_shot_in_stint_band_1-5,Pau Panitti,shot_in_stint_band,1-5,0,85,17,20.0,12.9,29.7,-0.074,0.0,0.8748
+GRA,Pau Panitti_shot_in_stint_band_6-10,Pau Panitti,shot_in_stint_band,6-10,1,85,19,22.4,14.8,32.3,-0.016,0.0,0.8748
+GRA,Pau Panitti_shot_in_stint_band_11-20,Pau Panitti,shot_in_stint_band,11-20,2,138,34,24.6,18.2,32.4,0.038,0.0,0.8748
+GRA,Pau Panitti_shot_in_stint_band_21+,Pau Panitti,shot_in_stint_band,21+,3,161,38,23.6,17.7,30.7,0.014,0.0,0.8748
+GRA,Pau Panitti_stint_band_0-10,Pau Panitti,stint_band,0-10,0,135,30,22.2,16.0,29.9,-0.019,0.0,0.4398
+GRA,Pau Panitti_stint_band_10-20,Pau Panitti,stint_band,10-20,1,97,17,17.5,11.2,26.3,-0.137,0.0,0.4398
+GRA,Pau Panitti_stint_band_20-30,Pau Panitti,stint_band,20-30,2,83,21,25.3,17.2,35.6,0.053,0.0,0.4398
+GRA,Pau Panitti_stint_band_30+,Pau Panitti,stint_band,30+,3,154,40,26.0,19.7,33.4,0.069,0.0,0.4398
+GRA,Pau Panitti_time_band_0-10,Pau Panitti,time_band,0-10,0,91,18,19.8,12.9,29.1,-0.079,0.0,0.5219
+GRA,Pau Panitti_time_band_10-20,Pau Panitti,time_band,10-20,1,74,12,16.2,9.5,26.2,-0.172,0.0,0.5219
+GRA,Pau Panitti_time_band_20-30,Pau Panitti,time_band,20-30,2,67,15,22.4,14.1,33.7,-0.015,0.0,0.5219
+GRA,Pau Panitti_time_band_30-40,Pau Panitti,time_band,30-40,3,80,21,26.2,17.9,36.8,0.075,0.0,0.5219
+GRA,Pau Panitti_time_band_40-50,Pau Panitti,time_band,40-50,4,78,21,26.9,18.3,37.7,0.09,0.0,0.5219
+GRA,Pau Panitti_time_band_50-60,Pau Panitti,time_band,50-60,5,79,21,26.6,18.1,37.2,0.082,0.0,0.5219
+GRA,Pau Panitti_venue_home,Pau Panitti,venue,home,0,213,43,20.2,15.3,26.1,-0.069,0.041,0.1827
+GRA,Pau Panitti_venue_away,Pau Panitti,venue,away,1,256,65,25.4,20.4,31.1,0.055,0.041,0.1827
+GRA,Pau Panitti_zone_6m_L,Pau Panitti,zone,6m_L,0,64,17,26.6,17.3,38.5,0.082,0.0,0.5942
+GRA,Pau Panitti_zone_6m_C,Pau Panitti,zone,6m_C,1,121,24,19.8,13.7,27.8,-0.078,0.0,0.5942
+GRA,Pau Panitti_zone_6m_R,Pau Panitti,zone,6m_R,2,32,6,18.8,8.9,35.3,-0.105,0.0,0.5942
+GRA,Pau Panitti_zone_9m_L,Pau Panitti,zone,9m_L,3,15,4,26.7,10.9,52.0,0.084,0.0,0.5942
+GRA,Pau Panitti_zone_9m_C,Pau Panitti,zone,9m_C,4,68,20,29.4,19.9,41.1,0.145,0.0,0.5942
+GRA,Pau Panitti_zone_9m_R,Pau Panitti,zone,9m_R,5,59,16,27.1,17.4,39.6,0.094,0.0,0.5942
+GRA,Pau Panitti_zone_wing_L,Pau Panitti,zone,wing_L,6,24,3,12.5,4.3,31.0,-0.278,0.0,0.5942
+GRA,Pau Panitti_zone_wing_R,Pau Panitti,zone,wing_R,7,32,5,15.6,6.9,31.8,-0.188,0.0,0.5942
+GRA,Pau Panitti_zone_7m,Pau Panitti,zone,7m,8,31,6,19.4,9.2,36.3,-0.09,0.0,0.5942
+GRA,Pau Panitti_zone_own_half,Pau Panitti,zone,own_half,9,2,0,0.0,0.0,65.8,-1.001,0.0,0.5942
+GRA,Pau Panitti_zone_group_6m,Pau Panitti,zone_group,6m,0,217,47,21.7,16.7,27.6,-0.033,0.069,0.1823
+GRA,Pau Panitti_zone_group_9m,Pau Panitti,zone_group,9m,1,142,40,28.2,21.4,36.1,0.118,0.069,0.1823
+GRA,Pau Panitti_zone_group_wing,Pau Panitti,zone_group,wing,2,56,8,14.3,7.4,25.7,-0.226,0.069,0.1823
+GRA,Pau Panitti_zone_group_7m,Pau Panitti,zone_group,7m,3,31,6,19.4,9.2,36.3,-0.09,0.069,0.1823
+GRA,Pau Panitti_zone_group_own,Pau Panitti,zone_group,own,4,2,0,0.0,0.0,65.8,-1.001,0.069,0.1823
+GRA,Pau Panitti_zone_group_unknown,Pau Panitti,zone_group,unknown,5,21,7,33.3,17.2,54.6,0.23,0.069,0.1823
 Ho3NNL6A9g9hqo66bLkuTg,ALL_comp_CL,ALL,comp,CL,1,209,60,28.7,23.0,35.2,0.0,,
 Ho3NNL6A9g9hqo66bLkuTg,ALL_diff_band_trailing,ALL,diff_band,trailing,0,107,31,29.0,21.2,38.2,0.006,0.0,0.7478
 Ho3NNL6A9g9hqo66bLkuTg,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,70,18,25.7,16.9,37.0,-0.067,0.0,0.7478
@@ -2431,9 +2431,9 @@ LOG,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,107,43,40.2,31.4,49.7,0.238,0.102,0.
 LOG,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,71,18,25.4,16.7,36.6,-0.08,0.102,0.052
 LOG,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,95,22,23.2,15.8,32.6,-0.131,0.102,0.052
 LOG,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,2,2,100.0,34.2,100.0,2.007,0.102,0.052
-LOG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,172,39,22.7,17.1,29.5,-0.142,0.164,0.0001
-LOG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,215,51,23.7,18.5,29.8,-0.118,0.164,0.0001
-LOG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,198,79,39.9,33.3,46.8,0.232,0.164,0.0001
+LOG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,174,39,22.4,16.9,29.2,-0.149,0.156,0.0003
+LOG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,216,53,24.5,19.3,30.7,-0.098,0.156,0.0003
+LOG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,195,77,39.5,32.9,46.5,0.224,0.156,0.0003
 LOG,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,101,27,26.7,19.1,36.1,-0.048,0.0,0.5083
 LOG,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,82,21,25.6,17.4,36.0,-0.074,0.0,0.5083
 LOG,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,149,50,33.6,26.5,41.5,0.101,0.0,0.5083
@@ -2486,9 +2486,9 @@ LOG,Marcos Cancio_shooter_pos_RB,Marcos Cancio,shooter_pos,RB,3,38,15,39.5,25.6,
 LOG,Marcos Cancio_shooter_pos_RW,Marcos Cancio,shooter_pos,RW,4,18,3,16.7,5.8,39.2,-0.191,0.132,0.1378
 LOG,Marcos Cancio_shooter_pos_PV,Marcos Cancio,shooter_pos,PV,5,34,9,26.5,14.6,43.1,0.049,0.132,0.1378
 LOG,Marcos Cancio_shooter_pos_GK,Marcos Cancio,shooter_pos,GK,6,1,1,100.0,20.7,100.0,2.109,0.132,0.1378
-LOG,Marcos Cancio_shot_diff_hard,Marcos Cancio,shot_diff,hard,0,58,11,19.0,10.9,30.9,-0.131,0.147,0.0463
-LOG,Marcos Cancio_shot_diff_medium,Marcos Cancio,shot_diff,medium,1,73,14,19.2,11.8,29.7,-0.126,0.147,0.0463
-LOG,Marcos Cancio_shot_diff_easy,Marcos Cancio,shot_diff,easy,2,62,22,35.5,24.7,47.9,0.244,0.147,0.0463
+LOG,Marcos Cancio_shot_diff_hard,Marcos Cancio,shot_diff,hard,0,58,11,19.0,10.9,30.9,-0.131,0.132,0.068
+LOG,Marcos Cancio_shot_diff_medium,Marcos Cancio,shot_diff,medium,1,75,15,20.0,12.5,30.4,-0.105,0.132,0.068
+LOG,Marcos Cancio_shot_diff_easy,Marcos Cancio,shot_diff,easy,2,60,21,35.0,24.2,47.6,0.234,0.132,0.068
 LOG,Marcos Cancio_shot_in_stint_band_1-5,Marcos Cancio,shot_in_stint_band,1-5,0,40,8,20.0,10.5,34.8,-0.105,0.0,0.446
 LOG,Marcos Cancio_shot_in_stint_band_6-10,Marcos Cancio,shot_in_stint_band,6-10,1,32,5,15.6,6.9,31.8,-0.219,0.0,0.446
 LOG,Marcos Cancio_shot_in_stint_band_11-20,Marcos Cancio,shot_in_stint_band,11-20,2,49,14,28.6,17.8,42.4,0.096,0.0,0.446
@@ -2541,9 +2541,9 @@ LOG,Xoan Ledo_shooter_pos_RB,Xoan Ledo,shooter_pos,RB,3,69,28,40.6,29.8,52.4,0.1
 LOG,Xoan Ledo_shooter_pos_RW,Xoan Ledo,shooter_pos,RW,4,53,15,28.3,18.0,41.6,-0.062,0.07,0.228
 LOG,Xoan Ledo_shooter_pos_PV,Xoan Ledo,shooter_pos,PV,5,61,13,21.3,12.9,33.1,-0.224,0.07,0.228
 LOG,Xoan Ledo_shooter_pos_GK,Xoan Ledo,shooter_pos,GK,6,1,1,100.0,20.7,100.0,1.958,0.07,0.228
-LOG,Xoan Ledo_shot_diff_hard,Xoan Ledo,shot_diff,hard,0,114,28,24.6,17.6,33.2,-0.147,0.155,0.0034
-LOG,Xoan Ledo_shot_diff_medium,Xoan Ledo,shot_diff,medium,1,142,37,26.1,19.5,33.8,-0.112,0.155,0.0034
-LOG,Xoan Ledo_shot_diff_easy,Xoan Ledo,shot_diff,easy,2,136,57,41.9,34.0,50.3,0.225,0.155,0.0034
+LOG,Xoan Ledo_shot_diff_hard,Xoan Ledo,shot_diff,hard,0,116,28,24.1,17.3,32.7,-0.156,0.148,0.0051
+LOG,Xoan Ledo_shot_diff_medium,Xoan Ledo,shot_diff,medium,1,141,38,27.0,20.3,34.8,-0.092,0.148,0.0051
+LOG,Xoan Ledo_shot_diff_easy,Xoan Ledo,shot_diff,easy,2,135,56,41.5,33.5,49.9,0.216,0.148,0.0051
 LOG,Xoan Ledo_shot_in_stint_band_1-5,Xoan Ledo,shot_in_stint_band,1-5,0,61,19,31.1,20.9,43.6,0.001,0.0,0.6019
 LOG,Xoan Ledo_shot_in_stint_band_6-10,Xoan Ledo,shot_in_stint_band,6-10,1,50,16,32.0,20.8,45.8,0.019,0.0,0.6019
 LOG,Xoan Ledo_shot_in_stint_band_11-20,Xoan Ledo,shot_in_stint_band,11-20,2,100,36,36.0,27.3,45.8,0.103,0.0,0.6019
@@ -2739,9 +2739,9 @@ NAV,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,121,35,28.9,21.6,37.6,0.111,0.0,0.43
 NAV,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,136,32,23.5,17.2,31.3,-0.012,0.0,0.4396
 NAV,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,81,13,16.0,9.6,25.5,-0.201,0.0,0.4396
 NAV,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,93,22,23.7,16.2,33.2,-0.009,0.0,0.4396
-NAV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,178,35,19.7,14.5,26.1,-0.106,0.043,0.2106
-NAV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,228,56,24.6,19.4,30.5,0.012,0.043,0.2106
-NAV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,201,55,27.4,21.7,33.9,0.076,0.043,0.2106
+NAV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,180,35,19.4,14.3,25.8,-0.112,0.061,0.1198
+NAV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,223,53,23.8,18.7,29.8,-0.007,0.061,0.1198
+NAV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,204,58,28.4,22.7,35.0,0.1,0.061,0.1198
 NAV,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,142,41,28.9,22.1,36.8,0.109,0.0,0.4919
 NAV,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,130,30,23.1,16.7,31.0,-0.023,0.0,0.4919
 NAV,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,186,41,22.0,16.7,28.5,-0.048,0.0,0.4919
@@ -2791,9 +2791,9 @@ NAV,Dzmitry Patotski_shooter_pos_CB,Dzmitry Patotski,shooter_pos,CB,2,28,9,32.1,
 NAV,Dzmitry Patotski_shooter_pos_RB,Dzmitry Patotski,shooter_pos,RB,3,47,11,23.4,13.6,37.2,0.009,0.044,0.3634
 NAV,Dzmitry Patotski_shooter_pos_RW,Dzmitry Patotski,shooter_pos,RW,4,32,4,12.5,5.0,28.1,-0.279,0.044,0.3634
 NAV,Dzmitry Patotski_shooter_pos_PV,Dzmitry Patotski,shooter_pos,PV,5,34,11,32.4,19.1,49.2,0.209,0.044,0.3634
-NAV,Dzmitry Patotski_shot_diff_hard,Dzmitry Patotski,shot_diff,hard,0,70,15,21.4,13.4,32.4,-0.039,0.015,0.3568
-NAV,Dzmitry Patotski_shot_diff_medium,Dzmitry Patotski,shot_diff,medium,1,86,17,19.8,12.7,29.4,-0.08,0.015,0.3568
-NAV,Dzmitry Patotski_shot_diff_easy,Dzmitry Patotski,shot_diff,easy,2,61,18,29.5,19.6,41.9,0.147,0.015,0.3568
+NAV,Dzmitry Patotski_shot_diff_hard,Dzmitry Patotski,shot_diff,hard,0,70,15,21.4,13.4,32.4,-0.039,0.067,0.2257
+NAV,Dzmitry Patotski_shot_diff_medium,Dzmitry Patotski,shot_diff,medium,1,85,16,18.8,11.9,28.4,-0.104,0.067,0.2257
+NAV,Dzmitry Patotski_shot_diff_easy,Dzmitry Patotski,shot_diff,easy,2,62,19,30.6,20.6,43.0,0.172,0.067,0.2257
 NAV,Dzmitry Patotski_shot_in_stint_band_1-5,Dzmitry Patotski,shot_in_stint_band,1-5,0,69,18,26.1,17.2,37.5,0.071,0.117,0.114
 NAV,Dzmitry Patotski_shot_in_stint_band_6-10,Dzmitry Patotski,shot_in_stint_band,6-10,1,60,11,18.3,10.6,29.9,-0.116,0.117,0.114
 NAV,Dzmitry Patotski_shot_in_stint_band_11-20,Dzmitry Patotski,shot_in_stint_band,11-20,2,66,12,18.2,10.7,29.1,-0.12,0.117,0.114
@@ -2843,9 +2843,9 @@ NAV,Mateus Cristian Nascimiento Martins_shooter_pos_CB,Mateus Cristian Nascimien
 NAV,Mateus Cristian Nascimiento Martins_shooter_pos_RB,Mateus Cristian Nascimiento Martins,shooter_pos,RB,3,89,21,23.6,16.0,33.4,-0.024,0.0,0.4742
 NAV,Mateus Cristian Nascimiento Martins_shooter_pos_RW,Mateus Cristian Nascimiento Martins,shooter_pos,RW,4,49,9,18.4,10.0,31.4,-0.152,0.0,0.4742
 NAV,Mateus Cristian Nascimiento Martins_shooter_pos_PV,Mateus Cristian Nascimiento Martins,shooter_pos,PV,5,59,11,18.6,10.7,30.4,-0.145,0.0,0.4742
-NAV,Mateus Cristian Nascimiento Martins_shot_diff_hard,Mateus Cristian Nascimiento Martins,shot_diff,hard,0,108,20,18.5,12.3,26.9,-0.149,0.051,0.2195
-NAV,Mateus Cristian Nascimiento Martins_shot_diff_medium,Mateus Cristian Nascimiento Martins,shot_diff,medium,1,142,39,27.5,20.8,35.3,0.065,0.051,0.2195
-NAV,Mateus Cristian Nascimiento Martins_shot_diff_easy,Mateus Cristian Nascimiento Martins,shot_diff,easy,2,140,37,26.4,19.8,34.3,0.042,0.051,0.2195
+NAV,Mateus Cristian Nascimiento Martins_shot_diff_hard,Mateus Cristian Nascimiento Martins,shot_diff,hard,0,110,20,18.2,12.1,26.4,-0.157,0.061,0.1796
+NAV,Mateus Cristian Nascimiento Martins_shot_diff_medium,Mateus Cristian Nascimiento Martins,shot_diff,medium,1,138,37,26.8,20.1,34.8,0.05,0.061,0.1796
+NAV,Mateus Cristian Nascimiento Martins_shot_diff_easy,Mateus Cristian Nascimiento Martins,shot_diff,easy,2,142,39,27.5,20.8,35.3,0.065,0.061,0.1796
 NAV,Mateus Cristian Nascimiento Martins_shot_in_stint_band_1-5,Mateus Cristian Nascimiento Martins,shot_in_stint_band,1-5,0,73,23,31.5,22.0,42.9,0.154,0.045,0.2855
 NAV,Mateus Cristian Nascimiento Martins_shot_in_stint_band_6-10,Mateus Cristian Nascimiento Martins,shot_in_stint_band,6-10,1,70,19,27.1,18.1,38.5,0.058,0.045,0.2855
 NAV,Mateus Cristian Nascimiento Martins_shot_in_stint_band_11-20,Mateus Cristian Nascimiento Martins,shot_in_stint_band,11-20,2,120,29,24.2,17.4,32.6,-0.01,0.045,0.2855
@@ -2898,9 +2898,9 @@ PGE,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,114,34,29.8,22.2,38.8,0.051,0.0,0.89
 PGE,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,85,26,30.6,21.8,41.0,0.068,0.0,0.8918
 PGE,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,65,15,23.1,14.5,34.6,-0.102,0.0,0.8918
 PGE,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-1.104,0.0,0.8918
-PGE,ALL_shot_diff_hard,ALL,shot_diff,hard,0,136,34,25.0,18.5,32.9,-0.057,0.085,0.0519
-PGE,ALL_shot_diff_medium,ALL,shot_diff,medium,1,210,49,23.3,18.1,29.5,-0.096,0.085,0.0519
-PGE,ALL_shot_diff_easy,ALL,shot_diff,easy,2,203,68,33.5,27.4,40.2,0.13,0.085,0.0519
+PGE,ALL_shot_diff_hard,ALL,shot_diff,hard,0,136,34,25.0,18.5,32.9,-0.057,0.081,0.0599
+PGE,ALL_shot_diff_medium,ALL,shot_diff,medium,1,209,49,23.4,18.2,29.6,-0.093,0.081,0.0599
+PGE,ALL_shot_diff_easy,ALL,shot_diff,easy,2,204,68,33.3,27.2,40.1,0.127,0.081,0.0599
 PGE,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,131,42,32.1,24.7,40.5,0.1,0.046,0.2446
 PGE,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,100,23,23.0,15.8,32.2,-0.104,0.046,0.2446
 PGE,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,147,45,30.6,23.7,38.5,0.068,0.046,0.2446
@@ -3007,9 +3007,9 @@ PGE,Álvaro De Hita_shooter_pos_CB,Álvaro De Hita,shooter_pos,CB,2,43,6,14.0,6.
 PGE,Álvaro De Hita_shooter_pos_RB,Álvaro De Hita,shooter_pos,RB,3,37,12,32.4,19.6,48.5,0.226,0.052,0.3515
 PGE,Álvaro De Hita_shooter_pos_RW,Álvaro De Hita,shooter_pos,RW,4,27,5,18.5,8.2,36.7,-0.096,0.052,0.3515
 PGE,Álvaro De Hita_shooter_pos_PV,Álvaro De Hita,shooter_pos,PV,5,33,8,24.2,12.8,41.0,0.044,0.052,0.3515
-PGE,Álvaro De Hita_shot_diff_hard,Álvaro De Hita,shot_diff,hard,0,49,9,18.4,10.0,31.4,-0.1,0.109,0.1114
-PGE,Álvaro De Hita_shot_diff_medium,Álvaro De Hita,shot_diff,medium,1,76,13,17.1,10.3,27.1,-0.133,0.109,0.1114
-PGE,Álvaro De Hita_shot_diff_easy,Álvaro De Hita,shot_diff,easy,2,76,23,30.3,21.1,41.3,0.179,0.109,0.1114
+PGE,Álvaro De Hita_shot_diff_hard,Álvaro De Hita,shot_diff,hard,0,49,9,18.4,10.0,31.4,-0.1,0.101,0.1327
+PGE,Álvaro De Hita_shot_diff_medium,Álvaro De Hita,shot_diff,medium,1,75,13,17.3,10.4,27.4,-0.127,0.101,0.1327
+PGE,Álvaro De Hita_shot_diff_easy,Álvaro De Hita,shot_diff,easy,2,77,23,29.9,20.8,40.8,0.171,0.101,0.1327
 PGE,Álvaro De Hita_shot_in_stint_band_1-5,Álvaro De Hita,shot_in_stint_band,1-5,0,58,16,27.6,17.8,40.2,0.12,0.0,0.6042
 PGE,Álvaro De Hita_shot_in_stint_band_6-10,Álvaro De Hita,shot_in_stint_band,6-10,1,38,7,18.4,9.2,33.4,-0.099,0.0,0.6042
 PGE,Álvaro De Hita_shot_in_stint_band_11-20,Álvaro De Hita,shot_in_stint_band,11-20,2,55,13,23.6,14.4,36.3,0.03,0.0,0.6042
@@ -3059,9 +3059,9 @@ PSG,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,92,28,30.4,22.0,40.5,0.131,0.094,0.0
 PSG,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,70,18,25.7,16.9,37.0,0.026,0.094,0.0935
 PSG,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,80,16,20.0,12.7,30.0,-0.111,0.094,0.0935
 PSG,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-1.038,0.094,0.0935
-PSG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,144,31,21.5,15.6,28.9,-0.073,0.0,0.5498
-PSG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,200,50,25.0,19.5,31.4,0.009,0.0,0.5498
-PSG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,160,43,26.9,20.6,34.2,0.052,0.0,0.5498
+PSG,ALL_shot_diff_hard,ALL,shot_diff,hard,0,142,31,21.8,15.8,29.3,-0.066,0.0,0.557
+PSG,ALL_shot_diff_medium,ALL,shot_diff,medium,1,204,50,24.5,19.1,30.8,-0.002,0.0,0.557
+PSG,ALL_shot_diff_easy,ALL,shot_diff,easy,2,158,43,27.2,20.9,34.6,0.06,0.0,0.557
 PSG,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,145,33,22.8,16.7,30.2,-0.043,0.0,0.7684
 PSG,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,102,24,23.5,16.4,32.6,-0.025,0.0,0.7684
 PSG,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,155,38,24.5,18.4,31.9,-0.002,0.0,0.7684
@@ -3151,9 +3151,9 @@ PSG,Daniel Martínez_shooter_pos_CB,Daniel Martínez,shooter_pos,CB,2,62,15,24.2
 PSG,Daniel Martínez_shooter_pos_RB,Daniel Martínez,shooter_pos,RB,3,40,14,35.0,22.1,50.5,0.162,0.0,0.7274
 PSG,Daniel Martínez_shooter_pos_RW,Daniel Martínez,shooter_pos,RW,4,33,8,24.2,12.8,41.0,-0.075,0.0,0.7274
 PSG,Daniel Martínez_shooter_pos_PV,Daniel Martínez,shooter_pos,PV,5,43,10,23.3,13.2,37.7,-0.098,0.0,0.7274
-PSG,Daniel Martínez_shot_diff_hard,Daniel Martínez,shot_diff,hard,0,66,14,21.2,13.1,32.5,-0.147,0.0,0.4007
-PSG,Daniel Martínez_shot_diff_medium,Daniel Martínez,shot_diff,medium,1,112,34,30.4,22.6,39.4,0.063,0.0,0.4007
-PSG,Daniel Martínez_shot_diff_easy,Daniel Martínez,shot_diff,easy,2,80,23,28.8,20.0,39.5,0.027,0.0,0.4007
+PSG,Daniel Martínez_shot_diff_hard,Daniel Martínez,shot_diff,hard,0,66,14,21.2,13.1,32.5,-0.147,0.0,0.4084
+PSG,Daniel Martínez_shot_diff_medium,Daniel Martínez,shot_diff,medium,1,113,34,30.1,22.4,39.1,0.057,0.0,0.4084
+PSG,Daniel Martínez_shot_diff_easy,Daniel Martínez,shot_diff,easy,2,79,23,29.1,20.3,39.9,0.035,0.0,0.4084
 PSG,Daniel Martínez_shot_in_stint_band_1-5,Daniel Martínez,shot_in_stint_band,1-5,0,76,16,21.1,13.4,31.5,-0.151,0.0,0.4909
 PSG,Daniel Martínez_shot_in_stint_band_6-10,Daniel Martínez,shot_in_stint_band,6-10,1,56,16,28.6,18.4,41.5,0.023,0.0,0.4909
 PSG,Daniel Martínez_shot_in_stint_band_11-20,Daniel Martínez,shot_in_stint_band,11-20,2,76,23,30.3,21.1,41.3,0.061,0.0,0.4909
@@ -3206,9 +3206,9 @@ PSG,Juan Ignacio Villarreal_shooter_pos_RB,Juan Ignacio Villarreal,shooter_pos,R
 PSG,Juan Ignacio Villarreal_shooter_pos_RW,Juan Ignacio Villarreal,shooter_pos,RW,4,35,8,22.9,12.1,39.0,0.026,0.085,0.2482
 PSG,Juan Ignacio Villarreal_shooter_pos_PV,Juan Ignacio Villarreal,shooter_pos,PV,5,34,6,17.6,8.3,33.5,-0.104,0.085,0.2482
 PSG,Juan Ignacio Villarreal_shooter_pos_GK,Juan Ignacio Villarreal,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-0.971,0.085,0.2482
-PSG,Juan Ignacio Villarreal_shot_diff_hard,Juan Ignacio Villarreal,shot_diff,hard,0,73,16,21.9,14.0,32.7,0.003,0.0,0.565
-PSG,Juan Ignacio Villarreal_shot_diff_medium,Juan Ignacio Villarreal,shot_diff,medium,1,77,14,18.2,11.2,28.2,-0.09,0.0,0.565
-PSG,Juan Ignacio Villarreal_shot_diff_easy,Juan Ignacio Villarreal,shot_diff,easy,2,75,19,25.3,16.9,36.2,0.084,0.0,0.565
+PSG,Juan Ignacio Villarreal_shot_diff_hard,Juan Ignacio Villarreal,shot_diff,hard,0,71,16,22.5,14.4,33.5,0.018,0.0,0.4623
+PSG,Juan Ignacio Villarreal_shot_diff_medium,Juan Ignacio Villarreal,shot_diff,medium,1,80,14,17.5,10.7,27.3,-0.108,0.0,0.4623
+PSG,Juan Ignacio Villarreal_shot_diff_easy,Juan Ignacio Villarreal,shot_diff,easy,2,74,19,25.7,17.1,36.7,0.092,0.0,0.4623
 PSG,Juan Ignacio Villarreal_shot_in_stint_band_1-5,Juan Ignacio Villarreal,shot_in_stint_band,1-5,0,64,16,25.0,16.0,36.8,0.076,0.0,0.6403
 PSG,Juan Ignacio Villarreal_shot_in_stint_band_6-10,Juan Ignacio Villarreal,shot_in_stint_band,6-10,1,41,7,17.1,8.5,31.3,-0.119,0.0,0.6403
 PSG,Juan Ignacio Villarreal_shot_in_stint_band_11-20,Juan Ignacio Villarreal,shot_in_stint_band,11-20,2,69,13,18.8,11.4,29.6,-0.073,0.0,0.6403
@@ -3416,9 +3416,9 @@ SEV,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,81,19,23.5,15.6,33.8,-0.041,0.091,0.
 SEV,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,99,24,24.2,16.9,33.5,-0.023,0.091,0.0849
 SEV,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,85,16,18.8,11.9,28.4,-0.155,0.091,0.0849
 SEV,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,2,1,50.0,9.5,90.5,0.519,0.091,0.0849
-SEV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,145,25,17.2,12.0,24.2,-0.196,0.147,0.0008
-SEV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,261,61,23.4,18.6,28.9,-0.043,0.147,0.0008
-SEV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,161,57,35.4,28.4,43.1,0.222,0.147,0.0008
+SEV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,147,25,17.0,11.8,23.9,-0.202,0.145,0.0009
+SEV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,261,62,23.8,19.0,29.3,-0.034,0.145,0.0009
+SEV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,159,56,35.2,28.2,42.9,0.218,0.145,0.0009
 SEV,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,110,27,24.5,17.5,33.4,-0.016,0.0,0.5304
 SEV,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,101,20,19.8,13.2,28.6,-0.13,0.0,0.5304
 SEV,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,153,42,27.5,21.0,35.0,0.051,0.0,0.5304
@@ -3469,9 +3469,9 @@ SEV,Kilian Ramírez_shooter_pos_CB,Kilian Ramírez,shooter_pos,CB,2,38,6,15.8,7.
 SEV,Kilian Ramírez_shooter_pos_RB,Kilian Ramírez,shooter_pos,RB,3,28,6,21.4,10.2,39.5,-0.066,0.237,0.0082
 SEV,Kilian Ramírez_shooter_pos_RW,Kilian Ramírez,shooter_pos,RW,4,33,8,24.2,12.8,41.0,0.001,0.237,0.0082
 SEV,Kilian Ramírez_shooter_pos_PV,Kilian Ramírez,shooter_pos,PV,5,35,6,17.1,8.1,32.7,-0.175,0.237,0.0082
-SEV,Kilian Ramírez_shot_diff_hard,Kilian Ramírez,shot_diff,hard,0,53,8,15.1,7.9,27.1,-0.231,0.22,0.0038
-SEV,Kilian Ramírez_shot_diff_medium,Kilian Ramírez,shot_diff,medium,1,89,18,20.2,13.2,29.7,-0.096,0.22,0.0038
-SEV,Kilian Ramírez_shot_diff_easy,Kilian Ramírez,shot_diff,easy,2,48,20,41.7,28.8,55.7,0.374,0.22,0.0038
+SEV,Kilian Ramírez_shot_diff_hard,Kilian Ramírez,shot_diff,hard,0,54,8,14.8,7.7,26.6,-0.239,0.202,0.0077
+SEV,Kilian Ramírez_shot_diff_medium,Kilian Ramírez,shot_diff,medium,1,89,19,21.3,14.1,31.0,-0.068,0.202,0.0077
+SEV,Kilian Ramírez_shot_diff_easy,Kilian Ramírez,shot_diff,easy,2,47,19,40.4,27.6,54.7,0.349,0.202,0.0077
 SEV,Kilian Ramírez_shot_in_stint_band_1-5,Kilian Ramírez,shot_in_stint_band,1-5,0,44,10,22.7,12.8,37.0,-0.035,0.036,0.3522
 SEV,Kilian Ramírez_shot_in_stint_band_6-10,Kilian Ramírez,shot_in_stint_band,6-10,1,39,6,15.4,7.2,29.7,-0.223,0.036,0.3522
 SEV,Kilian Ramírez_shot_in_stint_band_11-20,Kilian Ramírez,shot_in_stint_band,11-20,2,53,13,24.5,14.9,37.6,0.007,0.036,0.3522
@@ -3522,9 +3522,9 @@ SEV,Leo Tercariol_shooter_pos_RB,Leo Tercariol,shooter_pos,RB,3,53,13,24.5,14.9,
 SEV,Leo Tercariol_shooter_pos_RW,Leo Tercariol,shooter_pos,RW,4,66,16,24.2,15.5,35.8,-0.034,0.0,0.7164
 SEV,Leo Tercariol_shooter_pos_PV,Leo Tercariol,shooter_pos,PV,5,50,10,20.0,11.2,33.0,-0.137,0.0,0.7164
 SEV,Leo Tercariol_shooter_pos_GK,Leo Tercariol,shooter_pos,GK,6,2,1,50.0,9.5,90.5,0.507,0.0,0.7164
-SEV,Leo Tercariol_shot_diff_hard,Leo Tercariol,shot_diff,hard,0,92,17,18.5,11.9,27.6,-0.175,0.096,0.0643
-SEV,Leo Tercariol_shot_diff_medium,Leo Tercariol,shot_diff,medium,1,172,43,25.0,19.1,32.0,-0.017,0.096,0.0643
-SEV,Leo Tercariol_shot_diff_easy,Leo Tercariol,shot_diff,easy,2,113,37,32.7,24.8,41.8,0.154,0.096,0.0643
+SEV,Leo Tercariol_shot_diff_hard,Leo Tercariol,shot_diff,hard,0,93,17,18.3,11.7,27.3,-0.18,0.101,0.0529
+SEV,Leo Tercariol_shot_diff_medium,Leo Tercariol,shot_diff,medium,1,172,43,25.0,19.1,32.0,-0.017,0.101,0.0529
+SEV,Leo Tercariol_shot_diff_easy,Leo Tercariol,shot_diff,easy,2,112,37,33.0,25.0,42.2,0.161,0.101,0.0529
 SEV,Leo Tercariol_shot_in_stint_band_1-5,Leo Tercariol,shot_in_stint_band,1-5,0,66,17,25.8,16.7,37.4,0.001,0.0,0.8147
 SEV,Leo Tercariol_shot_in_stint_band_6-10,Leo Tercariol,shot_in_stint_band,6-10,1,62,14,22.6,14.0,34.4,-0.074,0.0,0.8147
 SEV,Leo Tercariol_shot_in_stint_band_11-20,Leo Tercariol,shot_in_stint_band,11-20,2,100,29,29.0,21.0,38.5,0.073,0.0,0.8147
@@ -3557,161 +3557,161 @@ SEV,Leo Tercariol_zone_group_wing,Leo Tercariol,zone_group,wing,2,55,16,29.1,18.
 SEV,Leo Tercariol_zone_group_7m,Leo Tercariol,zone_group,7m,3,33,7,21.2,10.7,37.8,-0.107,0.011,0.4085
 SEV,Leo Tercariol_zone_group_own,Leo Tercariol,zone_group,own,4,5,2,40.0,11.8,76.9,0.305,0.011,0.4085
 SEV,Leo Tercariol_zone_group_unknown,Leo Tercariol,zone_group,unknown,5,21,8,38.1,20.8,59.1,0.266,0.011,0.4085
-TLV,ALL_comp_ASOBAL,ALL,comp,ASOBAL,0,521,160,30.7,26.9,34.8,0.0,,
-TLV,ALL_diff_band_trailing,ALL,diff_band,trailing,0,155,42,27.1,20.7,34.6,-0.08,0.04,0.2798
-TLV,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,165,47,28.5,22.1,35.8,-0.049,0.04,0.2798
-TLV,ALL_diff_band_3_to_5,ALL,diff_band,3_to_5,2,114,38,33.3,25.3,42.4,0.056,0.04,0.2798
-TLV,ALL_diff_band_6_plus,ALL,diff_band,6_plus,3,87,33,37.9,28.5,48.4,0.152,0.04,0.2798
-TLV,ALL_gap_band_under_1min,ALL,gap_band,under_1min,0,180,53,29.4,23.3,36.5,-0.028,0.042,0.2372
-TLV,ALL_gap_band_1_to_3min,ALL,gap_band,1_to_3min,1,291,88,30.2,25.2,35.7,-0.01,0.042,0.2372
-TLV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,37,16,43.2,28.7,59.1,0.261,0.042,0.2372
-TLV,ALL_numbers_even,ALL,numbers,even,0,414,131,31.6,27.3,36.3,0.02,0.103,0.0233
-TLV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,63,11,17.5,10.0,28.6,-0.313,0.103,0.0233
-TLV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,44,18,40.9,27.7,55.6,0.213,0.103,0.0233
-TLV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,149,49,32.9,25.9,40.8,0.047,0.0,0.4462
-TLV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,333,98,29.4,24.8,34.5,-0.028,0.0,0.4462
-TLV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,59,18,30.5,20.3,43.1,-0.004,0.129,0.0176
-TLV,ALL_shooter_pos_LB,ALL,shooter_pos,LB,1,89,38,42.7,32.9,53.1,0.249,0.129,0.0176
-TLV,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,133,39,29.3,22.3,37.6,-0.03,0.129,0.0176
-TLV,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,94,34,36.2,27.2,46.2,0.116,0.129,0.0176
-TLV,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,58,14,24.1,15.0,36.5,-0.148,0.129,0.0176
-TLV,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,87,17,19.5,12.6,29.1,-0.259,0.129,0.0176
-TLV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,181,47,26.0,20.1,32.8,-0.105,0.045,0.2159
-TLV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,200,68,34.0,27.8,40.8,0.07,0.045,0.2159
-TLV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,140,45,32.1,25.0,40.3,0.031,0.045,0.2159
-TLV,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,173,57,32.9,26.4,40.3,0.048,0.054,0.2121
-TLV,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,132,33,25.0,18.4,33.0,-0.128,0.054,0.2121
-TLV,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,141,50,35.5,28.0,43.6,0.101,0.054,0.2121
-TLV,ALL_shot_in_stint_band_21+,ALL,shot_in_stint_band,21+,3,75,20,26.7,18.0,37.6,-0.089,0.054,0.2121
-TLV,ALL_stint_band_0-10,ALL,stint_band,0-10,0,244,74,30.3,24.9,36.4,-0.008,0.0,0.7079
-TLV,ALL_stint_band_10-20,ALL,stint_band,10-20,1,132,42,31.8,24.5,40.2,0.024,0.0,0.7079
-TLV,ALL_stint_band_20-30,ALL,stint_band,20-30,2,72,25,34.7,24.8,46.2,0.086,0.0,0.7079
-TLV,ALL_stint_band_30+,ALL,stint_band,30+,3,73,19,26.0,17.3,37.1,-0.104,0.0,0.7079
-TLV,ALL_time_band_0-10,ALL,time_band,0-10,0,89,33,37.1,27.8,47.5,0.135,0.057,0.2426
-TLV,ALL_time_band_10-20,ALL,time_band,10-20,1,86,25,29.1,20.5,39.4,-0.036,0.057,0.2426
-TLV,ALL_time_band_20-30,ALL,time_band,20-30,2,78,24,30.8,21.6,41.7,0.001,0.057,0.2426
-TLV,ALL_time_band_30-40,ALL,time_band,30-40,3,104,26,25.0,17.7,34.1,-0.128,0.057,0.2426
-TLV,ALL_time_band_40-50,ALL,time_band,40-50,4,83,21,25.3,17.2,35.6,-0.121,0.057,0.2426
-TLV,ALL_time_band_50-60,ALL,time_band,50-60,5,81,31,38.3,28.4,49.2,0.159,0.057,0.2426
-TLV,ALL_venue_home,ALL,venue,home,0,290,107,36.9,31.5,42.6,0.131,0.144,0.0006
-TLV,ALL_venue_away,ALL,venue,away,1,231,53,22.9,18.0,28.8,-0.176,0.144,0.0006
-TLV,ALL_zone_6m_L,ALL,zone,6m_L,0,113,40,35.4,27.2,44.6,0.1,0.0,0.7228
-TLV,ALL_zone_6m_C,ALL,zone,6m_C,1,146,42,28.8,22.0,36.6,-0.043,0.0,0.7228
-TLV,ALL_zone_6m_R,ALL,zone,6m_R,2,45,17,37.8,25.1,52.4,0.149,0.0,0.7228
-TLV,ALL_zone_9m_L,ALL,zone,9m_L,3,6,3,50.0,18.8,81.2,0.396,0.0,0.7228
-TLV,ALL_zone_9m_C,ALL,zone,9m_C,4,39,12,30.8,18.6,46.4,0.001,0.0,0.7228
-TLV,ALL_zone_9m_R,ALL,zone,9m_R,5,56,16,28.6,18.4,41.5,-0.047,0.0,0.7228
-TLV,ALL_zone_wing_L,ALL,zone,wing_L,6,23,6,26.1,12.5,46.5,-0.103,0.0,0.7228
-TLV,ALL_zone_wing_R,ALL,zone,wing_R,7,19,5,26.3,11.8,48.8,-0.097,0.0,0.7228
-TLV,ALL_zone_7m,ALL,zone,7m,8,73,18,24.7,16.2,35.6,-0.135,0.0,0.7228
-TLV,ALL_zone_group_6m,ALL,zone_group,6m,0,304,99,32.6,27.5,38.0,0.04,0.0,0.5413
-TLV,ALL_zone_group_9m,ALL,zone_group,9m,1,101,31,30.7,22.5,40.3,-0.0,0.0,0.5413
-TLV,ALL_zone_group_wing,ALL,zone_group,wing,2,42,11,26.2,15.3,41.1,-0.1,0.0,0.5413
-TLV,ALL_zone_group_7m,ALL,zone_group,7m,3,73,18,24.7,16.2,35.6,-0.135,0.0,0.5413
-TLV,ALL_zone_group_unknown,ALL,zone_group,unknown,5,1,1,100.0,20.7,100.0,1.967,0.0,0.5413
-TLV,Rangel Da Rosa_comp_ASOBAL,Rangel Da Rosa,comp,ASOBAL,0,314,104,33.1,28.1,38.5,0.0,,
-TLV,Rangel Da Rosa_diff_band_trailing,Rangel Da Rosa,diff_band,trailing,0,81,26,32.1,22.9,42.9,-0.022,0.0,0.644
-TLV,Rangel Da Rosa_diff_band_0_to_2,Rangel Da Rosa,diff_band,0_to_2,1,121,36,29.8,22.3,38.4,-0.073,0.0,0.644
-TLV,Rangel Da Rosa_diff_band_3_to_5,Rangel Da Rosa,diff_band,3_to_5,2,60,22,36.7,25.6,49.3,0.074,0.0,0.644
-TLV,Rangel Da Rosa_diff_band_6_plus,Rangel Da Rosa,diff_band,6_plus,3,52,20,38.5,26.5,52.0,0.111,0.0,0.644
-TLV,Rangel Da Rosa_gap_band_under_1min,Rangel Da Rosa,gap_band,under_1min,0,113,40,35.4,27.2,44.6,0.048,0.142,0.017
-TLV,Rangel Da Rosa_gap_band_1_to_3min,Rangel Da Rosa,gap_band,1_to_3min,1,173,50,28.9,22.7,36.1,-0.091,0.142,0.017
-TLV,Rangel Da Rosa_gap_band_over_3min,Rangel Da Rosa,gap_band,over_3min,2,20,12,60.0,38.7,78.1,0.546,0.142,0.017
-TLV,Rangel Da Rosa_numbers_even,Rangel Da Rosa,numbers,even,0,246,84,34.1,28.5,40.3,0.022,0.084,0.1231
-TLV,Rangel Da Rosa_numbers_shorthanded,Rangel Da Rosa,numbers,shorthanded,1,33,6,18.2,8.6,34.4,-0.345,0.084,0.1231
-TLV,Rangel Da Rosa_numbers_powerplay,Rangel Da Rosa,numbers,powerplay,2,35,14,40.0,25.6,56.4,0.143,0.084,0.1231
-TLV,Rangel Da Rosa_prev_band_prev_save,Rangel Da Rosa,prev_band,prev_save,0,98,34,34.7,26.0,44.5,0.033,0.0,0.5977
-TLV,Rangel Da Rosa_prev_band_prev_goal,Rangel Da Rosa,prev_band,prev_goal,1,196,62,31.6,25.5,38.4,-0.032,0.0,0.5977
-TLV,Rangel Da Rosa_shooter_pos_LW,Rangel Da Rosa,shooter_pos,LW,0,31,8,25.8,13.7,43.2,-0.161,0.2,0.0036
-TLV,Rangel Da Rosa_shooter_pos_LB,Rangel Da Rosa,shooter_pos,LB,1,54,26,48.1,35.4,61.1,0.307,0.2,0.0036
-TLV,Rangel Da Rosa_shooter_pos_CB,Rangel Da Rosa,shooter_pos,CB,2,82,30,36.6,27.0,47.4,0.073,0.2,0.0036
-TLV,Rangel Da Rosa_shooter_pos_RB,Rangel Da Rosa,shooter_pos,RB,3,62,25,40.3,29.0,52.7,0.15,0.2,0.0036
-TLV,Rangel Da Rosa_shooter_pos_RW,Rangel Da Rosa,shooter_pos,RW,4,31,4,12.9,5.1,28.9,-0.492,0.2,0.0036
-TLV,Rangel Da Rosa_shooter_pos_PV,Rangel Da Rosa,shooter_pos,PV,5,53,11,20.8,12.0,33.5,-0.28,0.2,0.0036
-TLV,Rangel Da Rosa_shot_diff_hard,Rangel Da Rosa,shot_diff,hard,0,115,30,26.1,18.9,34.8,-0.154,0.087,0.1116
-TLV,Rangel Da Rosa_shot_diff_medium,Rangel Da Rosa,shot_diff,medium,1,118,42,35.6,27.5,44.6,0.052,0.087,0.1116
-TLV,Rangel Da Rosa_shot_diff_easy,Rangel Da Rosa,shot_diff,easy,2,81,32,39.5,29.6,50.4,0.133,0.087,0.1116
-TLV,Rangel Da Rosa_shot_in_stint_band_1-5,Rangel Da Rosa,shot_in_stint_band,1-5,0,90,36,40.0,30.5,50.3,0.143,0.103,0.0979
-TLV,Rangel Da Rosa_shot_in_stint_band_6-10,Rangel Da Rosa,shot_in_stint_band,6-10,1,71,17,23.9,15.5,35.0,-0.204,0.103,0.0979
-TLV,Rangel Da Rosa_shot_in_stint_band_11-20,Rangel Da Rosa,shot_in_stint_band,11-20,2,94,35,37.2,28.1,47.3,0.086,0.103,0.0979
-TLV,Rangel Da Rosa_shot_in_stint_band_21+,Rangel Da Rosa,shot_in_stint_band,21+,3,59,16,27.1,17.4,39.6,-0.131,0.103,0.0979
-TLV,Rangel Da Rosa_stint_band_0-10,Rangel Da Rosa,stint_band,0-10,0,133,45,33.8,26.3,42.2,0.015,0.0,0.9359
-TLV,Rangel Da Rosa_stint_band_10-20,Rangel Da Rosa,stint_band,10-20,1,73,24,32.9,23.2,44.3,-0.005,0.0,0.9359
-TLV,Rangel Da Rosa_stint_band_20-30,Rangel Da Rosa,stint_band,20-30,2,51,18,35.3,23.6,49.0,0.046,0.0,0.9359
-TLV,Rangel Da Rosa_stint_band_30+,Rangel Da Rosa,stint_band,30+,3,57,17,29.8,19.5,42.7,-0.071,0.0,0.9359
-TLV,Rangel Da Rosa_time_band_0-10,Rangel Da Rosa,time_band,0-10,0,56,22,39.3,27.6,52.4,0.128,0.0,0.6208
-TLV,Rangel Da Rosa_time_band_10-20,Rangel Da Rosa,time_band,10-20,1,58,19,32.8,22.1,45.6,-0.008,0.0,0.6208
-TLV,Rangel Da Rosa_time_band_20-30,Rangel Da Rosa,time_band,20-30,2,61,20,32.8,22.3,45.3,-0.007,0.0,0.6208
-TLV,Rangel Da Rosa_time_band_30-40,Rangel Da Rosa,time_band,30-40,3,68,19,27.9,18.7,39.6,-0.113,0.0,0.6208
-TLV,Rangel Da Rosa_time_band_40-50,Rangel Da Rosa,time_band,40-50,4,43,12,27.9,16.7,42.7,-0.113,0.0,0.6208
-TLV,Rangel Da Rosa_time_band_50-60,Rangel Da Rosa,time_band,50-60,5,28,12,42.9,26.5,60.9,0.201,0.0,0.6208
-TLV,Rangel Da Rosa_venue_home,Rangel Da Rosa,venue,home,0,208,80,38.5,32.1,45.2,0.111,0.149,0.0049
-TLV,Rangel Da Rosa_venue_away,Rangel Da Rosa,venue,away,1,106,24,22.6,15.7,31.5,-0.235,0.149,0.0049
-TLV,Rangel Da Rosa_zone_6m_L,Rangel Da Rosa,zone,6m_L,0,69,28,40.6,29.8,52.4,0.155,0.077,0.2729
-TLV,Rangel Da Rosa_zone_6m_C,Rangel Da Rosa,zone,6m_C,1,87,28,32.2,23.3,42.6,-0.02,0.077,0.2729
-TLV,Rangel Da Rosa_zone_6m_R,Rangel Da Rosa,zone,6m_R,2,35,15,42.9,28.0,59.1,0.201,0.077,0.2729
-TLV,Rangel Da Rosa_zone_9m_L,Rangel Da Rosa,zone,9m_L,3,5,2,40.0,11.8,76.9,0.143,0.077,0.2729
-TLV,Rangel Da Rosa_zone_9m_C,Rangel Da Rosa,zone,9m_C,4,21,8,38.1,20.8,59.1,0.104,0.077,0.2729
-TLV,Rangel Da Rosa_zone_9m_R,Rangel Da Rosa,zone,9m_R,5,33,10,30.3,17.4,47.3,-0.061,0.077,0.2729
-TLV,Rangel Da Rosa_zone_wing_L,Rangel Da Rosa,zone,wing_L,6,11,3,27.3,9.7,56.6,-0.128,0.077,0.2729
-TLV,Rangel Da Rosa_zone_wing_R,Rangel Da Rosa,zone,wing_R,7,8,1,12.5,2.2,47.1,-0.504,0.077,0.2729
-TLV,Rangel Da Rosa_zone_7m,Rangel Da Rosa,zone,7m,8,44,8,18.2,9.5,32.0,-0.345,0.077,0.2729
-TLV,Rangel Da Rosa_zone_group_6m,Rangel Da Rosa,zone_group,6m,0,191,71,37.2,30.6,44.2,0.085,0.115,0.0678
-TLV,Rangel Da Rosa_zone_group_9m,Rangel Da Rosa,zone_group,9m,1,59,20,33.9,23.1,46.6,0.016,0.115,0.0678
-TLV,Rangel Da Rosa_zone_group_wing,Rangel Da Rosa,zone_group,wing,2,19,4,21.1,8.5,43.3,-0.273,0.115,0.0678
-TLV,Rangel Da Rosa_zone_group_7m,Rangel Da Rosa,zone_group,7m,3,44,8,18.2,9.5,32.0,-0.345,0.115,0.0678
-TLV,Rangel Da Rosa_zone_group_unknown,Rangel Da Rosa,zone_group,unknown,5,1,1,100.0,20.7,100.0,1.915,0.115,0.0678
-TLV,Saeid Barkhordari_comp_ASOBAL,Saeid Barkhordari,comp,ASOBAL,0,207,56,27.1,21.5,33.5,0.0,,
-TLV,Saeid Barkhordari_diff_band_trailing,Saeid Barkhordari,diff_band,trailing,0,74,16,21.6,13.8,32.3,-0.127,0.029,0.3636
-TLV,Saeid Barkhordari_diff_band_0_to_2,Saeid Barkhordari,diff_band,0_to_2,1,44,11,25.0,14.6,39.4,-0.047,0.029,0.3636
-TLV,Saeid Barkhordari_diff_band_3_to_5,Saeid Barkhordari,diff_band,3_to_5,2,54,16,29.6,19.1,42.8,0.057,0.029,0.3636
-TLV,Saeid Barkhordari_diff_band_6_plus,Saeid Barkhordari,diff_band,6_plus,3,35,13,37.1,23.2,53.7,0.217,0.029,0.3636
-TLV,Saeid Barkhordari_gap_band_under_1min,Saeid Barkhordari,gap_band,under_1min,0,67,13,19.4,11.7,30.4,-0.182,0.091,0.1603
-TLV,Saeid Barkhordari_gap_band_1_to_3min,Saeid Barkhordari,gap_band,1_to_3min,1,118,38,32.2,24.4,41.1,0.113,0.091,0.1603
-TLV,Saeid Barkhordari_gap_band_over_3min,Saeid Barkhordari,gap_band,over_3min,2,17,4,23.5,9.6,47.3,-0.081,0.091,0.1603
-TLV,Saeid Barkhordari_numbers_even,Saeid Barkhordari,numbers,even,0,168,47,28.0,21.7,35.2,0.021,0.072,0.2131
-TLV,Saeid Barkhordari_numbers_shorthanded,Saeid Barkhordari,numbers,shorthanded,1,30,5,16.7,7.3,33.6,-0.253,0.072,0.2131
-TLV,Saeid Barkhordari_numbers_powerplay,Saeid Barkhordari,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.365,0.072,0.2131
-TLV,Saeid Barkhordari_prev_band_prev_save,Saeid Barkhordari,prev_band,prev_save,0,51,15,29.4,18.7,43.0,0.052,0.0,0.6674
-TLV,Saeid Barkhordari_prev_band_prev_goal,Saeid Barkhordari,prev_band,prev_goal,1,137,36,26.3,19.6,34.2,-0.018,0.0,0.6674
-TLV,Saeid Barkhordari_shooter_pos_LW,Saeid Barkhordari,shooter_pos,LW,0,28,10,35.7,20.7,54.2,0.187,0.102,0.2072
-TLV,Saeid Barkhordari_shooter_pos_LB,Saeid Barkhordari,shooter_pos,LB,1,35,12,34.3,20.8,50.8,0.157,0.102,0.2072
-TLV,Saeid Barkhordari_shooter_pos_CB,Saeid Barkhordari,shooter_pos,CB,2,51,9,17.6,9.6,30.3,-0.227,0.102,0.2072
-TLV,Saeid Barkhordari_shooter_pos_RB,Saeid Barkhordari,shooter_pos,RB,3,32,9,28.1,15.6,45.4,0.024,0.102,0.2072
-TLV,Saeid Barkhordari_shooter_pos_RW,Saeid Barkhordari,shooter_pos,RW,4,27,10,37.0,21.5,55.8,0.215,0.102,0.2072
-TLV,Saeid Barkhordari_shooter_pos_PV,Saeid Barkhordari,shooter_pos,PV,5,34,6,17.6,8.3,33.5,-0.227,0.102,0.2072
-TLV,Saeid Barkhordari_shot_diff_hard,Saeid Barkhordari,shot_diff,hard,0,66,17,25.8,16.7,37.4,-0.029,0.0,0.4254
-TLV,Saeid Barkhordari_shot_diff_medium,Saeid Barkhordari,shot_diff,medium,1,82,26,31.7,22.6,42.4,0.102,0.0,0.4254
-TLV,Saeid Barkhordari_shot_diff_easy,Saeid Barkhordari,shot_diff,easy,2,59,13,22.0,13.4,34.1,-0.117,0.0,0.4254
-TLV,Saeid Barkhordari_shot_in_stint_band_1-5,Saeid Barkhordari,shot_in_stint_band,1-5,0,83,21,25.3,17.2,35.6,-0.04,0.0,0.8621
-TLV,Saeid Barkhordari_shot_in_stint_band_6-10,Saeid Barkhordari,shot_in_stint_band,6-10,1,61,16,26.2,16.8,38.4,-0.019,0.0,0.8621
-TLV,Saeid Barkhordari_shot_in_stint_band_11-20,Saeid Barkhordari,shot_in_stint_band,11-20,2,47,15,31.9,20.4,46.2,0.107,0.0,0.8621
-TLV,Saeid Barkhordari_shot_in_stint_band_21+,Saeid Barkhordari,shot_in_stint_band,21+,3,16,4,25.0,10.2,49.5,-0.047,0.0,0.8621
-TLV,Saeid Barkhordari_stint_band_0-10,Saeid Barkhordari,stint_band,0-10,0,111,29,26.1,18.9,35.0,-0.021,0.0,0.4677
-TLV,Saeid Barkhordari_stint_band_10-20,Saeid Barkhordari,stint_band,10-20,1,59,18,30.5,20.3,43.1,0.076,0.0,0.4677
-TLV,Saeid Barkhordari_stint_band_20-30,Saeid Barkhordari,stint_band,20-30,2,21,7,33.3,17.2,54.6,0.137,0.0,0.4677
-TLV,Saeid Barkhordari_stint_band_30+,Saeid Barkhordari,stint_band,30+,3,16,2,12.5,3.5,36.0,-0.371,0.0,0.4677
-TLV,Saeid Barkhordari_time_band_0-10,Saeid Barkhordari,time_band,0-10,0,33,11,33.3,19.8,50.4,0.137,0.0,0.4447
-TLV,Saeid Barkhordari_time_band_10-20,Saeid Barkhordari,time_band,10-20,1,28,6,21.4,10.2,39.5,-0.131,0.0,0.4447
-TLV,Saeid Barkhordari_time_band_20-30,Saeid Barkhordari,time_band,20-30,2,17,4,23.5,9.6,47.3,-0.081,0.0,0.4447
-TLV,Saeid Barkhordari_time_band_30-40,Saeid Barkhordari,time_band,30-40,3,36,7,19.4,9.8,35.0,-0.181,0.0,0.4447
-TLV,Saeid Barkhordari_time_band_40-50,Saeid Barkhordari,time_band,40-50,4,40,9,22.5,12.3,37.5,-0.106,0.0,0.4447
-TLV,Saeid Barkhordari_time_band_50-60,Saeid Barkhordari,time_band,50-60,5,53,19,35.8,24.3,49.3,0.19,0.0,0.4447
-TLV,Saeid Barkhordari_venue_home,Saeid Barkhordari,venue,home,0,82,27,32.9,23.7,43.7,0.128,0.082,0.1234
-TLV,Saeid Barkhordari_venue_away,Saeid Barkhordari,venue,away,1,125,29,23.2,16.7,31.3,-0.089,0.082,0.1234
-TLV,Saeid Barkhordari_zone_6m_L,Saeid Barkhordari,zone,6m_L,0,44,12,27.3,16.3,41.8,0.005,0.0,0.9522
-TLV,Saeid Barkhordari_zone_6m_C,Saeid Barkhordari,zone,6m_C,1,59,14,23.7,14.7,36.0,-0.076,0.0,0.9522
-TLV,Saeid Barkhordari_zone_6m_R,Saeid Barkhordari,zone,6m_R,2,10,2,20.0,5.7,51.0,-0.167,0.0,0.9522
-TLV,Saeid Barkhordari_zone_9m_L,Saeid Barkhordari,zone,9m_L,3,1,1,100.0,20.7,100.0,2.048,0.0,0.9522
-TLV,Saeid Barkhordari_zone_9m_C,Saeid Barkhordari,zone,9m_C,4,18,4,22.2,9.0,45.2,-0.112,0.0,0.9522
-TLV,Saeid Barkhordari_zone_9m_R,Saeid Barkhordari,zone,9m_R,5,23,6,26.1,12.5,46.5,-0.022,0.0,0.9522
-TLV,Saeid Barkhordari_zone_wing_L,Saeid Barkhordari,zone,wing_L,6,12,3,25.0,8.9,53.2,-0.047,0.0,0.9522
-TLV,Saeid Barkhordari_zone_wing_R,Saeid Barkhordari,zone,wing_R,7,11,4,36.4,15.2,64.6,0.201,0.0,0.9522
-TLV,Saeid Barkhordari_zone_7m,Saeid Barkhordari,zone,7m,8,29,10,34.5,19.9,52.7,0.161,0.0,0.9522
-TLV,Saeid Barkhordari_zone_group_6m,Saeid Barkhordari,zone_group,6m,0,113,28,24.8,17.7,33.5,-0.052,0.0,0.7395
-TLV,Saeid Barkhordari_zone_group_9m,Saeid Barkhordari,zone_group,9m,1,42,11,26.2,15.3,41.1,-0.02,0.0,0.7395
-TLV,Saeid Barkhordari_zone_group_wing,Saeid Barkhordari,zone_group,wing,2,23,7,30.4,15.6,50.9,0.075,0.0,0.7395
-TLV,Saeid Barkhordari_zone_group_7m,Saeid Barkhordari,zone_group,7m,3,29,10,34.5,19.9,52.7,0.161,0.0,0.7395
+TLV,ALL_comp_ASOBAL,ALL,comp,ASOBAL,0,562,170,30.2,26.6,34.2,0.0,,
+TLV,ALL_diff_band_trailing,ALL,diff_band,trailing,0,155,42,27.1,20.7,34.6,-0.07,0.0,0.5452
+TLV,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,168,48,28.6,22.3,35.8,-0.037,0.0,0.5452
+TLV,ALL_diff_band_3_to_5,ALL,diff_band,3_to_5,2,122,41,33.6,25.8,42.4,0.072,0.0,0.5452
+TLV,ALL_diff_band_6_plus,ALL,diff_band,6_plus,3,117,39,33.3,25.4,42.3,0.066,0.0,0.5452
+TLV,ALL_gap_band_under_1min,ALL,gap_band,under_1min,0,193,54,28.0,22.1,34.7,-0.05,0.023,0.3174
+TLV,ALL_gap_band_1_to_3min,ALL,gap_band,1_to_3min,1,315,97,30.8,26.0,36.1,0.012,0.023,0.3174
+TLV,ALL_gap_band_over_3min,ALL,gap_band,over_3min,2,40,16,40.0,26.3,55.4,0.205,0.023,0.3174
+TLV,ALL_numbers_even,ALL,numbers,even,0,447,140,31.3,27.2,35.8,0.023,0.103,0.0186
+TLV,ALL_numbers_shorthanded,ALL,numbers,shorthanded,1,70,12,17.1,10.1,27.6,-0.311,0.103,0.0186
+TLV,ALL_numbers_powerplay,ALL,numbers,powerplay,2,45,18,40.0,27.0,54.5,0.205,0.103,0.0186
+TLV,ALL_prev_band_prev_save,ALL,prev_band,prev_save,0,159,51,32.1,25.3,39.7,0.039,0.0,0.5222
+TLV,ALL_prev_band_prev_goal,ALL,prev_band,prev_goal,1,362,106,29.3,24.8,34.2,-0.021,0.0,0.5222
+TLV,ALL_shooter_pos_LW,ALL,shooter_pos,LW,0,66,20,30.3,20.6,42.2,0.001,0.11,0.0374
+TLV,ALL_shooter_pos_LB,ALL,shooter_pos,LB,1,92,38,41.3,31.8,51.5,0.231,0.11,0.0374
+TLV,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,140,40,28.6,21.7,36.5,-0.037,0.11,0.0374
+TLV,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,112,39,34.8,26.6,44.0,0.098,0.11,0.0374
+TLV,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,59,14,23.7,14.7,36.0,-0.147,0.11,0.0374
+TLV,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,92,19,20.7,13.6,30.0,-0.221,0.11,0.0374
+TLV,ALL_shot_diff_hard,ALL,shot_diff,hard,0,190,50,26.3,20.6,33.0,-0.087,0.015,0.3449
+TLV,ALL_shot_diff_medium,ALL,shot_diff,medium,1,218,71,32.6,26.7,39.0,0.05,0.015,0.3449
+TLV,ALL_shot_diff_easy,ALL,shot_diff,easy,2,154,49,31.8,25.0,39.5,0.034,0.015,0.3449
+TLV,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,183,60,32.8,26.4,39.9,0.055,0.021,0.3558
+TLV,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,142,36,25.4,18.9,33.1,-0.109,0.021,0.3558
+TLV,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,156,52,33.3,26.4,41.1,0.066,0.021,0.3558
+TLV,ALL_shot_in_stint_band_21+,ALL,shot_in_stint_band,21+,3,81,22,27.2,18.7,37.7,-0.068,0.021,0.3558
+TLV,ALL_stint_band_0-10,ALL,stint_band,0-10,0,257,78,30.4,25.1,36.2,0.002,0.0,0.7636
+TLV,ALL_stint_band_10-20,ALL,stint_band,10-20,1,147,44,29.9,23.1,37.8,-0.007,0.0,0.7636
+TLV,ALL_stint_band_20-30,ALL,stint_band,20-30,2,82,28,34.1,24.8,44.9,0.083,0.0,0.7636
+TLV,ALL_stint_band_30+,ALL,stint_band,30+,3,76,20,26.3,17.7,37.2,-0.087,0.0,0.7636
+TLV,ALL_time_band_0-10,ALL,time_band,0-10,0,94,34,36.2,27.2,46.2,0.126,0.053,0.2548
+TLV,ALL_time_band_10-20,ALL,time_band,10-20,1,92,26,28.3,20.1,38.2,-0.044,0.053,0.2548
+TLV,ALL_time_band_20-30,ALL,time_band,20-30,2,87,26,29.9,21.3,40.2,-0.008,0.053,0.2548
+TLV,ALL_time_band_30-40,ALL,time_band,30-40,3,111,28,25.2,18.1,34.0,-0.112,0.053,0.2548
+TLV,ALL_time_band_40-50,ALL,time_band,40-50,4,91,23,25.3,17.5,35.1,-0.111,0.053,0.2548
+TLV,ALL_time_band_50-60,ALL,time_band,50-60,5,87,33,37.9,28.5,48.4,0.162,0.053,0.2548
+TLV,ALL_venue_home,ALL,venue,home,0,290,107,36.9,31.5,42.6,0.141,0.143,0.0004
+TLV,ALL_venue_away,ALL,venue,away,1,272,63,23.2,18.5,28.5,-0.161,0.143,0.0004
+TLV,ALL_zone_6m_L,ALL,zone,6m_L,0,123,40,32.5,24.9,41.2,0.049,0.0,0.9085
+TLV,ALL_zone_6m_C,ALL,zone,6m_C,1,151,44,29.1,22.5,36.8,-0.024,0.0,0.9085
+TLV,ALL_zone_6m_R,ALL,zone,6m_R,2,45,17,37.8,25.1,52.4,0.159,0.0,0.9085
+TLV,ALL_zone_9m_L,ALL,zone,9m_L,3,9,3,33.3,12.1,64.6,0.066,0.0,0.9085
+TLV,ALL_zone_9m_C,ALL,zone,9m_C,4,46,15,32.6,20.9,47.0,0.051,0.0,0.9085
+TLV,ALL_zone_9m_R,ALL,zone,9m_R,5,64,19,29.7,19.9,41.8,-0.012,0.0,0.9085
+TLV,ALL_zone_wing_L,ALL,zone,wing_L,6,25,7,28.0,14.3,47.6,-0.05,0.0,0.9085
+TLV,ALL_zone_wing_R,ALL,zone,wing_R,7,20,5,25.0,11.2,46.9,-0.118,0.0,0.9085
+TLV,ALL_zone_7m,ALL,zone,7m,8,78,19,24.4,16.2,34.9,-0.132,0.0,0.9085
+TLV,ALL_zone_group_6m,ALL,zone_group,6m,0,319,101,31.7,26.8,37.0,0.031,0.0,0.5938
+TLV,ALL_zone_group_9m,ALL,zone_group,9m,1,119,37,31.1,23.5,39.9,0.018,0.0,0.5938
+TLV,ALL_zone_group_wing,ALL,zone_group,wing,2,45,12,26.7,16.0,41.0,-0.079,0.0,0.5938
+TLV,ALL_zone_group_7m,ALL,zone_group,7m,3,78,19,24.4,16.2,34.9,-0.132,0.0,0.5938
+TLV,ALL_zone_group_unknown,ALL,zone_group,unknown,5,1,1,100.0,20.7,100.0,1.977,0.0,0.5938
+TLV,Rangel Da Rosa_comp_ASOBAL,Rangel Da Rosa,comp,ASOBAL,0,329,106,32.2,27.4,37.4,0.0,,
+TLV,Rangel Da Rosa_diff_band_trailing,Rangel Da Rosa,diff_band,trailing,0,81,26,32.1,22.9,42.9,-0.003,0.0,0.8805
+TLV,Rangel Da Rosa_diff_band_0_to_2,Rangel Da Rosa,diff_band,0_to_2,1,124,37,29.8,22.5,38.4,-0.051,0.0,0.8805
+TLV,Rangel Da Rosa_diff_band_3_to_5,Rangel Da Rosa,diff_band,3_to_5,2,63,22,34.9,24.3,47.2,0.057,0.0,0.8805
+TLV,Rangel Da Rosa_diff_band_6_plus,Rangel Da Rosa,diff_band,6_plus,3,61,21,34.4,23.7,47.0,0.047,0.0,0.8805
+TLV,Rangel Da Rosa_gap_band_under_1min,Rangel Da Rosa,gap_band,under_1min,0,117,40,34.2,26.2,43.2,0.042,0.115,0.0451
+TLV,Rangel Da Rosa_gap_band_1_to_3min,Rangel Da Rosa,gap_band,1_to_3min,1,181,52,28.7,22.6,35.7,-0.076,0.115,0.0451
+TLV,Rangel Da Rosa_gap_band_over_3min,Rangel Da Rosa,gap_band,over_3min,2,22,12,54.5,34.7,73.1,0.455,0.115,0.0451
+TLV,Rangel Da Rosa_numbers_even,Rangel Da Rosa,numbers,even,0,257,86,33.5,28.0,39.4,0.026,0.094,0.0862
+TLV,Rangel Da Rosa_numbers_shorthanded,Rangel Da Rosa,numbers,shorthanded,1,36,6,16.7,7.9,31.9,-0.366,0.094,0.0862
+TLV,Rangel Da Rosa_numbers_powerplay,Rangel Da Rosa,numbers,powerplay,2,36,14,38.9,24.8,55.1,0.139,0.094,0.0862
+TLV,Rangel Da Rosa_prev_band_prev_save,Rangel Da Rosa,prev_band,prev_save,0,100,34,34.0,25.5,43.7,0.038,0.0,0.5687
+TLV,Rangel Da Rosa_prev_band_prev_goal,Rangel Da Rosa,prev_band,prev_goal,1,208,64,30.8,24.9,37.3,-0.031,0.0,0.5687
+TLV,Rangel Da Rosa_shooter_pos_LW,Rangel Da Rosa,shooter_pos,LW,0,34,8,23.5,12.4,40.0,-0.194,0.189,0.0051
+TLV,Rangel Da Rosa_shooter_pos_LB,Rangel Da Rosa,shooter_pos,LB,1,56,26,46.4,34.0,59.3,0.292,0.189,0.0051
+TLV,Rangel Da Rosa_shooter_pos_CB,Rangel Da Rosa,shooter_pos,CB,2,84,31,36.9,27.4,47.6,0.099,0.189,0.0051
+TLV,Rangel Da Rosa_shooter_pos_RB,Rangel Da Rosa,shooter_pos,RB,3,66,25,37.9,27.1,49.9,0.119,0.189,0.0051
+TLV,Rangel Da Rosa_shooter_pos_RW,Rangel Da Rosa,shooter_pos,RW,4,31,4,12.9,5.1,28.9,-0.472,0.189,0.0051
+TLV,Rangel Da Rosa_shooter_pos_PV,Rangel Da Rosa,shooter_pos,PV,5,57,12,21.1,12.5,33.3,-0.254,0.189,0.0051
+TLV,Rangel Da Rosa_shot_diff_hard,Rangel Da Rosa,shot_diff,hard,0,120,31,25.8,18.8,34.3,-0.141,0.075,0.1465
+TLV,Rangel Da Rosa_shot_diff_medium,Rangel Da Rosa,shot_diff,medium,1,125,43,34.4,26.6,43.1,0.046,0.075,0.1465
+TLV,Rangel Da Rosa_shot_diff_easy,Rangel Da Rosa,shot_diff,easy,2,84,32,38.1,28.4,48.8,0.123,0.075,0.1465
+TLV,Rangel Da Rosa_shot_in_stint_band_1-5,Rangel Da Rosa,shot_in_stint_band,1-5,0,95,37,38.9,29.8,49.0,0.141,0.09,0.1298
+TLV,Rangel Da Rosa_shot_in_stint_band_6-10,Rangel Da Rosa,shot_in_stint_band,6-10,1,76,18,23.7,15.5,34.4,-0.191,0.09,0.1298
+TLV,Rangel Da Rosa_shot_in_stint_band_11-20,Rangel Da Rosa,shot_in_stint_band,11-20,2,99,35,35.4,26.6,45.2,0.066,0.09,0.1298
+TLV,Rangel Da Rosa_shot_in_stint_band_21+,Rangel Da Rosa,shot_in_stint_band,21+,3,59,16,27.1,17.4,39.6,-0.112,0.09,0.1298
+TLV,Rangel Da Rosa_stint_band_0-10,Rangel Da Rosa,stint_band,0-10,0,138,46,33.3,26.0,41.6,0.024,0.0,0.9698
+TLV,Rangel Da Rosa_stint_band_10-20,Rangel Da Rosa,stint_band,10-20,1,79,25,31.6,22.4,42.5,-0.012,0.0,0.9698
+TLV,Rangel Da Rosa_stint_band_20-30,Rangel Da Rosa,stint_band,20-30,2,55,18,32.7,21.8,45.9,0.011,0.0,0.9698
+TLV,Rangel Da Rosa_stint_band_30+,Rangel Da Rosa,stint_band,30+,3,57,17,29.8,19.5,42.7,-0.052,0.0,0.9698
+TLV,Rangel Da Rosa_time_band_0-10,Rangel Da Rosa,time_band,0-10,0,61,23,37.7,26.6,50.3,0.115,0.0,0.6511
+TLV,Rangel Da Rosa_time_band_10-20,Rangel Da Rosa,time_band,10-20,1,64,20,31.2,21.2,43.4,-0.021,0.0,0.6511
+TLV,Rangel Da Rosa_time_band_20-30,Rangel Da Rosa,time_band,20-30,2,65,20,30.8,20.9,42.8,-0.031,0.0,0.6511
+TLV,Rangel Da Rosa_time_band_30-40,Rangel Da Rosa,time_band,30-40,3,68,19,27.9,18.7,39.6,-0.093,0.0,0.6511
+TLV,Rangel Da Rosa_time_band_40-50,Rangel Da Rosa,time_band,40-50,4,43,12,27.9,16.7,42.7,-0.094,0.0,0.6511
+TLV,Rangel Da Rosa_time_band_50-60,Rangel Da Rosa,time_band,50-60,5,28,12,42.9,26.5,60.9,0.22,0.0,0.6511
+TLV,Rangel Da Rosa_venue_home,Rangel Da Rosa,venue,home,0,208,80,38.5,32.1,45.2,0.131,0.166,0.0015
+TLV,Rangel Da Rosa_venue_away,Rangel Da Rosa,venue,away,1,121,26,21.5,15.1,29.6,-0.243,0.166,0.0015
+TLV,Rangel Da Rosa_zone_6m_L,Rangel Da Rosa,zone,6m_L,0,75,28,37.3,27.3,48.6,0.107,0.085,0.2399
+TLV,Rangel Da Rosa_zone_6m_C,Rangel Da Rosa,zone,6m_C,1,90,29,32.2,23.5,42.4,0.0,0.085,0.2399
+TLV,Rangel Da Rosa_zone_6m_R,Rangel Da Rosa,zone,6m_R,2,35,15,42.9,28.0,59.1,0.22,0.085,0.2399
+TLV,Rangel Da Rosa_zone_9m_L,Rangel Da Rosa,zone,9m_L,3,5,2,40.0,11.8,76.9,0.162,0.085,0.2399
+TLV,Rangel Da Rosa_zone_9m_C,Rangel Da Rosa,zone,9m_C,4,22,9,40.9,23.3,61.3,0.181,0.085,0.2399
+TLV,Rangel Da Rosa_zone_9m_R,Rangel Da Rosa,zone,9m_R,5,35,10,28.6,16.3,45.1,-0.079,0.085,0.2399
+TLV,Rangel Da Rosa_zone_wing_L,Rangel Da Rosa,zone,wing_L,6,11,3,27.3,9.7,56.6,-0.108,0.085,0.2399
+TLV,Rangel Da Rosa_zone_wing_R,Rangel Da Rosa,zone,wing_R,7,8,1,12.5,2.2,47.1,-0.484,0.085,0.2399
+TLV,Rangel Da Rosa_zone_7m,Rangel Da Rosa,zone,7m,8,47,8,17.0,8.9,30.1,-0.357,0.085,0.2399
+TLV,Rangel Da Rosa_zone_group_6m,Rangel Da Rosa,zone_group,6m,0,200,72,36.0,29.7,42.9,0.08,0.117,0.0586
+TLV,Rangel Da Rosa_zone_group_9m,Rangel Da Rosa,zone_group,9m,1,62,21,33.9,23.3,46.3,0.035,0.117,0.0586
+TLV,Rangel Da Rosa_zone_group_wing,Rangel Da Rosa,zone_group,wing,2,19,4,21.1,8.5,43.3,-0.254,0.117,0.0586
+TLV,Rangel Da Rosa_zone_group_7m,Rangel Da Rosa,zone_group,7m,3,47,8,17.0,8.9,30.1,-0.357,0.117,0.0586
+TLV,Rangel Da Rosa_zone_group_unknown,Rangel Da Rosa,zone_group,unknown,5,1,1,100.0,20.7,100.0,1.934,0.117,0.0586
+TLV,Saeid Barkhordari_comp_ASOBAL,Saeid Barkhordari,comp,ASOBAL,0,233,64,27.5,22.1,33.5,0.0,,
+TLV,Saeid Barkhordari_diff_band_trailing,Saeid Barkhordari,diff_band,trailing,0,74,16,21.6,13.8,32.3,-0.136,0.0,0.4432
+TLV,Saeid Barkhordari_diff_band_0_to_2,Saeid Barkhordari,diff_band,0_to_2,1,44,11,25.0,14.6,39.4,-0.056,0.0,0.4432
+TLV,Saeid Barkhordari_diff_band_3_to_5,Saeid Barkhordari,diff_band,3_to_5,2,59,19,32.2,21.7,44.9,0.104,0.0,0.4432
+TLV,Saeid Barkhordari_diff_band_6_plus,Saeid Barkhordari,diff_band,6_plus,3,56,18,32.1,21.4,45.2,0.102,0.0,0.4432
+TLV,Saeid Barkhordari_gap_band_under_1min,Saeid Barkhordari,gap_band,under_1min,0,76,14,18.4,11.3,28.6,-0.216,0.13,0.0534
+TLV,Saeid Barkhordari_gap_band_1_to_3min,Saeid Barkhordari,gap_band,1_to_3min,1,134,45,33.6,26.1,41.9,0.133,0.13,0.0534
+TLV,Saeid Barkhordari_gap_band_over_3min,Saeid Barkhordari,gap_band,over_3min,2,18,4,22.2,9.0,45.2,-0.122,0.13,0.0534
+TLV,Saeid Barkhordari_numbers_even,Saeid Barkhordari,numbers,even,0,190,54,28.4,22.5,35.2,0.021,0.066,0.2193
+TLV,Saeid Barkhordari_numbers_shorthanded,Saeid Barkhordari,numbers,shorthanded,1,34,6,17.6,8.3,33.5,-0.236,0.066,0.2193
+TLV,Saeid Barkhordari_numbers_powerplay,Saeid Barkhordari,numbers,powerplay,2,9,4,44.4,18.9,73.3,0.356,0.066,0.2193
+TLV,Saeid Barkhordari_prev_band_prev_save,Saeid Barkhordari,prev_band,prev_save,0,59,17,28.8,18.8,41.4,0.03,0.0,0.8221
+TLV,Saeid Barkhordari_prev_band_prev_goal,Saeid Barkhordari,prev_band,prev_goal,1,154,42,27.3,20.9,34.8,-0.004,0.0,0.8221
+TLV,Saeid Barkhordari_shooter_pos_LW,Saeid Barkhordari,shooter_pos,LW,0,32,12,37.5,22.9,54.7,0.215,0.114,0.1547
+TLV,Saeid Barkhordari_shooter_pos_LB,Saeid Barkhordari,shooter_pos,LB,1,36,12,33.3,20.2,49.7,0.128,0.114,0.1547
+TLV,Saeid Barkhordari_shooter_pos_CB,Saeid Barkhordari,shooter_pos,CB,2,56,9,16.1,8.7,27.8,-0.278,0.114,0.1547
+TLV,Saeid Barkhordari_shooter_pos_RB,Saeid Barkhordari,shooter_pos,RB,3,46,14,30.4,19.1,44.8,0.065,0.114,0.1547
+TLV,Saeid Barkhordari_shooter_pos_RW,Saeid Barkhordari,shooter_pos,RW,4,28,10,35.7,20.7,54.2,0.178,0.114,0.1547
+TLV,Saeid Barkhordari_shooter_pos_PV,Saeid Barkhordari,shooter_pos,PV,5,35,7,20.0,10.0,35.9,-0.176,0.114,0.1547
+TLV,Saeid Barkhordari_shot_diff_hard,Saeid Barkhordari,shot_diff,hard,0,70,19,27.1,18.1,38.5,-0.007,0.0,0.7101
+TLV,Saeid Barkhordari_shot_diff_medium,Saeid Barkhordari,shot_diff,medium,1,93,28,30.1,21.7,40.1,0.058,0.0,0.7101
+TLV,Saeid Barkhordari_shot_diff_easy,Saeid Barkhordari,shot_diff,easy,2,70,17,24.3,15.8,35.5,-0.073,0.0,0.7101
+TLV,Saeid Barkhordari_shot_in_stint_band_1-5,Saeid Barkhordari,shot_in_stint_band,1-5,0,88,23,26.1,18.1,36.2,-0.03,0.0,0.9711
+TLV,Saeid Barkhordari_shot_in_stint_band_6-10,Saeid Barkhordari,shot_in_stint_band,6-10,1,66,18,27.3,18.0,39.0,-0.004,0.0,0.9711
+TLV,Saeid Barkhordari_shot_in_stint_band_11-20,Saeid Barkhordari,shot_in_stint_band,11-20,2,57,17,29.8,19.5,42.7,0.052,0.0,0.9711
+TLV,Saeid Barkhordari_shot_in_stint_band_21+,Saeid Barkhordari,shot_in_stint_band,21+,3,22,6,27.3,13.2,48.2,-0.004,0.0,0.9711
+TLV,Saeid Barkhordari_stint_band_0-10,Saeid Barkhordari,stint_band,0-10,0,119,32,26.9,19.7,35.5,-0.013,0.0,0.4629
+TLV,Saeid Barkhordari_stint_band_10-20,Saeid Barkhordari,stint_band,10-20,1,68,19,27.9,18.7,39.6,0.011,0.0,0.4629
+TLV,Saeid Barkhordari_stint_band_20-30,Saeid Barkhordari,stint_band,20-30,2,27,10,37.0,21.5,55.8,0.205,0.0,0.4629
+TLV,Saeid Barkhordari_stint_band_30+,Saeid Barkhordari,stint_band,30+,3,19,3,15.8,5.5,37.6,-0.286,0.0,0.4629
+TLV,Saeid Barkhordari_time_band_0-10,Saeid Barkhordari,time_band,0-10,0,33,11,33.3,19.8,50.4,0.128,0.0,0.4853
+TLV,Saeid Barkhordari_time_band_10-20,Saeid Barkhordari,time_band,10-20,1,28,6,21.4,10.2,39.5,-0.141,0.0,0.4853
+TLV,Saeid Barkhordari_time_band_20-30,Saeid Barkhordari,time_band,20-30,2,22,6,27.3,13.2,48.2,-0.004,0.0,0.4853
+TLV,Saeid Barkhordari_time_band_30-40,Saeid Barkhordari,time_band,30-40,3,43,9,20.9,11.4,35.2,-0.153,0.0,0.4853
+TLV,Saeid Barkhordari_time_band_40-50,Saeid Barkhordari,time_band,40-50,4,48,11,22.9,13.3,36.5,-0.105,0.0,0.4853
+TLV,Saeid Barkhordari_time_band_50-60,Saeid Barkhordari,time_band,50-60,5,59,21,35.6,24.6,48.3,0.175,0.0,0.4853
+TLV,Saeid Barkhordari_venue_home,Saeid Barkhordari,venue,home,0,82,27,32.9,23.7,43.7,0.119,0.062,0.1689
+TLV,Saeid Barkhordari_venue_away,Saeid Barkhordari,venue,away,1,151,37,24.5,18.3,31.9,-0.068,0.062,0.1689
+TLV,Saeid Barkhordari_zone_6m_L,Saeid Barkhordari,zone,6m_L,0,48,12,25.0,14.9,38.8,-0.056,0.0,0.9509
+TLV,Saeid Barkhordari_zone_6m_C,Saeid Barkhordari,zone,6m_C,1,61,15,24.6,15.5,36.7,-0.066,0.0,0.9509
+TLV,Saeid Barkhordari_zone_6m_R,Saeid Barkhordari,zone,6m_R,2,10,2,20.0,5.7,51.0,-0.176,0.0,0.9509
+TLV,Saeid Barkhordari_zone_9m_L,Saeid Barkhordari,zone,9m_L,3,4,1,25.0,4.6,69.9,-0.056,0.0,0.9509
+TLV,Saeid Barkhordari_zone_9m_C,Saeid Barkhordari,zone,9m_C,4,24,6,25.0,12.0,44.9,-0.056,0.0,0.9509
+TLV,Saeid Barkhordari_zone_9m_R,Saeid Barkhordari,zone,9m_R,5,29,9,31.0,17.3,49.2,0.078,0.0,0.9509
+TLV,Saeid Barkhordari_zone_wing_L,Saeid Barkhordari,zone,wing_L,6,14,4,28.6,11.7,54.6,0.025,0.0,0.9509
+TLV,Saeid Barkhordari_zone_wing_R,Saeid Barkhordari,zone,wing_R,7,12,4,33.3,13.8,60.9,0.128,0.0,0.9509
+TLV,Saeid Barkhordari_zone_7m,Saeid Barkhordari,zone,7m,8,31,11,35.5,21.1,53.1,0.173,0.0,0.9509
+TLV,Saeid Barkhordari_zone_group_6m,Saeid Barkhordari,zone_group,6m,0,119,29,24.4,17.5,32.8,-0.071,0.0,0.6312
+TLV,Saeid Barkhordari_zone_group_9m,Saeid Barkhordari,zone_group,9m,1,57,16,28.1,18.1,40.8,0.013,0.0,0.6312
+TLV,Saeid Barkhordari_zone_group_wing,Saeid Barkhordari,zone_group,wing,2,26,8,30.8,16.5,50.0,0.073,0.0,0.6312
+TLV,Saeid Barkhordari_zone_group_7m,Saeid Barkhordari,zone_group,7m,3,31,11,35.5,21.1,53.1,0.173,0.0,0.6312
 UlvtLsTlg8pJWiC7dxqtTg,ALL_comp_CL,ALL,comp,CL,1,233,62,26.6,21.3,32.6,0.0,,
 UlvtLsTlg8pJWiC7dxqtTg,ALL_diff_band_trailing,ALL,diff_band,trailing,0,100,25,25.0,17.5,34.3,-0.037,0.0,0.6692
 UlvtLsTlg8pJWiC7dxqtTg,ALL_diff_band_0_to_2,ALL,diff_band,0_to_2,1,91,24,26.4,18.4,36.3,-0.005,0.0,0.6692
@@ -3907,9 +3907,9 @@ VDA,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,98,27,27.6,19.7,37.1,0.064,0.0,0.513
 VDA,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,76,19,25.0,16.6,35.8,0.006,0.0,0.5138
 VDA,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,82,16,19.5,12.4,29.4,-0.126,0.0,0.5138
 VDA,ALL_shooter_pos_GK,ALL,shooter_pos,GK,6,1,0,0.0,0.0,79.3,-1.041,0.0,0.5138
-VDA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,158,35,22.2,16.4,29.2,-0.061,0.053,0.1754
-VDA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,220,50,22.7,17.7,28.7,-0.047,0.053,0.1754
-VDA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,156,47,30.1,23.5,37.7,0.121,0.053,0.1754
+VDA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,158,35,22.2,16.4,29.2,-0.061,0.063,0.1289
+VDA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,219,49,22.4,17.4,28.3,-0.055,0.063,0.1289
+VDA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,157,48,30.6,23.9,38.2,0.131,0.063,0.1289
 VDA,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,137,35,25.5,19.0,33.4,0.019,0.0,0.892
 VDA,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,119,32,26.9,19.7,35.5,0.05,0.0,0.892
 VDA,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,171,40,23.4,17.7,30.3,-0.031,0.0,0.892
@@ -4016,9 +4016,9 @@ VDA,Vasco Teixeira_shooter_pos_CB,Vasco Teixeira,shooter_pos,CB,2,64,11,17.2,9.9
 VDA,Vasco Teixeira_shooter_pos_RB,Vasco Teixeira,shooter_pos,RB,3,62,21,33.9,23.3,46.3,0.137,0.095,0.1718
 VDA,Vasco Teixeira_shooter_pos_RW,Vasco Teixeira,shooter_pos,RW,4,45,15,33.3,21.4,47.9,0.125,0.095,0.1718
 VDA,Vasco Teixeira_shooter_pos_PV,Vasco Teixeira,shooter_pos,PV,5,44,10,22.7,12.8,37.0,-0.112,0.095,0.1718
-VDA,Vasco Teixeira_shot_diff_hard,Vasco Teixeira,shot_diff,hard,0,89,18,20.2,13.2,29.7,-0.173,0.083,0.1289
-VDA,Vasco Teixeira_shot_diff_medium,Vasco Teixeira,shot_diff,medium,1,126,36,28.6,21.4,37.0,0.022,0.083,0.1289
-VDA,Vasco Teixeira_shot_diff_easy,Vasco Teixeira,shot_diff,easy,2,86,29,33.7,24.6,44.2,0.133,0.083,0.1289
+VDA,Vasco Teixeira_shot_diff_hard,Vasco Teixeira,shot_diff,hard,0,89,18,20.2,13.2,29.7,-0.173,0.091,0.1055
+VDA,Vasco Teixeira_shot_diff_medium,Vasco Teixeira,shot_diff,medium,1,125,35,28.0,20.9,36.4,0.009,0.091,0.1055
+VDA,Vasco Teixeira_shot_diff_easy,Vasco Teixeira,shot_diff,easy,2,87,30,34.5,25.3,44.9,0.15,0.091,0.1055
 VDA,Vasco Teixeira_shot_in_stint_band_1-5,Vasco Teixeira,shot_in_stint_band,1-5,0,71,21,29.6,20.2,41.0,0.044,0.0,0.8047
 VDA,Vasco Teixeira_shot_in_stint_band_6-10,Vasco Teixeira,shot_in_stint_band,6-10,1,62,19,30.6,20.6,43.0,0.068,0.0,0.8047
 VDA,Vasco Teixeira_shot_in_stint_band_11-20,Vasco Teixeira,shot_in_stint_band,11-20,2,99,24,24.2,16.9,33.5,-0.076,0.0,0.8047
@@ -4224,9 +4224,9 @@ _q2ySU3AKuzidiJ8KmSvhw,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,96,18,18.8,12.2,2
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,86,21,24.4,16.6,34.5,0.047,0.099,0.11
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,48,7,14.6,7.2,27.2,-0.203,0.099,0.11
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,63,8,12.7,6.6,23.1,-0.258,0.099,0.11
-_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_hard,ALL,shot_diff,hard,0,190,35,18.4,13.6,24.5,-0.1,0.067,0.146
-_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_medium,ALL,shot_diff,medium,1,82,19,23.2,15.4,33.4,0.017,0.067,0.146
-_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_easy,ALL,shot_diff,easy,2,138,38,27.5,20.8,35.5,0.118,0.067,0.146
+_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_hard,ALL,shot_diff,hard,0,189,35,18.5,13.6,24.7,-0.097,0.065,0.1542
+_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_medium,ALL,shot_diff,medium,1,83,19,22.9,15.2,33.0,0.011,0.065,0.1542
+_q2ySU3AKuzidiJ8KmSvhw,ALL_shot_diff_easy,ALL,shot_diff,easy,2,138,38,27.5,20.8,35.5,0.118,0.065,0.1542
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,150,29,19.3,13.8,26.4,-0.076,0.044,0.2833
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,94,18,19.1,12.5,28.3,-0.081,0.044,0.2833
 _q2ySU3AKuzidiJ8KmSvhw,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,94,24,25.5,17.8,35.2,0.072,0.044,0.2833
@@ -4276,9 +4276,9 @@ _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shooter_pos_CB,Aly Abdelmotaleb Aly,
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shooter_pos_RB,Aly Abdelmotaleb Aly,shooter_pos,RB,3,41,13,31.7,19.6,47.0,0.121,0.197,0.046
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shooter_pos_RW,Aly Abdelmotaleb Aly,shooter_pos,RW,4,20,3,15.0,5.2,36.0,-0.28,0.197,0.046
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shooter_pos_PV,Aly Abdelmotaleb Aly,shooter_pos,PV,5,29,2,6.9,1.9,22.0,-0.544,0.197,0.046
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_hard,Aly Abdelmotaleb Aly,shot_diff,hard,0,86,22,25.6,17.5,35.7,-0.015,0.0,0.4617
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_medium,Aly Abdelmotaleb Aly,shot_diff,medium,1,27,5,18.5,8.2,36.7,-0.185,0.0,0.4617
-_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_easy,Aly Abdelmotaleb Aly,shot_diff,easy,2,51,16,31.4,20.3,45.0,0.114,0.0,0.4617
+_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_hard,Aly Abdelmotaleb Aly,shot_diff,hard,0,85,22,25.9,17.8,36.1,-0.008,0.0,0.4238
+_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_medium,Aly Abdelmotaleb Aly,shot_diff,medium,1,28,5,17.9,7.9,35.6,-0.203,0.0,0.4238
+_q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_diff_easy,Aly Abdelmotaleb Aly,shot_diff,easy,2,51,16,31.4,20.3,45.0,0.114,0.0,0.4238
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_in_stint_band_1-5,Aly Abdelmotaleb Aly,shot_in_stint_band,1-5,0,47,10,21.3,12.0,34.9,-0.116,0.0,0.4039
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_in_stint_band_6-10,Aly Abdelmotaleb Aly,shot_in_stint_band,6-10,1,25,5,20.0,8.9,39.1,-0.148,0.0,0.4039
 _q2ySU3AKuzidiJ8KmSvhw,Aly Abdelmotaleb Aly_shot_in_stint_band_11-20,Aly Abdelmotaleb Aly,shot_in_stint_band,11-20,2,43,11,25.6,14.9,40.2,-0.015,0.0,0.4039
@@ -4876,9 +4876,9 @@ hputODilVqNbBbAttPlUww,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,120,34,28.3,21.0,
 hputODilVqNbBbAttPlUww,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,85,20,23.5,15.8,33.6,-0.022,0.069,0.2218
 hputODilVqNbBbAttPlUww,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,34,5,14.7,6.4,30.1,-0.247,0.069,0.2218
 hputODilVqNbBbAttPlUww,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,58,18,31.0,20.6,43.8,0.147,0.069,0.2218
-hputODilVqNbBbAttPlUww,ALL_shot_diff_hard,ALL,shot_diff,hard,0,177,31,17.5,12.6,23.8,-0.171,0.175,0.0006
-hputODilVqNbBbAttPlUww,ALL_shot_diff_medium,ALL,shot_diff,medium,1,106,23,21.7,14.9,30.5,-0.065,0.175,0.0006
-hputODilVqNbBbAttPlUww,ALL_shot_diff_easy,ALL,shot_diff,easy,2,130,47,36.2,28.4,44.7,0.256,0.175,0.0006
+hputODilVqNbBbAttPlUww,ALL_shot_diff_hard,ALL,shot_diff,hard,0,175,31,17.7,12.8,24.0,-0.166,0.166,0.0012
+hputODilVqNbBbAttPlUww,ALL_shot_diff_medium,ALL,shot_diff,medium,1,109,24,22.0,15.3,30.7,-0.058,0.166,0.0012
+hputODilVqNbBbAttPlUww,ALL_shot_diff_easy,ALL,shot_diff,easy,2,129,46,35.7,27.9,44.2,0.245,0.166,0.0012
 hputODilVqNbBbAttPlUww,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,116,20,17.2,11.4,25.1,-0.178,0.083,0.1201
 hputODilVqNbBbAttPlUww,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,96,30,31.2,22.9,41.1,0.152,0.083,0.1201
 hputODilVqNbBbAttPlUww,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,119,31,26.1,19.0,34.6,0.037,0.083,0.1201
@@ -4928,9 +4928,9 @@ hputODilVqNbBbAttPlUww,Corrales_shooter_pos_CB,Corrales,shooter_pos,CB,2,63,14,2
 hputODilVqNbBbAttPlUww,Corrales_shooter_pos_RB,Corrales,shooter_pos,RB,3,38,9,23.7,13.0,39.2,0.052,0.0,0.9003
 hputODilVqNbBbAttPlUww,Corrales_shooter_pos_RW,Corrales,shooter_pos,RW,4,18,3,16.7,5.8,39.2,-0.124,0.0,0.9003
 hputODilVqNbBbAttPlUww,Corrales_shooter_pos_PV,Corrales,shooter_pos,PV,5,32,8,25.0,13.3,42.1,0.082,0.0,0.9003
-hputODilVqNbBbAttPlUww,Corrales_shot_diff_hard,Corrales,shot_diff,hard,0,92,14,15.2,9.3,23.9,-0.163,0.09,0.1493
-hputODilVqNbBbAttPlUww,Corrales_shot_diff_medium,Corrales,shot_diff,medium,1,57,14,24.6,15.2,37.1,0.072,0.09,0.1493
-hputODilVqNbBbAttPlUww,Corrales_shot_diff_easy,Corrales,shot_diff,easy,2,74,20,27.0,18.2,38.1,0.129,0.09,0.1493
+hputODilVqNbBbAttPlUww,Corrales_shot_diff_hard,Corrales,shot_diff,hard,0,90,14,15.6,9.5,24.4,-0.154,0.079,0.1832
+hputODilVqNbBbAttPlUww,Corrales_shot_diff_medium,Corrales,shot_diff,medium,1,59,14,23.7,14.7,36.0,0.053,0.079,0.1832
+hputODilVqNbBbAttPlUww,Corrales_shot_diff_easy,Corrales,shot_diff,easy,2,74,20,27.0,18.2,38.1,0.129,0.079,0.1832
 hputODilVqNbBbAttPlUww,Corrales_shot_in_stint_band_1-5,Corrales,shot_in_stint_band,1-5,0,57,7,12.3,6.1,23.2,-0.249,0.067,0.2596
 hputODilVqNbBbAttPlUww,Corrales_shot_in_stint_band_6-10,Corrales,shot_in_stint_band,6-10,1,45,12,26.7,16.0,41.0,0.12,0.067,0.2596
 hputODilVqNbBbAttPlUww,Corrales_shot_in_stint_band_11-20,Corrales,shot_in_stint_band,11-20,2,58,14,24.1,15.0,36.5,0.062,0.067,0.2596
@@ -4979,9 +4979,9 @@ hputODilVqNbBbAttPlUww,Løvkvist_shooter_pos_CB,Løvkvist,shooter_pos,CB,2,57,20
 hputODilVqNbBbAttPlUww,Løvkvist_shooter_pos_RB,Løvkvist,shooter_pos,RB,3,47,11,23.4,13.6,37.2,-0.103,0.106,0.2092
 hputODilVqNbBbAttPlUww,Løvkvist_shooter_pos_RW,Løvkvist,shooter_pos,RW,4,16,2,12.5,3.5,36.0,-0.39,0.106,0.2092
 hputODilVqNbBbAttPlUww,Løvkvist_shooter_pos_PV,Løvkvist,shooter_pos,PV,5,26,10,38.5,22.4,57.5,0.225,0.106,0.2092
-hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_hard,Løvkvist,shot_diff,hard,0,85,17,20.0,12.9,29.7,-0.186,0.275,0.0003
-hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_medium,Løvkvist,shot_diff,medium,1,49,9,18.4,10.0,31.4,-0.227,0.275,0.0003
-hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_easy,Løvkvist,shot_diff,easy,2,56,27,48.2,35.7,61.0,0.422,0.275,0.0003
+hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_hard,Løvkvist,shot_diff,hard,0,85,17,20.0,12.9,29.7,-0.186,0.257,0.0007
+hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_medium,Løvkvist,shot_diff,medium,1,50,10,20.0,11.2,33.0,-0.186,0.257,0.0007
+hputODilVqNbBbAttPlUww,Løvkvist_shot_diff_easy,Løvkvist,shot_diff,easy,2,55,26,47.3,34.7,60.2,0.403,0.257,0.0007
 hputODilVqNbBbAttPlUww,Løvkvist_shot_in_stint_band_1-5,Løvkvist,shot_in_stint_band,1-5,0,59,13,22.0,13.4,34.1,-0.136,0.0,0.49
 hputODilVqNbBbAttPlUww,Løvkvist_shot_in_stint_band_6-10,Løvkvist,shot_in_stint_band,6-10,1,51,18,35.3,23.6,49.0,0.159,0.0,0.49
 hputODilVqNbBbAttPlUww,Løvkvist_shot_in_stint_band_11-20,Løvkvist,shot_in_stint_band,11-20,2,61,17,27.9,18.2,40.2,-0.001,0.0,0.49
@@ -5352,9 +5352,9 @@ o6ldhiKKGS3pSYfUOHfy-Q,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,62,10,16.1,9.0,27
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,61,15,24.6,15.5,36.7,-0.039,0.0,0.6732
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,22,6,27.3,13.2,48.2,0.023,0.0,0.6732
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,34,9,26.5,14.6,43.1,0.004,0.0,0.6732
-o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_hard,ALL,shot_diff,hard,0,108,22,20.4,13.9,28.9,-0.14,0.145,0.025
-o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_medium,ALL,shot_diff,medium,1,63,14,22.2,13.7,33.9,-0.095,0.145,0.025
-o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_easy,ALL,shot_diff,easy,2,84,31,36.9,27.4,47.6,0.229,0.145,0.025
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_hard,ALL,shot_diff,hard,0,107,22,20.6,14.0,29.2,-0.135,0.145,0.0254
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_medium,ALL,shot_diff,medium,1,64,14,21.9,13.5,33.4,-0.103,0.145,0.0254
+o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_diff_easy,ALL,shot_diff,easy,2,84,31,36.9,27.4,47.6,0.229,0.145,0.0254
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,78,17,21.8,14.1,32.2,-0.105,0.03,0.3564
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,54,13,24.1,14.6,36.9,-0.051,0.03,0.3564
 o6ldhiKKGS3pSYfUOHfy-Q,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,66,17,25.8,16.7,37.4,-0.012,0.03,0.3564
@@ -5455,9 +5455,9 @@ o6ldhiKKGS3pSYfUOHfy-Q,Portner_shooter_pos_CB,Portner,shooter_pos,CB,2,34,4,11.8
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shooter_pos_RB,Portner,shooter_pos,RB,3,31,8,25.8,13.7,43.2,0.084,0.0,0.5392
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shooter_pos_RW,Portner,shooter_pos,RW,4,7,1,14.3,2.6,51.3,-0.207,0.0,0.5392
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shooter_pos_PV,Portner,shooter_pos,PV,5,13,4,30.8,12.7,57.6,0.194,0.0,0.5392
-o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_hard,Portner,shot_diff,hard,0,43,8,18.6,9.7,32.6,-0.09,0.0,0.6939
-o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_medium,Portner,shot_diff,medium,1,37,8,21.6,11.4,37.2,-0.015,0.0,0.6939
-o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_easy,Portner,shot_diff,easy,2,46,12,26.1,15.6,40.3,0.09,0.0,0.6939
+o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_hard,Portner,shot_diff,hard,0,42,8,19.0,10.0,33.3,-0.078,0.0,0.7144
+o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_medium,Portner,shot_diff,medium,1,38,8,21.1,11.1,36.3,-0.028,0.0,0.7144
+o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_diff_easy,Portner,shot_diff,easy,2,46,12,26.1,15.6,40.3,0.09,0.0,0.7144
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_in_stint_band_1-5,Portner,shot_in_stint_band,1-5,0,40,6,15.0,7.1,29.1,-0.186,0.051,0.3404
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_in_stint_band_6-10,Portner,shot_in_stint_band,6-10,1,27,5,18.5,8.2,36.7,-0.092,0.051,0.3404
 o6ldhiKKGS3pSYfUOHfy-Q,Portner_shot_in_stint_band_11-20,Portner,shot_in_stint_band,11-20,2,31,10,32.3,18.6,49.9,0.226,0.051,0.3404
@@ -5684,9 +5684,9 @@ r3kx-fSDDsxclIR8-Kt8bA,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,68,24,35.3,25.0,4
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,70,18,25.7,16.9,37.0,-0.002,0.166,0.0073
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,55,10,18.2,10.2,30.3,-0.185,0.166,0.0073
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,63,7,11.1,5.5,21.2,-0.386,0.166,0.0073
-r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,164,27,16.5,11.6,22.9,-0.23,0.208,0.0001
-r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,142,38,26.8,20.2,34.6,0.021,0.208,0.0001
-r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,89,37,41.6,31.9,52.0,0.335,0.208,0.0001
+r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_hard,ALL,shot_diff,hard,0,164,27,16.5,11.6,22.9,-0.23,0.212,0.0001
+r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_medium,ALL,shot_diff,medium,1,143,38,26.6,20.0,34.4,0.017,0.212,0.0001
+r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_diff_easy,ALL,shot_diff,easy,2,88,37,42.0,32.3,52.5,0.345,0.212,0.0001
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,97,29,29.9,21.7,39.6,0.091,0.0,0.7268
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,76,20,26.3,17.7,37.2,0.011,0.0,0.7268
 r3kx-fSDDsxclIR8-Kt8bA,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,115,27,23.5,16.7,32.0,-0.054,0.0,0.7268
@@ -5735,9 +5735,9 @@ r3kx-fSDDsxclIR8-Kt8bA,Landin_shooter_pos_CB,Landin,shooter_pos,CB,2,37,13,35.1,
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shooter_pos_RB,Landin,shooter_pos,RB,3,51,13,25.5,15.5,38.9,-0.044,0.136,0.0839
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shooter_pos_RW,Landin,shooter_pos,RW,4,37,7,18.9,9.5,34.2,-0.203,0.136,0.0839
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shooter_pos_PV,Landin,shooter_pos,PV,5,38,5,13.2,5.8,27.3,-0.361,0.136,0.0839
-r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_hard,Landin,shot_diff,hard,0,113,22,19.5,13.2,27.7,-0.189,0.149,0.0221
-r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_medium,Landin,shot_diff,medium,1,88,27,30.7,22.0,41.0,0.071,0.149,0.0221
-r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_easy,Landin,shot_diff,easy,2,54,21,38.9,27.0,52.2,0.244,0.149,0.0221
+r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_hard,Landin,shot_diff,hard,0,113,22,19.5,13.2,27.7,-0.189,0.153,0.019
+r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_medium,Landin,shot_diff,medium,1,89,27,30.3,21.8,40.5,0.064,0.153,0.019
+r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_diff_easy,Landin,shot_diff,easy,2,53,21,39.6,27.6,53.1,0.259,0.153,0.019
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_in_stint_band_1-5,Landin,shot_in_stint_band,1-5,0,58,20,34.5,23.6,47.3,0.152,0.042,0.327
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_in_stint_band_6-10,Landin,shot_in_stint_band,6-10,1,52,16,30.8,19.9,44.3,0.073,0.042,0.327
 r3kx-fSDDsxclIR8-Kt8bA,Landin_shot_in_stint_band_11-20,Landin,shot_in_stint_band,11-20,2,81,17,21.0,13.5,31.1,-0.151,0.042,0.327
@@ -6149,9 +6149,9 @@ uTYputEzhQwfzaP-rRzXPg,ALL_shooter_pos_CB,ALL,shooter_pos,CB,2,70,18,25.7,16.9,3
 uTYputEzhQwfzaP-rRzXPg,ALL_shooter_pos_RB,ALL,shooter_pos,RB,3,57,15,26.3,16.6,39.0,0.105,0.0,0.6087
 uTYputEzhQwfzaP-rRzXPg,ALL_shooter_pos_RW,ALL,shooter_pos,RW,4,48,9,18.8,10.2,31.9,-0.077,0.0,0.6087
 uTYputEzhQwfzaP-rRzXPg,ALL_shooter_pos_PV,ALL,shooter_pos,PV,5,42,6,14.3,6.7,27.8,-0.197,0.0,0.6087
-uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_hard,ALL,shot_diff,hard,0,94,11,11.7,6.7,19.8,-0.274,0.16,0.01
-uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_medium,ALL,shot_diff,medium,1,95,23,24.2,16.7,33.7,0.057,0.16,0.01
-uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_easy,ALL,shot_diff,easy,2,95,28,29.5,21.2,39.3,0.175,0.16,0.01
+uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_hard,ALL,shot_diff,hard,0,94,11,11.7,6.7,19.8,-0.274,0.162,0.0091
+uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_medium,ALL,shot_diff,medium,1,96,23,24.0,16.5,33.4,0.051,0.162,0.0091
+uTYputEzhQwfzaP-rRzXPg,ALL_shot_diff_easy,ALL,shot_diff,easy,2,94,28,29.8,21.5,39.7,0.182,0.162,0.0091
 uTYputEzhQwfzaP-rRzXPg,ALL_shot_in_stint_band_1-5,ALL,shot_in_stint_band,1-5,0,81,16,19.8,12.5,29.7,-0.051,0.0,0.4693
 uTYputEzhQwfzaP-rRzXPg,ALL_shot_in_stint_band_6-10,ALL,shot_in_stint_band,6-10,1,61,17,27.9,18.2,40.2,0.14,0.0,0.4693
 uTYputEzhQwfzaP-rRzXPg,ALL_shot_in_stint_band_11-20,ALL,shot_in_stint_band,11-20,2,77,18,23.4,15.3,34.0,0.037,0.0,0.4693
@@ -6288,9 +6288,9 @@ uTYputEzhQwfzaP-rRzXPg,Mlakar_shooter_pos_CB,Mlakar,shooter_pos,CB,2,9,1,11.1,2.
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shooter_pos_RB,Mlakar,shooter_pos,RB,3,14,6,42.9,21.4,67.4,0.58,0.349,0.0245
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shooter_pos_RW,Mlakar,shooter_pos,RW,4,10,3,30.0,10.8,60.3,0.311,0.349,0.0245
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shooter_pos_PV,Mlakar,shooter_pos,PV,5,11,1,9.1,1.6,37.7,-0.235,0.349,0.0245
-uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_hard,Mlakar,shot_diff,hard,0,23,4,17.4,7.0,37.1,0.012,0.0,0.9582
-uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_medium,Mlakar,shot_diff,medium,1,26,4,15.4,6.1,33.5,-0.042,0.0,0.9582
-uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_easy,Mlakar,shot_diff,easy,2,16,3,18.8,6.6,43.0,0.048,0.0,0.9582
+uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_hard,Mlakar,shot_diff,hard,0,23,4,17.4,7.0,37.1,0.012,0.0,0.9094
+uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_medium,Mlakar,shot_diff,medium,1,27,4,14.8,5.9,32.5,-0.058,0.0,0.9094
+uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_diff_easy,Mlakar,shot_diff,easy,2,15,3,20.0,7.0,45.2,0.079,0.0,0.9094
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_in_stint_band_1-5,Mlakar,shot_in_stint_band,1-5,0,22,3,13.6,4.7,33.3,-0.091,0.125,0.2565
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_in_stint_band_6-10,Mlakar,shot_in_stint_band,6-10,1,16,5,31.2,14.2,55.6,0.338,0.125,0.2565
 uTYputEzhQwfzaP-rRzXPg,Mlakar_shot_in_stint_band_11-20,Mlakar,shot_in_stint_band,11-20,2,17,1,5.9,1.0,27.0,-0.358,0.125,0.2565
