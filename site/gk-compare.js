@@ -157,6 +157,8 @@
     const box = document.getElementById('cmp-chips'), Lx = L(), P = S.mode === 'players';
     box.replaceChildren();
     document.querySelectorAll('[data-cmode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cmode === S.mode)));
+    // notes that speak of team totals apply to the teams mode only
+    document.body.classList.toggle('cmp-mode-players', P); document.body.classList.toggle('cmp-mode-teams', !P);
     document.getElementById('cmp-gk').hidden = !P;
     document.querySelectorAll('.cmp-addlab').forEach((e) => { e.hidden = (e.dataset.for === 'players') !== P || e.getAttribute('lang') !== gkUI.lang; });
     const list = chosen();

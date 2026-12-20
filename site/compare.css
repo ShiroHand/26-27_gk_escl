@@ -59,3 +59,4 @@
 .cmp-chip small{margin-left:2px}
 .cmp-headteam{font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted)}
 .cmp-card h3 svg.cmp-sym{margin-right:2px}
+.cmp-mode-players .cmp-teamonly,.cmp-mode-teams .cmp-playeronly{display:none}
