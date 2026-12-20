@@ -140,7 +140,8 @@ window.gkFixedBAR = {'Hernández': 0, 'Hallgrímsson': 1, 'Novaković': 2, 'Niel
 window.gkFullNameBAR = {'Hernández': 'Sergey Hernández', 'Hallgrímsson': 'Viktor Hallgrímsson', 'Novaković': 'Sergej Novaković', 'Nielsen': 'Emil Nielsen', 'Saric': 'Filip Saric'};
 window.gkIsBAR = () => !!(window.dash && dash.team && dash.team() === 'BAR');
 window.gkFullName = new Proxy({}, {get: (_, k) => (gkIsBAR() ? gkFullNameBAR[k] : undefined)});
-window.gkIdx = (gk) => (gkIsBAR() && gkFixedBAR[gk] != null ? gkFixedBAR[gk] : Math.max(0, gkList().indexOf(gk)));
+window.gkIdx = (gk) => (window.gkOnlyIdx != null && gk === window.gkOnly ? window.gkOnlyIdx   // compare.html sets the colour of its one goalkeeper
+  : gkIsBAR() && gkFixedBAR[gk] != null ? gkFixedBAR[gk] : Math.max(0, gkList().indexOf(gk)));
 window.gkColor = function (gk) { return dash.colors[gkIdx(gk) % dash.colors.length]; };
 window.gkSymbol = function (gk) {
   const s = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolStar, d3.symbolWye];

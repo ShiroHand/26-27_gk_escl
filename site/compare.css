@@ -55,3 +55,13 @@
 .cmp-teamlegend b{display:inline-flex;align-items:center;color:var(--color-fg);font-size:var(--cds-font-size-body);margin-right:4px}
 .cmp-dash{display:inline-block;width:16px;border-top:2px dashed var(--color-fg)}
 .cmp-chip{flex-wrap:wrap;max-width:100%;white-space:normal}
+.cmp-mode{display:inline-flex;align-items:center;gap:6px;flex:1 1 100%}
+.cmp-chip small{margin-left:2px}
+.cmp-headteam{font-size:var(--cds-font-size-caption);font-weight:400;color:var(--color-fg-muted)}
+.cmp-card h3 svg.cmp-sym{margin-right:2px}
+.cmp-mode-players .cmp-teamonly,.cmp-mode-teams .cmp-playeronly{display:none}
+.cmp-avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:50%;color:#fff;font-weight:700;letter-spacing:.02em;line-height:1;font-family:var(--font-anthropic-sans,inherit);box-shadow:0 0 0 1.5px var(--color-bg);vertical-align:middle;user-select:none}
+.cmp-chip .cmp-avatar{margin-right:2px}
+.cmp-gklist .cmp-avatar{margin-right:5px;vertical-align:-4px}
+.cmp-teamhead .cmp-avatar,.cmp-card h3 .cmp-avatar,.gk-court-title .cmp-avatar{margin-right:2px}
+.gk-court-title{display:flex;align-items:center;gap:6px}

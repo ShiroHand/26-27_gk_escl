@@ -17,6 +17,12 @@
   if (EMBED) document.documentElement.classList.add('gk-embed');
   // &zones=0: the timeline without its goalkeeper × shot-zone rows (compare.html)
   if (new URLSearchParams(location.search).get('zones') === '0') window.gkNoZoneRows = true;
+  // &gk=NAME&gkc=N (with embed): one goalkeeper only, drawn in colour and symbol N (compare.html, players mode)
+  if (EMBED && new URLSearchParams(location.search).get('gk')) {
+    window.gkOnly = new URLSearchParams(location.search).get('gk');
+    const c = +new URLSearchParams(location.search).get('gkc');
+    if (Number.isFinite(c)) window.gkOnlyIdx = c;
+  }
   let base = 'data/';
   let params = {};
   const pkey = () => 'gk-params-' + (window.gkSeasonId || 'current');
@@ -32,7 +38,10 @@
   function data(name) {
     if (perTeam.has(name) && store[name] && store[name].status === 'ok') {
       if (!byTeam[name]) byTeam[name] = d3.group(store[name].data, (r) => r.team);
-      return {status: 'ok', data: byTeam[name].get(team()) || []};
+      const rows = byTeam[name].get(team()) || [];
+      // one goalkeeper only: the match list and match table keep only that goalkeeper's matches
+      if (window.gkOnly && name === 'gk_match') return {status: 'ok', data: rows.filter((r) => r.gk === window.gkOnly)};
+      return {status: 'ok', data: rows};
     }
     if (calcs[name]) {
       const ins = calcs[name].inputs.map(data);
