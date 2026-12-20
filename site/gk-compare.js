@@ -1,8 +1,8 @@
-// The team comparison page: up to five teams, every goalkeeper of each, side by side.
+// The team comparison page: up to six teams (or six goalkeepers), every goalkeeper of each, side by side.
 // Section 1 embeds the team dashboard's own "how each match unfolded" chart (index.html?embed=timeline-sec), one frame per team.
 // Sections 2-5 read the same CSVs as the team dashboard (data/) and use gk-core.js for language, zones and tooltips.
 (function () {
-  const MAX = 5;
+  const MAX = 6;
   // goalkeeper colours and symbols as in the team dashboard (dash-shim colours, gkFixedBAR, order of shots faced)
   const GK_COLORS = ['#2f6fd0', '#d9822b', '#2a9d6b', '#8a5cc9', '#c0504d', '#7a7a7a'];
   const GK_SYMBOLS = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolStar, d3.symbolWye];
@@ -19,7 +19,7 @@
   const T = {
     ja: {
       cover: (a, c, d) => `対象：ASOBAL ${a} 試合・CL ${c} 試合（最新 ${d}）`,
-      none: 'チームを選んでください（最大5チーム）', noneP: '選手を選んでください（最大5人）', pRank: (k, n) => `100本以上のGK ${n}人中 ${k}位`, pNoRank: '100本未満のため順位なし', remove: '外す', total: 'チーム合計',
+      none: 'チームを選んでください（最大6チーム）', noneP: '選手を選んでください（最大6人）', pRank: (k, n) => `100本以上のGK ${n}人中 ${k}位`, pNoRank: '100本未満のため順位なし', remove: '外す', total: 'チーム合計',
       noRec: 'この大会の記録なし',
       teamLine: (r) => `実際 ${r.sv_pct}%・見込み ${r.exp_pct}%（${r.shots}本・${r.matches}試合）`,
       teamCI: (r) => `95%区間 ${sg(r.lo95)}〜${sg(r.hi95)}・1試合あたり ${sg(r.goals_pm)}点`,
@@ -41,7 +41,7 @@
     },
     en: {
       cover: (a, c, d) => `Covers ${a} ASOBAL and ${c} CL matches (latest ${d})`,
-      none: 'Pick teams (up to five)', noneP: 'Pick goalkeepers (up to five)', pRank: (k, n) => `${ord(k)} of ${n} goalkeepers with 100+ shots`, pNoRank: 'Under 100 shots: not ranked', remove: 'Remove', total: 'Team total',
+      none: 'Pick teams (up to six)', noneP: 'Pick goalkeepers (up to six)', pRank: (k, n) => `${ord(k)} of ${n} goalkeepers with 100+ shots`, pNoRank: 'Under 100 shots: not ranked', remove: 'Remove', total: 'Team total',
       noRec: 'No record in this competition',
       teamLine: (r) => `actual ${r.sv_pct}% · expected ${r.exp_pct}% (${r.shots} shots · ${r.matches} matches)`,
       teamCI: (r) => `95% interval ${sg(r.lo95)} to ${sg(r.hi95)} · ${sg(r.goals_pm)} goals per match`,
@@ -63,7 +63,7 @@
     },
     es: {
       cover: (a, c, d) => `${a} partidos de ASOBAL y ${c} de Champions (último ${d})`,
-      none: 'Elige equipos (hasta cinco)', noneP: 'Elige porteros (hasta cinco)', pRank: (k, n) => `${k}.º de ${n} porteros con 100+ lanzamientos`, pNoRank: 'Menos de 100 lanzamientos: sin puesto', remove: 'Quitar', total: 'Total del equipo',
+      none: 'Elige equipos (hasta seis)', noneP: 'Elige porteros (hasta seis)', pRank: (k, n) => `${k}.º de ${n} porteros con 100+ lanzamientos`, pNoRank: 'Menos de 100 lanzamientos: sin puesto', remove: 'Quitar', total: 'Total del equipo',
       noRec: 'Sin registros en esta competición',
       teamLine: (r) => `real ${r.sv_pct}% · esperado ${r.exp_pct}% (${r.shots} lanz. · ${r.matches} partidos)`,
       teamCI: (r) => `intervalo del 95% ${sg(r.lo95)} a ${sg(r.hi95)} · ${sg(r.goals_pm)} goles por partido`,
