@@ -397,5 +397,19 @@ ASOBAL,35405706,J13,2026-12-12,SEV,VDA,True,32,32,1 optimal assignment(s),False,
 ASOBAL,35405706,J13,2026-12-12,VDA,SEV,False,32,32,11 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Cajasol Sevilla Bm. Proin
 ASOBAL,35405707,J13,2026-12-12,PSG,BAR,True,24,34,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Barça
 ASOBAL,35405707,J13,2026-12-12,BAR,PSG,False,34,24,1 optimal assignment(s),False,Barça,Fertiberia Puerto Sagunto
+ASOBAL,35405708,J14,2026-12-19,BAR,ADE,True,43,29,1 optimal assignment(s),False,Barça,ABANCA Ademar León
+ASOBAL,35405708,J14,2026-12-19,ADE,BAR,False,29,43,1 optimal assignment(s),False,ABANCA Ademar León,Barça
 ASOBAL,35405709,J14,2026-12-18,GRA,TLV,True,31,40,6 optimal assignment(s),False,Fraikin BM. Granollers,Bathco BM. Torrelavega
 ASOBAL,35405709,J14,2026-12-18,TLV,GRA,False,40,31,1 optimal assignment(s),False,Bathco BM. Torrelavega,Fraikin BM. Granollers
+ASOBAL,35405710,J14,2026-12-19,VDA,LOG,True,34,35,3 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Dicorpebal Logroño La Rioja
+ASOBAL,35405710,J14,2026-12-19,LOG,VDA,False,35,34,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,Tubos Aranda Villa de Aranda
+ASOBAL,35405711,J14,2026-12-19,CQN,BID,True,34,33,1 optimal assignment(s),False,REBI Balonmano Cuenca,IRUDEK Bidasoa Irun
+ASOBAL,35405711,J14,2026-12-19,BID,CQN,False,33,34,9 optimal assignment(s),False,IRUDEK Bidasoa Irun,REBI Balonmano Cuenca
+ASOBAL,35405712,J14,2026-12-19,PGE,CAS,True,26,28,1 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,BM Caserío Ciudad Real
+ASOBAL,35405712,J14,2026-12-19,CAS,PGE,False,28,26,1 optimal assignment(s),False,BM Caserío Ciudad Real,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405713,J14,2026-12-19,NAV,EON,True,33,30,1 optimal assignment(s),False,Viveros Herol BM. Nava,HORNEO BM. Alicante
+ASOBAL,35405713,J14,2026-12-19,EON,NAV,False,30,33,1 optimal assignment(s),False,HORNEO BM. Alicante,Viveros Herol BM. Nava
+ASOBAL,35405714,J14,2026-12-19,SEV,ATV,True,31,23,102 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,Recoletas Salud At. Valladolid
+ASOBAL,35405714,J14,2026-12-19,ATV,SEV,False,23,31,2 optimal assignment(s),False,Recoletas Salud At. Valladolid,Cajasol Sevilla Bm. Proin
+ASOBAL,35405715,J14,2026-12-19,PSG,CNG,True,29,24,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Frigoríficos del Morrazo
+ASOBAL,35405715,J14,2026-12-19,CNG,PSG,False,24,29,2 optimal assignment(s),False,Frigoríficos del Morrazo,Fertiberia Puerto Sagunto

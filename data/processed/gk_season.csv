@@ -14,51 +14,51 @@ team,key,comp,gk,subset,matches,shots,saves,sv_pct,ci_lo,ci_hi
 ADE,ASOBAL_Iván Hernández Mayo_all,ASOBAL,Iván Hernández Mayo,all,2,15,3,20.0,7.0,45.2
 ADE,ASOBAL_Iván Hernández Mayo_no7m,ASOBAL,Iván Hernández Mayo,no7m,2,12,2,16.7,4.7,44.8
 ADE,ASOBAL_Iván Hernández Mayo_7m,ASOBAL,Iván Hernández Mayo,7m,2,3,1,33.3,6.1,79.2
-ADE,ASOBAL_Jorge Pérez_all,ASOBAL,Jorge Pérez,all,2,34,8,23.5,12.4,40.0
-ADE,ASOBAL_Jorge Pérez_no7m,ASOBAL,Jorge Pérez,no7m,2,29,8,27.6,14.7,45.7
-ADE,ASOBAL_Jorge Pérez_7m,ASOBAL,Jorge Pérez,7m,2,5,0,0.0,-0.0,43.4
+ADE,ASOBAL_Jorge Pérez_all,ASOBAL,Jorge Pérez,all,3,58,10,17.2,9.6,28.9
+ADE,ASOBAL_Jorge Pérez_no7m,ASOBAL,Jorge Pérez,no7m,3,51,9,17.6,9.6,30.3
+ADE,ASOBAL_Jorge Pérez_7m,ASOBAL,Jorge Pérez,7m,3,7,1,14.3,2.6,51.3
 ADE,ASOBAL_Marcos García Peñacoba_all,ASOBAL,Marcos García Peñacoba,all,8,99,23,23.2,16.0,32.5
 ADE,ASOBAL_Marcos García Peñacoba_no7m,ASOBAL,Marcos García Peñacoba,no7m,8,94,22,23.4,16.0,32.9
 ADE,ASOBAL_Marcos García Peñacoba_7m,ASOBAL,Marcos García Peñacoba,7m,8,5,1,20.0,3.6,62.4
-ADE,ASOBAL_Álvaro Pérez_all,ASOBAL,Álvaro Pérez,all,13,411,92,22.4,18.6,26.7
-ADE,ASOBAL_Álvaro Pérez_no7m,ASOBAL,Álvaro Pérez,no7m,13,370,82,22.2,18.2,26.7
-ADE,ASOBAL_Álvaro Pérez_7m,ASOBAL,Álvaro Pérez,7m,13,41,10,24.4,13.8,39.3
+ADE,ASOBAL_Álvaro Pérez_all,ASOBAL,Álvaro Pérez,all,14,436,96,22.0,18.4,26.1
+ADE,ASOBAL_Álvaro Pérez_no7m,ASOBAL,Álvaro Pérez,no7m,14,394,86,21.8,18.0,26.2
+ADE,ASOBAL_Álvaro Pérez_7m,ASOBAL,Álvaro Pérez,7m,14,42,10,23.8,13.5,38.5
 ADE,ALL_Iván Hernández Mayo_all,ALL,Iván Hernández Mayo,all,2,15,3,20.0,7.0,45.2
 ADE,ALL_Iván Hernández Mayo_no7m,ALL,Iván Hernández Mayo,no7m,2,12,2,16.7,4.7,44.8
 ADE,ALL_Iván Hernández Mayo_7m,ALL,Iván Hernández Mayo,7m,2,3,1,33.3,6.1,79.2
-ADE,ALL_Jorge Pérez_all,ALL,Jorge Pérez,all,2,34,8,23.5,12.4,40.0
-ADE,ALL_Jorge Pérez_no7m,ALL,Jorge Pérez,no7m,2,29,8,27.6,14.7,45.7
-ADE,ALL_Jorge Pérez_7m,ALL,Jorge Pérez,7m,2,5,0,0.0,-0.0,43.4
+ADE,ALL_Jorge Pérez_all,ALL,Jorge Pérez,all,3,58,10,17.2,9.6,28.9
+ADE,ALL_Jorge Pérez_no7m,ALL,Jorge Pérez,no7m,3,51,9,17.6,9.6,30.3
+ADE,ALL_Jorge Pérez_7m,ALL,Jorge Pérez,7m,3,7,1,14.3,2.6,51.3
 ADE,ALL_Marcos García Peñacoba_all,ALL,Marcos García Peñacoba,all,8,99,23,23.2,16.0,32.5
 ADE,ALL_Marcos García Peñacoba_no7m,ALL,Marcos García Peñacoba,no7m,8,94,22,23.4,16.0,32.9
 ADE,ALL_Marcos García Peñacoba_7m,ALL,Marcos García Peñacoba,7m,8,5,1,20.0,3.6,62.4
-ADE,ALL_Álvaro Pérez_all,ALL,Álvaro Pérez,all,13,411,92,22.4,18.6,26.7
-ADE,ALL_Álvaro Pérez_no7m,ALL,Álvaro Pérez,no7m,13,370,82,22.2,18.2,26.7
-ADE,ALL_Álvaro Pérez_7m,ALL,Álvaro Pérez,7m,13,41,10,24.4,13.8,39.3
-ATV,ASOBAL_Benedek Lazslo Nagy_all,ASOBAL,Benedek Lazslo Nagy,all,13,453,144,31.8,27.7,36.2
-ATV,ASOBAL_Benedek Lazslo Nagy_no7m,ASOBAL,Benedek Lazslo Nagy,no7m,13,415,133,32.0,27.7,36.7
-ATV,ASOBAL_Benedek Lazslo Nagy_7m,ASOBAL,Benedek Lazslo Nagy,7m,13,38,11,28.9,17.0,44.8
-ATV,ASOBAL_César Pérez_all,ASOBAL,César Pérez,all,5,69,14,20.3,12.5,31.2
-ATV,ASOBAL_César Pérez_no7m,ASOBAL,César Pérez,no7m,5,64,13,20.3,12.3,31.7
-ATV,ASOBAL_César Pérez_7m,ASOBAL,César Pérez,7m,5,5,1,20.0,3.6,62.4
+ADE,ALL_Álvaro Pérez_all,ALL,Álvaro Pérez,all,14,436,96,22.0,18.4,26.1
+ADE,ALL_Álvaro Pérez_no7m,ALL,Álvaro Pérez,no7m,14,394,86,21.8,18.0,26.2
+ADE,ALL_Álvaro Pérez_7m,ALL,Álvaro Pérez,7m,14,42,10,23.8,13.5,38.5
+ATV,ASOBAL_Benedek Lazslo Nagy_all,ASOBAL,Benedek Lazslo Nagy,all,14,492,154,31.3,27.4,35.5
+ATV,ASOBAL_Benedek Lazslo Nagy_no7m,ASOBAL,Benedek Lazslo Nagy,no7m,14,451,143,31.7,27.6,36.1
+ATV,ASOBAL_Benedek Lazslo Nagy_7m,ASOBAL,Benedek Lazslo Nagy,7m,14,41,11,26.8,15.7,41.9
+ATV,ASOBAL_César Pérez_all,ASOBAL,César Pérez,all,6,71,14,19.7,12.1,30.4
+ATV,ASOBAL_César Pérez_no7m,ASOBAL,César Pérez,no7m,6,66,13,19.7,11.9,30.8
+ATV,ASOBAL_César Pérez_7m,ASOBAL,César Pérez,7m,6,5,1,20.0,3.6,62.4
 ATV,ASOBAL_Nicolas Giraldez Freiria_all,ASOBAL,Nicolas Giraldez Freiria,all,2,11,1,9.1,1.6,37.7
 ATV,ASOBAL_Nicolas Giraldez Freiria_no7m,ASOBAL,Nicolas Giraldez Freiria,no7m,2,9,1,11.1,2.0,43.5
 ATV,ASOBAL_Nicolas Giraldez Freiria_7m,ASOBAL,Nicolas Giraldez Freiria,7m,2,2,0,0.0,0.0,65.8
-ATV,ALL_Benedek Lazslo Nagy_all,ALL,Benedek Lazslo Nagy,all,13,453,144,31.8,27.7,36.2
-ATV,ALL_Benedek Lazslo Nagy_no7m,ALL,Benedek Lazslo Nagy,no7m,13,415,133,32.0,27.7,36.7
-ATV,ALL_Benedek Lazslo Nagy_7m,ALL,Benedek Lazslo Nagy,7m,13,38,11,28.9,17.0,44.8
-ATV,ALL_César Pérez_all,ALL,César Pérez,all,5,69,14,20.3,12.5,31.2
-ATV,ALL_César Pérez_no7m,ALL,César Pérez,no7m,5,64,13,20.3,12.3,31.7
-ATV,ALL_César Pérez_7m,ALL,César Pérez,7m,5,5,1,20.0,3.6,62.4
+ATV,ALL_Benedek Lazslo Nagy_all,ALL,Benedek Lazslo Nagy,all,14,492,154,31.3,27.4,35.5
+ATV,ALL_Benedek Lazslo Nagy_no7m,ALL,Benedek Lazslo Nagy,no7m,14,451,143,31.7,27.6,36.1
+ATV,ALL_Benedek Lazslo Nagy_7m,ALL,Benedek Lazslo Nagy,7m,14,41,11,26.8,15.7,41.9
+ATV,ALL_César Pérez_all,ALL,César Pérez,all,6,71,14,19.7,12.1,30.4
+ATV,ALL_César Pérez_no7m,ALL,César Pérez,no7m,6,66,13,19.7,11.9,30.8
+ATV,ALL_César Pérez_7m,ALL,César Pérez,7m,6,5,1,20.0,3.6,62.4
 ATV,ALL_Nicolas Giraldez Freiria_all,ALL,Nicolas Giraldez Freiria,all,2,11,1,9.1,1.6,37.7
 ATV,ALL_Nicolas Giraldez Freiria_no7m,ALL,Nicolas Giraldez Freiria,no7m,2,9,1,11.1,2.0,43.5
 ATV,ALL_Nicolas Giraldez Freiria_7m,ALL,Nicolas Giraldez Freiria,7m,2,2,0,0.0,0.0,65.8
 BAR,ASOBAL_Hallgrímsson_all,ASOBAL,Hallgrímsson,all,10,300,94,31.3,26.3,36.8
 BAR,ASOBAL_Hallgrímsson_no7m,ASOBAL,Hallgrímsson,no7m,10,286,94,32.9,27.7,38.5
 BAR,ASOBAL_Hallgrímsson_7m,ASOBAL,Hallgrímsson,7m,10,14,0,0.0,0.0,21.5
-BAR,ASOBAL_Hernández_all,ASOBAL,Hernández,all,6,150,56,37.3,30.0,45.3
-BAR,ASOBAL_Hernández_no7m,ASOBAL,Hernández,no7m,6,137,52,38.0,30.3,46.3
-BAR,ASOBAL_Hernández_7m,ASOBAL,Hernández,7m,6,13,4,30.8,12.7,57.6
+BAR,ASOBAL_Hernández_all,ASOBAL,Hernández,all,7,194,72,37.1,30.6,44.1
+BAR,ASOBAL_Hernández_no7m,ASOBAL,Hernández,no7m,7,178,67,37.6,30.9,44.9
+BAR,ASOBAL_Hernández_7m,ASOBAL,Hernández,7m,7,16,5,31.2,14.2,55.6
 BAR,ASOBAL_Novaković_all,ASOBAL,Novaković,all,6,88,35,39.8,30.2,50.2
 BAR,ASOBAL_Novaković_no7m,ASOBAL,Novaković,no7m,6,85,35,41.2,31.3,51.8
 BAR,ASOBAL_Novaković_7m,ASOBAL,Novaković,7m,6,3,0,0.0,0.0,56.2
@@ -74,30 +74,30 @@ BAR,CL_Novaković_7m,CL,Novaković,7m,1,1,0,0.0,0.0,79.3
 BAR,ALL_Hallgrímsson_all,ALL,Hallgrímsson,all,17,397,123,31.0,26.6,35.7
 BAR,ALL_Hallgrímsson_no7m,ALL,Hallgrímsson,no7m,17,375,122,32.5,28.0,37.4
 BAR,ALL_Hallgrímsson_7m,ALL,Hallgrímsson,7m,17,22,1,4.5,0.8,21.8
-BAR,ALL_Hernández_all,ALL,Hernández,all,16,468,162,34.6,30.4,39.0
-BAR,ALL_Hernández_no7m,ALL,Hernández,no7m,16,437,154,35.2,30.9,39.8
-BAR,ALL_Hernández_7m,ALL,Hernández,7m,16,31,8,25.8,13.7,43.2
+BAR,ALL_Hernández_all,ALL,Hernández,all,17,512,178,34.8,30.8,39.0
+BAR,ALL_Hernández_no7m,ALL,Hernández,no7m,17,478,169,35.4,31.2,39.7
+BAR,ALL_Hernández_7m,ALL,Hernández,7m,17,34,9,26.5,14.6,43.1
 BAR,ALL_Novaković_all,ALL,Novaković,all,7,89,35,39.3,29.8,49.7
 BAR,ALL_Novaković_no7m,ALL,Novaković,no7m,7,85,35,41.2,31.3,51.8
 BAR,ALL_Novaković_7m,ALL,Novaković,7m,7,4,0,0.0,0.0,49.0
-BID,ASOBAL_David Faílde_all,ASOBAL,David Faílde,all,10,155,37,23.9,17.8,31.2
-BID,ASOBAL_David Faílde_no7m,ASOBAL,David Faílde,no7m,10,142,34,23.9,17.7,31.6
-BID,ASOBAL_David Faílde_7m,ASOBAL,David Faílde,7m,10,13,3,23.1,8.2,50.3
+BID,ASOBAL_David Faílde_all,ASOBAL,David Faílde,all,11,169,39,23.1,17.4,30.0
+BID,ASOBAL_David Faílde_no7m,ASOBAL,David Faílde,no7m,11,155,36,23.2,17.3,30.5
+BID,ASOBAL_David Faílde_7m,ASOBAL,David Faílde,7m,11,14,3,21.4,7.6,47.6
 BID,ASOBAL_Jakub Skrzyniarz_all,ASOBAL,Jakub Skrzyniarz,all,3,57,21,36.8,25.5,49.8
 BID,ASOBAL_Jakub Skrzyniarz_no7m,ASOBAL,Jakub Skrzyniarz,no7m,3,52,20,38.5,26.5,52.0
 BID,ASOBAL_Jakub Skrzyniarz_7m,ASOBAL,Jakub Skrzyniarz,7m,3,5,1,20.0,3.6,62.4
-BID,ASOBAL_Leo Maciel_all,ASOBAL,Leo Maciel,all,13,341,94,27.6,23.1,32.5
-BID,ASOBAL_Leo Maciel_no7m,ASOBAL,Leo Maciel,no7m,13,305,93,30.5,25.6,35.9
-BID,ASOBAL_Leo Maciel_7m,ASOBAL,Leo Maciel,7m,13,36,1,2.8,0.5,14.2
-BID,ALL_David Faílde_all,ALL,David Faílde,all,10,155,37,23.9,17.8,31.2
-BID,ALL_David Faílde_no7m,ALL,David Faílde,no7m,10,142,34,23.9,17.7,31.6
-BID,ALL_David Faílde_7m,ALL,David Faílde,7m,10,13,3,23.1,8.2,50.3
+BID,ASOBAL_Leo Maciel_all,ASOBAL,Leo Maciel,all,14,368,100,27.2,22.9,31.9
+BID,ASOBAL_Leo Maciel_no7m,ASOBAL,Leo Maciel,no7m,14,330,99,30.0,25.3,35.2
+BID,ASOBAL_Leo Maciel_7m,ASOBAL,Leo Maciel,7m,14,38,1,2.6,0.5,13.5
+BID,ALL_David Faílde_all,ALL,David Faílde,all,11,169,39,23.1,17.4,30.0
+BID,ALL_David Faílde_no7m,ALL,David Faílde,no7m,11,155,36,23.2,17.3,30.5
+BID,ALL_David Faílde_7m,ALL,David Faílde,7m,11,14,3,21.4,7.6,47.6
 BID,ALL_Jakub Skrzyniarz_all,ALL,Jakub Skrzyniarz,all,3,57,21,36.8,25.5,49.8
 BID,ALL_Jakub Skrzyniarz_no7m,ALL,Jakub Skrzyniarz,no7m,3,52,20,38.5,26.5,52.0
 BID,ALL_Jakub Skrzyniarz_7m,ALL,Jakub Skrzyniarz,7m,3,5,1,20.0,3.6,62.4
-BID,ALL_Leo Maciel_all,ALL,Leo Maciel,all,13,341,94,27.6,23.1,32.5
-BID,ALL_Leo Maciel_no7m,ALL,Leo Maciel,no7m,13,305,93,30.5,25.6,35.9
-BID,ALL_Leo Maciel_7m,ALL,Leo Maciel,7m,13,36,1,2.8,0.5,14.2
+BID,ALL_Leo Maciel_all,ALL,Leo Maciel,all,14,368,100,27.2,22.9,31.9
+BID,ALL_Leo Maciel_no7m,ALL,Leo Maciel,no7m,14,330,99,30.0,25.3,35.2
+BID,ALL_Leo Maciel_7m,ALL,Leo Maciel,7m,14,38,1,2.6,0.5,13.5
 C5EvJSxoeurZXu04WtORYg,CL_Cordalija_all,CL,Cordalija,all,3,60,10,16.7,9.3,28.0
 C5EvJSxoeurZXu04WtORYg,CL_Cordalija_no7m,CL,Cordalija,no7m,3,57,10,17.5,9.8,29.4
 C5EvJSxoeurZXu04WtORYg,CL_Cordalija_7m,CL,Cordalija,7m,3,3,0,0.0,0.0,56.2
@@ -116,69 +116,69 @@ C5EvJSxoeurZXu04WtORYg,ALL_Krivokapić_7m,ALL,Krivokapić,7m,4,6,1,16.7,3.0,56.4
 C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_all,ALL,Trnavac,all,5,90,16,17.8,11.2,26.9
 C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_no7m,ALL,Trnavac,no7m,5,83,16,19.3,12.2,29.0
 C5EvJSxoeurZXu04WtORYg,ALL_Trnavac_7m,ALL,Trnavac,7m,5,7,0,0.0,0.0,35.4
-CAS,ASOBAL_Juan Manuel Bar_all,ASOBAL,Juan Manuel Bar,all,13,421,110,26.1,22.2,30.5
-CAS,ASOBAL_Juan Manuel Bar_no7m,ASOBAL,Juan Manuel Bar,no7m,13,381,105,27.6,23.3,32.3
-CAS,ASOBAL_Juan Manuel Bar_7m,ASOBAL,Juan Manuel Bar,7m,13,40,5,12.5,5.5,26.1
-CAS,ASOBAL_Santiago Giovagnola_all,ASOBAL,Santiago Giovagnola,all,9,123,33,26.8,19.8,35.3
-CAS,ASOBAL_Santiago Giovagnola_no7m,ASOBAL,Santiago Giovagnola,no7m,9,109,31,28.4,20.8,37.5
-CAS,ASOBAL_Santiago Giovagnola_7m,ASOBAL,Santiago Giovagnola,7m,9,14,2,14.3,4.0,39.9
-CAS,ALL_Juan Manuel Bar_all,ALL,Juan Manuel Bar,all,13,421,110,26.1,22.2,30.5
-CAS,ALL_Juan Manuel Bar_no7m,ALL,Juan Manuel Bar,no7m,13,381,105,27.6,23.3,32.3
-CAS,ALL_Juan Manuel Bar_7m,ALL,Juan Manuel Bar,7m,13,40,5,12.5,5.5,26.1
-CAS,ALL_Santiago Giovagnola_all,ALL,Santiago Giovagnola,all,9,123,33,26.8,19.8,35.3
-CAS,ALL_Santiago Giovagnola_no7m,ALL,Santiago Giovagnola,no7m,9,109,31,28.4,20.8,37.5
-CAS,ALL_Santiago Giovagnola_7m,ALL,Santiago Giovagnola,7m,9,14,2,14.3,4.0,39.9
-CNG,ASOBAL_Ivan Panjan_all,ASOBAL,Ivan Panjan,all,13,375,84,22.4,18.5,26.9
-CNG,ASOBAL_Ivan Panjan_no7m,ASOBAL,Ivan Panjan,no7m,13,340,80,23.5,19.3,28.3
-CNG,ASOBAL_Ivan Panjan_7m,ASOBAL,Ivan Panjan,7m,13,35,4,11.4,4.5,26.0
-CNG,ASOBAL_Mateo Pallas_all,ASOBAL,Mateo Pallas,all,10,146,30,20.5,14.8,27.8
-CNG,ASOBAL_Mateo Pallas_no7m,ASOBAL,Mateo Pallas,no7m,10,131,28,21.4,15.2,29.2
-CNG,ASOBAL_Mateo Pallas_7m,ASOBAL,Mateo Pallas,7m,10,15,2,13.3,3.7,37.9
-CNG,ALL_Ivan Panjan_all,ALL,Ivan Panjan,all,13,375,84,22.4,18.5,26.9
-CNG,ALL_Ivan Panjan_no7m,ALL,Ivan Panjan,no7m,13,340,80,23.5,19.3,28.3
-CNG,ALL_Ivan Panjan_7m,ALL,Ivan Panjan,7m,13,35,4,11.4,4.5,26.0
-CNG,ALL_Mateo Pallas_all,ALL,Mateo Pallas,all,10,146,30,20.5,14.8,27.8
-CNG,ALL_Mateo Pallas_no7m,ALL,Mateo Pallas,no7m,10,131,28,21.4,15.2,29.2
-CNG,ALL_Mateo Pallas_7m,ALL,Mateo Pallas,7m,10,15,2,13.3,3.7,37.9
+CAS,ASOBAL_Juan Manuel Bar_all,ASOBAL,Juan Manuel Bar,all,14,442,114,25.8,21.9,30.1
+CAS,ASOBAL_Juan Manuel Bar_no7m,ASOBAL,Juan Manuel Bar,no7m,14,401,109,27.2,23.1,31.7
+CAS,ASOBAL_Juan Manuel Bar_7m,ASOBAL,Juan Manuel Bar,7m,14,41,5,12.2,5.3,25.5
+CAS,ASOBAL_Santiago Giovagnola_all,ASOBAL,Santiago Giovagnola,all,10,141,42,29.8,22.9,37.8
+CAS,ASOBAL_Santiago Giovagnola_no7m,ASOBAL,Santiago Giovagnola,no7m,10,126,39,31.0,23.5,39.5
+CAS,ASOBAL_Santiago Giovagnola_7m,ASOBAL,Santiago Giovagnola,7m,10,15,3,20.0,7.0,45.2
+CAS,ALL_Juan Manuel Bar_all,ALL,Juan Manuel Bar,all,14,442,114,25.8,21.9,30.1
+CAS,ALL_Juan Manuel Bar_no7m,ALL,Juan Manuel Bar,no7m,14,401,109,27.2,23.1,31.7
+CAS,ALL_Juan Manuel Bar_7m,ALL,Juan Manuel Bar,7m,14,41,5,12.2,5.3,25.5
+CAS,ALL_Santiago Giovagnola_all,ALL,Santiago Giovagnola,all,10,141,42,29.8,22.9,37.8
+CAS,ALL_Santiago Giovagnola_no7m,ALL,Santiago Giovagnola,no7m,10,126,39,31.0,23.5,39.5
+CAS,ALL_Santiago Giovagnola_7m,ALL,Santiago Giovagnola,7m,10,15,3,20.0,7.0,45.2
+CNG,ASOBAL_Ivan Panjan_all,ASOBAL,Ivan Panjan,all,14,407,91,22.4,18.6,26.7
+CNG,ASOBAL_Ivan Panjan_no7m,ASOBAL,Ivan Panjan,no7m,14,369,87,23.6,19.5,28.2
+CNG,ASOBAL_Ivan Panjan_7m,ASOBAL,Ivan Panjan,7m,14,38,4,10.5,4.2,24.1
+CNG,ASOBAL_Mateo Pallas_all,ASOBAL,Mateo Pallas,all,11,147,30,20.4,14.7,27.6
+CNG,ASOBAL_Mateo Pallas_no7m,ASOBAL,Mateo Pallas,no7m,11,132,28,21.2,15.1,28.9
+CNG,ASOBAL_Mateo Pallas_7m,ASOBAL,Mateo Pallas,7m,11,15,2,13.3,3.7,37.9
+CNG,ALL_Ivan Panjan_all,ALL,Ivan Panjan,all,14,407,91,22.4,18.6,26.7
+CNG,ALL_Ivan Panjan_no7m,ALL,Ivan Panjan,no7m,14,369,87,23.6,19.5,28.2
+CNG,ALL_Ivan Panjan_7m,ALL,Ivan Panjan,7m,14,38,4,10.5,4.2,24.1
+CNG,ALL_Mateo Pallas_all,ALL,Mateo Pallas,all,11,147,30,20.4,14.7,27.6
+CNG,ALL_Mateo Pallas_no7m,ALL,Mateo Pallas,no7m,11,132,28,21.2,15.1,28.9
+CNG,ALL_Mateo Pallas_7m,ALL,Mateo Pallas,7m,11,15,2,13.3,3.7,37.9
 CQN,ASOBAL_Daniel Arguillas_all,ASOBAL,Daniel Arguillas,all,5,85,17,20.0,12.9,29.7
 CQN,ASOBAL_Daniel Arguillas_no7m,ASOBAL,Daniel Arguillas,no7m,5,73,15,20.5,12.9,31.2
 CQN,ASOBAL_Daniel Arguillas_7m,ASOBAL,Daniel Arguillas,7m,5,12,2,16.7,4.7,44.8
-CQN,ASOBAL_Decsi Gabor_all,ASOBAL,Decsi Gabor,all,11,245,51,20.8,16.2,26.3
-CQN,ASOBAL_Decsi Gabor_no7m,ASOBAL,Decsi Gabor,no7m,11,218,48,22.0,17.0,28.0
-CQN,ASOBAL_Decsi Gabor_7m,ASOBAL,Decsi Gabor,7m,11,27,3,11.1,3.9,28.1
+CQN,ASOBAL_Decsi Gabor_all,ASOBAL,Decsi Gabor,all,12,271,60,22.1,17.6,27.5
+CQN,ASOBAL_Decsi Gabor_no7m,ASOBAL,Decsi Gabor,no7m,12,241,55,22.8,18.0,28.5
+CQN,ASOBAL_Decsi Gabor_7m,ASOBAL,Decsi Gabor,7m,12,30,5,16.7,7.3,33.6
 CQN,ASOBAL_Guillem Jubany Garrote_all,ASOBAL,Guillem Jubany Garrote,all,2,10,1,10.0,1.8,40.4
 CQN,ASOBAL_Guillem Jubany Garrote_no7m,ASOBAL,Guillem Jubany Garrote,no7m,2,10,1,10.0,1.8,40.4
 CQN,ASOBAL_Guillem Jubany Garrote_7m,ASOBAL,Guillem Jubany Garrote,7m,2,0,0,,,
 CQN,ASOBAL_Juan Silvestre Sáez_all,ASOBAL,Juan Silvestre Sáez,all,1,9,2,22.2,6.3,54.7
 CQN,ASOBAL_Juan Silvestre Sáez_no7m,ASOBAL,Juan Silvestre Sáez,no7m,1,8,1,12.5,2.2,47.1
 CQN,ASOBAL_Juan Silvestre Sáez_7m,ASOBAL,Juan Silvestre Sáez,7m,1,1,1,100.0,20.7,100.0
-CQN,ASOBAL_Tomislav Olic_all,ASOBAL,Tomislav Olic,all,6,179,59,33.0,26.5,40.1
-CQN,ASOBAL_Tomislav Olic_no7m,ASOBAL,Tomislav Olic,no7m,6,161,54,33.5,26.7,41.1
-CQN,ASOBAL_Tomislav Olic_7m,ASOBAL,Tomislav Olic,7m,6,18,5,27.8,12.5,50.9
+CQN,ASOBAL_Tomislav Olic_all,ASOBAL,Tomislav Olic,all,7,200,65,32.5,26.4,39.3
+CQN,ASOBAL_Tomislav Olic_no7m,ASOBAL,Tomislav Olic,no7m,7,180,60,33.3,26.9,40.5
+CQN,ASOBAL_Tomislav Olic_7m,ASOBAL,Tomislav Olic,7m,7,20,5,25.0,11.2,46.9
 CQN,ALL_Daniel Arguillas_all,ALL,Daniel Arguillas,all,5,85,17,20.0,12.9,29.7
 CQN,ALL_Daniel Arguillas_no7m,ALL,Daniel Arguillas,no7m,5,73,15,20.5,12.9,31.2
 CQN,ALL_Daniel Arguillas_7m,ALL,Daniel Arguillas,7m,5,12,2,16.7,4.7,44.8
-CQN,ALL_Decsi Gabor_all,ALL,Decsi Gabor,all,11,245,51,20.8,16.2,26.3
-CQN,ALL_Decsi Gabor_no7m,ALL,Decsi Gabor,no7m,11,218,48,22.0,17.0,28.0
-CQN,ALL_Decsi Gabor_7m,ALL,Decsi Gabor,7m,11,27,3,11.1,3.9,28.1
+CQN,ALL_Decsi Gabor_all,ALL,Decsi Gabor,all,12,271,60,22.1,17.6,27.5
+CQN,ALL_Decsi Gabor_no7m,ALL,Decsi Gabor,no7m,12,241,55,22.8,18.0,28.5
+CQN,ALL_Decsi Gabor_7m,ALL,Decsi Gabor,7m,12,30,5,16.7,7.3,33.6
 CQN,ALL_Guillem Jubany Garrote_all,ALL,Guillem Jubany Garrote,all,2,10,1,10.0,1.8,40.4
 CQN,ALL_Guillem Jubany Garrote_no7m,ALL,Guillem Jubany Garrote,no7m,2,10,1,10.0,1.8,40.4
 CQN,ALL_Guillem Jubany Garrote_7m,ALL,Guillem Jubany Garrote,7m,2,0,0,,,
 CQN,ALL_Juan Silvestre Sáez_all,ALL,Juan Silvestre Sáez,all,1,9,2,22.2,6.3,54.7
 CQN,ALL_Juan Silvestre Sáez_no7m,ALL,Juan Silvestre Sáez,no7m,1,8,1,12.5,2.2,47.1
 CQN,ALL_Juan Silvestre Sáez_7m,ALL,Juan Silvestre Sáez,7m,1,1,1,100.0,20.7,100.0
-CQN,ALL_Tomislav Olic_all,ALL,Tomislav Olic,all,6,179,59,33.0,26.5,40.1
-CQN,ALL_Tomislav Olic_no7m,ALL,Tomislav Olic,no7m,6,161,54,33.5,26.7,41.1
-CQN,ALL_Tomislav Olic_7m,ALL,Tomislav Olic,7m,6,18,5,27.8,12.5,50.9
-EON,ASOBAL_Pau Guitart_all,ASOBAL,Pau Guitart,all,13,433,144,33.3,29.0,37.8
-EON,ASOBAL_Pau Guitart_no7m,ASOBAL,Pau Guitart,no7m,13,373,136,36.5,31.7,41.5
-EON,ASOBAL_Pau Guitart_7m,ASOBAL,Pau Guitart,7m,13,60,8,13.3,6.9,24.2
+CQN,ALL_Tomislav Olic_all,ALL,Tomislav Olic,all,7,200,65,32.5,26.4,39.3
+CQN,ALL_Tomislav Olic_no7m,ALL,Tomislav Olic,no7m,7,180,60,33.3,26.9,40.5
+CQN,ALL_Tomislav Olic_7m,ALL,Tomislav Olic,7m,7,20,5,25.0,11.2,46.9
+EON,ASOBAL_Pau Guitart_all,ASOBAL,Pau Guitart,all,14,477,158,33.1,29.0,37.5
+EON,ASOBAL_Pau Guitart_no7m,ASOBAL,Pau Guitart,no7m,14,415,149,35.9,31.4,40.6
+EON,ASOBAL_Pau Guitart_7m,ASOBAL,Pau Guitart,7m,14,62,9,14.5,7.8,25.3
 EON,ASOBAL_Roberto Domenech_all,ASOBAL,Roberto Domenech,all,13,128,31,24.2,17.6,32.3
 EON,ASOBAL_Roberto Domenech_no7m,ASOBAL,Roberto Domenech,no7m,13,116,24,20.7,14.3,28.9
 EON,ASOBAL_Roberto Domenech_7m,ASOBAL,Roberto Domenech,7m,13,12,7,58.3,32.0,80.7
-EON,ALL_Pau Guitart_all,ALL,Pau Guitart,all,13,433,144,33.3,29.0,37.8
-EON,ALL_Pau Guitart_no7m,ALL,Pau Guitart,no7m,13,373,136,36.5,31.7,41.5
-EON,ALL_Pau Guitart_7m,ALL,Pau Guitart,7m,13,60,8,13.3,6.9,24.2
+EON,ALL_Pau Guitart_all,ALL,Pau Guitart,all,14,477,158,33.1,29.0,37.5
+EON,ALL_Pau Guitart_no7m,ALL,Pau Guitart,no7m,14,415,149,35.9,31.4,40.6
+EON,ALL_Pau Guitart_7m,ALL,Pau Guitart,7m,14,62,9,14.5,7.8,25.3
 EON,ALL_Roberto Domenech_all,ALL,Roberto Domenech,all,13,128,31,24.2,17.6,32.3
 EON,ALL_Roberto Domenech_no7m,ALL,Roberto Domenech,no7m,13,116,24,20.7,14.3,28.9
 EON,ALL_Roberto Domenech_7m,ALL,Roberto Domenech,7m,13,12,7,58.3,32.0,80.7
@@ -221,15 +221,21 @@ Iu6YXzV9GiRCnfLxHe7HuA,ALL_Desbonnet_7m,ALL,Desbonnet,7m,6,10,3,30.0,10.8,60.3
 LOG,ASOBAL_Marcos Cancio_all,ASOBAL,Marcos Cancio,all,8,193,47,24.4,18.8,30.9
 LOG,ASOBAL_Marcos Cancio_no7m,ASOBAL,Marcos Cancio,no7m,8,175,45,25.7,19.8,32.7
 LOG,ASOBAL_Marcos Cancio_7m,ASOBAL,Marcos Cancio,7m,8,18,2,11.1,3.1,32.8
-LOG,ASOBAL_Xoan Ledo_all,ASOBAL,Xoan Ledo,all,12,392,122,31.1,26.7,35.9
-LOG,ASOBAL_Xoan Ledo_no7m,ASOBAL,Xoan Ledo,no7m,12,355,111,31.3,26.7,36.3
-LOG,ASOBAL_Xoan Ledo_7m,ASOBAL,Xoan Ledo,7m,12,37,11,29.7,17.5,45.8
+LOG,ASOBAL_Vlad Serban_all,ASOBAL,Vlad Serban,all,1,2,0,0.0,0.0,65.8
+LOG,ASOBAL_Vlad Serban_no7m,ASOBAL,Vlad Serban,no7m,1,2,0,0.0,0.0,65.8
+LOG,ASOBAL_Vlad Serban_7m,ASOBAL,Vlad Serban,7m,1,0,0,,,
+LOG,ASOBAL_Xoan Ledo_all,ASOBAL,Xoan Ledo,all,13,432,131,30.3,26.2,34.8
+LOG,ASOBAL_Xoan Ledo_no7m,ASOBAL,Xoan Ledo,no7m,13,391,117,29.9,25.6,34.6
+LOG,ASOBAL_Xoan Ledo_7m,ASOBAL,Xoan Ledo,7m,13,41,14,34.1,21.6,49.5
 LOG,ALL_Marcos Cancio_all,ALL,Marcos Cancio,all,8,193,47,24.4,18.8,30.9
 LOG,ALL_Marcos Cancio_no7m,ALL,Marcos Cancio,no7m,8,175,45,25.7,19.8,32.7
 LOG,ALL_Marcos Cancio_7m,ALL,Marcos Cancio,7m,8,18,2,11.1,3.1,32.8
-LOG,ALL_Xoan Ledo_all,ALL,Xoan Ledo,all,12,392,122,31.1,26.7,35.9
-LOG,ALL_Xoan Ledo_no7m,ALL,Xoan Ledo,no7m,12,355,111,31.3,26.7,36.3
-LOG,ALL_Xoan Ledo_7m,ALL,Xoan Ledo,7m,12,37,11,29.7,17.5,45.8
+LOG,ALL_Vlad Serban_all,ALL,Vlad Serban,all,1,2,0,0.0,0.0,65.8
+LOG,ALL_Vlad Serban_no7m,ALL,Vlad Serban,no7m,1,2,0,0.0,0.0,65.8
+LOG,ALL_Vlad Serban_7m,ALL,Vlad Serban,7m,1,0,0,,,
+LOG,ALL_Xoan Ledo_all,ALL,Xoan Ledo,all,13,432,131,30.3,26.2,34.8
+LOG,ALL_Xoan Ledo_no7m,ALL,Xoan Ledo,no7m,13,391,117,29.9,25.6,34.6
+LOG,ALL_Xoan Ledo_7m,ALL,Xoan Ledo,7m,13,41,14,34.1,21.6,49.5
 LfHsb32bxgz_4MPSx52yKQ,CL_Car_all,CL,Car,all,4,16,3,18.8,6.6,43.0
 LfHsb32bxgz_4MPSx52yKQ,CL_Car_no7m,CL,Car,no7m,4,14,3,21.4,7.6,47.6
 LfHsb32bxgz_4MPSx52yKQ,CL_Car_7m,CL,Car,7m,4,2,0,0.0,0.0,65.8
@@ -245,45 +251,45 @@ LfHsb32bxgz_4MPSx52yKQ,ALL_Pilipovic_7m,ALL,Pilipovic,7m,6,14,0,0.0,0.0,21.5
 NAV,ASOBAL_Dzmitry Patotski_all,ASOBAL,Dzmitry Patotski,all,13,217,50,23.0,17.9,29.1
 NAV,ASOBAL_Dzmitry Patotski_no7m,ASOBAL,Dzmitry Patotski,no7m,13,191,48,25.1,19.5,31.7
 NAV,ASOBAL_Dzmitry Patotski_7m,ASOBAL,Dzmitry Patotski,7m,13,26,2,7.7,2.1,24.1
-NAV,ASOBAL_Mateus Cristian Nascimiento Martins_all,ASOBAL,Mateus Cristian Nascimiento Martins,all,13,390,96,24.6,20.6,29.1
-NAV,ASOBAL_Mateus Cristian Nascimiento Martins_no7m,ASOBAL,Mateus Cristian Nascimiento Martins,no7m,13,353,90,25.5,21.2,30.3
-NAV,ASOBAL_Mateus Cristian Nascimiento Martins_7m,ASOBAL,Mateus Cristian Nascimiento Martins,7m,13,37,6,16.2,7.7,31.1
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_all,ASOBAL,Mateus Cristian Nascimiento Martins,all,14,432,108,25.0,21.1,29.3
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_no7m,ASOBAL,Mateus Cristian Nascimiento Martins,no7m,14,393,102,26.0,21.9,30.5
+NAV,ASOBAL_Mateus Cristian Nascimiento Martins_7m,ASOBAL,Mateus Cristian Nascimiento Martins,7m,14,39,6,15.4,7.2,29.7
 NAV,ALL_Dzmitry Patotski_all,ALL,Dzmitry Patotski,all,13,217,50,23.0,17.9,29.1
 NAV,ALL_Dzmitry Patotski_no7m,ALL,Dzmitry Patotski,no7m,13,191,48,25.1,19.5,31.7
 NAV,ALL_Dzmitry Patotski_7m,ALL,Dzmitry Patotski,7m,13,26,2,7.7,2.1,24.1
-NAV,ALL_Mateus Cristian Nascimiento Martins_all,ALL,Mateus Cristian Nascimiento Martins,all,13,390,96,24.6,20.6,29.1
-NAV,ALL_Mateus Cristian Nascimiento Martins_no7m,ALL,Mateus Cristian Nascimiento Martins,no7m,13,353,90,25.5,21.2,30.3
-NAV,ALL_Mateus Cristian Nascimiento Martins_7m,ALL,Mateus Cristian Nascimiento Martins,7m,13,37,6,16.2,7.7,31.1
-PGE,ASOBAL_Matej Asanin_all,ASOBAL,Matej Asanin,all,11,348,106,30.5,25.9,35.5
-PGE,ASOBAL_Matej Asanin_no7m,ASOBAL,Matej Asanin,no7m,11,314,91,29.0,24.2,34.2
-PGE,ASOBAL_Matej Asanin_7m,ASOBAL,Matej Asanin,7m,11,34,15,44.1,28.9,60.5
-PGE,ASOBAL_Álvaro De Hita_all,ASOBAL,Álvaro De Hita,all,12,201,45,22.4,17.2,28.6
-PGE,ASOBAL_Álvaro De Hita_no7m,ASOBAL,Álvaro De Hita,no7m,12,188,42,22.3,17.0,28.8
-PGE,ASOBAL_Álvaro De Hita_7m,ASOBAL,Álvaro De Hita,7m,12,13,3,23.1,8.2,50.3
-PGE,ALL_Matej Asanin_all,ALL,Matej Asanin,all,11,348,106,30.5,25.9,35.5
-PGE,ALL_Matej Asanin_no7m,ALL,Matej Asanin,no7m,11,314,91,29.0,24.2,34.2
-PGE,ALL_Matej Asanin_7m,ALL,Matej Asanin,7m,11,34,15,44.1,28.9,60.5
-PGE,ALL_Álvaro De Hita_all,ALL,Álvaro De Hita,all,12,201,45,22.4,17.2,28.6
-PGE,ALL_Álvaro De Hita_no7m,ALL,Álvaro De Hita,no7m,12,188,42,22.3,17.0,28.8
-PGE,ALL_Álvaro De Hita_7m,ALL,Álvaro De Hita,7m,12,13,3,23.1,8.2,50.3
+NAV,ALL_Mateus Cristian Nascimiento Martins_all,ALL,Mateus Cristian Nascimiento Martins,all,14,432,108,25.0,21.1,29.3
+NAV,ALL_Mateus Cristian Nascimiento Martins_no7m,ALL,Mateus Cristian Nascimiento Martins,no7m,14,393,102,26.0,21.9,30.5
+NAV,ALL_Mateus Cristian Nascimiento Martins_7m,ALL,Mateus Cristian Nascimiento Martins,7m,14,39,6,15.4,7.2,29.7
+PGE,ASOBAL_Matej Asanin_all,ASOBAL,Matej Asanin,all,12,380,119,31.3,26.9,36.1
+PGE,ASOBAL_Matej Asanin_no7m,ASOBAL,Matej Asanin,no7m,12,344,104,30.2,25.6,35.3
+PGE,ASOBAL_Matej Asanin_7m,ASOBAL,Matej Asanin,7m,12,36,15,41.7,27.1,57.8
+PGE,ASOBAL_Álvaro De Hita_all,ASOBAL,Álvaro De Hita,all,13,211,46,21.8,16.8,27.8
+PGE,ASOBAL_Álvaro De Hita_no7m,ASOBAL,Álvaro De Hita,no7m,13,198,43,21.7,16.5,28.0
+PGE,ASOBAL_Álvaro De Hita_7m,ASOBAL,Álvaro De Hita,7m,13,13,3,23.1,8.2,50.3
+PGE,ALL_Matej Asanin_all,ALL,Matej Asanin,all,12,380,119,31.3,26.9,36.1
+PGE,ALL_Matej Asanin_no7m,ALL,Matej Asanin,no7m,12,344,104,30.2,25.6,35.3
+PGE,ALL_Matej Asanin_7m,ALL,Matej Asanin,7m,12,36,15,41.7,27.1,57.8
+PGE,ALL_Álvaro De Hita_all,ALL,Álvaro De Hita,all,13,211,46,21.8,16.8,27.8
+PGE,ALL_Álvaro De Hita_no7m,ALL,Álvaro De Hita,no7m,13,198,43,21.7,16.5,28.0
+PGE,ALL_Álvaro De Hita_7m,ALL,Álvaro De Hita,7m,13,13,3,23.1,8.2,50.3
 PSG,ASOBAL_Carlos Ramon Ordiñana_all,ASOBAL,Carlos Ramon Ordiñana,all,1,21,4,19.0,7.7,40.0
 PSG,ASOBAL_Carlos Ramon Ordiñana_no7m,ASOBAL,Carlos Ramon Ordiñana,no7m,1,21,4,19.0,7.7,40.0
 PSG,ASOBAL_Carlos Ramon Ordiñana_7m,ASOBAL,Carlos Ramon Ordiñana,7m,1,0,0,,,
-PSG,ASOBAL_Daniel Martínez_all,ASOBAL,Daniel Martínez,all,10,258,71,27.5,22.4,33.3
-PSG,ASOBAL_Daniel Martínez_no7m,ASOBAL,Daniel Martínez,no7m,10,245,70,28.6,23.3,34.5
-PSG,ASOBAL_Daniel Martínez_7m,ASOBAL,Daniel Martínez,7m,10,13,1,7.7,1.4,33.3
-PSG,ASOBAL_Juan Ignacio Villarreal_all,ASOBAL,Juan Ignacio Villarreal,all,12,225,49,21.8,16.9,27.6
-PSG,ASOBAL_Juan Ignacio Villarreal_no7m,ASOBAL,Juan Ignacio Villarreal,no7m,12,203,41,20.2,15.3,26.2
-PSG,ASOBAL_Juan Ignacio Villarreal_7m,ASOBAL,Juan Ignacio Villarreal,7m,12,22,8,36.4,19.7,57.0
+PSG,ASOBAL_Daniel Martínez_all,ASOBAL,Daniel Martínez,all,11,292,84,28.8,23.9,34.2
+PSG,ASOBAL_Daniel Martínez_no7m,ASOBAL,Daniel Martínez,no7m,11,276,81,29.3,24.3,35.0
+PSG,ASOBAL_Daniel Martínez_7m,ASOBAL,Daniel Martínez,7m,11,16,3,18.8,6.6,43.0
+PSG,ASOBAL_Juan Ignacio Villarreal_all,ASOBAL,Juan Ignacio Villarreal,all,13,228,49,21.5,16.7,27.3
+PSG,ASOBAL_Juan Ignacio Villarreal_no7m,ASOBAL,Juan Ignacio Villarreal,no7m,13,206,41,19.9,15.0,25.9
+PSG,ASOBAL_Juan Ignacio Villarreal_7m,ASOBAL,Juan Ignacio Villarreal,7m,13,22,8,36.4,19.7,57.0
 PSG,ALL_Carlos Ramon Ordiñana_all,ALL,Carlos Ramon Ordiñana,all,1,21,4,19.0,7.7,40.0
 PSG,ALL_Carlos Ramon Ordiñana_no7m,ALL,Carlos Ramon Ordiñana,no7m,1,21,4,19.0,7.7,40.0
 PSG,ALL_Carlos Ramon Ordiñana_7m,ALL,Carlos Ramon Ordiñana,7m,1,0,0,,,
-PSG,ALL_Daniel Martínez_all,ALL,Daniel Martínez,all,10,258,71,27.5,22.4,33.3
-PSG,ALL_Daniel Martínez_no7m,ALL,Daniel Martínez,no7m,10,245,70,28.6,23.3,34.5
-PSG,ALL_Daniel Martínez_7m,ALL,Daniel Martínez,7m,10,13,1,7.7,1.4,33.3
-PSG,ALL_Juan Ignacio Villarreal_all,ALL,Juan Ignacio Villarreal,all,12,225,49,21.8,16.9,27.6
-PSG,ALL_Juan Ignacio Villarreal_no7m,ALL,Juan Ignacio Villarreal,no7m,12,203,41,20.2,15.3,26.2
-PSG,ALL_Juan Ignacio Villarreal_7m,ALL,Juan Ignacio Villarreal,7m,12,22,8,36.4,19.7,57.0
+PSG,ALL_Daniel Martínez_all,ALL,Daniel Martínez,all,11,292,84,28.8,23.9,34.2
+PSG,ALL_Daniel Martínez_no7m,ALL,Daniel Martínez,no7m,11,276,81,29.3,24.3,35.0
+PSG,ALL_Daniel Martínez_7m,ALL,Daniel Martínez,7m,11,16,3,18.8,6.6,43.0
+PSG,ALL_Juan Ignacio Villarreal_all,ALL,Juan Ignacio Villarreal,all,13,228,49,21.5,16.7,27.3
+PSG,ALL_Juan Ignacio Villarreal_no7m,ALL,Juan Ignacio Villarreal,no7m,13,206,41,19.9,15.0,25.9
+PSG,ALL_Juan Ignacio Villarreal_7m,ALL,Juan Ignacio Villarreal,7m,13,22,8,36.4,19.7,57.0
 Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_all,CL,Alilovic,all,9,116,26,22.4,15.8,30.8
 Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_no7m,CL,Alilovic,no7m,9,94,23,24.5,16.9,34.0
 Qg5-SUEq-U2qV3euQZ48RQ,CL_Alilovic_7m,CL,Alilovic,7m,9,22,3,13.6,4.7,33.3
@@ -296,18 +302,18 @@ Qg5-SUEq-U2qV3euQZ48RQ,ALL_Alilovic_7m,ALL,Alilovic,7m,9,22,3,13.6,4.7,33.3
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_all,ALL,Vujović,all,8,221,63,28.5,23.0,34.8
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_no7m,ALL,Vujović,no7m,8,204,62,30.4,24.5,37.0
 Qg5-SUEq-U2qV3euQZ48RQ,ALL_Vujović_7m,ALL,Vujović,7m,8,17,1,5.9,1.0,27.0
-SEV,ASOBAL_Kilian Ramírez_all,ASOBAL,Kilian Ramírez,all,10,190,46,24.2,18.7,30.8
-SEV,ASOBAL_Kilian Ramírez_no7m,ASOBAL,Kilian Ramírez,no7m,10,175,46,26.3,20.3,33.3
-SEV,ASOBAL_Kilian Ramírez_7m,ASOBAL,Kilian Ramírez,7m,10,15,0,0.0,-0.0,20.4
-SEV,ASOBAL_Leo Tercariol_all,ASOBAL,Leo Tercariol,all,13,377,97,25.7,21.6,30.4
-SEV,ASOBAL_Leo Tercariol_no7m,ASOBAL,Leo Tercariol,no7m,13,344,90,26.2,21.8,31.1
-SEV,ASOBAL_Leo Tercariol_7m,ASOBAL,Leo Tercariol,7m,13,33,7,21.2,10.7,37.8
-SEV,ALL_Kilian Ramírez_all,ALL,Kilian Ramírez,all,10,190,46,24.2,18.7,30.8
-SEV,ALL_Kilian Ramírez_no7m,ALL,Kilian Ramírez,no7m,10,175,46,26.3,20.3,33.3
-SEV,ALL_Kilian Ramírez_7m,ALL,Kilian Ramírez,7m,10,15,0,0.0,-0.0,20.4
-SEV,ALL_Leo Tercariol_all,ALL,Leo Tercariol,all,13,377,97,25.7,21.6,30.4
-SEV,ALL_Leo Tercariol_no7m,ALL,Leo Tercariol,no7m,13,344,90,26.2,21.8,31.1
-SEV,ALL_Leo Tercariol_7m,ALL,Leo Tercariol,7m,13,33,7,21.2,10.7,37.8
+SEV,ASOBAL_Kilian Ramírez_all,ASOBAL,Kilian Ramírez,all,11,221,59,26.7,21.3,32.9
+SEV,ASOBAL_Kilian Ramírez_no7m,ASOBAL,Kilian Ramírez,no7m,11,205,59,28.8,23.0,35.3
+SEV,ASOBAL_Kilian Ramírez_7m,ASOBAL,Kilian Ramírez,7m,11,16,0,0.0,0.0,19.4
+SEV,ASOBAL_Leo Tercariol_all,ASOBAL,Leo Tercariol,all,14,384,100,26.0,21.9,30.7
+SEV,ASOBAL_Leo Tercariol_no7m,ASOBAL,Leo Tercariol,no7m,14,350,92,26.3,21.9,31.1
+SEV,ASOBAL_Leo Tercariol_7m,ASOBAL,Leo Tercariol,7m,14,34,8,23.5,12.4,40.0
+SEV,ALL_Kilian Ramírez_all,ALL,Kilian Ramírez,all,11,221,59,26.7,21.3,32.9
+SEV,ALL_Kilian Ramírez_no7m,ALL,Kilian Ramírez,no7m,11,205,59,28.8,23.0,35.3
+SEV,ALL_Kilian Ramírez_7m,ALL,Kilian Ramírez,7m,11,16,0,0.0,0.0,19.4
+SEV,ALL_Leo Tercariol_all,ALL,Leo Tercariol,all,14,384,100,26.0,21.9,30.7
+SEV,ALL_Leo Tercariol_no7m,ALL,Leo Tercariol,no7m,14,350,92,26.3,21.9,31.1
+SEV,ALL_Leo Tercariol_7m,ALL,Leo Tercariol,7m,14,34,8,23.5,12.4,40.0
 TLV,ASOBAL_Rangel Da Rosa_all,ASOBAL,Rangel Da Rosa,all,14,329,106,32.2,27.4,37.4
 TLV,ASOBAL_Rangel Da Rosa_no7m,ASOBAL,Rangel Da Rosa,no7m,14,282,98,34.8,29.4,40.5
 TLV,ASOBAL_Rangel Da Rosa_7m,ASOBAL,Rangel Da Rosa,7m,14,47,8,17.0,8.9,30.1
@@ -344,18 +350,18 @@ UlvtLsTlg8pJWiC7dxqtTg,ALL_Rambaud_7m,ALL,Rambaud,7m,1,1,0,0.0,0.0,79.3
 UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_all,ALL,Salmon,all,1,4,1,25.0,4.6,69.9
 UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_no7m,ALL,Salmon,no7m,1,4,1,25.0,4.6,69.9
 UlvtLsTlg8pJWiC7dxqtTg,ALL_Salmon_7m,ALL,Salmon,7m,1,0,0,,,
-VDA,ASOBAL_Filip Saric_all,ASOBAL,Filip Saric,all,13,233,49,21.0,16.3,26.7
-VDA,ASOBAL_Filip Saric_no7m,ASOBAL,Filip Saric,no7m,13,216,46,21.3,16.4,27.2
-VDA,ASOBAL_Filip Saric_7m,ASOBAL,Filip Saric,7m,13,17,3,17.6,6.2,41.0
-VDA,ASOBAL_Vasco Teixeira_all,ASOBAL,Vasco Teixeira,all,12,301,83,27.6,22.8,32.9
-VDA,ASOBAL_Vasco Teixeira_no7m,ASOBAL,Vasco Teixeira,no7m,12,278,77,27.7,22.8,33.2
-VDA,ASOBAL_Vasco Teixeira_7m,ASOBAL,Vasco Teixeira,7m,12,23,6,26.1,12.5,46.5
-VDA,ALL_Filip Saric_all,ALL,Filip Saric,all,13,233,49,21.0,16.3,26.7
-VDA,ALL_Filip Saric_no7m,ALL,Filip Saric,no7m,13,216,46,21.3,16.4,27.2
-VDA,ALL_Filip Saric_7m,ALL,Filip Saric,7m,13,17,3,17.6,6.2,41.0
-VDA,ALL_Vasco Teixeira_all,ALL,Vasco Teixeira,all,12,301,83,27.6,22.8,32.9
-VDA,ALL_Vasco Teixeira_no7m,ALL,Vasco Teixeira,no7m,12,278,77,27.7,22.8,33.2
-VDA,ALL_Vasco Teixeira_7m,ALL,Vasco Teixeira,7m,12,23,6,26.1,12.5,46.5
+VDA,ASOBAL_Filip Saric_all,ASOBAL,Filip Saric,all,14,247,51,20.6,16.1,26.1
+VDA,ASOBAL_Filip Saric_no7m,ASOBAL,Filip Saric,no7m,14,229,48,21.0,16.2,26.7
+VDA,ASOBAL_Filip Saric_7m,ASOBAL,Filip Saric,7m,14,18,3,16.7,5.8,39.2
+VDA,ASOBAL_Vasco Teixeira_all,ASOBAL,Vasco Teixeira,all,13,329,90,27.4,22.8,32.4
+VDA,ASOBAL_Vasco Teixeira_no7m,ASOBAL,Vasco Teixeira,no7m,13,305,84,27.5,22.8,32.8
+VDA,ASOBAL_Vasco Teixeira_7m,ASOBAL,Vasco Teixeira,7m,13,24,6,25.0,12.0,44.9
+VDA,ALL_Filip Saric_all,ALL,Filip Saric,all,14,247,51,20.6,16.1,26.1
+VDA,ALL_Filip Saric_no7m,ALL,Filip Saric,no7m,14,229,48,21.0,16.2,26.7
+VDA,ALL_Filip Saric_7m,ALL,Filip Saric,7m,14,18,3,16.7,5.8,39.2
+VDA,ALL_Vasco Teixeira_all,ALL,Vasco Teixeira,all,13,329,90,27.4,22.8,32.4
+VDA,ALL_Vasco Teixeira_no7m,ALL,Vasco Teixeira,no7m,13,305,84,27.5,22.8,32.8
+VDA,ALL_Vasco Teixeira_7m,ALL,Vasco Teixeira,7m,13,24,6,25.0,12.0,44.9
 ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_all,CL,Bellahcene,all,9,130,39,30.0,22.8,38.4
 ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_no7m,CL,Bellahcene,no7m,9,114,36,31.6,23.8,40.6
 ZkfCu81QMPee22wu_nX_jQ,CL_Bellahcene_7m,CL,Bellahcene,7m,9,16,3,18.8,6.6,43.0

@@ -1,10 +1,10 @@
 {
   "matches": {
-    "ASOBAL": 105,
+    "ASOBAL": 112,
     "CL": 95
   },
   "teams": 39,
-  "last_match": "2026-12-18",
+  "last_match": "2026-12-19",
   "left_out": [
     {
       "match_id": "202711020101023",
@@ -20,7 +20,7 @@
     }
   ],
   "live_matches": [],
-  "on_target_shots": 16682,
+  "on_target_shots": 17263,
   "attribution_failed": [],
   "validation_mismatches": [
     {
