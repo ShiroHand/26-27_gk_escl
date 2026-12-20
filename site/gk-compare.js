@@ -11,7 +11,7 @@
   const ZONE_GREYS = {'7m': '#3f3e3a', '6m': '#6f6d67', wing: '#a19e96', '9m': '#d3d0c8'};
   const BANDS = ['ALL', 'hard', 'medium', 'easy'];
 
-  const S = {teams: [], comp: 'ALL', cmetric: 'sax', cband: 'ALL', tmetric: 'cum', tband: 'ALL', ewho: 'all', fmatch: null};
+  const S = {mode: 'teams', teams: [], players: [], comp: 'ALL', cmetric: 'sax', cband: 'ALL', tmetric: 'cum', tband: 'ALL', ewho: 'all', fmatch: null};
   const D = {};
   let ready = false;
 
@@ -19,7 +19,7 @@
   const T = {
     ja: {
       cover: (a, c, d) => `対象：ASOBAL ${a} 試合・CL ${c} 試合（最新 ${d}）`,
-      none: 'チームを選んでください（最大5チーム）', remove: '外す', total: 'チーム合計',
+      none: 'チームを選んでください（最大5チーム）', noneP: '選手を選んでください（最大5人）', pRank: (k, n) => `100本以上のGK ${n}人中 ${k}位`, pNoRank: '100本未満のため順位なし', remove: '外す', total: 'チーム合計',
       noRec: 'この大会の記録なし',
       teamLine: (r) => `実際 ${r.sv_pct}%・見込み ${r.exp_pct}%（${r.shots}本・${r.matches}試合）`,
       teamCI: (r) => `95%区間 ${sg(r.lo95)}〜${sg(r.hi95)}・1試合あたり ${sg(r.goals_pm)}点`,
@@ -41,7 +41,7 @@
     },
     en: {
       cover: (a, c, d) => `Covers ${a} ASOBAL and ${c} CL matches (latest ${d})`,
-      none: 'Pick teams (up to five)', remove: 'Remove', total: 'Team total',
+      none: 'Pick teams (up to five)', noneP: 'Pick goalkeepers (up to five)', pRank: (k, n) => `${ord(k)} of ${n} goalkeepers with 100+ shots`, pNoRank: 'Under 100 shots: not ranked', remove: 'Remove', total: 'Team total',
       noRec: 'No record in this competition',
       teamLine: (r) => `actual ${r.sv_pct}% · expected ${r.exp_pct}% (${r.shots} shots · ${r.matches} matches)`,
       teamCI: (r) => `95% interval ${sg(r.lo95)} to ${sg(r.hi95)} · ${sg(r.goals_pm)} goals per match`,
@@ -63,7 +63,7 @@
     },
     es: {
       cover: (a, c, d) => `${a} partidos de ASOBAL y ${c} de Champions (último ${d})`,
-      none: 'Elige equipos (hasta cinco)', remove: 'Quitar', total: 'Total del equipo',
+      none: 'Elige equipos (hasta cinco)', noneP: 'Elige porteros (hasta cinco)', pRank: (k, n) => `${k}.º de ${n} porteros con 100+ lanzamientos`, pNoRank: 'Menos de 100 lanzamientos: sin puesto', remove: 'Quitar', total: 'Total del equipo',
       noRec: 'Sin registros en esta competición',
       teamLine: (r) => `real ${r.sv_pct}% · esperado ${r.exp_pct}% (${r.shots} lanz. · ${r.matches} partidos)`,
       teamCI: (r) => `intervalo del 95% ${sg(r.lo95)} a ${sg(r.hi95)} · ${sg(r.goals_pm)} goles por partido`,
@@ -92,12 +92,19 @@
   const teamName = (t) => (D.teamsByKey && D.teamsByKey.get(t) || {}).name || t;
   // a team's goalkeepers, most shots on target faced first (as gkList in the team dashboard)
   const gkOrder = (t) => D.gkOrder.get(t) || [];
-  const gkIdx = (t, g) => (t === 'BAR' && gkFixedBAR[g] != null ? gkFixedBAR[g] : Math.max(0, gkOrder(t).indexOf(g)));
+  const slotOf = (t, g) => (S.mode === 'players' ? S.players.findIndex((p) => p.team === t && p.gk === g) : -1);
+  const gkIdx = (t, g) => { const k = slotOf(t, g); return k >= 0 ? k : t === 'BAR' && gkFixedBAR[g] != null ? gkFixedBAR[g] : Math.max(0, gkOrder(t).indexOf(g)); };
   const gkCol = (t, g) => (g === 'ALL' ? TOTAL_COLOR : GK_COLORS[gkIdx(t, g) % GK_COLORS.length]);
   const gkSym = (t, g, size) => d3.symbol(g === 'ALL' ? d3.symbolCircle : GK_SYMBOLS[gkIdx(t, g) % GK_SYMBOLS.length], size)();
   // the goalkeepers of a team with shots in the chosen competition
   const gksIn = (t) => gkOrder(t).filter((g) => D.shotsBy.has(`${t}|${g}`) && (S.comp === 'ALL' || D.shotsBy.get(`${t}|${g}`).some((r) => r.comp === S.comp)));
   const teamIn = (t) => gksIn(t).length > 0;
+  const playerIn = (p) => D.shotsBy.has(`${p.team}|${p.gk}`) && (S.comp === 'ALL' || D.shotsBy.get(`${p.team}|${p.gk}`).some((r) => r.comp === S.comp));
+  const chosen = () => (S.mode === 'players' ? S.players : S.teams);
+  // what the charts draw: per team, the team total and its goalkeepers; or one group with the chosen goalkeepers
+  const groups = () => (S.mode === 'players'
+    ? [{team: null, members: S.players.filter(playerIn).map((p) => ({t: p.team, g: p.gk}))}].filter((x) => x.members.length)
+    : S.teams.filter(teamIn).map((t) => ({team: t, members: [{t, g: 'ALL'}, ...gksIn(t).map((g) => ({t, g}))]})));
   const symSvg = (t, g, px = 14, size = 70) => {
     const svg = d3.create('svg').attr('class', 'cmp-sym').attr('width', px).attr('height', px);
     svg.append('path').attr('transform', `translate(${px / 2},${px / 2})`).attr('d', gkSym(t, g, size)).style('fill', gkCol(t, g));
@@ -107,61 +114,112 @@
 
   function readSel() {
     const q = new URLSearchParams(location.search);
-    if (q.get('teams')) return q.get('teams').split(',');
-    if (q.get('gk')) return q.get('gk').split(',').map((x) => x.split(':')[0]);   // older links: goalkeepers → their teams
-    try { return JSON.parse(localStorage.getItem('gk-compare-teams') || '[]') || []; } catch (e) { return []; }
+    const store = (k) => { try { return JSON.parse(localStorage.getItem(k) || '[]') || []; } catch (e) { return []; } };
+    const pl = (str) => str.split(',').map((x) => { const i = x.indexOf(':'); return i > 0 ? {team: x.slice(0, i), gk: x.slice(i + 1)} : null; }).filter(Boolean);
+    let mode = 'teams';
+    try { mode = localStorage.getItem('gk-compare-mode') || 'teams'; } catch (e) {}
+    if (q.get('players')) mode = 'players'; else if (q.get('teams') || q.get('gk')) mode = 'teams';
+    const teams = q.get('teams') ? q.get('teams').split(',') : q.get('gk') ? q.get('gk').split(',').map((x) => x.split(':')[0]) : store('gk-compare-teams');
+    const players = q.get('players') ? pl(q.get('players')) : store('gk-compare-players');
+    return {mode, teams, players};
   }
   function writeSel() {
     try {
-      const q = S.teams.length ? '?teams=' + S.teams.map(encodeURIComponent).join(',') : '';
+      const enc = (t) => encodeURIComponent(t);
+      const q = S.mode === 'players'
+        ? (S.players.length ? '?players=' + S.players.map((p) => `${enc(p.team)}:${enc(p.gk)}`).join(',') : '?players=')
+        : (S.teams.length ? '?teams=' + S.teams.map(enc).join(',') : '');
       const c = S.comp !== 'ALL' ? `${q ? '&' : '?'}comp=${S.comp}` : '';
       history.replaceState(null, '', location.pathname + q + c + location.hash);
       localStorage.setItem('gk-compare-teams', JSON.stringify(S.teams));
+      localStorage.setItem('gk-compare-players', JSON.stringify(S.players));
+      localStorage.setItem('gk-compare-mode', S.mode);
     } catch (e) {}
+    const first = S.mode === 'players' ? (S.players[0] || {}).team : S.teams[0];
     const back = document.getElementById('cmp-back');
-    if (back) back.href = S.teams.length ? `./?team=${encodeURIComponent(S.teams[0])}` : './';
+    if (back) back.href = first ? `./?team=${encodeURIComponent(first)}` : './';
   }
   const validSel = (list) => [...new Set(list)].filter((t) => D.teamsByKey.has(t)).slice(0, MAX);
+  const validPlayers = (list) => { const seen = new Set(); return list.filter((p) => p && D.shotsBy.has(`${p.team}|${p.gk}`) && !seen.has(`${p.team}|${p.gk}`) && seen.add(`${p.team}|${p.gk}`)).slice(0, MAX); };
   function defaultSel() {
     const best = D.ranking.filter((r) => r.comp === 'ALL' && r.level === 'team' && r.team !== 'BAR').sort((a, b) => +b.sax_shrunk - +a.sax_shrunk).slice(0, 2).map((r) => r.team);
     return ['BAR', ...best];
   }
+  function defaultPlayers() {
+    const out = gkOrder('BAR').slice(0, 2).map((g) => ({team: 'BAR', gk: g}));
+    D.ranking.filter((r) => r.comp === 'ALL' && r.level === 'gk' && +r.shots >= 100 && r.team !== 'BAR').sort((a, b) => +b.sax_shrunk - +a.sax_shrunk)
+      .slice(0, 2).forEach((r) => out.push({team: r.team, gk: r.gk}));
+    return out;
+  }
 
   // ------------------------------------------------------------------ the bar
   function drawBar() {
-    const box = document.getElementById('cmp-chips'), Lx = L();
+    const box = document.getElementById('cmp-chips'), Lx = L(), P = S.mode === 'players';
     box.replaceChildren();
-    if (!S.teams.length) { const s = document.createElement('span'); s.className = 'cmp-empty'; s.textContent = Lx.none; box.append(s); }
-    S.teams.forEach((t, i) => {
+    document.querySelectorAll('[data-cmode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cmode === S.mode)));
+    document.getElementById('cmp-gk').hidden = !P;
+    document.querySelectorAll('.cmp-addlab').forEach((e) => { e.hidden = (e.dataset.for === 'players') !== P || e.getAttribute('lang') !== gkUI.lang; });
+    const list = chosen();
+    if (!list.length) box.append(Object.assign(document.createElement('span'), {className: 'cmp-empty', textContent: P ? Lx.noneP : Lx.none}));
+    list.forEach((it, i) => {
       const c = document.createElement('span'); c.className = 'cmp-chip';
-      const b = document.createElement('b'); b.textContent = teamName(t);
-      const gs = document.createElement('span'); gs.className = 'cmp-chip-gks';
-      gkOrder(t).forEach((g) => { const s = document.createElement('span'); s.append(symSvg(t, g, 11, 40), g); gs.append(s); });
-      const x = document.createElement('button'); x.type = 'button'; x.textContent = '×'; x.title = Lx.remove; x.setAttribute('aria-label', `${Lx.remove}: ${teamName(t)}`);
-      x.onclick = () => { S.teams.splice(i, 1); changed(); };
-      c.append(numBadge(i), b, gs, x); box.append(c);
+      const x = document.createElement('button'); x.type = 'button'; x.textContent = '×'; x.title = Lx.remove;
+      x.onclick = () => { list.splice(i, 1); changed(); };
+      if (P) {
+        x.setAttribute('aria-label', `${Lx.remove}: ${it.gk}`);
+        c.append(numBadge(i), symSvg(it.team, it.gk, 12, 56), Object.assign(document.createElement('b'), {textContent: it.gk}), Object.assign(document.createElement('small'), {textContent: teamName(it.team)}), x);
+      } else {
+        x.setAttribute('aria-label', `${Lx.remove}: ${teamName(it)}`);
+        const gs = document.createElement('span'); gs.className = 'cmp-chip-gks';
+        gkOrder(it).forEach((g) => { const s = document.createElement('span'); s.append(symSvg(it, g, 11, 40), g); gs.append(s); });
+        c.append(numBadge(i), Object.assign(document.createElement('b'), {textContent: teamName(it)}), gs, x);
+      }
+      box.append(c);
     });
-    document.getElementById('cmp-full').hidden = S.teams.length < MAX;
+    document.getElementById('cmp-full').hidden = list.length < MAX;
     fillTeamSelect();
   }
   function fillTeamSelect() {
-    const sel = document.getElementById('cmp-team');
-    const groups = [['ASOBAL+CL', 'ASOBAL + CL'], ['ASOBAL', 'ASOBAL'], ['CL', 'EHF Champions League']];
-    const chosen = new Set(S.teams);
+    const sel = document.getElementById('cmp-team'), P = S.mode === 'players';
+    const groupsT = [['ASOBAL+CL', 'ASOBAL + CL'], ['ASOBAL', 'ASOBAL'], ['CL', 'EHF Champions League']];
+    const taken = new Set(P ? [] : S.teams);
     const cur = sel.value;
-    sel.replaceChildren(...groups.map(([c, lab]) => {
+    sel.replaceChildren(...groupsT.map(([c, lab]) => {
       const g = document.createElement('optgroup'); g.label = lab;
-      g.append(...D.teams.filter((r) => r.comps === c && !chosen.has(r.team)).sort((a, b) => d3.ascending(a.name, b.name)).map((r) => new Option(r.name, r.team)));
+      g.append(...D.teams.filter((r) => r.comps === c && !taken.has(r.team)).sort((a, b) => d3.ascending(a.name, b.name)).map((r) => new Option(r.name, r.team)));
       return g;
     }).filter((g) => g.children.length));
     if ([...sel.options].some((o) => o.value === cur)) sel.value = cur;
-    document.getElementById('cmp-addbtn').disabled = S.teams.length >= MAX || !sel.options.length;
+    sel.onchange = fillGkSelect;
+    fillGkSelect();
+  }
+  function fillGkSelect() {
+    const t = document.getElementById('cmp-team').value, sel = document.getElementById('cmp-gk'), P = S.mode === 'players';
+    const taken = new Set(S.players.map((p) => `${p.team}|${p.gk}`));
+    const list = gkOrder(t).filter((g) => D.shotsBy.has(`${t}|${g}`) && !taken.has(`${t}|${g}`));
+    sel.replaceChildren(...list.map((g) => new Option(`${g} (${D.shotsBy.get(`${t}|${g}`).length})`, g)));
+    document.getElementById('cmp-addbtn').disabled = chosen().length >= MAX || !document.getElementById('cmp-team').options.length || (P && !list.length);
   }
   document.getElementById('cmp-addbtn').addEventListener('click', () => {
     const t = document.getElementById('cmp-team').value;
-    if (!t || S.teams.length >= MAX || S.teams.includes(t)) return;
-    S.teams.push(t); changed();
+    if (!t || chosen().length >= MAX) return;
+    if (S.mode === 'players') {
+      const g = document.getElementById('cmp-gk').value;
+      if (!g || S.players.some((p) => p.team === t && p.gk === g)) return;
+      S.players.push({team: t, gk: g});
+    } else {
+      if (S.teams.includes(t)) return;
+      S.teams.push(t);
+    }
+    changed();
   });
+  document.querySelectorAll('[data-cmode]').forEach((b) => b.addEventListener('click', () => {
+    if (S.mode === b.dataset.cmode) return;
+    S.mode = b.dataset.cmode;
+    if (S.mode === 'players' && !S.players.length) S.players = defaultPlayers();
+    if (S.mode === 'teams' && !S.teams.length) S.teams = defaultSel();
+    changed();
+  }));
   const toggles = [['ccomp2', 'comp'], ['cmetric', 'cmetric'], ['cband2', 'cband'], ['tmetric', 'tmetric'], ['tband2', 'tband'], ['ewho2', 'ewho']];
   toggles.forEach(([attr, k]) => document.querySelectorAll(`[data-${attr}]`).forEach((b) => b.addEventListener('click', () => {
     S[k] = b.dataset[attr];
@@ -177,7 +235,7 @@
   function changed() { writeSel(); drawBar(); syncFrames(); drawAll(); }
 
   // ------------------------------------------------------------------ 1. the team dashboard's match chart, one frame per team
-  const frames = new Map();   // team -> {box, frame, head, open}
+  const frames = new Map();   // team or team|goalkeeper -> {box, frame, head, open}
   function fitFrame(f) {
     // the content's own height (the document's height never drops below the frame's, so it cannot shrink the frame)
     try { const d = f.contentDocument; if (d && d.body) f.style.height = Math.ceil(d.body.getBoundingClientRect().height) + 4 + 'px'; } catch (e) {}
@@ -194,15 +252,19 @@
     try { const w = f.contentWindow, b = f.contentDocument.querySelector(`[data-setlang="${gkUI.lang}"]`); if (b && w.gkUI && w.gkUI.lang !== gkUI.lang) b.click(); } catch (e) {}
   }
   function syncFrames() {
-    const box = document.getElementById('cmp-frames'), Lx = L();
-    [...frames.keys()].forEach((t) => { if (!S.teams.includes(t)) { frames.get(t).box.remove(); frames.delete(t); } });
-    S.teams.forEach((t, i) => {
-      let x = frames.get(t);
+    const box = document.getElementById('cmp-frames'), Lx = L(), P = S.mode === 'players';
+    const items = P ? S.players.map((p, i) => ({key: `p|${p.team}|${p.gk}|${i}`, t: p.team, g: p.gk, i}))
+      : S.teams.map((t, i) => ({key: `t|${t}`, t, g: null, i}));
+    const keys = new Set(items.map((x) => x.key));
+    [...frames.keys()].forEach((k) => { if (!keys.has(k)) { frames.get(k).box.remove(); frames.delete(k); } });
+    items.forEach(({key, t, g, i}) => {
+      let x = frames.get(key);
       if (!x) {
         const wrap = document.createElement('div'); wrap.className = 'cmp-frame';
         const h = document.createElement('h3'); h.className = 'cmp-teamhead';
         const a = document.createElement('a'); a.className = 'cmp-open'; a.href = `./?team=${encodeURIComponent(t)}`; a.target = '_blank'; a.rel = 'noopener';
-        const f = document.createElement('iframe'); f.title = teamName(t); f.src = `./?team=${encodeURIComponent(t)}&embed=timeline-sec&zones=0`;
+        const f = document.createElement('iframe'); f.title = g ? `${g} · ${teamName(t)}` : teamName(t);
+        f.src = `./?team=${encodeURIComponent(t)}&embed=timeline-sec&zones=0` + (g ? `&gk=${encodeURIComponent(g)}&gkc=${i}` : '');
         f.addEventListener('load', () => {
           try {
             new ResizeObserver(() => fitFrame(f)).observe(f.contentDocument.body);
@@ -221,11 +283,12 @@
         });
         wrap.append(h, f);
         x = {box: wrap, frame: f, head: h, open: a};
-        frames.set(t, x);
+        frames.set(key, x);
       }
       x.open.textContent = Lx.open;
-      x.head.replaceChildren(numBadge(i), teamName(t), x.open);
-      box.appendChild(x.box);   // keeps the order of the chosen teams
+      if (g) x.head.replaceChildren(numBadge(i), symSvg(t, g, 16, 90), g, Object.assign(document.createElement('small'), {className: 'cmp-headteam', textContent: teamName(t)}), x.open);
+      else x.head.replaceChildren(numBadge(i), teamName(t), x.open);
+      box.appendChild(x.box);   // keeps the order of the choice
     });
   }
   document.querySelectorAll('[data-fmatch]').forEach((b) => b.addEventListener('click', () => {
@@ -244,14 +307,15 @@
     if (rotate) t.attr('transform', `translate(${x},${y}) rotate(-90)`); else t.attr('x', x).attr('y', y);
   }
   // rows "team total, then each goalkeeper" for the chosen teams
-  const rowsTG = () => S.teams.filter(teamIn).flatMap((t) => [{t, g: 'ALL'}, ...gksIn(t).map((g) => ({t, g}))]);
+  const rowsTG = () => groups().flatMap((x) => x.members);
   const whoName = (t, g) => (g === 'ALL' ? `${teamName(t)}（${L().total}）` : `${g} · ${teamName(t)}`);
-  function teamLegend(t, withTotal) {
+  function groupLegend(grp) {
     const box = document.createElement('div'); box.className = 'gk-legend cmp-teamlegend';
-    const b = document.createElement('b'); b.append(numBadge(S.teams.indexOf(t)), teamName(t)); box.append(b);
-    [...(withTotal ? ['ALL'] : []), ...gksIn(t)].forEach((g) => {
+    if (grp.team) { const b = document.createElement('b'); b.append(numBadge(S.teams.indexOf(grp.team)), teamName(grp.team)); box.append(b); }
+    grp.members.forEach(({t, g}) => {
       const sp = document.createElement('span');
-      if (g === 'ALL') { const i = document.createElement('i'); i.className = 'cmp-dash'; sp.append(i, L().total); } else sp.append(symSvg(t, g, 12, 56), g);
+      if (g === 'ALL') { const i = document.createElement('i'); i.className = 'cmp-dash'; sp.append(i, L().total); }
+      else sp.append(symSvg(t, g, 12, 56), grp.team ? g : `${g} · ${teamName(t)}`);
       box.append(sp);
     });
     return box;
@@ -282,6 +346,22 @@
     box.replaceChildren();
     const pool = D.ranking.filter((r) => r.comp === S.comp && r.level === 'gk' && +r.shots >= 100).sort((a, b) => +b.sax_shrunk - +a.sax_shrunk);
     const tpool = D.ranking.filter((r) => r.comp === S.comp && r.level === 'team').sort((a, b) => +b.sax_shrunk - +a.sax_shrunk);
+    if (S.mode === 'players') {
+      S.players.forEach((pl, i) => {
+        const {team: t, gk: g} = pl;
+        const c = document.createElement('div'); c.className = 'gk-card cmp-card'; c.style.borderTopColor = gkCol(t, g);
+        const h = document.createElement('h3'); h.append(numBadge(i), symSvg(t, g), g, Object.assign(document.createElement('small'), {textContent: teamName(t)})); c.append(h);
+        const r = rankRow(t, g);
+        if (!r) { c.append(Object.assign(document.createElement('div'), {className: 'cmp-none', textContent: Lx.noRec})); box.append(c); return; }
+        const k = pool.findIndex((x) => x.team === t && x.gk === g);
+        const big = document.createElement('div'); big.className = 'gk-big'; big.textContent = sg(r.sax_shrunk);
+        big.append(Object.assign(document.createElement('span'), {className: 'cmp-unit', textContent: Lx.per100}));
+        const sub = document.createElement('div'); sub.className = 'gk-sub';
+        [Lx.teamLine(r), Lx.teamCI(r), k >= 0 ? Lx.pRank(k + 1, pool.length) : Lx.pNoRank].forEach((x) => sub.append(Object.assign(document.createElement('div'), {textContent: x})));
+        c.append(big, sub); box.append(c);
+      });
+      return;
+    }
     S.teams.forEach((t, i) => {
       const c = document.createElement('div'); c.className = 'gk-card cmp-card';
       const h = document.createElement('h3'); h.append(numBadge(i), teamName(t)); c.append(h);
@@ -305,7 +385,7 @@
     const el = document.getElementById('cmp-est'), Lx = L();
     el.replaceChildren();
     const rows = rowsTG().map((x) => ({...x, r: rankRow(x.t, x.g)}));
-    if (!rows.length) { if (S.teams.length) emptyMsg(el, Lx.noData); return; }
+    if (!rows.length) { if (chosen().length) emptyMsg(el, Lx.noData); return; }
     const pool = D.ranking.filter((r) => r.comp === S.comp && r.level === 'gk' && +r.shots >= 100);
     const W = el.clientWidth || 700, narrow = W < 560, bh = 24, m = {l: 10, r: narrow ? 12 : 104, t: 4, b: 36};
     const H = m.t + (rows.length + 1) * bh + m.b;
@@ -345,7 +425,7 @@
     const el = document.getElementById('cmp-band'), Lx = L();
     el.replaceChildren();
     const rows = rowsTG();
-    if (!rows.length) { if (S.teams.length) emptyMsg(el, Lx.noData); return; }
+    if (!rows.length) { if (chosen().length) emptyMsg(el, Lx.noData); return; }
     const W = el.clientWidth || 700, cols = W < 640 ? 1 : 4, bh = 22, top = 22, gapX = 14, gapY = 28, mb = 22;
     const prows = Math.ceil(BANDS.length / cols), ph = rows.length * bh;
     const H = prows * (top + ph + mb) + (prows - 1) * gapY + 16;
@@ -417,24 +497,25 @@
   function drawCourts() {
     const el = document.getElementById('cmp-court'), Lx = L(), G = gkL();
     el.replaceChildren();
-    const teams = S.teams.filter(teamIn);
-    if (!teams.length) { if (S.teams.length) emptyMsg(el, Lx.noData); return; }
+    const grps = groups();
+    if (!grps.length) { if (chosen().length) emptyMsg(el, Lx.noData); return; }
     const svColor = d3.scaleSequential(d3.interpolateBlues).domain([0, 65]).clamp(true);
     const saxColor = d3.scaleDiverging(d3.interpolateRdBu).domain([-20, 0, 20]).clamp(true);
     const isSax = S.cmetric === 'sax';
     const tip = gkTip(el);
     // every card first, so each has its final width when its court is drawn
     const todo = [];
-    teams.forEach((t) => {
-      const h = document.createElement('h3'); h.className = 'cmp-teamhead'; h.append(numBadge(S.teams.indexOf(t)), teamName(t)); el.appendChild(h);
+    grps.forEach((grp) => {
+      if (grp.team) { const h = document.createElement('h3'); h.className = 'cmp-teamhead'; h.append(numBadge(S.teams.indexOf(grp.team)), teamName(grp.team)); el.appendChild(h); }
       const grid = document.createElement('div'); grid.className = 'cmp-courts'; el.appendChild(grid);
-      ['ALL', ...gksIn(t)].forEach((g) => { const c = document.createElement('div'); c.className = 'gk-court'; grid.appendChild(c); todo.push({t, g, card: c}); });
+      grp.members.forEach(({t, g}) => { const c = document.createElement('div'); c.className = 'gk-court'; grid.appendChild(c); todo.push({t, g, card: c}); });
     });
     todo.forEach(({t, g, card}, i) => {
       const name = g === 'ALL' ? Lx.total : g;
       const title = document.createElement('div'); title.className = 'gk-court-title';
       if (g === 'ALL') title.append(name); else title.append(symSvg(t, g), name);
       card.appendChild(title);
+      if (S.mode === 'players') card.appendChild(Object.assign(document.createElement('div'), {className: 'cmp-court-team', textContent: teamName(t)}));
       const rs = shotsOf(t, g, S.cband), tot = sum(rs);
       card.appendChild(Object.assign(document.createElement('p'), {className: 'gk-court-sum', textContent: Lx.courtSum(tot)}));
       if (!tot) return;
@@ -497,19 +578,19 @@
   function drawTrend() {
     const el = document.getElementById('cmp-trend'), Lx = L();
     el.replaceChildren();
-    const teams = S.teams.filter(teamIn);
-    if (!teams.length) { if (S.teams.length) emptyMsg(el, Lx.noData); return; }
-    const series = teams.map((t) => ({t, lines: ['ALL', ...gksIn(t)].map((g) => {
+    const grps = groups();
+    if (!grps.length) { if (chosen().length) emptyMsg(el, Lx.noData); return; }
+    const series = grps.map((grp) => ({grp, lines: grp.members.map(({t, g}) => {
       const ms = d3.groups(shotsOf(t, g, S.tband), (r) => r.match_id).map(([id, rs]) => ({id, date: rs[0].date, comp: rs[0].comp, opponent: rs[0].opponent, venue: rs[0].venue,
         n: rs.length, k: d3.sum(rs, (r) => r.sv), e: d3.sum(rs, (r) => r.p)})).sort((a, b) => d3.ascending(a.date, b.date) || d3.ascending(a.id, b.id));
       let cn = 0, ck = 0, ce = 0;
       ms.forEach((m) => { cn += m.n; ck += m.k; ce += m.e; Object.assign(m, {cn, ck, ce, cum: 100 * (ck - ce) / cn, dt: new Date(m.date + 'T12:00:00Z')}); });
-      return {g, ms};
+      return {t, g, ms};
     })}));
     const all = series.flatMap((s) => s.lines.flatMap((l) => l.ms));
     if (!all.length) { emptyMsg(el, Lx.noData); return; }
     const val = (m) => S.tmetric === 'cum' ? m.cum : S.tmetric === 'sax' ? 100 * (m.k - m.e) / m.n : 100 * m.k / m.n;
-    const W = el.clientWidth || 700, H = 230, mg = {l: 48, r: 14, t: 8, b: 26};
+    const W = el.clientWidth || 700, H = 230, mg = {l: 48, r: 14, t: 8, b: 26};   // H: the domain only; each panel sets its own height
     const x = d3.scaleUtc().domain(d3.extent(all, (m) => m.dt)).nice().range([mg.l, W - mg.r]);
     let y;
     if (S.tmetric === 'sv') y = d3.scaleLinear().domain([0, 75]).range([H - mg.b, mg.t]).clamp(true);
@@ -518,10 +599,13 @@
       const lim = Math.min(S.tmetric === 'cum' ? 30 : 50, Math.max(10, d3.max(big.length ? big : all, (m) => Math.abs(val(m)))));
       y = d3.scaleLinear().domain([-lim, lim]).nice().range([H - mg.b, mg.t]).clamp(true);
     }
+    const y0 = y;
     const tip = gkTip(el);
-    series.forEach(({t, lines}) => {
-      el.append(teamLegend(t, true));
-      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', `${teamName(t)}: ${Lx.trendY[S.tmetric]}`).style('margin-bottom', '18px');
+    series.forEach(({grp, lines}) => {
+      el.append(groupLegend(grp));
+      const H = grp.team ? 230 : 320;
+      const y = y0.copy().range([H - mg.b, mg.t]);
+      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', `${grp.team ? teamName(grp.team) : ''}: ${Lx.trendY[S.tmetric]}`).style('margin-bottom', '18px');
       svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1', mg.l).attr('x2', W - mg.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
       if (S.tmetric !== 'sv') {
         svg.append('rect').attr('x', mg.l).attr('width', W - mg.l - mg.r).attr('y', y(gkSWC)).attr('height', y(-gkSWC) - y(gkSWC)).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.7);
@@ -530,7 +614,7 @@
       svg.append('g').attr('class', 'axis').attr('transform', `translate(${mg.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => S.tmetric === 'sv' ? v + '%' : (v > 0 ? '+' : '') + v));
       svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - mg.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat(d3.utcFormat(Lx.fmtDate)));
       axisLabel(svg, 12, (mg.t + H - mg.b) / 2, Lx.trendY[S.tmetric], true);
-      lines.forEach(({g, ms}) => {
+      lines.forEach(({t, g, ms}) => {
         const col = gkCol(t, g), tot = g === 'ALL', lineRows = S.tmetric === 'cum' ? ms : ms.filter((m) => m.n >= 10);
         svg.append('path').datum(lineRows).attr('d', d3.line().x((m) => x(m.dt)).y((m) => y(val(m)))).style('fill', 'none').style('stroke', col)
           .style('stroke-width', tot ? 1.6 : S.tmetric === 'cum' ? 2.2 : 1.4).style('stroke-dasharray', tot ? '5 3' : null).style('opacity', tot ? 0.8 : S.tmetric === 'cum' ? 0.95 : 0.6);
@@ -546,17 +630,14 @@
   function drawBandsTime(elId, table, filter, xlab) {
     const el = document.getElementById(elId), Lx = L();
     el.replaceChildren();
-    const per = S.teams.filter(teamIn).map((t) => {
-      const gs = ['ALL', ...gksIn(t)];
-      return {t, gs, data: gs.flatMap((g, i) => D[table].filter((r) => r.team === t && r.gk === g && r.comp === S.comp && filter(r))
-        .map((r) => ({g, i, r, st: +r.start, v: +r.sax_per100, lo: +r.lo95, hi: +r.hi95, n: +r.n})))};
-    }).filter((x) => x.data.length);
-    if (!per.length) { if (S.teams.length) emptyMsg(el, Lx.noData); return; }
+    const per = groups().map((grp) => ({grp, k: grp.members.length, data: grp.members.flatMap(({t, g}, i) => D[table].filter((r) => r.team === t && r.gk === g && r.comp === S.comp && filter(r))
+      .map((r) => ({t, g, i, r, st: +r.start, v: +r.sax_per100, lo: +r.lo95, hi: +r.hi95, n: +r.n})))})).filter((x) => x.data.length);
+    if (!per.length) { if (chosen().length) emptyMsg(el, Lx.noData); return; }
     const W = el.clientWidth || 700, H = 230, m = {l: 48, r: 12, t: 8, b: 34}, lim = 40;
     const tip = gkTip(el);
-    per.forEach(({t, gs, data}) => {
-      el.append(teamLegend(t, true));
-      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', `${teamName(t)}: ${gkL().tbY}`).style('margin-bottom', '18px');
+    per.forEach(({grp, k, data}) => {
+      el.append(groupLegend(grp));
+      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', `${grp.team ? teamName(grp.team) : ''}: ${gkL().tbY}`).style('margin-bottom', '18px');
       const x = d3.scaleLinear().domain([0, 60]).range([m.l + 4, W - m.r - 4]);
       const y = d3.scaleLinear().domain([-lim, lim]).range([H - m.b, m.t]).clamp(true);
       svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(8)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
@@ -567,18 +648,18 @@
       svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(d3.range(0, 61, 5)).tickFormat((v) => v % 15 ? '' : v + "'"));
       axisLabel(svg, 12, (m.t + H - m.b) / 2, gkL().tbY, true);
       axisLabel(svg, (m.l + W - m.r) / 2, H - 2, xlab);
-      const k = gs.length, step = Math.min(0.9, 3.8 / Math.max(1, k));
+      const step = Math.min(0.9, 3.8 / Math.max(1, k));
       data.forEach((d) => {
-        const cx = x(d.st + 2.5 + (d.i - (k - 1) / 2) * step), col = gkCol(t, d.g), few = d.n < 20;
+        const cx = x(d.st + 2.5 + (d.i - (k - 1) / 2) * step), col = gkCol(d.t, d.g), few = d.n < 20;
         svg.append('line').attr('x1', cx).attr('x2', cx).attr('y1', y(d.lo)).attr('y2', y(d.hi)).style('stroke', col).style('stroke-width', 1.5).style('opacity', few ? 0.3 : 0.65);
-        svg.append('path').attr('transform', `translate(${cx},${y(d.v)})`).attr('d', gkSym(t, d.g, d.g === 'ALL' ? 40 : 46))
+        svg.append('path').attr('transform', `translate(${cx},${y(d.v)})`).attr('d', gkSym(d.t, d.g, d.g === 'ALL' ? 40 : 46))
           .style('fill', few ? 'var(--color-bg)' : col).style('stroke', col).style('stroke-width', 1.3);
       });
       d3.range(0, 60, 5).forEach((st) => {
         const here = data.filter((d) => d.st === st);
         if (!here.length) return;
         svg.append('rect').attr('x', x(st)).attr('width', x(st + 5) - x(st)).attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
-          .on('pointerenter pointermove', (ev) => tip.show(ev, [teamName(t), ...here.flatMap((d) => Lx.tTip(d.g === 'ALL' ? Lx.total : d.g, st, st + 5, d.r))])).on('pointerleave', () => tip.hide());
+          .on('pointerenter pointermove', (ev) => tip.show(ev, [...(grp.team ? [teamName(grp.team)] : []), ...here.flatMap((d) => Lx.tTip(d.g === 'ALL' ? Lx.total : grp.team ? d.g : `${d.g} · ${teamName(d.t)}`, st, st + 5, d.r))])).on('pointerleave', () => tip.hide());
       });
     });
   }
@@ -630,10 +711,12 @@
     D.teamsByKey = new Map(D.teams.map((r) => [r.team, r]));
     D.gkOrder = d3.rollup(D.gk_season.filter((r) => /^ALL_.+_all$/.test(r.key) && r.key !== 'ALL_ALL_all').sort((a, b) => +b.shots - +a.shots),
       (v) => v.map((r) => r.key.slice(4, -4)), (r) => r.team);
-    let sel = validSel(readSel());
-    const q = new URLSearchParams(location.search);
-    if (!sel.length && !q.has('teams') && !q.has('gk')) sel = defaultSel();
-    S.teams = sel;
+    const rs = readSel(), q = new URLSearchParams(location.search);
+    S.mode = rs.mode === 'players' ? 'players' : 'teams';
+    S.teams = validSel(rs.teams);
+    S.players = validPlayers(rs.players);
+    if (!S.teams.length && !(S.mode === 'teams' && (q.has('teams') || q.has('gk')))) S.teams = defaultSel();
+    if (!S.players.length && !q.has('players')) S.players = defaultPlayers();
     try {
       const s = await (await fetch('data/summary.json', {cache: 'no-cache'})).json();
       if (s && s.last_match) document.getElementById('site-updated').textContent = s.last_match;

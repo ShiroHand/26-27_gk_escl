@@ -129,7 +129,7 @@ dash.draw('v', (el) => {
 });
 
 dash.draw('legend-tl', (el) => {
-  el.replaceChildren(...gkList().map((g) => {
+  el.replaceChildren(...gkList().filter((g) => !window.gkOnly || g === window.gkOnly).map((g) => {
     const s = document.createElement('span'); const sw = document.createElement('i');
     sw.className = 'gk-swatch'; sw.style.background = gkColor(g); s.append(sw, g); return s;
   }), (() => { const s = document.createElement('span'); s.textContent = gkL().legendSG; return s; })(), (() => { const s = document.createElement('span'); s.textContent = gkL().legendMiss; return s; })(), (() => { const s = document.createElement('span'); s.textContent = gkL().legendEst; return s; })(), (() => {
@@ -239,15 +239,17 @@ window.gkWilson = (k, n) => {
 window.gkDrawAgg = (el, comp) => {
   const L = gkL();
   const all = gkAggShots(dash.data('shots').data, comp).map((r) => ({...r, minute: Math.min(59.99, Math.max(0, +r.minute)), saved: +r.saved}));
-  const on = all.filter((r) => r.on_target === '1' && r.gk);
+  const onAll = all.filter((r) => r.on_target === '1' && r.gk);
+  const keepGk = (r) => !window.gkOnly || r.gk === window.gkOnly;   // compare.html: one goalkeeper only
+  const on = onAll.filter(keepGk);
   // off-target shots carry no goalkeeper: use the goalkeeper of the nearest earlier shot on target in the same match (or the next one)
-  const byMatch = d3.group(on, (r) => r.match_id);
+  const byMatch = d3.group(onAll, (r) => r.match_id);
   const off = all.filter((r) => r.result === 'MISS').map((r) => {
     const ms = (byMatch.get(r.match_id) || []).slice().sort((a, b) => a.minute - b.minute);
     const prev = ms.filter((q) => q.minute <= r.minute).pop(), next = ms.find((q) => q.minute > r.minute);
     return {...r, gk: (prev || next || {}).gk};
-  }).filter((r) => r.gk);
-  const nM = new Set(all.map((r) => r.match_id)).size;
+  }).filter((r) => r.gk && keepGk(r));
+  const nM = new Set((window.gkOnly ? on : all).map((r) => r.match_id)).size;   // one goalkeeper: the matches he played
   const gks = gkList().filter((g) => on.some((r) => r.gk === g));
   if (!on.length) { el.textContent = L.noshots; return; }
   const bins5 = d3.range(12), bins10 = d3.range(6);
@@ -388,14 +390,16 @@ dash.draw('timeline', (el) => {
   if (d.status === 'error') { el.textContent = L.loadfail; return; }
   if (d.status !== 'ok' || !gkUI.match) { el.textContent = '—'; return; }
   if (gkUI.match.startsWith('AGG_')) { gkDrawAgg(el, gkUI.match.slice(4)); return; }
-  const shots = d.data.filter((r) => r.match_id === gkUI.match && r.on_target === '1' && r.gk).map((r) => ({...r, minute: +r.minute, saved: +r.saved}));
+  const shotsAll = d.data.filter((r) => r.match_id === gkUI.match && r.on_target === '1' && r.gk).map((r) => ({...r, minute: +r.minute, saved: +r.saved}));
+  const keepGk = (r) => !window.gkOnly || r.gk === window.gkOnly;   // compare.html: one goalkeeper only
+  const shots = shotsAll.filter(keepGk);
   const gks = [...new Set(shots.map((r) => r.gk))];
   // off-target shots (post or wide): no goalkeeper is recorded, so use the goalkeeper of the nearest earlier shot on target (or the next one)
   const misses = d.data.filter((r) => r.match_id === gkUI.match && r.result === 'MISS').map((r) => {
     const t = +r.minute;
-    const prev = shots.filter((s) => s.minute <= t).pop(), next = shots.find((s) => s.minute > t);
+    const prev = shotsAll.filter((s) => s.minute <= t).pop(), next = shotsAll.find((s) => s.minute > t);
     return {...r, minute: t, gk: (prev || next || {}).gk, miss: true};
-  }).filter((r) => r.gk);
+  }).filter((r) => r.gk && keepGk(r));
   const xPath = (r) => `M${-r},${-r}L${r},${r}M${-r},${r}L${r},${-r}`;
   // top rows: one per goalkeeper, or one per shot zone
   const byZone = gkUI.tlMode === 'zone';
