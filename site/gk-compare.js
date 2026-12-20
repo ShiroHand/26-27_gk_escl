@@ -110,6 +110,21 @@
     svg.append('path').attr('transform', `translate(${px / 2},${px / 2})`).attr('d', gkSym(t, g, size)).style('fill', gkCol(t, g));
     return svg.node();
   };
+  // initials icon in the goalkeeper's colour: first and last word of the name (Barça: the full names), or the first two letters of a single name
+  const PARTICLES = new Set(['da', 'de', 'del', 'della', 'di', 'do', 'dos', 'das', 'van', 'von', 'der', 'den', 'la', 'le', 'y']);
+  function initials(t, g) {
+    const full = (t === 'BAR' && gkFullNameBAR[g]) || g;
+    const w = full.split(/[\s.]+/).filter((x) => x && !PARTICLES.has(x.toLowerCase()));
+    if (!w.length) return '?';
+    if (w.length === 1) return w[0].slice(0, 2).replace(/^./, (c) => c.toUpperCase());
+    return (w[0][0] + w[w.length - 1][0]).toUpperCase();
+  }
+  const avatar = (t, g, px = 22) => {
+    const a = document.createElement('span'); a.className = 'cmp-avatar'; a.textContent = initials(t, g);
+    a.style.cssText = `width:${px}px;height:${px}px;font-size:${Math.round(px * 0.42)}px;background:${gkCol(t, g)}`;
+    a.title = (t === 'BAR' && gkFullNameBAR[g]) || g; a.setAttribute('aria-hidden', 'true');
+    return a;
+  };
   const numBadge = (i) => Object.assign(document.createElement('span'), {className: 'cmp-chip-n', textContent: i + 1});
 
   function readSel() {
@@ -169,11 +184,11 @@
       x.onclick = () => { list.splice(i, 1); changed(); };
       if (P) {
         x.setAttribute('aria-label', `${Lx.remove}: ${it.gk}`);
-        c.append(numBadge(i), symSvg(it.team, it.gk, 12, 56), Object.assign(document.createElement('b'), {textContent: it.gk}), Object.assign(document.createElement('small'), {textContent: teamName(it.team)}), x);
+        c.append(numBadge(i), avatar(it.team, it.gk, 22), Object.assign(document.createElement('b'), {textContent: it.gk}), Object.assign(document.createElement('small'), {textContent: teamName(it.team)}), x);
       } else {
         x.setAttribute('aria-label', `${Lx.remove}: ${teamName(it)}`);
         const gs = document.createElement('span'); gs.className = 'cmp-chip-gks';
-        gkOrder(it).forEach((g) => { const s = document.createElement('span'); s.append(symSvg(it, g, 11, 40), g); gs.append(s); });
+        gkOrder(it).forEach((g) => { const s = document.createElement('span'); s.append(avatar(it, g, 16), g); gs.append(s); });
         c.append(numBadge(i), Object.assign(document.createElement('b'), {textContent: teamName(it)}), gs, x);
       }
       box.append(c);
@@ -288,7 +303,7 @@
         frames.set(key, x);
       }
       x.open.textContent = Lx.open;
-      if (g) x.head.replaceChildren(numBadge(i), symSvg(t, g, 16, 90), g, Object.assign(document.createElement('small'), {className: 'cmp-headteam', textContent: teamName(t)}), x.open);
+      if (g) x.head.replaceChildren(numBadge(i), avatar(t, g, 30), g, Object.assign(document.createElement('small'), {className: 'cmp-headteam', textContent: teamName(t)}), x.open);
       else x.head.replaceChildren(numBadge(i), teamName(t), x.open);
       box.appendChild(x.box);   // keeps the order of the choice
     });
@@ -352,7 +367,7 @@
       S.players.forEach((pl, i) => {
         const {team: t, gk: g} = pl;
         const c = document.createElement('div'); c.className = 'gk-card cmp-card'; c.style.borderTopColor = gkCol(t, g);
-        const h = document.createElement('h3'); h.append(numBadge(i), symSvg(t, g), g, Object.assign(document.createElement('small'), {textContent: teamName(t)})); c.append(h);
+        const h = document.createElement('h3'); h.append(numBadge(i), avatar(t, g, 30), g, Object.assign(document.createElement('small'), {textContent: teamName(t)})); c.append(h);
         const r = rankRow(t, g);
         if (!r) { c.append(Object.assign(document.createElement('div'), {className: 'cmp-none', textContent: Lx.noRec})); box.append(c); return; }
         const k = pool.findIndex((x) => x.team === t && x.gk === g);
@@ -377,7 +392,7 @@
       gksIn(t).forEach((g) => {
         const rg = rankRow(t, g); if (!rg) return;
         const k = pool.findIndex((x) => x.team === t && x.gk === g);
-        const d = document.createElement('div'); d.append(symSvg(t, g, 12, 50), Object.assign(document.createElement('b'), {textContent: g}), ' ' + Lx.gkLine(rg, k, pool.length));
+        const d = document.createElement('div'); d.append(avatar(t, g, 18), Object.assign(document.createElement('b'), {textContent: g}), ' ' + Lx.gkLine(rg, k, pool.length));
         list.append(d);
       });
       c.append(big, sub, list); box.append(c);
@@ -515,7 +530,7 @@
     todo.forEach(({t, g, card}, i) => {
       const name = g === 'ALL' ? Lx.total : g;
       const title = document.createElement('div'); title.className = 'gk-court-title';
-      if (g === 'ALL') title.append(name); else title.append(symSvg(t, g), name);
+      if (g === 'ALL') title.append(name); else title.append(avatar(t, g, 24), name);
       card.appendChild(title);
       if (S.mode === 'players') card.appendChild(Object.assign(document.createElement('div'), {className: 'cmp-court-team', textContent: teamName(t)}));
       const rs = shotsOf(t, g, S.cband), tot = sum(rs);
