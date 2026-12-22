@@ -19,7 +19,7 @@
   const T = {
     ja: {
       cover: (a, c, d) => `対象：ASOBAL ${a} 試合・CL ${c} 試合（最新 ${d}）`,
-      none: 'チームを選んでください（最大6チーム）', noneP: '選手を選んでください（最大6人）', pRank: (k, n) => `100本以上のGK ${n}人中 ${k}位`, pNoRank: '100本未満のため順位なし', remove: '外す', total: 'チーム合計',
+      none: 'チームを選んでください（最大6チーム）', noneP: '選手を選んでください（最大6人）', combTop: (n) => `5分ごとのセーブ（選手別） · ${n}人`, combLine: '5分ごとのセーブ率', combDiff: '5分ごとの期待との差（100本あたり＝実際 − 期待のポイント）', nM: (n) => `${n}試合`, cTip: (g, a, b, k, n) => [`${g}  ${a}'–${b}'`, n ? `${k} / ${n}（${(100 * k / n).toFixed(1)}%）` : '—'], cExp: (e, p) => `期待 ${e.toFixed(1)}%（差 ${sg(p - e)}ポイント、1試合あたり ${sg((p - e) / 2)}点）`, cEst: (q) => `推定値 ${q.e.toFixed(1)}%（80%: ${q.lo.toFixed(0)}–${q.hi.toFixed(0)}%）`, expS: (e) => `期待 ${Math.round(e)}%`, pRank: (k, n) => `100本以上のGK ${n}人中 ${k}位`, pNoRank: '100本未満のため順位なし', remove: '外す', total: 'チーム合計',
       noRec: 'この大会の記録なし',
       teamLine: (r) => `実際 ${r.sv_pct}%・見込み ${r.exp_pct}%（${r.shots}本・${r.matches}試合）`,
       teamCI: (r) => `95%区間 ${sg(r.lo95)}〜${sg(r.hi95)}・1試合あたり ${sg(r.goals_pm)}点`,
@@ -41,7 +41,7 @@
     },
     en: {
       cover: (a, c, d) => `Covers ${a} ASOBAL and ${c} CL matches (latest ${d})`,
-      none: 'Pick teams (up to six)', noneP: 'Pick goalkeepers (up to six)', pRank: (k, n) => `${ord(k)} of ${n} goalkeepers with 100+ shots`, pNoRank: 'Under 100 shots: not ranked', remove: 'Remove', total: 'Team total',
+      none: 'Pick teams (up to six)', noneP: 'Pick goalkeepers (up to six)', combTop: (n) => `Saves per 5 minutes by goalkeeper · ${n} goalkeepers`, combLine: 'Save % per 5 minutes', combDiff: 'Above expected per 5 minutes (per 100 shots = actual − expected, points)', nM: (n) => `${n} matches`, cTip: (g, a, b, k, n) => [`${g}  ${a}'–${b}'`, n ? `${k} / ${n} (${(100 * k / n).toFixed(1)}%)` : '—'], cExp: (e, p) => `expected ${e.toFixed(1)}% (difference ${sg(p - e)} points, ${sg((p - e) / 2)} goals per match)`, cEst: (q) => `estimate ${q.e.toFixed(1)}% (80%: ${q.lo.toFixed(0)}–${q.hi.toFixed(0)}%)`, expS: (e) => `exp. ${Math.round(e)}%`, pRank: (k, n) => `${ord(k)} of ${n} goalkeepers with 100+ shots`, pNoRank: 'Under 100 shots: not ranked', remove: 'Remove', total: 'Team total',
       noRec: 'No record in this competition',
       teamLine: (r) => `actual ${r.sv_pct}% · expected ${r.exp_pct}% (${r.shots} shots · ${r.matches} matches)`,
       teamCI: (r) => `95% interval ${sg(r.lo95)} to ${sg(r.hi95)} · ${sg(r.goals_pm)} goals per match`,
@@ -63,7 +63,7 @@
     },
     es: {
       cover: (a, c, d) => `${a} partidos de ASOBAL y ${c} de Champions (último ${d})`,
-      none: 'Elige equipos (hasta seis)', noneP: 'Elige porteros (hasta seis)', pRank: (k, n) => `${k}.º de ${n} porteros con 100+ lanzamientos`, pNoRank: 'Menos de 100 lanzamientos: sin puesto', remove: 'Quitar', total: 'Total del equipo',
+      none: 'Elige equipos (hasta seis)', noneP: 'Elige porteros (hasta seis)', combTop: (n) => `Paradas cada 5 minutos por portero · ${n} porteros`, combLine: '% de paradas cada 5 minutos', combDiff: 'Sobre lo esperado cada 5 minutos (por 100 lanz. = real − esperado, puntos)', nM: (n) => `${n} partidos`, cTip: (g, a, b, k, n) => [`${g}  ${a}'–${b}'`, n ? `${k} / ${n} (${(100 * k / n).toFixed(1)}%)` : '—'], cExp: (e, p) => `esperado ${e.toFixed(1)}% (diferencia ${sg(p - e)} puntos, ${sg((p - e) / 2)} goles por partido)`, cEst: (q) => `estimación ${q.e.toFixed(1)}% (80%: ${q.lo.toFixed(0)}–${q.hi.toFixed(0)}%)`, expS: (e) => `esp. ${Math.round(e)}%`, pRank: (k, n) => `${k}.º de ${n} porteros con 100+ lanzamientos`, pNoRank: 'Menos de 100 lanzamientos: sin puesto', remove: 'Quitar', total: 'Total del equipo',
       noRec: 'Sin registros en esta competición',
       teamLine: (r) => `real ${r.sv_pct}% · esperado ${r.exp_pct}% (${r.shots} lanz. · ${r.matches} partidos)`,
       teamCI: (r) => `intervalo del 95% ${sg(r.lo95)} a ${sg(r.hi95)} · ${sg(r.goals_pm)} goles por partido`,
@@ -681,12 +681,106 @@
     });
   }
 
+  // ------------------------------------------------------------------ 6. players mode: every chosen goalkeeper's totals in one chart
+  // the same form as the team dashboard's "totals" view (5-minute cells, then save % per 5 minutes with the Bayesian estimate),
+  // each goalkeeper over his own finished matches in the chosen competition
+  function drawCombined() {
+    const el = document.getElementById('cmp-comb'), Lx = L();
+    el.replaceChildren();
+    if (S.mode !== 'players') return;
+    const rows = S.players.map((p, i) => ({t: p.team, g: p.gk, i, sh: shotsOf(p.team, p.gk, 'ALL').map((r) => ({...r, m: Math.min(59.99, Math.max(0, +r.minute))}))})).filter((x) => x.sh.length);
+    if (!rows.length) { if (S.players.length) emptyMsg(el, Lx.noData); return; }
+    const pr0 = D.prior.find((r) => r.comp === S.comp);
+    const pr = pr0 ? (() => { const p0 = +pr0.p0 / 100, m = +pr0.m; return {a: m * p0, b: m * (1 - p0)}; })() : null;
+    const bins = d3.range(12);
+    const blues = d3.scaleSequential(d3.interpolateBlues).domain([0, 65]).clamp(true);
+    const ink = (p) => (p > 42 ? '#fff' : '#1f1e1b');
+    const W = el.clientWidth || 700, laneH = 46, lineH = 220, diffH = 200, gapD = 44, narrow = W < 560;
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', Lx.combLine);
+    const probe = svg.append('g');
+    rows.forEach((x) => { probe.append('text').style('font-size', '12px').style('font-weight', 600).text(x.g); probe.append('text').style('font-size', '10px').text(narrow ? Lx.nM(99) : `${teamName(x.t)} · ${Lx.nM(99)}`); });
+    let lw = 0; probe.selectAll('text').each(function () { lw = Math.max(lw, this.getComputedTextLength()); }); probe.remove();
+    const m = {l: Math.min(Math.max(80, Math.ceil(lw) + 32), W * (narrow ? 0.4 : 0.34)), r: narrow ? 8 : 96, t: 24, b: 30};
+    const yLine0 = m.t + rows.length * laneH + 36, yDiff0 = yLine0 + lineH + gapD, H = yDiff0 + diffH + 26 + m.b;
+    svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+    const x = d3.scaleLinear().domain([0, 60]).range([m.l, W - m.r]);
+    const tip = gkTip(el);
+    const cell = (sh, b) => { const c = sh.filter((r) => Math.floor(r.m / 5) === b), k = d3.sum(c, (r) => r.sv), n = c.length; return {k, n, p: n ? 100 * k / n : null, ex: n ? 100 * d3.mean(c, (r) => r.p) : null}; };
+    svg.append('text').attr('x', 0).attr('y', 12).style('font-size', '12px').style('font-weight', 600).style('fill', 'var(--color-fg)').text(Lx.combTop(rows.length));
+    rows.forEach(({t, g, sh}, j) => {
+      const y0 = m.t + j * laneH + 3, ch = laneH - 6, col = gkCol(t, g), nM = new Set(sh.map((r) => r.match_id)).size;
+      svg.append('circle').attr('cx', 11).attr('cy', y0 + ch / 2).attr('r', 10).style('fill', col);
+      svg.append('text').attr('x', 11).attr('y', y0 + ch / 2).attr('dy', '0.35em').attr('text-anchor', 'middle').style('font-size', '9px').style('font-weight', 700).style('fill', '#fff').text(initials(t, g));
+      svg.append('text').attr('x', 26).attr('y', y0 + ch / 2 - 4).style('font-size', '12px').style('font-weight', 600).style('fill', col).text(g);
+      svg.append('text').attr('x', 26).attr('y', y0 + ch / 2 + 10).style('font-size', '10px').style('fill', 'var(--cds-text-secondary)').text(narrow ? Lx.nM(nM) : `${teamName(t)} · ${Lx.nM(nM)}`);   // narrow: the team is in the legend above
+      bins.forEach((b) => {
+        const {k, n, p, ex} = cell(sh, b), gx = svg.append('g'), cw = x(5) - x(0);
+        gx.append('rect').attr('x', x(b * 5) + 1).attr('y', y0).attr('width', cw - 2).attr('height', ch).attr('rx', 3)
+          .style('fill', n ? blues(p) : 'var(--color-panel)').style('opacity', n && n < 10 ? 0.45 : 1);
+        if (n) {
+          const fill = n < 10 ? 'var(--color-fg)' : ink(p);
+          const tx = gx.append('text').attr('x', x(b * 5 + 2.5)).attr('y', y0 + ch / 2).attr('text-anchor', 'middle').style('pointer-events', 'none');
+          tx.append('tspan').attr('x', x(b * 5 + 2.5)).attr('dy', '-0.25em').style('font-size', '10px').style('font-weight', 600).style('fill', fill).text(cw > 74 ? `${k}/${n} (${Math.round(p)}%)` : cw > 34 ? `${Math.round(p)}%` : '');
+          if (cw > 40) tx.append('tspan').attr('x', x(b * 5 + 2.5)).attr('dy', '1.2em').style('font-size', '9px').style('font-style', 'italic').style('fill', fill).text(Lx.expS(ex));
+        }
+        gx.on('pointerenter pointermove', (ev) => tip.show(ev, [...Lx.cTip(`${g} · ${teamName(t)}`, b * 5, b * 5 + 5, k, n), ...(n ? [Lx.cExp(ex, p)] : [])])).on('pointerleave', () => tip.hide());
+      });
+      if (!narrow) {
+        const k = d3.sum(sh, (r) => r.sv), e = 100 * d3.mean(sh, (r) => r.p);
+        const tt = svg.append('text').attr('x', W - 2).attr('y', y0 + ch / 2).attr('text-anchor', 'end');
+        tt.append('tspan').attr('x', W - 2).attr('dy', '-0.25em').style('font-size', '10px').style('font-weight', 600).style('fill', 'var(--color-fg)').text(`${k}/${sh.length} (${(100 * k / sh.length).toFixed(1)}%)`);
+        tt.append('tspan').attr('x', W - 2).attr('dy', '1.2em').style('font-size', '9px').style('font-style', 'italic').style('fill', 'var(--cds-text-secondary)').text(Lx.expS(e));
+      }
+    });
+    svg.append('line').attr('x1', x(30)).attr('x2', x(30)).attr('y1', m.t).attr('y2', yDiff0 + diffH).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3');
+    // save % per 5 minutes, one line per goalkeeper, with the estimate (dashed) and its 80% credible interval
+    const y = d3.scaleLinear().domain([0, 75]).range([yLine0 + lineH, yLine0 + 6]).clamp(true);
+    svg.append('g').attr('class', 'grid').selectAll('line').data([0, 25, 50, 75]).join('line').attr('x1', x(0)).attr('x2', x(60)).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75]).tickFormat((v) => v + '%'));
+    svg.append('text').attr('x', m.l + 4).attr('y', yLine0 - 4).style('font-size', '11px').style('fill', 'var(--cds-text-secondary)').text(Lx.combLine);
+    rows.forEach(({t, g, sh}) => {
+      const col = gkCol(t, g);
+      const pts = bins.map((b) => ({b, ...cell(sh, b)})).filter((q) => q.n).map((q) => ({...q, ...(pr ? gkEst(q.k, q.n, pr) : {})}));
+      if (pr) {
+        svg.append('path').datum(pts).attr('d', d3.area().x((q) => x(q.b * 5 + 2.5)).y0((q) => y(q.lo)).y1((q) => y(q.hi))).style('fill', col).style('opacity', 0.1).style('pointer-events', 'none');
+        svg.append('path').datum(pts).attr('d', d3.line().x((q) => x(q.b * 5 + 2.5)).y((q) => y(q.e))).style('fill', 'none').style('stroke', col).style('stroke-width', 1.5).style('stroke-dasharray', '5 3').style('pointer-events', 'none');
+      }
+      svg.append('path').datum(pts.filter((q) => q.n >= 10)).attr('d', d3.line().x((q) => x(q.b * 5 + 2.5)).y((q) => y(q.p))).style('fill', 'none').style('stroke', col).style('stroke-width', 2);
+      svg.append('g').selectAll('path').data(pts).join('path').attr('transform', (q) => `translate(${x(q.b * 5 + 2.5)},${y(q.p)})`)
+        .attr('d', gkSym(t, g, 46)).style('fill', col).style('opacity', (q) => (q.n >= 10 ? 1 : 0.35))
+        .on('pointerenter pointermove', (ev, q) => tip.show(ev, [...Lx.cTip(`${g} · ${teamName(t)}`, q.b * 5, q.b * 5 + 5, q.k, q.n), Lx.cExp(q.ex, q.p), ...(pr ? [Lx.cEst(q)] : [])]))
+        .on('pointerleave', () => tip.hide());
+    });
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${yLine0 + lineH})`).call(d3.axisBottom(x).tickValues([0, 10, 20, 30, 40, 50, 60]).tickFormat((v) => v + "'"));
+    // above expected per 5 minutes: actual − expected save %, in points (grey band = one goal per match, ±2 points)
+    const dpts = rows.map(({t, g, sh}) => ({t, g, sh, pts: bins.map((b) => ({b, ...cell(sh, b)})).filter((q) => q.n).map((q) => ({...q, d: q.p - q.ex}))}));
+    const dmax = d3.max(dpts.flatMap((r) => r.pts.filter((q) => q.n >= 10)), (q) => Math.abs(q.d)) || 10;
+    const dlim = Math.min(40, Math.max(10, Math.ceil(dmax / 5) * 5));
+    const yd = d3.scaleLinear().domain([-dlim, dlim]).range([yDiff0 + diffH, yDiff0 + 6]).clamp(true);
+    svg.append('g').attr('class', 'grid').selectAll('line').data(yd.ticks(5)).join('line').attr('x1', x(0)).attr('x2', x(60)).attr('y1', (v) => yd(v)).attr('y2', (v) => yd(v));
+    svg.append('rect').attr('x', x(0)).attr('width', x(60) - x(0)).attr('y', yd(gkSWC)).attr('height', yd(-gkSWC) - yd(gkSWC)).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.7);
+    svg.append('line').attr('x1', x(0)).attr('x2', x(60)).attr('y1', yd(0)).attr('y2', yd(0)).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(yd).ticks(5).tickFormat((v) => (v > 0 ? '+' : '') + v));
+    svg.append('text').attr('x', m.l + 4).attr('y', yDiff0 - 4).style('font-size', '11px').style('fill', 'var(--cds-text-secondary)').text(Lx.combDiff);
+    dpts.forEach(({t, g, pts}) => {
+      const col = gkCol(t, g);
+      svg.append('path').datum(pts.filter((q) => q.n >= 10)).attr('d', d3.line().x((q) => x(q.b * 5 + 2.5)).y((q) => yd(q.d))).style('fill', 'none').style('stroke', col).style('stroke-width', 2);
+      svg.append('g').selectAll('path').data(pts).join('path').attr('transform', (q) => `translate(${x(q.b * 5 + 2.5)},${yd(q.d)})`)
+        .attr('d', gkSym(t, g, 46)).style('fill', col).style('opacity', (q) => (q.n >= 10 ? 1 : 0.35))
+        .on('pointerenter pointermove', (ev, q) => tip.show(ev, [...Lx.cTip(`${g} · ${teamName(t)}`, q.b * 5, q.b * 5 + 5, q.k, q.n), Lx.cExp(q.ex, q.p)]))
+        .on('pointerleave', () => tip.hide());
+    });
+    svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${yDiff0 + diffH})`).call(d3.axisBottom(x).tickValues([0, 10, 20, 30, 40, 50, 60]).tickFormat((v) => v + "'"));
+    el.prepend(groupLegend({team: null, members: rows.map((r) => ({t: r.t, g: r.g}))}));
+  }
+
   // ------------------------------------------------------------------ page
   function drawAll() {
     if (!ready) return;
     drawCards(); drawEst(); drawBands(); drawMix(); drawCourts(); drawTrend();
     drawBandsTime('cmp-time', 'time_sax', () => true, L().minX);
     drawBandsTime('cmp-elapsed', 'elapsed_sax', (r) => r.who === S.ewho, L().elX);
+    drawCombined();
   }
   function applyLang() {
     document.querySelectorAll('.gk-t[lang]').forEach((el) => { el.hidden = el.getAttribute('lang') !== gkUI.lang; });
@@ -711,7 +805,7 @@
     const qc = new URLSearchParams(location.search).get('comp');
     if (['ALL', 'ASOBAL', 'CL'].includes(qc)) S.comp = qc;
     syncToggles();
-    const names = ['shots', 'ranking', 'difficulty', 'time_sax', 'elapsed_sax', 'teams', 'gk_season'];
+    const names = ['shots', 'ranking', 'difficulty', 'time_sax', 'elapsed_sax', 'teams', 'gk_season', 'prior'];
     try {
       await Promise.all(names.map(async (n) => {
         const r = await fetch(`data/${n}.csv`, {cache: 'no-cache'});
