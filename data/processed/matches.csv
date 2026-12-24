@@ -413,3 +413,19 @@ ASOBAL,35405714,J14,2026-12-19,SEV,ATV,True,31,23,102 optimal assignment(s),Fals
 ASOBAL,35405714,J14,2026-12-19,ATV,SEV,False,23,31,2 optimal assignment(s),False,Recoletas Salud At. Valladolid,Cajasol Sevilla Bm. Proin
 ASOBAL,35405715,J14,2026-12-19,PSG,CNG,True,29,24,1 optimal assignment(s),False,Fertiberia Puerto Sagunto,Frigoríficos del Morrazo
 ASOBAL,35405715,J14,2026-12-19,CNG,PSG,False,24,29,2 optimal assignment(s),False,Frigoríficos del Morrazo,Fertiberia Puerto Sagunto
+ASOBAL,35405716,J15,2026-12-23,BID,ATV,True,32,26,17 optimal assignment(s),False,IRUDEK Bidasoa Irun,Recoletas Salud At. Valladolid
+ASOBAL,35405716,J15,2026-12-23,ATV,BID,False,26,32,1 optimal assignment(s),False,Recoletas Salud At. Valladolid,IRUDEK Bidasoa Irun
+ASOBAL,35405717,J15,2026-12-22,TLV,BAR,True,27,34,7 optimal assignment(s),False,Bathco BM. Torrelavega,Barça
+ASOBAL,35405717,J15,2026-12-22,BAR,TLV,False,34,27,1 optimal assignment(s),False,Barça,Bathco BM. Torrelavega
+ASOBAL,35405718,J15,2026-12-23,ADE,SEV,True,34,31,91 optimal assignment(s),False,ABANCA Ademar León,Cajasol Sevilla Bm. Proin
+ASOBAL,35405718,J15,2026-12-23,SEV,ADE,False,31,34,1 optimal assignment(s),False,Cajasol Sevilla Bm. Proin,ABANCA Ademar León
+ASOBAL,35405719,J15,2026-12-23,CAS,PSG,True,25,14,1 optimal assignment(s),False,BM Caserío Ciudad Real,Fertiberia Puerto Sagunto
+ASOBAL,35405719,J15,2026-12-23,PSG,CAS,False,14,25,25 optimal assignment(s),False,Fertiberia Puerto Sagunto,BM Caserío Ciudad Real
+ASOBAL,35405720,J15,2026-12-22,EON,LOG,True,26,27,2 optimal assignment(s),False,HORNEO BM. Alicante,Dicorpebal Logroño La Rioja
+ASOBAL,35405720,J15,2026-12-22,LOG,EON,False,27,26,1 optimal assignment(s),False,Dicorpebal Logroño La Rioja,HORNEO BM. Alicante
+ASOBAL,35405721,J15,2026-12-22,VDA,GRA,True,30,33,33 optimal assignment(s),False,Tubos Aranda Villa de Aranda,Fraikin BM. Granollers
+ASOBAL,35405721,J15,2026-12-22,GRA,VDA,False,33,30,406 optimal assignment(s),False,Fraikin BM. Granollers,Tubos Aranda Villa de Aranda
+ASOBAL,35405722,J15,2026-12-23,CQN,PGE,True,35,35,1 optimal assignment(s),False,REBI Balonmano Cuenca,Cajasol Ángel Ximénez P. Genil
+ASOBAL,35405722,J15,2026-12-23,PGE,CQN,False,35,35,35 optimal assignment(s),False,Cajasol Ángel Ximénez P. Genil,REBI Balonmano Cuenca
+ASOBAL,35405723,J15,2026-12-23,CNG,NAV,True,27,28,13 optimal assignment(s),False,Frigoríficos del Morrazo,Viveros Herol BM. Nava
+ASOBAL,35405723,J15,2026-12-23,NAV,CNG,False,28,27,27 optimal assignment(s),False,Viveros Herol BM. Nava,Frigoríficos del Morrazo

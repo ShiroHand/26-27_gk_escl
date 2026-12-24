@@ -36,6 +36,8 @@ ADE,35405696_Álvaro Pérez,35405696,2026-12-05,ASOBAL,J12,Cajasol Ángel Ximén
 ADE,35405702_Álvaro Pérez,35405702,2026-12-11,ASOBAL,J13,Recoletas Salud At. Valladolid,away,33-33,0,Álvaro Pérez,43,16,37.2,5,3,1.6,60.0
 ADE,35405708_Jorge Pérez,35405708,2026-12-19,ASOBAL,J14,Barça,away,29-43,0,Jorge Pérez,24,2,8.3,2,1,30.7,60.0
 ADE,35405708_Álvaro Pérez,35405708,2026-12-19,ASOBAL,J14,Barça,away,29-43,0,Álvaro Pérez,25,4,16.0,1,0,0.7,30.0
+ADE,35405718_Jorge Pérez,35405718,2026-12-23,ASOBAL,J15,Cajasol Sevilla Bm. Proin,home,34-31,0,Jorge Pérez,4,1,25.0,1,1,39.6,59.3
+ADE,35405718_Álvaro Pérez,35405718,2026-12-23,ASOBAL,J15,Cajasol Sevilla Bm. Proin,home,34-31,0,Álvaro Pérez,42,15,35.7,8,1,0.6,55.7
 ATV,35405609_Benedek Lazslo Nagy,35405609,2026-09-12,ASOBAL,J1,REBI Balonmano Cuenca,away,28-26,0,Benedek Lazslo Nagy,42,16,38.1,4,1,2.3,59.6
 ATV,35405613_Benedek Lazslo Nagy,35405613,2026-09-19,ASOBAL,J2,Tubos Aranda Villa de Aranda,home,34-26,0,Benedek Lazslo Nagy,43,18,41.9,7,4,2.7,58.9
 ATV,35405621_Benedek Lazslo Nagy,35405621,2026-09-27,ASOBAL,J3,Fertiberia Puerto Sagunto,home,37-30,0,Benedek Lazslo Nagy,41,11,26.8,2,1,0.8,59.1
@@ -58,6 +60,8 @@ ATV,35405692_César Pérez,35405692,2026-12-05,ASOBAL,J12,Barça,away,25-40,0,C�
 ATV,35405702_Benedek Lazslo Nagy,35405702,2026-12-11,ASOBAL,J13,ABANCA Ademar León,home,33-33,0,Benedek Lazslo Nagy,48,17,35.4,0,0,0.4,57.4
 ATV,35405714_Benedek Lazslo Nagy,35405714,2026-12-19,ASOBAL,J14,Cajasol Sevilla Bm. Proin,away,23-31,0,Benedek Lazslo Nagy,39,10,25.6,3,0,9.5,59.6
 ATV,35405714_César Pérez,35405714,2026-12-19,ASOBAL,J14,Cajasol Sevilla Bm. Proin,away,23-31,0,César Pérez,2,0,0.0,0,0,3.9,6.2
+ATV,35405716_Benedek Lazslo Nagy,35405716,2026-12-23,ASOBAL,J15,IRUDEK Bidasoa Irun,away,26-32,0,Benedek Lazslo Nagy,44,13,29.5,7,3,1.1,57.3
+ATV,35405716_César Pérez,35405716,2026-12-23,ASOBAL,J15,IRUDEK Bidasoa Irun,away,26-32,0,César Pérez,1,0,0.0,1,0,59.2,59.2
 BAR,202711020101053_Hallgrímsson,202711020101053,2026-09-09,CL,GP,SAH - Aarhus,home,39-28,0,Hallgrímsson,5,1,20.0,0,0,53.6,58.6
 BAR,202711020101053_Hernández,202711020101053,2026-09-09,CL,GP,SAH - Aarhus,home,39-28,0,Hernández,45,21,46.7,1,1,1.0,52.0
 BAR,35405604_Hallgrímsson,35405604,2026-09-11,ASOBAL,J1,Dicorpebal Logroño La Rioja,away,48-32,0,Hallgrímsson,19,5,26.3,1,0,31.6,59.2
@@ -99,6 +103,7 @@ BAR,202711020103035_Hernández,202711020103035,2026-12-09,CL,MR,SC Magdeburg,hom
 BAR,35405707_Hallgrímsson,35405707,2026-12-12,ASOBAL,J13,Fertiberia Puerto Sagunto,away,34-24,0,Hallgrímsson,15,5,33.3,1,0,0.6,29.6
 BAR,35405707_Novaković,35405707,2026-12-12,ASOBAL,J13,Fertiberia Puerto Sagunto,away,34-24,0,Novaković,20,6,30.0,1,0,32.6,59.0
 BAR,35405708_Hernández,35405708,2026-12-19,ASOBAL,J14,ABANCA Ademar León,home,43-29,0,Hernández,44,16,36.4,3,1,1.5,59.3
+BAR,35405717_Hallgrímsson,35405717,2026-12-22,ASOBAL,J15,Bathco BM. Torrelavega,away,34-27,0,Hallgrímsson,39,12,30.8,3,1,2.6,59.1
 BID,35405606_David Faílde,35405606,2026-09-12,ASOBAL,J1,Viveros Herol BM. Nava,home,35-25,0,David Faílde,12,6,50.0,2,1,49.3,59.9
 BID,35405606_Leo Maciel,35405606,2026-09-12,ASOBAL,J1,Viveros Herol BM. Nava,home,35-25,0,Leo Maciel,31,12,38.7,2,0,2.4,48.0
 BID,35405616_David Faílde,35405616,2026-09-19,ASOBAL,J2,Frigoríficos del Morrazo,away,33-32,0,David Faílde,38,8,21.1,3,0,1.2,58.3
@@ -127,6 +132,8 @@ BID,35405701_Jakub Skrzyniarz,35405701,2026-12-13,ASOBAL,J13,Fraikin BM. Granoll
 BID,35405701_Leo Maciel,35405701,2026-12-13,ASOBAL,J13,Fraikin BM. Granollers,home,32-32,0,Leo Maciel,25,5,20.0,1,0,0.9,30.6
 BID,35405711_David Faílde,35405711,2026-12-19,ASOBAL,J14,REBI Balonmano Cuenca,away,33-34,0,David Faílde,14,2,14.3,1,0,34.7,52.7
 BID,35405711_Leo Maciel,35405711,2026-12-19,ASOBAL,J14,REBI Balonmano Cuenca,away,33-34,0,Leo Maciel,27,6,22.2,2,0,1.5,59.9
+BID,35405716_Jakub Skrzyniarz,35405716,2026-12-23,ASOBAL,J15,Recoletas Salud At. Valladolid,home,32-26,0,Jakub Skrzyniarz,37,13,35.1,11,4,2.0,59.9
+BID,35405716_Leo Maciel,35405716,2026-12-23,ASOBAL,J15,Recoletas Salud At. Valladolid,home,32-26,0,Leo Maciel,2,0,0.0,0,0,57.7,58.8
 C5EvJSxoeurZXu04WtORYg,202711020101010_Cordalija,202711020101010,2026-09-10,CL,GP,Füchse Berlin,home,33-44,0,Cordalija,27,6,22.2,2,0,1.4,30.0
 C5EvJSxoeurZXu04WtORYg,202711020101010_Trnavac,202711020101010,2026-09-10,CL,GP,Füchse Berlin,home,33-44,0,Trnavac,20,3,15.0,1,0,28.9,57.8
 C5EvJSxoeurZXu04WtORYg,202711020101011_Cordalija,202711020101011,2026-09-17,CL,GP,FC Porto,away,28-32,0,Cordalija,24,4,16.7,0,0,0.7,60.0
@@ -163,6 +170,7 @@ CAS,35405705_Juan Manuel Bar,35405705,2026-12-13,ASOBAL,J13,Viveros Herol BM. Na
 CAS,35405705_Santiago Giovagnola,35405705,2026-12-13,ASOBAL,J13,Viveros Herol BM. Nava,away,37-34,0,Santiago Giovagnola,5,2,40.0,0,0,55.0,59.6
 CAS,35405712_Juan Manuel Bar,35405712,2026-12-19,ASOBAL,J14,Cajasol Ángel Ximénez P. Genil,away,28-26,0,Juan Manuel Bar,21,4,19.0,1,0,3.7,29.7
 CAS,35405712_Santiago Giovagnola,35405712,2026-12-19,ASOBAL,J14,Cajasol Ángel Ximénez P. Genil,away,28-26,0,Santiago Giovagnola,18,9,50.0,1,1,32.4,59.3
+CAS,35405719_Juan Manuel Bar,35405719,2026-12-23,ASOBAL,J15,Fertiberia Puerto Sagunto,home,25-14,0,Juan Manuel Bar,33,19,57.6,2,1,1.7,59.3
 CNG,35405605_Ivan Panjan,35405605,2026-09-11,ASOBAL,J1,Fraikin BM. Granollers,away,34-38,0,Ivan Panjan,52,16,30.8,2,1,1.2,59.6
 CNG,35405616_Ivan Panjan,35405616,2026-09-19,ASOBAL,J2,IRUDEK Bidasoa Irun,home,32-33,0,Ivan Panjan,43,10,23.3,3,1,2.0,60.0
 CNG,35405622_Ivan Panjan,35405622,2026-09-25,ASOBAL,J3,ABANCA Ademar León,away,32-33,0,Ivan Panjan,35,7,20.0,3,0,1.3,53.2
@@ -188,6 +196,8 @@ CNG,35405703_Ivan Panjan,35405703,2026-12-13,ASOBAL,J13,REBI Balonmano Cuenca,ho
 CNG,35405703_Mateo Pallas,35405703,2026-12-13,ASOBAL,J13,REBI Balonmano Cuenca,home,24-28,0,Mateo Pallas,16,2,12.5,2,0,32.1,55.3
 CNG,35405715_Ivan Panjan,35405715,2026-12-19,ASOBAL,J14,Fertiberia Puerto Sagunto,away,24-29,0,Ivan Panjan,32,7,21.9,3,0,0.9,58.7
 CNG,35405715_Mateo Pallas,35405715,2026-12-19,ASOBAL,J14,Fertiberia Puerto Sagunto,away,24-29,0,Mateo Pallas,1,0,0.0,0,0,59.3,59.3
+CNG,35405723_Ivan Panjan,35405723,2026-12-23,ASOBAL,J15,Viveros Herol BM. Nava,home,27-28,0,Ivan Panjan,25,5,20.0,3,0,0.7,56.8
+CNG,35405723_Mateo Pallas,35405723,2026-12-23,ASOBAL,J15,Viveros Herol BM. Nava,home,27-28,0,Mateo Pallas,8,0,0.0,0,0,27.9,40.0
 CQN,35405609_Daniel Arguillas,35405609,2026-09-12,ASOBAL,J1,Recoletas Salud At. Valladolid,home,26-28,0,Daniel Arguillas,27,7,25.9,5,1,1.8,46.7
 CQN,35405609_Decsi Gabor,35405609,2026-09-12,ASOBAL,J1,Recoletas Salud At. Valladolid,home,26-28,0,Decsi Gabor,9,1,11.1,2,1,36.2,59.5
 CQN,35405614_Daniel Arguillas,35405614,2026-09-20,ASOBAL,J2,ABANCA Ademar León,away,35-32,0,Daniel Arguillas,4,1,25.0,2,1,27.6,30.0
@@ -215,6 +225,8 @@ CQN,35405698_Tomislav Olic,35405698,2026-12-06,ASOBAL,J12,HORNEO BM. Alicante,aw
 CQN,35405703_Tomislav Olic,35405703,2026-12-13,ASOBAL,J13,Frigoríficos del Morrazo,away,28-24,0,Tomislav Olic,35,11,31.4,3,1,2.7,58.0
 CQN,35405711_Decsi Gabor,35405711,2026-12-19,ASOBAL,J14,IRUDEK Bidasoa Irun,home,34-33,0,Decsi Gabor,26,9,34.6,3,2,21.8,59.3
 CQN,35405711_Tomislav Olic,35405711,2026-12-19,ASOBAL,J14,IRUDEK Bidasoa Irun,home,34-33,0,Tomislav Olic,21,6,28.6,2,0,1.2,19.8
+CQN,35405722_Decsi Gabor,35405722,2026-12-23,ASOBAL,J15,Cajasol Ángel Ximénez P. Genil,home,35-35,0,Decsi Gabor,13,1,7.7,3,1,43.0,59.4
+CQN,35405722_Tomislav Olic,35405722,2026-12-23,ASOBAL,J15,Cajasol Ángel Ximénez P. Genil,home,35-35,0,Tomislav Olic,34,11,32.4,2,0,2.2,42.0
 EON,35405607_Pau Guitart,35405607,2026-09-12,ASOBAL,J1,Bathco BM. Torrelavega,home,32-29,0,Pau Guitart,44,16,36.4,4,1,2.1,60.0
 EON,35405607_Roberto Domenech,35405607,2026-09-12,ASOBAL,J1,Bathco BM. Torrelavega,home,32-29,0,Roberto Domenech,1,1,100.0,1,1,42.4,42.4
 EON,35405615_Pau Guitart,35405615,2026-09-20,ASOBAL,J2,BM Caserío Ciudad Real,away,29-35,0,Pau Guitart,21,1,4.8,2,0,0.7,28.8
@@ -242,6 +254,8 @@ EON,35405698_Roberto Domenech,35405698,2026-12-06,ASOBAL,J12,REBI Balonmano Cuen
 EON,35405704_Pau Guitart,35405704,2026-12-12,ASOBAL,J13,Cajasol Ángel Ximénez P. Genil,away,26-25,0,Pau Guitart,40,16,40.0,8,4,1.6,60.0
 EON,35405704_Roberto Domenech,35405704,2026-12-12,ASOBAL,J13,Cajasol Ángel Ximénez P. Genil,away,26-25,0,Roberto Domenech,1,0,0.0,0,0,60.0,60.0
 EON,35405713_Pau Guitart,35405713,2026-12-19,ASOBAL,J14,Viveros Herol BM. Nava,away,30-33,0,Pau Guitart,44,14,31.8,2,1,0.2,59.9
+EON,35405720_Pau Guitart,35405720,2026-12-22,ASOBAL,J15,Dicorpebal Logroño La Rioja,home,26-27,0,Pau Guitart,39,13,33.3,4,0,3.2,59.6
+EON,35405720_Roberto Domenech,35405720,2026-12-22,ASOBAL,J15,Dicorpebal Logroño La Rioja,home,26-27,0,Roberto Domenech,1,0,0.0,0,0,0.1,0.1
 GRA,35405605_Pau Panitti,35405605,2026-09-11,ASOBAL,J1,Frigoríficos del Morrazo,home,38-34,0,Pau Panitti,45,11,24.4,1,0,1.8,59.9
 GRA,35405619_Pau Panitti,35405619,2026-09-19,ASOBAL,J2,Fertiberia Puerto Sagunto,away,27-24,0,Pau Panitti,33,9,27.3,3,1,1.0,59.6
 GRA,35405623_Lluc Borrell,35405623,2026-09-26,ASOBAL,J3,HORNEO BM. Alicante,away,41-31,0,Lluc Borrell,6,1,16.7,0,0,0.8,60.0
@@ -265,6 +279,7 @@ GRA,35405694_Pau Panitti,35405694,2026-12-05,ASOBAL,J12,Viveros Herol BM. Nava,h
 GRA,35405701_Pau Panitti,35405701,2026-12-13,ASOBAL,J13,IRUDEK Bidasoa Irun,away,32-32,0,Pau Panitti,49,17,34.7,3,1,0.7,60.0
 GRA,35405709_Lluc Borrell,35405709,2026-12-18,ASOBAL,J14,Bathco BM. Torrelavega,home,31-40,0,Lluc Borrell,13,2,15.4,0,0,13.7,29.9
 GRA,35405709_Pau Panitti,35405709,2026-12-18,ASOBAL,J14,Bathco BM. Torrelavega,home,31-40,0,Pau Panitti,34,5,14.7,1,0,0.2,59.7
+GRA,35405721_Pau Panitti,35405721,2026-12-22,ASOBAL,J15,Tubos Aranda Villa de Aranda,away,33-30,0,Pau Panitti,40,13,32.5,8,3,2.2,57.8
 Ho3NNL6A9g9hqo66bLkuTg,202711020101021_Gogov,202711020101021,2026-09-10,CL,GP,MT Melsungen,away,31-33,0,Gogov,16,6,37.5,1,0,38.7,58.6
 Ho3NNL6A9g9hqo66bLkuTg,202711020101021_Wałach,202711020101021,2026-09-10,CL,GP,MT Melsungen,away,31-33,0,Wałach,28,5,17.9,3,0,1.6,38.0
 Ho3NNL6A9g9hqo66bLkuTg,202711020101018_Gogov,202711020101018,2026-09-16,CL,GP,HBC Nantes,home,32-33,0,Gogov,18,2,11.1,4,0,1.5,59.9
@@ -306,6 +321,7 @@ LOG,35405693_Xoan Ledo,35405693,2026-12-05,ASOBAL,J12,IRUDEK Bidasoa Irun,home,3
 LOG,35405700_Xoan Ledo,35405700,2026-12-12,ASOBAL,J13,Bathco BM. Torrelavega,home,34-32,0,Xoan Ledo,46,14,30.4,5,1,1.7,58.7
 LOG,35405710_Vlad Serban,35405710,2026-12-19,ASOBAL,J14,Tubos Aranda Villa de Aranda,away,35-34,0,Vlad Serban,2,0,0.0,0,0,0.5,1.7
 LOG,35405710_Xoan Ledo,35405710,2026-12-19,ASOBAL,J14,Tubos Aranda Villa de Aranda,away,35-34,0,Xoan Ledo,40,9,22.5,4,3,2.8,59.2
+LOG,35405720_Xoan Ledo,35405720,2026-12-22,ASOBAL,J15,HORNEO BM. Alicante,away,27-26,0,Xoan Ledo,36,10,27.8,5,2,0.6,55.4
 LfHsb32bxgz_4MPSx52yKQ,202711020101069_Pilipovic,202711020101069,2026-09-09,CL,GP,Industria Kielce,away,29-30,0,Pilipovic,42,13,31.0,1,0,1.9,59.3
 LfHsb32bxgz_4MPSx52yKQ,202711020101066_Car,202711020101066,2026-09-17,CL,GP,SC Magdeburg,home,29-39,0,Car,2,1,50.0,0,0,32.2,32.7
 LfHsb32bxgz_4MPSx52yKQ,202711020101066_Pilipovic,202711020101066,2026-09-17,CL,GP,SC Magdeburg,home,29-39,0,Pilipovic,43,8,18.6,3,0,2.5,59.9
@@ -343,6 +359,8 @@ NAV,35405694_Mateus Cristian Nascimiento Martins,35405694,2026-12-05,ASOBAL,J12,
 NAV,35405705_Dzmitry Patotski,35405705,2026-12-13,ASOBAL,J13,BM Caserío Ciudad Real,home,34-37,0,Dzmitry Patotski,37,11,29.7,7,0,1.1,42.4
 NAV,35405705_Mateus Cristian Nascimiento Martins,35405705,2026-12-13,ASOBAL,J13,BM Caserío Ciudad Real,home,34-37,0,Mateus Cristian Nascimiento Martins,13,2,15.4,0,0,43.0,59.8
 NAV,35405713_Mateus Cristian Nascimiento Martins,35405713,2026-12-19,ASOBAL,J14,HORNEO BM. Alicante,home,33-30,0,Mateus Cristian Nascimiento Martins,42,12,28.6,2,0,2.0,59.8
+NAV,35405723_Dzmitry Patotski,35405723,2026-12-23,ASOBAL,J15,Frigoríficos del Morrazo,away,28-27,0,Dzmitry Patotski,13,2,15.4,1,1,3.4,22.1
+NAV,35405723_Mateus Cristian Nascimiento Martins,35405723,2026-12-23,ASOBAL,J15,Frigoríficos del Morrazo,away,28-27,0,Mateus Cristian Nascimiento Martins,20,5,25.0,2,1,23.2,57.4
 PGE,35405610_Matej Asanin,35405610,2026-09-12,ASOBAL,J1,Cajasol Sevilla Bm. Proin,away,31-30,0,Matej Asanin,21,6,28.6,2,1,1.1,58.6
 PGE,35405610_Álvaro De Hita,35405610,2026-09-12,ASOBAL,J1,Cajasol Sevilla Bm. Proin,away,31-30,0,Álvaro De Hita,17,2,11.8,0,0,18.3,45.5
 PGE,35405617_Matej Asanin,35405617,2026-09-20,ASOBAL,J2,Barça,home,27-39,0,Matej Asanin,23,4,17.4,3,0,2.6,29.8
@@ -368,6 +386,8 @@ PGE,35405704_Matej Asanin,35405704,2026-12-12,ASOBAL,J13,HORNEO BM. Alicante,hom
 PGE,35405704_Álvaro De Hita,35405704,2026-12-12,ASOBAL,J13,HORNEO BM. Alicante,home,25-26,0,Álvaro De Hita,3,0,0.0,0,0,60.0,60.0
 PGE,35405712_Matej Asanin,35405712,2026-12-19,ASOBAL,J14,BM Caserío Ciudad Real,home,26-28,0,Matej Asanin,32,13,40.6,2,0,13.6,58.7
 PGE,35405712_Álvaro De Hita,35405712,2026-12-19,ASOBAL,J14,BM Caserío Ciudad Real,home,26-28,0,Álvaro De Hita,10,1,10.0,0,0,0.6,10.6
+PGE,35405722_Matej Asanin,35405722,2026-12-23,ASOBAL,J15,REBI Balonmano Cuenca,away,35-35,0,Matej Asanin,23,4,17.4,0,0,0.4,30.7
+PGE,35405722_Álvaro De Hita,35405722,2026-12-23,ASOBAL,J15,REBI Balonmano Cuenca,away,35-35,0,Álvaro De Hita,20,5,25.0,4,1,31.3,60.0
 PSG,35405611_Daniel Martínez,35405611,2026-09-13,ASOBAL,J1,ABANCA Ademar León,home,39-38,0,Daniel Martínez,27,6,22.2,2,0,2.1,59.3
 PSG,35405611_Juan Ignacio Villarreal,35405611,2026-09-13,ASOBAL,J1,ABANCA Ademar León,home,39-38,0,Juan Ignacio Villarreal,19,4,21.1,1,1,26.8,47.5
 PSG,35405619_Daniel Martínez,35405619,2026-09-19,ASOBAL,J2,Fraikin BM. Granollers,home,24-27,0,Daniel Martínez,6,0,0.0,0,0,39.0,50.2
@@ -393,6 +413,7 @@ PSG,35405707_Carlos Ramon Ordiñana,35405707,2026-12-12,ASOBAL,J13,Barça,home,2
 PSG,35405707_Juan Ignacio Villarreal,35405707,2026-12-12,ASOBAL,J13,Barça,home,24-34,0,Juan Ignacio Villarreal,20,4,20.0,0,0,2.2,30.0
 PSG,35405715_Daniel Martínez,35405715,2026-12-19,ASOBAL,J14,Frigoríficos del Morrazo,home,29-24,0,Daniel Martínez,34,13,38.2,3,2,1.8,57.0
 PSG,35405715_Juan Ignacio Villarreal,35405715,2026-12-19,ASOBAL,J14,Frigoríficos del Morrazo,home,29-24,0,Juan Ignacio Villarreal,3,0,0.0,0,0,58.1,59.9
+PSG,35405719_Juan Ignacio Villarreal,35405719,2026-12-23,ASOBAL,J15,BM Caserío Ciudad Real,away,14-25,0,Juan Ignacio Villarreal,38,14,36.8,3,1,3.7,57.3
 Qg5-SUEq-U2qV3euQZ48RQ,202711020101015_Alilovic,202711020101015,2026-09-09,CL,GP,HBC Nantes,away,25-26,0,Alilovic,1,0,0.0,1,0,60.0,60.0
 Qg5-SUEq-U2qV3euQZ48RQ,202711020101015_Vujović,202711020101015,2026-09-09,CL,GP,HBC Nantes,away,25-26,0,Vujović,35,10,28.6,1,0,5.1,58.7
 Qg5-SUEq-U2qV3euQZ48RQ,202711020101020_Alilovic,202711020101020,2026-09-17,CL,GP,MT Melsungen,home,25-24,0,Alilovic,19,9,47.4,1,0,26.8,56.8
@@ -435,6 +456,8 @@ SEV,35405706_Kilian Ramírez,35405706,2026-12-12,ASOBAL,J13,Tubos Aranda Villa d
 SEV,35405706_Leo Tercariol,35405706,2026-12-12,ASOBAL,J13,Tubos Aranda Villa de Aranda,home,32-32,0,Leo Tercariol,15,1,6.7,1,0,0.8,16.6
 SEV,35405714_Kilian Ramírez,35405714,2026-12-19,ASOBAL,J14,Recoletas Salud At. Valladolid,home,31-23,0,Kilian Ramírez,31,13,41.9,1,0,1.8,54.5
 SEV,35405714_Leo Tercariol,35405714,2026-12-19,ASOBAL,J14,Recoletas Salud At. Valladolid,home,31-23,0,Leo Tercariol,7,3,42.9,1,1,38.3,51.2
+SEV,35405718_Kilian Ramírez,35405718,2026-12-23,ASOBAL,J15,ABANCA Ademar León,away,31-34,0,Kilian Ramírez,11,0,0.0,2,0,0.8,13.4
+SEV,35405718_Leo Tercariol,35405718,2026-12-23,ASOBAL,J15,ABANCA Ademar León,away,31-34,0,Leo Tercariol,27,6,22.2,3,0,15.6,59.9
 TLV,35405607_Rangel Da Rosa,35405607,2026-09-12,ASOBAL,J1,HORNEO BM. Alicante,away,29-32,0,Rangel Da Rosa,15,2,13.3,3,0,27.0,52.6
 TLV,35405607_Saeid Barkhordari,35405607,2026-09-12,ASOBAL,J1,HORNEO BM. Alicante,away,29-32,0,Saeid Barkhordari,21,3,14.3,2,0,1.6,59.7
 TLV,35405612_Rangel Da Rosa,35405612,2026-09-19,ASOBAL,J2,Viveros Herol BM. Nava,home,33-19,0,Rangel Da Rosa,27,11,40.7,2,0,1.3,42.2
@@ -463,6 +486,8 @@ TLV,35405700_Rangel Da Rosa,35405700,2026-12-12,ASOBAL,J13,Dicorpebal Logroño L
 TLV,35405700_Saeid Barkhordari,35405700,2026-12-12,ASOBAL,J13,Dicorpebal Logroño La Rioja,away,32-34,0,Saeid Barkhordari,17,2,11.8,5,1,29.4,60.0
 TLV,35405709_Rangel Da Rosa,35405709,2026-12-18,ASOBAL,J14,Fraikin BM. Granollers,away,40-31,0,Rangel Da Rosa,15,2,13.3,3,0,0.3,23.2
 TLV,35405709_Saeid Barkhordari,35405709,2026-12-18,ASOBAL,J14,Fraikin BM. Granollers,away,40-31,0,Saeid Barkhordari,26,8,30.8,2,1,25.2,57.5
+TLV,35405717_Rangel Da Rosa,35405717,2026-12-22,ASOBAL,J15,Barça,home,27-34,0,Rangel Da Rosa,29,7,24.1,3,1,7.1,44.9
+TLV,35405717_Saeid Barkhordari,35405717,2026-12-22,ASOBAL,J15,Barça,home,27-34,0,Saeid Barkhordari,19,7,36.8,2,0,0.8,60.0
 UlvtLsTlg8pJWiC7dxqtTg,202711020101015_Bonde,202711020101015,2026-09-09,CL,GP,Orlen Wisla Plock,home,26-25,0,Bonde,34,9,26.5,2,0,1.2,59.4
 UlvtLsTlg8pJWiC7dxqtTg,202711020101018_Bonde,202711020101018,2026-09-16,CL,GP,HC Vardar 1961,away,33-32,0,Bonde,25,8,32.0,2,1,0.7,60.0
 UlvtLsTlg8pJWiC7dxqtTg,202711020101018_Pesic,202711020101018,2026-09-16,CL,GP,HC Vardar 1961,away,33-32,0,Pesic,13,1,7.7,0,0,33.0,53.8
@@ -500,6 +525,8 @@ VDA,35405706_Filip Saric,35405706,2026-12-12,ASOBAL,J13,Cajasol Sevilla Bm. Proi
 VDA,35405706_Vasco Teixeira,35405706,2026-12-12,ASOBAL,J13,Cajasol Sevilla Bm. Proin,away,32-32,0,Vasco Teixeira,23,3,13.0,2,0,1.1,28.2
 VDA,35405710_Filip Saric,35405710,2026-12-19,ASOBAL,J14,Dicorpebal Logroño La Rioja,home,34-35,0,Filip Saric,14,2,14.3,1,0,27.5,42.5
 VDA,35405710_Vasco Teixeira,35405710,2026-12-19,ASOBAL,J14,Dicorpebal Logroño La Rioja,home,34-35,0,Vasco Teixeira,28,7,25.0,1,0,3.0,56.1
+VDA,35405721_Filip Saric,35405721,2026-12-22,ASOBAL,J15,Fraikin BM. Granollers,home,30-33,0,Filip Saric,1,1,100.0,1,1,51.4,51.4
+VDA,35405721_Vasco Teixeira,35405721,2026-12-22,ASOBAL,J15,Fraikin BM. Granollers,home,30-33,0,Vasco Teixeira,46,14,30.4,1,0,1.0,58.6
 ZkfCu81QMPee22wu_nX_jQ,202711020101056_Bellahcene,202711020101056,2026-09-10,CL,GP,Montpellier Handball,home,23-27,0,Bellahcene,35,9,25.7,3,2,2.2,57.8
 ZkfCu81QMPee22wu_nX_jQ,202711020101056_Iancu,202711020101056,2026-09-10,CL,GP,Montpellier Handball,home,23-27,0,Iancu,1,0,0.0,1,0,52.0,52.0
 ZkfCu81QMPee22wu_nX_jQ,202711020101060_Iancu,202711020101060,2026-09-17,CL,GP,SAH - Aarhus,away,25-25,0,Iancu,38,13,34.2,1,0,3.1,57.2
